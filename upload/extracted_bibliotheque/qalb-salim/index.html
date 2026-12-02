@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qalb Salim — Bibliothèque Thérapeutique Sounawa</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0f1c'/%3E%3Cpath d='M32 47 C19 37 13 29 13 21.5 a10.5 10.5 0 0 1 19-5.5 a10.5 10.5 0 0 1 19 5.5 c0 7.5-6 15.5-19 25.5z' fill='%23c9a227'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--nuit:#0a0f1c;--nuit2:#101828;--carte:#131c2e;--bord:#22304a;--or:#c9a227;--bronze:#907521;--teal:#66BB6A;--txt:#e9e4d8;--mut:#98a1b3;--danger:#c96a5e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--nuit);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.7;font-size:16px}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px 100px}
+header.top{padding:54px 0 30px;border-bottom:1px solid var(--bord)}
+.kicker{color:var(--or);letter-spacing:.26em;text-transform:uppercase;font-size:.72rem;margin-bottom:12px}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.2}
+h1 .ar{display:block;font-family:Amiri,'Traditional Arabic',serif;color:var(--or);font-size:.6em;margin-top:10px;direction:rtl}
+.lede{color:var(--mut);margin-top:14px;max-width:760px}
+nav.pill{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}
+nav.pill a{background:var(--carte);border:1px solid var(--bord);color:var(--mut);padding:8px 16px;border-radius:999px;font-size:.82rem;text-decoration:none}
+nav.pill a:hover{border-color:var(--or);color:var(--txt)}
+nav.pill a.brand{border-color:var(--or);color:var(--or)}
+.banniere{border:1px solid var(--bronze);background:rgba(144,117,33,.12);padding:14px 18px;border-radius:10px;font-size:.9rem;margin:18px 0}
+.banniere b{color:var(--or)}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem;color:var(--or);margin:42px 0 12px;scroll-margin-top:20px;padding-top:16px;border-top:1px solid var(--bord)}
+h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.28rem;color:var(--txt);margin:26px 0 8px}
+h4{font-size:1rem;color:var(--teal);margin:18px 0 6px}
+p{margin:10px 0;font-size:.95rem}
+ul,ol{margin:10px 0 10px 22px;font-size:.93rem}
+li{margin-bottom:6px}
+table{border-collapse:collapse;margin:14px 0;font-size:.87rem;width:100%}
+th,td{border:1px solid var(--bord);padding:7px 11px;text-align:left}
+th{background:var(--nuit2);color:var(--or)}
+blockquote{border-left:3px solid var(--bronze);padding-left:14px;color:var(--mut);margin:12px 0;font-style:italic}
+hr{border:none;border-top:1px dashed var(--bord);margin:26px 0}
+.statut{display:inline-block;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:2px 12px;margin-left:10px;vertical-align:middle}
+.statut.sommaire{border-color:var(--bronze);color:var(--bronze)}
+.card{background:var(--carte);border:1px solid var(--bord);border-radius:14px;padding:22px}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:20px}
+footer{border-top:1px solid var(--bord);margin-top:60px;padding-top:20px;color:var(--mut);font-size:.8rem}
+.verse{background:var(--nuit2);border:1px solid var(--bronze);border-radius:10px;padding:14px 18px;margin:14px 0}
+.seance{background:var(--carte);border:1px solid var(--bord);border-radius:14px;padding:22px;margin:18px 0}
+.seance h3 .num{color:var(--or);font-size:.85em;letter-spacing:.15em;text-transform:uppercase;display:block;margin-bottom:4px}
+.ar-t{display:block;font-family:Amiri,serif;color:var(--or);font-size:1.1em;margin-top:6px;direction:rtl}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px;margin:12px 0}
+.meta div{background:var(--nuit2);border:1px solid var(--bord);border-radius:10px;padding:11px 14px;font-size:.86rem}
+.meta b{color:var(--or);display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+.tag{display:inline-block;background:var(--nuit2);border:1px solid var(--bronze);color:var(--bronze);border-radius:999px;padding:2px 12px;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;margin-left:8px}
+@media print{body{background:#fff;color:#111}.card,.seance,.meta div,.verse{background:#fff;border-color:#ccc}nav.pill{display:none}}
+</style></head>
+<body><div class="wrap">
+<header class="top"><div class="kicker">Bibliothèque Thérapeutique Sounawa</div>
+<h1>Qalb Salim<span class="ar">القلب السليم</span></h1>
+<nav class="pill"><a href="../index.html" class="brand">← Hub</a><a href="./index.html">Portail Qalb Salim</a><a href="./seances.html">Les 12 séances</a><a href="./maladies.html">27 maladies du cœur</a><a href="./ethique.html">Éthique et sécurité</a><a href="./podcast.html">Podcast famille (30 ép.)</a></nav></header>
+
+<p class="lede">Le programme d'assainissement du cœur en 12 séances. <span class="statut">livré — intégral</span></p>
+<div class="banniere"><b>Ce qui est embarqué ici.</b> Les 12 fiches de séance complètes (verset référencé,
+maladie visée, objectif thérapeutique, 5 étapes de tadabbur, 3 exercices pratiques, 5 questions de muhasabah,
+dhikr prescrit), le protocole de séance de 90 minutes, le catalogue des 27 maladies du cœur avec symptômes et
+remèdes, et le cadre éthique avec la table de triage de sécurité.</div>
+<h2>Les quatre phases</h2>
+<div class="grille"><div class="card"><h3>Al-Istijlab — L&#x27;Appel</h3><p>Prendre conscience de la maladie du cœur et du besoin de retourner vers Allah</p><p>Séances 1, 2, 3 — <a href="./seances.html#s1" style="color:var(--or)">→ ouvrir la phase</a></p></div><div class="card"><h3>Al-Tajhid — L&#x27;Éveil</h3><p>Éveiller les vertus dormantes du cœur : gratitude, humilité, sincérité</p><p>Séances 4, 5, 6 — <a href="./seances.html#s4" style="color:var(--or)">→ ouvrir la phase</a></p></div><div class="card"><h3>Al-Tadabbur — La Contemplation</h3><p>Plonger dans la contemplation coranique comme mode de guérison</p><p>Séances 7, 8, 9 — <a href="./seances.html#s7" style="color:var(--or)">→ ouvrir la phase</a></p></div><div class="card"><h3>Al-Amal — L&#x27;Action</h3><p>Transformer la guérison intérieure en action concrète et durable</p><p>Séances 10, 11, 12 — <a href="./seances.html#s10" style="color:var(--or)">→ ouvrir la phase</a></p></div></div>
+<h2>Le protocole de séance — 90 minutes</h2>
+<p>Durée totale du programme : 12 à 24 semaines · fréquence : Hebdomadaire ou bi-hebdomadaire.</p>
+<table><tr><th>Ouverture (15 min)</th><td><ul><li>Salutations et accueil chaleureux dans un espace serein</li><li>Vérification de l&#x27;humeur spirituelle : &#x27;Comment est ton cœur aujourd&#x27;hui ?&#x27;</li><li>Rappel du dhikr de la semaine et partage de l&#x27;expérience</li><li>Lecture ou récitation du verset de la séance</li></ul></td></tr><tr><th>Tadabbur (30 min)</th><td><ul><li>Guidage pas-à-pas de la contemplation du verset (5 étapes)</li><li>Échanges et partage des résonances personnelles</li><li>Exploration des émotions soulevées par le verset</li><li>Connexion avec le vécu quotidien du client</li></ul></td></tr><tr><th>Intégration (25 min)</th><td><ul><li>Présentation des exercices pratiques de la semaine</li><li>Connexion entre le verset et les outils psychologiques islamiques</li><li>Discussion sur les obstacles anticipés et stratégies</li><li>Prescription du dhikr spécifique de la semaine</li></ul></td></tr><tr><th>Clôture (20 min)</th><td><ul><li>Pratique du dhikr ensemble (5 minutes)</li><li>Muhasabah : le client note ses résolutions dans le cahier</li><li>Du&#x27;a commune pour demander la guérison des cœurs</li><li>Fixation du prochain rendez-vous et rappels</li></ul></td></tr></table>
+<p><a href="./podcast.html" style="color:var(--or)">→ Podcast famille : 30 épisodes</a> · <a href="./seances.html" style="color:var(--or)">→ Les 12 séances intégrales</a> ·
+<a href="./maladies.html" style="color:var(--or)">→ Les 27 maladies du cœur</a> ·
+<a href="./ethique.html" style="color:var(--or)">→ Éthique, limites et triage de sécurité</a></p>
+
+<footer><b>Sounawa · Bibliothèque Thérapeutique</b> — v2 · MMXXVI · contenu thérapeutique à contrôle sourcier obligatoire avant publication hors cadre.</footer>
+</div></body></html>

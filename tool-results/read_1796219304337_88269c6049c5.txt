@@ -1,0 +1,399 @@
+     1→     1→/**
+     2→     2→ * Seed des masterclasses — Lot 5-d : pilier "tout public" (3) + pilier "jeunes" (1).
+     3→     3→ * Tout public : ouverte aux non-musulmans, aucune exigence de foi préalable —
+     4→     4→ * les références coraniques sont expliquées puis proposées, jamais imposées.
+     5→     5→ * Idempotent : upsert par slug (géré par le runner de seed).
+     6→     6→ */
+     7→     7→import type { MCSeed } from "./seed-mc-types";
+     8→     8→
+     9→     9→export const DATA: MCSeed[] = [
+    10→    10→  {
+    11→    11→    slug: "mc-silence-et-presence-initiation",
+    12→    12→    title: "Silence & présence : la méditation spirituelle pour débuter",
+    13→    13→    tagline:
+    14→    14→      "Deux heures pour apprendre à tenir le silence intérieur : comprendre le bruit, pratiquer en direct, installer un plan de 21 jours. Méthode d’abord, repères spirituels en option, pour croyants comme pour curieux.",
+    15→    15→    pillar: "public",
+    16→    16→    audience: "Tout public — aucune croyance requise, curieux bienvenues",
+    17→    17→    duration: 2,
+    18→    18→    price: 29,
+    19→    19→    method: "Le silence comme porte : fana simplifié, adab de l’écoute (24:35)",
+    20→    20→    promise:
+    21→    21→      "Deux heures pour apprendre une chose simple : tenir le silence intérieur sans se battre contre ses pensées. Vous repartez avec trois exercices testés en direct et un plan de 21 jours à installer. Les repères spirituels sont expliqués puis proposés, jamais imposés.",
+    22→    22→    outcomes: [
+    23→    23→      "savez pourquoi le mental produit du bruit dès que le silence commence, et comment le laisser s’éteindre au lieu de le combattre ;",
+    24→    24→      "avez pratiqué en direct trois exercices d’attention de difficulté croissante, chronométrés et guidés ;",
+    25→    25→      "disposez d’un geste de retour simple pour ramener l’attention sans vous gronder ;",
+    26→    26→      "savez écouter un texte spirituel comme une voix qui s’adresse à vous, si vous le souhaitez, sans devoir croire d’abord ;",
+    27→    27→      "avez écrit votre plan de 21 jours : créneau, lieu, durée, critère de réussite du soir.",
+    28→    28→    ],
+    29→    29→    forWho:
+    30→    30→      "Cette masterclass s’adresse à toute personne qui sent son attention émiettée et souhaite découvrir une pratique de silence structurée — croyant ou non, sans aucun prérequis : tout vocabulaire est expliqué, tout repère spirituel est proposé comme option. Elle convient aussi à ceux qui ont essayé des applications de méditation sans tenir au-delà de deux semaines. Ce n’est pas pour vous si vous cherchez une thérapie en direct pour une souffrance psychique installée, une technique spectaculaire d’éveil, ou une initiation religieuse : ici rien n’est prescrit comme devoir, et rien ne remplace un suivi clinique si vous en avez besoin.",
+    31→    31→    segments: [
+    32→    32→      {
+    33→    33→        t: "00:00 — 00:15",
+    34→    34→        title: "Ouverture — pourquoi le silence fait si peur",
+    35→    35→        objective:
+    36→    36→          "Repérer ce qui se joue réellement dans les premières minutes de silence et poser le cadre de la session.",
+    37→    37→        content:
+    38→    38→          "Essayez tout de suite, trente secondes, chronométrées : fermez les yeux, ne faites rien. Pour la plupart des participants, quelque chose se déclenche aussitôt — l’envie de vérifier le téléphone, un souvenir gênant, une tâche oubliée. Ce déclenchement n’est pas un échec : c’est le sujet même de la masterclass. Le bruit intérieur apparaît précisément parce que rien ne le distrait plus.<br><br>Le mécanisme est simple. Votre attention a été entraînée pendant des années à changer d’objet toutes les trente secondes : notifications, flux, conversations de fond. Quand les objets disparaissent, l’habitude reste et fabrique des objets de substitution. On ne désamorce pas cette habitude par la volonté ; on la reprogramme par une méthode — c’est ce que vous allez pratiquer aujourd’hui.<br><br>Deux règles de session. <br>1. Rien n’est exigé sur le plan des croyances : une partie des participants ne pratique aucune religion ; les références spirituelles seront expliquées puis proposées, jamais imposées. <br>2. Rien n’est exigé sur le plan des sensations : ne pas « ressentir quelque chose » fait partie de l’exercice, pas son échec.<br><br>Le fil de la session : comprendre le mécanisme du bruit, apprendre trois exercices de plus en plus silencieux, vivre une séance complète guidée, puis installer un plan de 21 jours qui ne demande ni foi ni matériel — un minuteur et une chaise suffisent.",
+    39→    39→      },
+    40→    40→      {
+    41→    41→        t: "00:15 — 00:35",
+    42→    42→        title: "Le narrateur intérieur : comprendre le bruit",
+    43→    43→        objective:
+    44→    44→          "Comprendre pourquoi le mental commente sans arrêt et ce qui se passe quand on cesse de le suivre.",
+    45→    45→        content:
+    46→    46→          "Une expérience de laboratoire, répétée depuis des décennies : demandez à quelqu’un de ne penser à rien, il pense encore plus. Le mental n’obéit pas à l’ordre « tais-toi » ; il obéit à l’intérêt. Chaque fois que vous vous battez contre une pensée, vous la déclarez intéressante — et elle revient. Première chose à comprendre : la lutte est un carburant, pas un frein.<br><br>Votre vie mentale se compose d’un flux de pensées et d’un narrateur qui commente : « tu devrais », « elle a raison », « tu es en retard ». Le narrateur n’est pas un ennemi ; il a été utile pour planifier et anticiper. Le problème est qu’il ne s’arrête jamais — même dans le bain, même dans le lit. Méditer ne consiste pas à le supprimer, mais à cesser de l’héberger en permanence.<br><br>Le geste de base s’appelle le retour : remarquer que la pensée a capté l’attention, puis revenir au support choisi — la respiration, un son, le poids du corps sur la chaise. Sans jugement, sans récit sur votre incapacité. Un coureur qui s’arrête dix fois ne court pas moins ; il court. De même, dix retours en dix minutes sont dix répétitions de l’exercice, pas dix échecs.<br><br><strong>Micro-instruction :</strong> pendant tout le reste de la session, chaque fois que vous remarquez que vous pensez à autre chose, notez mentalement « retour » — sans rien faire d’autre. Vous compterez à la fin : le chiffre n’est pas une note, c’est une mesure d’entraînement.",
+    47→    47→      },
+    48→    48→      {
+    49→    49→        t: "00:35 — 00:55",
+    50→    50→        title: "Fana simplifié : se taire pour laisser passer",
+    51→    51→        objective:
+    52→    52→          "Apprendre une version accessible du principe traditionnel de fana : faire taire le narrateur pour qu’autre chose puisse arriver.",
+    53→    53→        content:
+    54→    54→          "<em>Fana</em> est un terme de la tradition spirituelle musulmane : littéralement, « s’effacer ». Aucune dissolution mystique dans cette masterclass — seulement sa version quotidienne et testable : pendant quelques minutes, cesser d’être l’auteur de vos pensées et en devenir le spectateur. Cette discipline existe, sous d’autres noms, dans presque toutes les traditions contemplatives ; elle ne requiert aucune croyance, seulement de l’entraînement.<br><br>La méthode en trois temps. <br>1. Poser un support : la respiration, le poids du corps sur la chaise ou un son ambiant — un seul, choisi au départ. <br>2. Remarquer le commentaire : chaque phrase interne qui juge ou planifie est reconnue, nommée même (« planification », « souvenir »), puis relâchée sans la poursuivre. <br>3. Rester disponible : ne rien produire, ne rien attendre. Les premières minutes sont bruyantes ; c’est normal et prévu.<br><br>Ce que cela change concrètement : dans les séances régulières, beaucoup constatent qu’une idée claire arrive enfin — la solution cherchée depuis la semaine, la phrase juste pour une conversation difficile. Ce n’est pas magique : le mental, privé de distraction, termine les dossiers ouverts. Le silence produit des résultats mesurables avant tout état spirituel.<br><br><strong>Exercice en direct (4 minutes) :</strong> support = le poids du corps ; chaque commentaire interne nommé puis relâché. <strong>Notez :</strong> combien de commentaires, et de quelle espèce — planification, souvenir, jugement. Trois espèces suffisent à classifier presque tout.",
+    55→    55→      },
+    56→    56→      {
+    57→    57→        t: "00:55 — 01:10",
+    58→    58→        title: "L’adab de l’écoute et le verset de la lumière",
+    59→    59→        objective:
+    60→    60→          "Découvrir les règles traditionnelles de l’écoute et recevoir, en option, le repère spirituel du verset 24:35.",
+    61→    61→        content:
+    62→    62→          "L’<em>adab</em> désigne, dans la tradition musulmane, les règles de tenue qui rendent l’écoute possible : arriver à l’heure, mettre le téléphone hors de la pièce, s’asseoir de manière stable, ne pas trier à l’avance ce qui va être dit. Vous pouvez adopter ces règles sans religion aucune — ce sont des conditions de terrain, comme on prépare une expérience. Sans terrain préparé, rien ne pousse.<br><br>Le verset central de cette tradition décrit la lumière comme une lampe dans une niche : <blockquote>« Allah est la Lumière des cieux et de la terre ; sa lumière ressemble à une niche où se trouve une lampe. » (24:35)</blockquote> Deux lectures sont possibles, et vous êtes libres. Si vous croyez, ce verset devient votre ancre : la lumière vient d’ailleurs, et votre silence n’est pas un vide mais une niche préparée — vous méditez comme on aère une pièce avant qu’elle ne s’allume. Si vous ne croyez pas, gardez la structure : préparer une niche, c’est réduire les entrées sensorielles jusqu’à ce que l’attention puisse se poser. Le mécanisme — niche, lampe, verre qui protège — décrit exactement la pédagogie de l’attention pratiquée depuis une heure.<br><br>Aucune des deux lectures ne suffit seule : la croyance sans méthode reste vague, la méthode sans horizon s’essouffle. Cette session vous donne la méthode ; l’horizon reste votre affaire, aujourd’hui et toujours.",
+    63→    63→      },
+    64→    64→      {
+    65→    65→        t: "01:10 — 01:25",
+    66→    66→        title: "Pratique guidée — les dix minutes de présence",
+    67→    67→        objective:
+    68→    68→          "Vivre une séance complète guidée et chronométrée, avec ce qu’il faut noter juste après.",
+    69→    69→        content:
+    70→    70→          "Voici la séance complète : dix minutes guidées puis cinq d’écriture. Installez-vous — assise stable ou chaise, pieds au sol, mains sur les cuisses, téléphone dans une autre pièce ou en mode avion, jamais face à vous. Minuteur réglé sur dix minutes.<br><br>Le déroulé. <br>1. Première minute : trois respirations lentes, puis scanner le corps de la tête aux pieds, sans rien corriger. <br>2. Minutes deux à six : support = la respiration, aux narines ou au ventre ; chaque pensée est reconnue (« souvenir », « plan », « son ») et vous revenez. <br>3. Minutes sept à neuf : lâchez le support ; restez simplement disponible, les yeux mi-clos, sans objectif. <br>4. Dernière minute : trois respirations, ouvrez les yeux, ne vous levez pas encore.<br><br>Si le mental a produit du bruit toute la séance, la séance est réussie : vous avez remarqué. Si une minute s’est écoulée sans que vous vous en aperceviez, notez-le — c’est le signe que l’attention s’est posée. Aucun des deux cas n’est meilleur que l’autre : ce sont deux mesures, pas deux notes.<br><br><strong>Les cinq minutes d’écriture :</strong> trois lignes, pas plus. Ligne un — le nombre de retours, approximatif. Ligne deux — l’espèce dominante de pensées. Ligne trois — l’état de sortie en un mot : lourd, calme, clair, agité. Ce carnet de trois lignes sera votre seul devoir pendant les 21 jours qui suivent.",
+    71→    71→      },
+    72→    72→      {
+    73→    73→        t: "01:25 — 01:35",
+    74→    74→        title: "Pause sans écran — laisser déposer",
+    75→    75→        objective:
+    76→    76→          "Se lever, bouger, laisser la pratique se déposer — dix minutes sans écran.",
+    77→    77→        content:
+    78→    78→          "Levez-vous. La pause fait partie de la méthode : une pratique qui enchaîne sans transition devient un article de programme, pas une expérience. Dix minutes, sans écran — l’écran recharge la boucle de distraction que nous venons de désamorcer, et la séance suivante repart de zéro.<br><br>Faites trois choses simples. <br>1. Bougez : marchez quelques pas, ouvrez une fenêtre, étirez le dos — le corps qui vient de rester immobile a besoin de circulation, et l’attention a besoin du corps. <br>2. Buvez de l’eau : la sécheresse de bouche pendant les séances est fréquente et banale. <br>3. Regardez au loin une dizaine de secondes : les yeux mi-clos dix minutes se relâchent mieux avec un point de fuite lointain.<br><br>Si vous devez quitter la session ici, vous avez déjà l’essentiel : le geste de retour, une séance complète, une note de trois lignes. Le reste — plan, ajustements — améliore la régularité ; il ne remplace pas ce socle.<br><br>Une remarque d’honnêteté, valable pour tout ce programme : ces pratiques traitent l’entraînement de l’attention, pas un diagnostic. Si vous traversez une période de souffrance intense ou persistante, la bonne décision est de vous appuyer aussi sur un professionnel de santé — la méditation ajoute, elle ne substitue pas.",
+    79→    79→      },
+    80→    80→      {
+    81→    81→        t: "01:35 — 01:50",
+    82→    82→        title: "Plan 21 jours — installer sans se forcer",
+    83→    83→        objective:
+    84→    84→          "Écrire un plan de 21 jours réaliste : créneau fixe, progression en trois paliers, critère de réussite quotidien.",
+    85→    85→        content:
+    86→    86→          "Le plan tient sur une page et repose sur trois paliers de sept jours. Semaine un — deux minutes par jour, à heure fixe, même lieu : le seul objectif est la régularité, pas la qualité ; vous notez chaque jour « fait » ou « non fait », rien d’autre. Semaine deux — cinq minutes, et la note de trois lignes s’ajoute : retours, espèce dominante, état de sortie. Semaine trois — dix minutes une fois par jour, plus un retour d’une seule respiration à un moment stressant de la journée choisi en avance : l’arrivée au bureau, la porte de la maison, la file d’attente.<br><br>Trois règles de survie. <br>1. Jamais de rattrapage : un jour manqué se passe ; le programme reprend aujourd’hui. Les rattrapages fabriquent de la dette, et la dette fabrique l’abandon. <br>2. Jamais deux changements à la fois : si vous augmentez la durée, ne changez pas l’heure. <br>3. Le critère de réussite est la case cochée, jamais la sensation : une séance agitée et cochée vaut plus qu’une séance « parfaite » non notée.<br><br>Choisissez maintenant, avant la fin de la session : le créneau — préférez un moment déjà stable de votre journée —, le lieu — une chaise, pas le lit —, et écrivez les trois horaires dans votre téléphone comme des rendez-vous réels, avec des alertes. Une intention non planifiée s’évapore en 48 heures ; un rendez-vous tient trois semaines.",
+    87→    87→      },
+    88→    88→      {
+    89→    89→        t: "01:50 — 02:00",
+    90→    90→        title: "Questions et ajustements",
+    91→    91→        objective:
+    92→    92→          "Répondre aux situations réelles des participants et ajuster le plan aux contraintes de chacun.",
+    93→    93→        content:
+    94→    94→          "Les questions reviennent toujours dans les mêmes familles — voici les réponses types, puis nous prenons les vôtres en direct. « Je m’endors à chaque fois » : pratiquez assis, pas allongé, plutôt en début de journée, les yeux mi-clos ; l’endormissement signale souvent une dette de sommeil, pas l’échec de la méthode. « Je n’arrive pas à cinq minutes » : restez à deux minutes une semaine de plus — la durée monte seule quand le socle tient. « Dois-je croire pour que cela marche ? » : non ; l’entraînement de l’attention fonctionne comme l’exercice physique, indépendamment des convictions ; si une croyance arrive, elle est la bienvenue, si elle n’arrive pas, rien n’est perdu.<br><br>« Et si une émotion forte monte pendant la séance ? » : ouvrez les yeux, regardez un point fixe, respirez normalement, reprenez plus tard ou pas du tout ce jour-là. Une séance qui déborde se raccourcit ; elle ne se force pas.<br><br>La suite proposée : la formation F3 Tout public prolonge ce travail sur 24 épisodes — attention, émotions, sommeil, relations — avec la même règle : la structure d’abord, le repère spirituel en option, expliqué à chaque fois. Avant de partir, trois lignes : votre créneau, votre lieu, votre premier jour. Le reste se prouve en 21 jours, pas en promesses.",
+    95→    95→      },
+    96→    96→    ],
+    97→    97→    bonus: [
+    98→    98→      "Le récapitulatif des trois exercices avec durées et consignes exactes (PDF, 2 pages).",
+    99→    99→      "Le modèle de carnet de trois lignes, prêt à imprimer ou à recopier.",
+   100→   100→      "Le plan de 21 jours prérempli : paliers, règles de survie, cases à cocher.",
+   101→   101→      "Le replay intégral de la session, accessible 30 jours.",
+   102→   102→    ],
+   103→   103→    upsellFormation: "formation-3-tout-public",
+   104→   104→    upsellNote:
+   105→   105→      "La formation F3 prolonge cette initiation sur 24 épisodes — attention, émotions, sommeil, relations — ouverte à tous, sans exigence de foi.",
+   106→   106→  },
+   107→   107→  {
+   108→   108→    slug: "mc-stress-au-travail-sakina",
+   109→   109→    title: "Stress au travail : le protocole Sakīna",
+   110→   110→    tagline:
+   111→   111→      "Trois gestes — respiration, recul, repères — pour désamorcer la tension entre deux réunions. Deux heures, zéro matériel, tous horizons de croyance.",
+   112→   112→    pillar: "public",
+   113→   113→    audience: "Actifs de tout horizon — musulmans et non-musulmans",
+   114→   114→    duration: 2,
+   115→   115→    price: 39,
+   116→   116→    method: "Sakīna — le calme qui descend : respiration, recul, repères (48:4)",
+   117→   117→    promise:
+   118→   118→      "Deux heures pour installer un protocole de retour au calme utilisable entre deux réunions, sans matériel ni salle dédiée. Vous comprenez ce que le stress fait à votre corps, vous pratiquez trois gestes en direct, vous repartez avec un plan de 21 jours ancré dans votre agenda réel. Les repères spirituels sont expliqués puis proposés, jamais exigés.",
+   119→   119→    outcomes: [
+   120→   120→      "identifiez vos deux déclencheurs de stress les plus fréquents et la réaction automatique qui les suit ;",
+   121→   121→      "utilisez une technique de respiration qui abaisse l’activation physiologique en moins de trois minutes ;",
+   122→   122→      "prenez du recul par écrit sur une situation tendue avant de répondre ;",
+   123→   123→      "disposez d’une ancre intérieure — phrase courte ou repère spirituel, selon votre choix — activable au bureau ;",
+   124→   124→      "avez planifié vos trois points d’ancrage quotidiens pour les 21 prochains jours.",
+   125→   125→    ],
+   126→   126→    forWho:
+   127→   127→      "Cette masterclass s’adresse aux salariés, indépendants et managers dont la journée s’organise autour de l’urgence : réunions en série, messages permanents, tensions d’équipe. Aucun vocabulaire religieux n’est présupposé ; le verset étudié est expliqué puis proposé comme ancre optionnelle — musulmans et non-musulmans pratiquent côte à côte la même méthode. Ce n’est pas pour vous si vous cherchez une formation de communication d’entreprise, ou un traitement d’un épuisement installé — là, un avis médical et un accompagnement dédiés viennent d’abord. Le terrain de cette session est votre physiologie et votre attention, pas votre secteur d’activité.",
+   128→   128→    segments: [
+   129→   129→      {
+   130→   130→        t: "00:00 — 00:10",
+   131→   131→        title: "Ouverture — anatomie d’une journée sous tension",
+   132→   132→        objective:
+   133→   133→          "Cartographier votre stress réel : déclencheurs datés, réactions automatiques, limite médicale posée.",
+   134→   134→        content:
+   135→   135→          "Premier exercice, tout de suite : rappelez-vous hier et notez les deux moments où la tension est montée le plus haut. Pas les pires journées — les instants précis. Un message reçu, un ton entendu, une échéance annoncée. Cette carte sommaire sera votre terrain d’entraînement pour toute la session : on ne gère pas « le stress » en général, on travaille sur des instants datés et réels.<br><br>Le mécanisme vaut la peine d’être connu, car il est le même pour tous : face à une menace — et un courriel agressif est traité comme une menace — le corps libère de l’adrénaline et du cortisol, la respiration raccourcit, les muscles se contractent, la pensée se rétrécit. Vous devenez temporairement plus rapide et plus étroit : utile pour fuir un danger, coûteux pour répondre à un collègue. La réponse envoyée en plein pic est presque toujours celle que vous regrettez.<br><br>La bonne nouvelle : ce mécanisme a un point d’entrée contrôlable — la respiration, seul organe du stress sur lequel votre volonté agit directement. C’est le premier geste du protocole, et nous le pratiquons dans dix minutes.<br><br>Cadre de la session : aucune croyance requise, aucun vocabulaire religieux présupposé ; le repère spirituel du protocole sera expliqué puis proposé, jamais imposé. Et une limite honnête : ce travail accompagne le stress ordinaire du travail ; il ne remplace pas un avis médical si la tension est installée et persistante.",
+   136→   136→      },
+   137→   137→      {
+   138→   138→        t: "00:10 — 00:30",
+   139→   139→        title: "La respiration : le frein physiologique",
+   140→   140→        objective:
+   141→   141→          "Pratiquer la respiration qui active le frein parasympathique et mesurer son effet en direct.",
+   142→   142→        content:
+   143→   143→          "Votre système nerveux autonome a deux branches : l’accélérateur — sympathique, mobilisé par le stress — et le frein — parasympathique, qui restaure. La respiration est la seule porte d’accès volontaire au frein. Quand l’expiration dure plus longtemps que l’inspiration, un signal remonte au cerveau : la menace est passée, on peut ralentir. Le rythme le plus simple et le mieux documenté : inspirer quatre secondes, expirer six.<br><br>Le protocole, à pratiquer maintenant. <br>1. Pieds au sol, épaules relâchées, une main sur le ventre. <br>2. Inspirez par le nez, quatre secondes, le ventre pousse la main. <br>3. Expirez par la bouche, six secondes, sans forcer le souffle. <br>4. Répétez six cycles — environ une minute. <br>5. Observez : épaules, mâchoire, rythme cardiaque. La variation est souvent nette dès la première minute.<br><br>Deux usages distincts, à ne pas confondre. Le <strong>rescue</strong> : six cycles juste après le pic de tension — avant de répondre au message tendu, avant d’entrer en réunion après une mauvaise nouvelle. Le <strong>fond</strong> : deux à trois minutes le matin, hors tension, pour abaisser votre niveau de départ ; un moteur qui démarre moins haut ne surchauffe pas au premier virage.<br><br>Entraînez le rescue quand tout va bien — c’est la règle des sapeurs-pompiers : on répète l’exercice avant l’incendie. Une technique jamais répétée hors crise ne se déclenche pas en crise.",
+   144→   144→      },
+   145→   145→      {
+   146→   146→        t: "00:30 — 00:50",
+   147→   147→        title: "Le recul : nommer avant de répondre",
+   148→   148→        objective:
+   149→   149→          "Utiliser l’écriture de trois lignes pour désamorcer une réaction automatique avant qu’elle ne parte.",
+   150→   150→        content:
+   151→   151→          "Le stress rétrécit la pensée : sous tension, vous ne voyez qu’une option — répondre, tout de suite, fort. Le recul rouvre les options, et son outil le moins cher est le papier. La règle : aucune réponse difficile ne part sans trois lignes écrites avant. Pas une page — trois lignes, deux minutes.<br><br>Le format. <br>1. Les faits, sans adjectifs : « le client a déplacé la date au 15 sans prévenir ». <br>2. La réaction automatique, nommée honnêtement : « je me sens humilié, j’ai envie de tout refuser ». <br>3. La question qui rouvre : « quelle est la réponse qui protège la relation et la date ? ». La ligne un dégonfle l’imaginaire — la moitié des tensions disparaissent une fois réduites à des faits. La ligne deux évite que la réaction se déguise en argument. La ligne trois ramène l’objectif réel, celui qu’on n’a jamais le temps de regarder en plein pic.<br><br>Ce geste porte un nom dans la psychologie contemporaine : la nomination. Nommer une émotion avec précision réduit son activation — le cerveau passe de l’alarme à l’analyse. Le Coran propose la même structure quand il décrit un calme qui descend dans des cœurs préparés : <blockquote>« C’est Lui qui a fait descendre la quiétude dans les cœurs des croyants. » (48:4)</blockquote> Si vous croyez, ce verset devient votre ancre : la quiétude n’est pas produite, elle est reçue — vous préparez le lieu par la respiration et l’écriture. Sinon, gardez la structure : décharger, nommer, respirer. Le mécanisme est le même ; l’horizon diffère.",
+   152→   152→      },
+   153→   153→      {
+   154→   154→        t: "00:50 — 01:05",
+   155→   155→        title: "Les repères : trois ancrages dans la journée",
+   156→   156→        objective:
+   157→   157→          "Installer des points d’ancrage fixes qui empêchent la tension de s’accumuler d’une réunion à l’autre.",
+   158→   158→        content:
+   159→   159→          "Le stress au travail n’est pas un événement : c’est une accumulation. Chaque pic non traité se reporte au suivant, jusqu’à la fatigue de fin de journée qui n’a pas de cause unique. La réponse n’est pas plus de détente le week-end, mais des freins réguliers pendant la journée : trois ancrages, deux minutes chacun, à heures fixes.<br><br>Les trois ancrages types. <br>1. Le matin, avant d’ouvrir la messagerie : deux minutes de respiration lente et la question « qu’est-ce qui compte aujourd’hui ? » — vous commencez par votre agenda, pas par les urgences des autres. <br>2. À midi, à table si possible : trois lignes de décharge — ce qui a pesé ce matin, ce qui reste, ce que je relâche ; la tension ne traverse pas le déjeuner en comble. <br>3. En fin de journée, avant de partir : deux minutes pour fermer le dossier mental — noter les trois priorités de demain, puis respirer six cycles ; ce rituel sépare le travail et le soir, ce que beaucoup de journées ne font plus.<br><br>Ces ancrages supportent une couche spirituelle optionnelle. Les musulmans y reconnaissent une géographie familière — des rappels réguliers rythment déjà leur journée, et le mot <em>sakīna</em> désigne ce calme qui descend quand le cœur est préparé. Les autres gardent la même architecture sans contenu religieux : respirer, noter, relâcher. Aucune des deux versions n’est appauvrie : le lieu compte plus que l’étiquette.<br><br>Choisissez vos trois heures maintenant et notez-les : un ancrage sans heure fixe ne survit pas à la deuxième semaine.",
+   160→   160→      },
+   161→   161→      {
+   162→   162→        t: "01:05 — 01:20",
+   163→   163→        title: "Pratique guidée — le protocole sur un cas réel",
+   164→   164→        objective:
+   165→   165→          "Appliquer respiration, recul et repère sur votre situation la plus tendue de la semaine, en temps réel.",
+   166→   166→        content:
+   167→   167→          "Reprenez la carte de l’ouverture : le moment le plus tendu de votre semaine. Nous allons le traverser de nouveau — en imagination, corps au calme — avec le protocole complet. C’est la méthode des entraîneurs : répéter le geste en conditions simulées avant le match.<br><br>Le déroulé guidé, quinze minutes. <br>1. Vous voilà dans la scène, juste avant le pic : la réunion commence, le message arrive. Repérez le premier signal du corps — gorge, poitrine, ventre, mâchoire : chacun a son guetteur. <br>2. Six cycles de respiration, quatre-temps inspirés, six-temps expirés. Ne cherchez pas le calme : cherchez la baisse de volume du corps. <br>3. Trois lignes sur le papier : les faits sans adjectifs, la réaction nommée, la question qui rouvre. <br>4. Relisez les trois lignes une fois, lentement. <br>5. Choisissez votre repère : une phrase courte pour vous — « je réponds à midi, pas au pic » — ou, si vous croyez, une formule silencieuse qui demande la quiétude ; les deux fonctionnent, choisissez-en une seule. <br>6. Terminez la scène : quelle est la première phrase que vous direz réellement, lundi ?<br><br>La séance se clôt par une note en trois points : le signal corporel repéré, la phrase-ancre choisie, la première action concrète. Ce protocole complet prend moins de quatre minutes en situation réelle — c’est sa raison d’être : il tient entre deux réunions, dans un couloir, ou au fond d’un open space si nécessaire.",
+   168→   168→      },
+   169→   169→      {
+   170→   170→        t: "01:20 — 01:30",
+   171→   171→        title: "Pause — sortir du pic simulé",
+   172→   172→        objective:
+   173→   173→          "Couper dix minutes sans écran pour laisser la pratique s’installer et le corps sortir du pic.",
+   174→   174→        content:
+   175→   175→          "Dix minutes réelles, sans écran. Vous venez de replonger volontairement dans une scène de tension ; le système a besoin d’un couloir de sortie, et il le trouvera seul si vous ne le remplissez pas de nouveaux signaux.<br><br>Trois gestes utiles pendant la pause. <br>1. Levez-vous et marchez, même trente mètres : la tension du corps part par le mouvement, pas par la pensée. <br>2. Détachez la mâchoire et faites tourner les épaules deux fois : ce sont les deux zones où le stress s’accumule en silence toute la journée. <br>3. Buvez de l’eau et regardez au loin : les yeux aussi accumulent, surtout depuis un écran ce matin.<br><br>Si une question vous travaille pendant que vous marchez — « est-ce que cela marchera pour moi ? » — laissez-la pour la séance de questions : elle mérite une réponse précise, pas un vague encouragement. Si une situation réelle de la journée revient avec une idée de réponse, notez-la en trois lignes : c’est le protocole qui commence à fonctionner hors de la salle.<br><br>Une limite rappelée une fois pour toutes : ce protocole accompagne le stress ordinaire et réversible. Si vous reconnaissez dans votre quotidien un épuisement installé — sommeil cassé malgré les vacances, démotivation constante, corps douloureux — la première décision n’est pas une technique mais une consultation. La méthode vient après le diagnostic, jamais à sa place.",
+   176→   176→      },
+   177→   177→      {
+   178→   178→        t: "01:30 — 01:45",
+   179→   179→        title: "Plan 21 jours — ancrer dans l’agenda réel",
+   180→   180→        objective:
+   181→   181→          "Écrire le plan de 21 jours avec des heures exactes, un rescue ciblé et un critère de réussite sobre.",
+   182→   182→        content:
+   183→   183→          "Le plan de 21 jours ne demande pas plus de six minutes par jour, réparties. Semaine un — le socle : respiration du matin deux minutes, trois ancrages de deux minutes aux heures choisies, et un rescue chaque fois qu’un pic survient — comptez les pics, ne les jugez pas. Semaine deux — l’écriture : les trois lignes avant chaque réponse difficile, et la décharge de midi ; le rescue continue. Semaine trois — le réglage : gardez uniquement ce qui s’est avéré utile — beaucoup de participants abandonnent un ancrage qui doublait un autre, et c’est une réussite, pas un échec.<br><br>Les règles de survie, éprouvées. <br>1. Les ancrages se collent à des événements déjà fixes — café du matin, déjeuner, extinction de l’ordinateur — pas à des heures flottantes. <br>2. Un jour manqué se passe : le plan reprend aujourd’hui, jamais de rattrapage ni de dette. <br>3. Le critère de réussite du soir est une case, pas une sensation : « ancrages faits / pas faits » ; la qualité vient de la répétition, jamais avant.<br><br>Écrivez maintenant, avant de quitter la salle : les trois heures d’ancrage, le signal qui déclenchera le rescue — « avant chaque réponse à un message tendu » est le plus efficace —, et la phrase-ancre choisie dans la pratique guidée. Mettez les trois heures dans votre téléphone comme des rendez-vous avec alertes. Une méthode de six minutes par jour n’échoue pas par difficulté : elle échoue par oubli, et l’oubli se corrige en dix secondes d’agenda.",
+   184→   184→      },
+   185→   185→      {
+   186→   186→        t: "01:45 — 02:00",
+   187→   187→        title: "Questions et cas particuliers",
+   188→   188→        objective:
+   189→   189→          "Traiter les situations limites : open space, management, télétravail et tensions installées.",
+   190→   190→        content:
+   191→   191→          "Trois familles de questions reviennent à chaque session — voici les réponses, puis la parole est aux vôtres. « Open space, impossible de souffler six secondes en public » : la respiration fonctionne aussi par le nez, bouche fermée, dos droit face à l’écran — personne ne voit rien ; un rescue invisible reste un rescue. « Manager, la tension vient d’en haut » : le protocole ne change pas votre hiérarchie, il change l’état dans lequel vous répondez — c’est déjà beaucoup, car une équipe lit l’état de son manager avant ses mots ; les trois lignes avant de répondre restent votre meilleur outil. « Télétravail, la journée n’a plus de bords » : l’ancrage de fin de journée devient vital ; fermez les dossiers, éteignez, marchez dix minutes dehors — le rituel de fermeture remplace le trajet disparu.<br><br>La question spirituelle, posée à chaque fois : « doit-on croire pour que cela fonctionne ? ». Non — la respiration et l’écriture agissent par des mécanismes physiologiques et cognitifs qui ne consultent pas vos convictions. Si vous croyez, le verset de la quiétude ajoute un étage : le calme n’est plus seulement un résultat, il devient aussi une confiance. Les deux chemins se pratiquent côte à côte dans cette masterclass, sans que l’un ait à convaincre l’autre.<br><br>Dernière note avant de partir : si la tension persiste au-delà de quelques semaines malgré un protocole honnêtement suivi, ou s’accompagne de troubles du sommeil et de l’humeur, consultez — un médecin d’abord, puis cette méthode en soutien. Elle est faite pour accompagner la vie de travail, pas pour la subir en silence.",
+   192→   192→      },
+   193→   193→    ],
+   194→   194→    bonus: [
+   195→   195→      "La fiche protocole : respiration de rescue, trois lignes, ancrages — une page à garder au bureau (PDF).",
+   196→   196→      "Le modèle de décharge de midi et de fermeture du soir, prêt à imprimer.",
+   197→   197→      "Le plan de 21 jours avec cases à cocher et règles de survie.",
+   198→   198→      "Le replay de la session avec la pratique guidée indexée dans le temps.",
+   199→   199→    ],
+   200→   200→    upsellFormation: "formation-4-pro-tout-public",
+   201→   201→    upsellNote:
+   202→   202→      "La formation F4 prolonge le protocole sur 24 épisodes, pour actifs de tout horizon : charge mentale, tensions, rythme.",
+   203→   203→  },
+   204→   204→  {
+   205→   205→    slug: "mc-sommeil-retrouver-la-nuit",
+   206→   206→    title: "Sommeil : retrouver la nuit",
+   207→   207→    tagline:
+   208→   208→      "Décharge, déconnexion, rituel de coucher : deux heures pour reconstruire la pente qui mène au sommeil — sans promesse miracle, avec un plan de 21 jours.",
+   209→   209→    pillar: "public",
+   210→   210→    audience: "Toute personne dont les nuits sont devenues légères ou agitées",
+   211→   211→    duration: 2,
+   212→   212→    price: 39,
+   213→   213→    method: "La routine du soir reconstructrice : décharge, déconnexion, rituel de coucher",
+   214→   214→    promise:
+   215→   215→      "Deux heures pour comprendre ce que vos soirées font à vos nuits, et reconstruire une fin de journée en trois temps : décharger ce qui tourne, déconnecter ce qui excite, installer un rituel qui descend. Vous repartez avec la routine complète, chronométrée, et un plan de 21 jours. Cette approche accompagne le sommeil ; elle ne remplace pas un avis médical en cas de troubles persistants.",
+   216→   216→    outcomes: [
+   217→   217→      "identifiez les trois habitudes de soirée qui maintiennent votre vigilance au moment du coucher ;",
+   218→   218→      "pratiquez la décharge de dix minutes qui sort de la tête ce qui tourne en boucle ;",
+   219→   219→      "installez une déconnexion progressive compatible avec votre vie de famille et vos contraintes ;",
+   220→   220→      "suivez un rituel de coucher de trente minutes, respiration allongée et lecture lente comprises ;",
+   221→   221→      "avez écrit votre plan de 21 jours avec un critère honnête : moins de réveils agités, pas une nuit parfaite.",
+   222→   222→    ],
+   223→   223→    forWho:
+   224→   224→      "Cette masterclass s’adresse à toute personne dont les nuits sont devenues légères, morcelées ou difficiles à commencer — parents, actifs surmenés, grands consommateurs d’écrans compris. Aucune croyance n’est requise : la phrase de clôture du rituel est proposée en deux versions, l’une spirituelle pour ceux qui prient ou méditent, l’autre simplement littéraire ; la méthode tient sans l’une comme sans l’autre. Ce n’est pas pour vous si vous suspectez une apnée du sommeil, si vous traversez une insomnie installée depuis des mois ou un épisode dépressif : ces situations appellent d’abord votre médecin traitant ou un médecin du sommeil ; la routine proposée vient ensuite, en appui, jamais en remplacement.",
+   225→   225→    segments: [
+   226→   226→      {
+   227→   227→        t: "00:00 — 00:12",
+   228→   228→        title: "Ouverture — pourquoi vos nuits sont devenues légères",
+   229→   229→        objective:
+   230→   230→          "Relier l’état de vos nuits à trois mécanismes de soirée identifiables et poser la limite médicale.",
+   231→   231→        content:
+   232→   232→          "Commencez par une question honnête : à quelle heure votre cerveau reçoit-il aujourd’hui son dernier signal d’excitation ? Pour la plupart des participants, la réponse est : quelques minutes avant l’extinction de la lumière — un écran, une nouvelle, une conversation. Le sommeil n’est pas un interrupteur ; c’est une descente, et nous avons supprimé la pente.<br><br>Trois mécanismes expliquent l’essentiel des nuits légères. <br>1. La lumière des écrans retarde l’horloge interne : votre cerveau, convaincu qu’il fait encore jour, retarde la montée de la mélatonine — vous êtes fatigué mais pas somnolent, l’écart le plus frustrant qui soit. <br>2. Le contenu excite : une vidéo de trente secondes, un message professionnel, une dispute en ligne laissent une activation qui met des heures à retomber — souvent sur l’oreiller. <br>3. Ce qui n’a pas été déchargé tourne : les tâches non notées, les conversations non closes remontent exactement au moment où le mental n’a plus rien d’autre à faire.<br><br>Une limite, dite une fois et valable pour toute la session : cette masterclass reconstruit une hygiène de soirée ; elle ne diagnostique rien et ne soigne pas tout. Si vous ronflez fort avec des pauses respiratoires — signe possible d’apnée —, si l’insomnie dure depuis des mois, si l’humeur est affectée, votre premier rendez-vous est médical. La routine vient en appui d’un traitement, jamais à sa place.",
+   233→   233→      },
+   234→   234→      {
+   235→   235→        t: "00:12 — 00:32",
+   236→   236→        title: "La décharge : sortir ce qui tourne",
+   237→   237→        objective:
+   238→   238→          "Pratiquer l’écriture de décharge qui retire du lit les ruminations de la journée.",
+   239→   239→        content:
+   240→   240→          "Le contretemps classique du coucher : dès que la lumière s’éteint, la réunion de 14 heures revient, la phrase qu’on aurait dû dire, la date qui approche. Ce n’est pas de la malchance : le mental, privé de tâches, reprend les dossiers ouverts. La solution n’est pas de penser plus fort à autre chose — cela échoue toujours — mais de fermer les dossiers avant de monter, par écrit.<br><br>La décharge de dix minutes, à faire tôt dans la soirée — jamais dans le lit. <br>1. Listez tout ce qui tourne : tâches en attente, sujets non réglés, phrases qui bouclent — sans tri, sans style ; le brouillon est le but. <br>2. Pour chaque ligne, écrivez le prochain pas concret et minuscule : « envoyer le message à Karim », « relire le contrat vendredi », ou le plus honnête : « rien ce soir, demain ». <br>3. Fermez le cahier. Un pas par dossier suffit à la plupart des ruminations : le cerveau ne rappelle pas ce qui est noté ; il ne garde l’alarme ouverte que pour ce qu’il craint d’oublier.<br><br>Pour ce qui boucle encore — souvent une émotion, pas une tâche — ajoutez trois lignes de nomination : « ce qui me pèse ce soir, c’est… ; ce que j’en ressens, c’est… ; ce que j’en fais demain, c’est… ». Nommer précise l’émotion et baisse l’alarme : c’est le mécanisme du recul, déplacé le soir. Ceux qui prient y reconnaissent une géographie connue — vider le cœur avant la nuit, le confier au lieu de le ruminer ; ceux qui ne prient pas gardent la mécanique : écrire, nommer, poser. La feuille a une seule règle : elle ne rentre pas dans la chambre.",
+   241→   241→      },
+   242→   242→      {
+   243→   243→        t: "00:32 — 00:52",
+   244→   244→        title: "La déconnexion : rendre la pente au sommeil",
+   245→   245→        objective:
+   246→   246→          "Construire une déconnexion progressive réaliste — contenus, lumière, téléphone — sans idéal hors de portée.",
+   247→   247→        content:
+   248→   248→          "Le sommeil descend sur une pente ; les écrans ont supprimé la pente. La déconnexion ne consiste pas à tout éteindre à 20 heures — c’est irréaliste pour la plupart des foyers — mais à rendre une descente progressive, en trois seuils.<br><br>Les trois seuils. <br>1. Le seuil des contenus : une heure avant le coucher, plus de contenus d’actualité, de messagerie professionnelle ni de débat — ce sont les plus excitants, quel que soit leur volume ; remplacez par du léger : musique, conversation, rangement tranquille. <br>2. Le seuil de la lumière : trente minutes avant, baissez les lumières de la maison — lampes plutôt que plafonnier, écran en mode nuit — l’horloge interne lit la lumière ambiante et ajuste la mélatonine en conséquence. <br>3. Le seuil de la chambre : le téléphone dort hors de la chambre, ou en mode avion loin du lit ; c’est le seuil le plus difficile et le plus payant — la moitié des réveils nocturnes se transforment en veilles prolongées à cause d’un écran à portée de main.<br><br>Adaptez sans idéaliser : une famille avec enfants, un métier de garde, une nuit de travail — chacun garde les trois seuils mais les déplace. L’objectif est la pente, pas la pureté. Notez dès ce soir vos trois seuils actuels : heure des derniers contenus durs, heure de la baisse de lumière, lieu de sommeil du téléphone. Vous n’avez pas à les changer ce soir : mesurer d’abord, déplacer ensuite — un seuil par semaine au plus. La règle vaut pour tous, quelle que soit la vie de famille : le sommeil se prépare par la descente, jamais par le saut de la lumière vive au noir complet.",
+   249→   249→      },
+   250→   250→      {
+   251→   251→        t: "00:52 — 01:07",
+   252→   252→        title: "Le rituel de coucher : une descente réglée",
+   253→   253→        objective:
+   254→   254→          "Installer les trente dernières minutes du soir : lecture lente, respiration allongée, phrase de clôture.",
+   255→   255→        content:
+   256→   256→          "Les trente dernières minutes décident de la nuit. Le rituel tient en quatre temps réglés, et il fonctionne parce qu’il répète la même descente chaque soir : le corps apprend la séquence, et la séquence finit par tirer le sommeil avec elle.<br><br>Le rituel complet. <br>1. Trente minutes avant votre heure : lumière basse, téléphone posé hors de la chambre, cahier de décharge fermé sur la table — l’état recherché : journée close. <br>2. Dix minutes de lecture lente, papier si possible, page tournée sans rétention : un texte simple, même relu ; l’objectif n’est pas d’apprendre, c’est de donner au mental un sol plat où marcher. <br>3. Cinq minutes de respiration allongée, quatre-temps inspirés, six-temps expirés, sans compter les cycles — le comptage éveille ; si le sommeil arrive avant la fin, ne le réveillez pas pour finir. <br>4. La dernière minute : une phrase dite ou pensée pour clore la journée.<br><br>La phrase de clôture a deux versions, et vous choisissez. Si vous croyez, le Coran présente une nuit pensée pour le repos : <blockquote>« C’est Lui qui a fait de la nuit un vêtement pour vous, et du sommeil un repos. » (25:47)</blockquote> — vous la dites comme un dépôt : la journée est rendue, la nuit est confiée. Si vous ne croyez pas, gardez la structure : une phrase courte qui marque la fin — « la journée est close, le reste attend demain ». Le mécanisme est identique : un point final, dit à voix basse, qui autorise le relâchement. Aucune performance dans ce rituel : une nuit ratée ne l’annule pas ; le rituel se refait la nuit suivante — c’est sa force, et sa seule exigence.",
+   257→   257→      },
+   258→   258→      {
+   259→   259→        t: "01:07 — 01:25",
+   260→   260→        title: "Pratique guidée — la routine complète, pas à pas",
+   261→   261→        objective:
+   262→   262→          "Vivre en direct la routine de trente minutes, réglée et chronométrée, prête à être répétée ce soir.",
+   263→   263→        content:
+   264→   264→          "Nous répétons maintenant la routine entière, en version accélérée — quinze minutes au lieu de trente, même ordre — pour que le corps connaisse le chemin dès ce soir. Installez-vous : lumière basse si vous êtes chez vous, assis ou allongé, cahier et stylo à portée, téléphone hors de la pièce.<br><br>Le déroulé guidé. <br>1. Deux minutes — décharge express : trois lignes, un pas concret par dossier ouvert, puis le cahier se ferme ; ce qui est écrit n’a plus besoin de vous ce soir. <br>2. Une minute — déconnexion : coupez ce que vous pouvez couper autour de vous maintenant ; notez l’heure réelle de vos derniers contenus durs d’hier — c’est votre point de départ, sans jugement. <br>3. Huit minutes — lecture lente guidée : quelques lignes simples, lues lentement avec vous ; vous remarquerez l’esprit qui veut sauter en avant — revenir à la ligne, encore et doucement. <br>4. Quatre minutes — respiration allongée, quatre-temps et six-temps, le corps qui s’alourdit dans le support ; si les paupières descendent, laissez-les. <br>5. La minute finale — la phrase de clôture, choisie maintenant entre la version confiée et la version littéraire, et dite une première fois dans la salle.<br><br>À la sortie de cette pratique, trois notes : votre heure de décharge de ce soir, vos trois seuils actuels avec leurs heures, la phrase de clôture retenue. La routine complète durera trente minutes chez vous — raccourcie à quinze les soirs chargés : la pente compte plus que la longueur. Une nuit agitée après une routine honnête n’est pas un échec : la séquence se juge sur trois semaines, pas sur trois nuits.",
+   265→   265→      },
+   266→   266→      {
+   267→   267→        t: "01:25 — 01:35",
+   268→   268→        title: "Pause — le relevé de votre soirée type",
+   269→   269→        objective:
+   270→   270→          "Prendre dix minutes sans écran et mesurer ce que votre soirée contient réellement.",
+   271→   271→        content:
+   272→   272→          "Dix minutes sans écran, réellement : le sujet de cette masterclass est précisément ce que les écrans font aux nuits, et la pause applique son propre conseil. Levez-vous, marchez, regardez au loin, buvez.<br><br>Pendant la pause, un petit relevé utile, de tête : reconstituez votre soirée type d’hier, heure par heure — dîner, enfants, écrans, messages, coucher. Marquez d’un signe chaque instant d’excitation : un contenu fort, une lumière vive, une conversation tendue, une tâche administrative. La plupart des participants trouvent trois à cinq signes dans les deux dernières heures ; c’est normal dans nos vies, et c’est précisément la liste que la routine va désamorcer, un seuil par semaine.<br><br>Si vous êtes de garde, en travail posté ou parent d’un jeune enfant cette année, notez-le aussi : les plans que nous écrirons juste après ont des versions déplacées — la pente se construit autour des contraintes réelles, pas contre elles ; le rituel change d’heure, jamais de logique.<br><br>Une précision de santé, pour cadrer les attentes dès maintenant : cette méthode agit sur l’hygiène de soirée et la rumination, deux des causes les plus courantes de nuits légères. Elle n’agit pas sur les causes mécaniques — ronflements avec pauses respiratoires, jambes sans repos, douleurs — ni sur les insomnies anciennes : pour tout cela, le médecin du sommeil d’abord ; la routine ensuite, en appui fidèle. Vous saurez dans trois semaines, par vos notes, dans quelle famille se situe votre nuit.",
+   273→   273→      },
+   274→   274→      {
+   275→   275→        t: "01:35 — 01:50",
+   276→   276→        title: "Plan 21 jours — reconstruire la pente",
+   277→   277→        objective:
+   278→   278→          "Écrire le plan de 21 jours : une semaine par seuil, critères sobres, gestion des nuits ratées.",
+   279→   279→        content:
+   280→   280→          "Le plan de 21 jours avance d’un seuil par semaine — c’est son rythme le plus fiable, et le plus doux. Semaine un — la décharge : dix minutes d’écriture chaque soir, à heure fixe, hors de la chambre ; objectif : fermer les dossiers avant de monter. Semaine deux — la déconnexion : déplacez le seuil des contenus à une heure avant le coucher, la baisse de lumière à trente minutes, et le téléphone change de lieu de dormir — hors de la chambre, ou en mode avion loin du lit. Semaine trois — le rituel complet : lecture lente, respiration allongée, phrase de clôture, aux mêmes heures chaque soir possible.<br><br>Les règles qui protègent le plan. <br>1. Un seuil par semaine : changer lumière, contenus et rituel le même soir fabrique une soirée d’ascèse intenable, abandonnée au quatrième jour. <br>2. Le critère de réussite n’est pas le sommeil : c’est la case « routine faite ». Le sommeil suit la régularité avec deux à trois semaines de délai ; juger la méthode sur la première nuit revient à jeter un semis au deuxième jour. <br>3. Les nuits ratées ne coûtent rien : routine refaite le lendemain soir, sans dette, sans rattrapage, sans analyse au lit.<br><br>Écrivez maintenant trois choses : l’heure de votre décharge, les trois seuils de votre soirée actuelle avec leurs heures, la phrase de clôture retenue. Et préparez le critère honnête que vous suivrez : moins de minutes d’agitation au lit, moins de réveils prolongés, ou simplement « la routine faite six soirs sur sept » — une mesure que vous contrôlez, pas une promesse que la nuit ne tient pas toujours.",
+   281→   281→      },
+   282→   282→      {
+   283→   283→        t: "01:50 — 02:00",
+   284→   284→        title: "Questions et limite médicale",
+   285→   285→        objective:
+   286→   286→          "Répondre aux cas particuliers — réveils nocturnes, travail posté, enfants — et fixer la limite médicale.",
+   287→   287→        content:
+   288→   288→          "Les questions arrivent en trois familles. « Je m’endors bien, mais je me réveille à trois heures et la rumination reprend » : deux réponses — la prévention, qui est votre décharge du soir, de plus en plus complète ; et la règle des vingt minutes : passé ce délai éveillé, levez-vous, lumière très basse, activité plate — lecture ennuyeuse, pas téléphone — puis retour au lit à la première vague de somnolence ; le lit doit rester l’endroit du sommeil, pas l’arène de la rumination. « Je travaille de nuit ou en garde » : la pente se déplace — décharge après le poste, seuils réduits, rideaux occultants ; la logique tient, les horaires changent. « Et si je n’y arrive pas ? » : regardez vos notes à trois semaines ; si les nuits ne bougent pas malgré une routine tenue, ou si la fatigue de journée reste lourde, la réponse n’est pas plus de discipline mais une consultation — apnée, douleurs, humeur basse se traitent ailleurs, et plus vite c’est fait, plus vite la routine devient efficace.<br><br>La question spirituelle arrive aussi : « la version confiée est-elle obligatoire ? ». Non — elle est une option expliquée, jamais un devoir ; la version littéraire ferme la journée avec le même mécanisme, et beaucoup alternent selon les soirées.<br><br>La suite proposée : la formation F3 prolonge ce travail sur 24 épisodes — attention, émotions, énergie — avec la même règle : la structure d’abord, le repère spirituel en option. Prenez trois lignes avant de partir : votre heure de décharge, votre premier seuil à déplacer, votre phrase de clôture. La nuit jugera sur la régularité.",
+   289→   289→      },
+   290→   290→    ],
+   291→   291→    bonus: [
+   292→   292→      "La routine de coucher complète sur une page, avec les quatre temps chronométrés (PDF).",
+   293→   293→      "Le modèle de cahier de décharge du soir, avec les trois lignes de nomination.",
+   294→   294→      "Le plan de 21 jours à un seuil par semaine, avec cases à cocher.",
+   295→   295→      "Le replay intégral, pratique guidée et rituel indexés dans le temps.",
+   296→   296→    ],
+   297→   297→    upsellFormation: "formation-3-tout-public",
+   298→   298→    upsellNote:
+   299→   299→      "La formation F3 prolonge ce travail sur 24 épisodes — attention, émotions, énergie — ouverte à tous, sans exigence de foi.",
+   300→   300→  },
+   301→   301→  {
+   302→   302→    slug: "mc-etudiants-focus-et-sens",
+   303→   303→    title: "Étudiants : focus profond et sens",
+   304→   304→    tagline:
+   305→   305→      "Reconquérir son attention en 21 jours : blocs profonds, anxiété d’épreuve désamorcée, sens de l’effort retrouvé. Pour étudiants et jeunes actifs, croyants ou non.",
+   306→   306→    pillar: "jeunes",
+   307→   307→    audience: "Étudiants et jeunes actifs 18-28 ans",
+   308→   308→    duration: 2,
+   309→   309→    price: 29,
+   310→   310→    method: "Focus profond, anxiété de performance et sens de l’effort (94:5-6)",
+   311→   311→    promise:
+   312→   312→      "Deux heures pour reconstruire votre capacité d’attention — bloc de travail, anxiété avant les rendus et les examens — et rouvrir la question du sens de l’effort. Trois mécanismes concrets, une pratique guidée en direct, un plan de 21 jours calibré pour un emploi du temps étudiant. Aucune croyance requise : le repère spirituel est traduit, expliqué, puis proposé.",
+   313→   313→    outcomes: [
+   314→   314→      "organisez un bloc de travail profond de 50 minutes qui résiste aux notifications ;",
+   315→   315→      "reconnaissez vos signaux d’anxiété de performance et les désamorcez par la respiration et la nomination ;",
+   316→   316→      "utilisez un journal d’effort qui distingue ce qui est en votre pouvoir de ce qui ne l’est pas ;",
+   317→   317→      "disposez d’une phrase-sens personnelle pour traverser les périodes de révisions ;",
+   318→   318→      "avez écrit votre plan de 21 jours : un bloc par jour, un retour hebdomadaire, un critère sobre.",
+   319→   319→    ],
+   320→   320→    forWho:
+   321→   321→      "Cette masterclass s’adresse aux étudiants, lycéens en terminale et jeunes actifs de 18 à 28 ans qui sentent leur attention morcelée — révisions interrompues, mémoire émiettée, stress des échéances. Aucune croyance n’est exigée : le verset sur l’effort est traduit, expliqué, puis proposé comme repère optionnel ; la méthode tient sans lui. Ce n’est pas pour vous si vous cherchez une méthode de productivité agressive — empiler des blocs du matin au soir — ou un traitement d’un état anxieux installé : pour ces situations, l’avis d’un professionnel de santé passe avant toute technique. Et si vos études n’ont pour l’instant aucun sens pour vous, venez quand même : la troisième partie de la session est faite exactement pour cela.",
+   322→   322→    segments: [
+   323→   323→      {
+   324→   324→        t: "00:00 — 00:12",
+   325→   325→        title: "Ouverture — l’attention est devenue un luxe",
+   326→   326→        objective:
+   327→   327→          "Mesurer l’état réel de votre attention et comprendre pourquoi la culpabilité n’est pas la solution.",
+   328→   328→        content:
+   329→   329→          "Test immédiat : repensez à votre dernière séance de travail sérieuse. Combien de temps avez-vous tenu avant la première interruption — message, onglet, excuse banale ? Pour la plupart des participants, la réponse est sous dix minutes, et la séance entière s’étire en réalité sur trois heures de présence partielle. Vous n’êtes pas paresseux : vous êtes entraîné — par des années d’applications conçues pour capturer chaque regard.<br><br>Comprenez le mécanisme, parce qu’il n’est pas moral : chaque notification récompense le cerveau avec une micro-dose de nouveauté. Après des années de ce régime, l’attention cherche la nouveauté par défaut, même sur un devoir important. Personne ne gagne ce combat par la volonté : on le gagne en réaménageant le terrain — moins d’appels à la nouveauté, plus de séquences protégées — et en réentraînant l’attention comme un muscle, avec des charges progressives.<br><br>Deuxième chose, plus silencieuse : derrière le problème d’attention se cache souvent la peur de l’échec — le devoir commencé tard « pour avoir une excuse », la note relue dix fois, la comparaison permanente. Nous traitons les deux ensemble, parce qu’ils s’alimentent : l’anxiété disperse, la dispersion produit des résultats en dessous du réel, et ces résultats nourrissent l’anxiété.<br><br>Le fil de la session : reconstruire le bloc de travail, désamorcer l’anxiété de performance, puis rouvrir la question du sens — pourquoi l’effort, si ce n’est pour la note. Aucune croyance requise pour tout cela ; un verset sera proposé en route, traduit et expliqué, jamais imposé.",
+   330→   330→      },
+   331→   331→      {
+   332→   332→        t: "00:12 — 00:32",
+   333→   333→        title: "Le bloc profond : cinquante minutes inattaquables",
+   334→   334→        objective:
+   335→   335→          "Construire une séquence de travail qui résiste aux interruptions et produit plus en moins de temps.",
+   336→   336→        content:
+   337→   337→          "Le bloc profond est l’unité de base de tout travail sérieux : cinquante minutes sur une seule tâche, sans interruption, suivies de dix minutes vraies. Il ne demande ni talent ni motivation particulière — seulement un terrain préparé.<br><br>La préparation du bloc, trois minutes avant de commencer. <br>1. Une seule tâche, écrite en tête de feuille avec un livrable précis : « plan du devoir fini », pas « travailler le devoir ». <br>2. Le téléphone : en mode avion, dans une autre pièce — pas face contre table ; la distance physique bat la discipline morale. <br>3. Les onglets : un seul document ouvert, tout le reste fermé ; chaque onglet est une invitation. <br>4. Le minuteur visible : cinquante minutes, lancées.<br><br>Pendant le bloc, trois règles. <br>1. Les intrusions se notent, pas les traite : une idée qui surgit — « acheter du pain », « vérifier un cours » — une ligne sur le bord de la feuille, et on continue ; la note dit au cerveau que rien n’est perdu, c’est elle qui libère. <br>2. La difficulté n’est pas un signal de fuite : le moment où tout devient dur est souvent le moment où le travail devient réel — rester cinq minutes de plus dans la difficulté est l’exercice même. <br>3. Pas de jugement de qualité pendant le bloc : on produit, on juge à la pause.<br><br>Les dix minutes qui suivent se prennent debout, sans écran — marcher, boire, regarder loin : l’écran pendant la pause recharge la boucle que le bloc vient de défaire. Deux blocs par jour valent mieux que huit heures de présence entrecoupée : c’est vérifiable ce soir, avec un chronomètre.",
+   338→   338→      },
+   339→   339→      {
+   340→   340→        t: "00:32 — 00:50",
+   341→   341→        title: "L’anxiété de performance : nommer et respirer",
+   342→   342→        objective:
+   343→   343→          "Reconnaître les signaux de l’anxiété d’évaluation et disposer d’un protocole de désamorçage avant et pendant.",
+   344→   344→        content:
+   345→   345→          "L’anxiété de performance a des signatures précises : la nuit blanche avant un rendu, la page blanche à l’oral, la note relue dix fois, la comparaison permanente avec un camarade qui « réussit tout ». Elle n’est ni une faiblesse ni un défaut de caractère : c’est un système d’alarme calibré trop haut, et il se règle.<br><br>Le protocole de désamorçage, en trois gestes. <br>1. Nommer, par écrit, une phrase honnête : « ce que je crains, c’est de décevoir », « ce que je crains, c’est de prouver que je ne suis pas à la hauteur ». La nomination réduit l’activation de l’alarme — le cerveau passe de l’épouvantail à l’objet. <br>2. Respirer : six cycles, quatre-temps inspirés, six-temps expirés — le même frein physiologique que pour le stress de travail ; trois minutes avant un examen, dans la salle, sans que personne ne le voie. <br>3. Déplacer le regard de la note vers le geste : avant chaque épreuve, définir un critère en votre pouvoir — « je gère mon temps, je relis une fois » — et vous y tenir ; la note dépend de trop de variables pour être un objectif de préparation.<br><br>Sur la comparaison : elle est structurelle dans nos générations — les réussites affichées, filtrées, montées en épingle. Une règle honnête : comparez-vous à votre propre trace écrite — le journal de la semaine, ce qui a été fait ; c’est la seule base de données fidèle. Le reste est du montage.<br><br>Et si l’anxiété bloque réellement — paniques avant chaque épreuve, sommeil cassé des semaines entières — le bon réflexe n’est pas un protocole de plus : c’est le service de santé de votre établissement ou un professionnel. Les techniques viennent en appui, jamais à la place d’un accompagnement.",
+   346→   346→      },
+   347→   347→      {
+   348→   348→        t: "00:50 — 01:05",
+   349→   349→        title: "Le sens de l’effort : au-delà de la note",
+   350→   350→        objective:
+   351→   351→          "Rouvrir la question du sens de l’effort et recevoir, en option, le repère du verset 94:5-6.",
+   352→   352→        content:
+   353→   353→          "La question silencieuse de beaucoup d’étudiants : à quoi bon ? Les notes montent et descendent, le marché est serré, la motivation suit les résultats comme une marée. Sans réponse à cette question, aucune technique de concentration ne tient longtemps : l’attention obéit au sens, pas aux emplois du temps.<br><br>Une piste, d’abord laïque et testable : le sens ne se trouve pas dans le résultat, il se construit dans la compétence. Ce que vous apprenez vraiment en révisant — tenir un effort long, structurer une pensée, finir ce qui est commencé — ne s’efface pas avec la note ; il se transfère partout. L’effort est un capital que personne ne peut vous reprendre, même quand le diplôme déçoit.<br><br>Le Coran propose une version plus large de cette idée, dans une sourate adressée à quelqu’un qui se sentait dépassé : <blockquote>« Avec la difficulté, il y a donc la facilité. Oui, avec la difficulté, il y a la facilité. » (94:5-6)</blockquote> Le verset répète deux fois la même phrase ; il ne promet pas la suppression de la difficulté, mais qu’elle ne vient jamais seule. Si vous croyez, c’est une promesse à recevoir : chaque charge apporte un moyen de la porter, et l’effort devient un lieu de confiance, pas seulement de calcul. Si vous ne croyez pas, gardez la structure : la difficulté contient toujours une part de facilité — une ressource, une personne, une compétence en train de se former — et la repérer fait partie du travail.<br><br>Écrivez maintenant votre phrase-sens, à relire avant les périodes de révision : « je fais cela pour… ». Elle peut être modeste — être le premier de ma famille à ce diplôme, choisir ma ville, tenir une promesse. Une phrase honnête et petite vaut mieux qu’un idéal grand et creux.",
+   354→   354→      },
+   355→   355→      {
+   356→   356→        t: "01:05 — 01:22",
+   357→   357→        title: "Pratique guidée — le bloc 50 minutes en démo",
+   358→   358→        objective:
+   359→   359→          "Traverser en direct un bloc de travail comprimé, avec la gestion des intrusions et la note de fin.",
+   360→   360→        content:
+   361→   361→          "Nous allons vivre un bloc profond en version démonstration : quinze minutes au lieu de cinquante, même mécanique, sur une tâche réelle de votre semaine — une révision, un devoir, un dossier de stage. Préparez le terrain comme pour le vrai : téléphone en mode avion, hors de portée ; une seule feuille ou un seul document ; minuteur lancé.<br><br>Le déroulé guidé. <br>1. Trois minutes de préparation : écrivez la tâche unique avec son livrable précis, puis votre critère en votre pouvoir pour cette séance — « je finis le plan », « je produis trois paragraphes ». <br>2. Trois minutes de respiration : quatre-temps et six-temps, six cycles, pour abaisser le niveau de départ ; si l’anxiété parle — « tu es en retard », « ça ne suffira pas » — notez-la au brouillon : elle attend d’être entendue, pas discutée. <br>3. Huit minutes de travail guidé : je vous conduis dans la séquence — commencer par la partie la plus concrète, noter les intrusions sur le bord, rester dans la difficulté quand elle arrive ; faites-le réellement, pas en spectateur. <br>4. La minute finale : relisez ce qui est produit sans le juger, puis notez trois choses — le livrable atteint ou non, le nombre d’intrusions notées, l’état de sortie en un mot.<br><br>Cette version démo est le gabarit de vos vrais blocs : même préparation, même respiration si le besoin s’en fait sentir, même note de fin. Le plan de 21 jours qui suit en prendra un par jour. Et un mot pour la route : si la séance a été agitée et le livrable incomplet, elle a quand même fonctionné — vous avez entraîné le muscle ; la qualité vient plus tard, comme dans tout entraînement.",
+   362→   362→      },
+   363→   363→      {
+   364→   364→        t: "01:22 — 01:32",
+   365→   365→        title: "Pause — le relevé de vos écrans",
+   366→   366→        objective:
+   367→   367→          "Décrocher dix minutes sans écran et mesurer votre usage réel du téléphone.",
+   368→   368→        content:
+   369→   369→          "Dix minutes sans écran — la pause applique le cours. Levez-vous, marchez, regardez loin par la fenêtre ; si vous suivez la session en visio, restez debout, la caméra peut se fermer : ce décrochage fait partie de la méthode.<br><br>Un relevé utile pendant que vous marchez : ouvrez vos statistiques d’écran si vous les avez — temps par application aujourd’hui et hier. Pas pour vous accabler : pour mesurer. Le chiffre n’est pas une morale, c’est une donnée d’entraînement, comme un chrono de course. Notez simplement : votre application numéro un, l’heure à laquelle elle commence à manger vos soirées, et le nombre de fois où vous l’avez ouverte sans raison — le geste automatique du pouce.<br><br>Une question à garder pour la séance de questions si elle vous travaille : « est-ce que je dois tout couper ? ». Non — l’objectif n’est pas la vie hors ligne, c’est la séquence protégée : deux blocs par jour où la nouveauté n’a pas accès à vous ; le reste de la vie continue, y compris ses plaisirs d’écran. Les méthodes qui promettent l’abstinence totale tiennent rarement trois semaines dans une vie étudiante réelle ; le plan que nous écrivons juste après a été pensé pour tenir dans la vôtre.<br><br>Et une précision d’honnêteté : si vos statistiques révèlent huit heures par jour et des nuits sacrifiées, ou si décrocher produit une vraie souffrance, il ne s’agit plus d’hygiène mais d’un accompagnement — le service de santé étudiant ou un professionnel d’abord ; la méthode vient après.",
+   370→   370→      },
+   371→   371→      {
+   372→   372→        t: "01:32 — 01:47",
+   373→   373→        title: "Plan 21 jours — un bloc par jour",
+   374→   374→        objective:
+   375→   375→          "Écrire le plan de 21 jours : un bloc profond par jour, un journal d’effort, un retour hebdomadaire sobre.",
+   376→   376→        content:
+   377→   377→          "Le plan tient dans une vie étudiante réelle : un bloc profond par jour, cinquante minutes, plus cinq minutes de journal. Semaine un — le bloc nu : un bloc par jour, à créneau fixe, sur la tâche la plus importante, téléphone hors de la pièce ; note de fin en trois lignes : livrable, intrusions, état de sortie. Semaine deux — le protocole s’ajoute : respiration de trois minutes avant le bloc les jours chargés, et nomination écrite des peurs avant chaque échéance — rendu, partiel, oral. Semaine trois — le réglage : relisez vos notes hebdomadaires, gardez le créneau qui a tenu le plus souvent, passez éventuellement à deux blocs les jours libres — jamais plus : le surplus s’effondre en période d’examen, et c’est le socle d’un bloc par jour qui traverse les semaines d’épreuves.<br><br>Le journal d’effort hebdomadaire, cinq minutes le dimanche : ce qui a été fait — en faits, pas en impressions ; ce qui a résisté ; ce qui a lâché, avec sa cause réelle — fatigue, peur, écran, planning irréaliste. Une règle : on relit la semaine écrite avant de juger la semaine ressentie — la mémoire du stress exagère tout dans les deux sens.<br><br>Trois règles de survie. <br>1. Un jour manqué se passe : le bloc reprend demain, jamais de rattrapage en série. <br>2. Le critère est la case, pas la sensation : bloc fait ou non fait. <br>3. Le créneau se colle à un événement déjà stable — après le déjeuner, à l’arrivée à la bibliothèque — pas à une intention flottante.<br><br>Écrivez maintenant : votre créneau, votre lieu, votre tâche de ce soir, l’heure de votre retour hebdomadaire. Le reste est de la répétition — qui est précisément la compétence que vous venez d’entraîner.",
+   378→   378→      },
+   379→   379→      {
+   380→   380→        t: "01:47 — 02:00",
+   381→   381→        title: "Questions et envoi",
+   382→   382→        objective:
+   383→   383→          "Répondre aux situations réelles — révisions collectives, démotivation durable, périodes d’examen — et transmettre la suite.",
+   384→   384→        content:
+   385→   385→          "Les questions arrivent en trois familles. « Je travaille mieux en groupe, le bloc seul me pèse » : parfait — faites des blocs à deux, à condition qu’ils soient protégés de la même façon : téléphones hors table, tâche unique écrite, pause commune ; le silence à deux tient mieux que la volonté à un. « Je suis démotivé de façon durable, pas seulement fatigué » : distinguez la panne de sens — que la phrase-sens et le journal aident — et l’état où plus rien ne pèse ni n’attire depuis des semaines : là, la réponse n’est pas un plan mais une personne — médecin, service de santé étudiant, proche de confiance ; les techniques se branchent après, jamais avant. « Périodes d’examen : je garde le plan ? » : oui, en version réduite — un bloc de cinquante minutes reste votre puits d’attention même en pleine révision ; ce sont les pauses et le sommeil qu’il ne faut surtout pas sacrifier, et si le sommeil se dérègle des semaines entières, c’est un signal à montrer à un professionnel, pas un badge.<br><br>La question spirituelle, enfin : « le verset s’adresse-t-il aux croyants seulement ? ». Le texte s’adresse à son premier destinataire dans son contexte ; sa structure — la difficulté porte sa facilité — reste lisible par tous, et chacun décide du statut qu’il lui donne : promesse reçue ou sagesse de texte. Aucune réponse n’est attendue de vous dans cette session.<br><br>La suite proposée : la formation F3 prolonge sur 24 épisodes — attention, émotions, sommeil, relations — sans exigence de foi. Prenez trois lignes avant de fermer : votre créneau de bloc, votre phrase-sens, votre premier soir. Le plan jugera en 21 jours ; vous, jugez en notes honnêtes.",
+   386→   386→      },
+   387→   387→    ],
+   388→   388→    bonus: [
+   389→   389→      "La fiche bloc profond : préparation, trois règles, note de fin — une page (PDF).",
+   390→   390→      "Le protocole d’épreuve : nomination écrite, respiration, critère en votre pouvoir.",
+   391→   391→      "Le plan de 21 jours avec journal d’effort hebdomadaire, prêt à imprimer.",
+   392→   392→      "Le replay intégral avec la pratique guidée et les réponses indexées.",
+   393→   393→    ],
+   394→   394→    upsellFormation: "formation-3-tout-public",
+   395→   395→    upsellNote:
+   396→   396→      "La formation F3 prolonge sur 24 épisodes — attention, émotions, sommeil, relations — sans exigence de foi.",
+   397→   397→  },
+   398→   398→];
+   399→   399→

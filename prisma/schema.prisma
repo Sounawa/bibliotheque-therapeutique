@@ -1,0 +1,202 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ─── Podcasts (4 shows · 121 épisodes) ───────────────────────────
+
+model PodcastShow {
+  id        String           @id @default(cuid())
+  slug      String           @unique
+  product   String
+  title     String
+  arabic    String
+  tagline   String
+  motto     String
+  format    String
+  cover     String
+  sections  String
+  introHtml String
+  order     Int
+  episodes  PodcastEpisode[]
+}
+
+model PodcastEpisode {
+  id        String      @id @default(cuid())
+  showId    String
+  show      PodcastShow @relation(fields: [showId], references: [id])
+  code      String
+  num       String
+  title     String
+  audience  String
+  meta      String
+  script    String
+  search    String
+  order     Int
+
+  @@index([showId, order])
+}
+
+// ─── Articles (pages riches HTML fidèles à la source) ─────────────
+
+model Article {
+  id     String @id @default(cuid())
+  slug   String @unique
+  section String
+  title  String
+  lede   String
+  html   String
+  search String
+  order  Int
+}
+
+// ─── Formations (10 formations · 152 épisodes) ────────────────────
+
+model Formation {
+  id            String  @id @default(cuid())
+  code          String  @unique
+  name          String
+  audience      String
+  status        String
+  promise       String
+  levels        String
+  order         Int
+  episodes      FormationEpisode[]
+}
+
+model FormationEpisode {
+  id            String    @id @default(cuid())
+  formationCode String
+  formation     Formation @relation(fields: [formationCode], references: [code])
+  level         String
+  levelTitle    String
+  num           Int
+  title         String
+  html          String
+  search        String
+
+  @@index([formationCode, level, num])
+}
+
+// ─── Masterclass (intensifs payants 2-3h) ─────────────────────────
+
+model Masterclass {
+  id           String  @id @default(cuid())
+  slug         String  @unique
+  title        String
+  tagline      String
+  pillar       String
+  /** musulman | universel — la voie pédagogique (framing religieux ou séculier) */
+  voie         String  @default("musulman")
+  /** masterclass jumelle dans l'autre voie (slug), même thème autre approche */
+  pairSlug     String?
+  audience     String
+  duration     Int
+  /** tarif session privée (1 participant), en euros — plancher 100 € */
+  price        Int
+  /** tarif session groupe (jusqu'à 12 participants), en euros */
+  priceGroupe Int @default(0)
+  method       String
+  promise      String
+  outcomes     String
+  forWho       String
+  segments     String
+  bonus        String
+  upsellFormation String
+  upsellNote   String
+  search       String
+  order        Int
+}
+
+// ─── Demandes de réservation de masterclass ──────────────────────
+
+model McLead {
+  id              Int      @id @default(autoincrement())
+  masterclassSlug String
+  name            String
+  email           String
+  /** "individuel" | "groupe" */
+  format          String
+  preferredDate   String?
+  message         String?
+  createdAt       DateTime @default(now())
+
+  @@index([masterclassSlug])
+}
+
+// ─── Corpus référentiels ──────────────────────────────────────────
+
+model Verset {
+  id     Int    @id
+  theme  String
+  ref    String
+  arabic String
+  french String
+  search String
+}
+
+model Protocole {
+  id          String  @id
+  nom         String
+  famille     String
+  verset      String
+  duree       String
+  consigne    String
+  objectif    String  @default("")
+  materiel    String  @default("")
+  securite    String  @default("")
+  /** musulman | universel | ados | enfants */
+  publicCible String  @default("musulman")
+  trancheAge  String  @default("Adultes")
+  /** id du protocole jumeau (même sujet, autre voie) */
+  paire       String?
+  /** JSON: Phase[] { nom, duree, corps(html) } — déroulé minuté de la séance */
+  deroule     String  @default("[]")
+  search      String
+}
+
+model Livre {
+  id     Int    @id
+  cat    String
+  titre  String
+  resume String
+  statut String
+  search String
+}
+
+model Carte {
+  id      Int    @id @default(autoincrement())
+  cat     String
+  arabe   String
+  nom     String
+  desc    String
+  combo   String
+  garde   String
+  versets String
+  search  String
+}
+
+model Maladie {
+  id          Int    @id @default(autoincrement())
+  num         Int
+  categorie   String
+  arabe       String
+  nom         String
+  description String
+  remede      String
+  search      String
+}
+
+model Seance {
+  id    Int    @id @default(autoincrement())
+  num   Int
+  meta  String
+  titre String
+  arabe String
+  html  String
+  search String
+}

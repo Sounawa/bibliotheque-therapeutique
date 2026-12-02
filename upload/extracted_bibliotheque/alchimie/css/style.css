@@ -1,0 +1,184 @@
+/* ============================================================
+   L'ALCHIMIE DU MIROIR — Version enrichie (design system complet)
+   Palette : nuit profonde + or ; typographies : Amiri (arabe),
+   Cormorant Garamond (titres), Inter (texte) via Google Fonts
+   avec replis système si offline.
+   ============================================================ */
+:root {
+  --bg: #0a0f1c;
+  --bg-2: #0d1424;
+  --bg-3: #121a30;
+  --card: #10182e;
+  --line: rgba(212, 175, 106, 0.28);
+  --gold: #c9a227;
+  --gold-2: #d9b356;
+  --gold-3: #efe0b0;
+  --cream: #f3ead7;
+  --muted: #a9b3c9;
+  --ink-soft: #d6dce8;
+  --ok: #7fbf8f;
+  --warn: #e0a75e;
+  --radius: 14px;
+  --max: 1080px;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--cream);
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  font-size: 17px; line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Typographies ---------- */
+h1, h2, h3, h4 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 600; color: var(--gold-3);
+  line-height: 1.25; letter-spacing: .3px;
+}
+h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); }
+h2 { font-size: clamp(1.7rem, 3.6vw, 2.4rem); margin: 2.6em 0 .8em; }
+h3 { font-size: 1.35rem; color: var(--gold-2); margin: 1.8em 0 .5em; }
+h4 { font-size: 1.1rem; color: var(--gold-2); }
+p { color: var(--ink-soft); margin: .9em 0; }
+.ar, .verse {
+  font-family: 'Amiri', 'Scheherazade New', Georgia, serif;
+  direction: rtl; unicode-bidi: embed;
+}
+
+/* ---------- Layout ---------- */
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 22px; }
+section { padding: 54px 0; }
+.divider { text-align: center; color: var(--gold); letter-spacing: 10px; margin: 18px 0; }
+
+/* ---------- Navigation ---------- */
+nav {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(10, 15, 28, .92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+nav .wrap { display: flex; align-items: center; justify-content: space-between; padding: 12px 22px; }
+.brand { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.25rem; color: var(--gold-2); text-decoration: none; }
+.brand span { color: var(--gold-3); }
+nav ul { display: flex; gap: 4px; list-style: none; flex-wrap: wrap; }
+nav a { color: var(--muted); text-decoration: none; padding: 8px 12px; border-radius: 8px; font-size: .92rem; }
+nav a:hover { color: var(--gold-3); background: var(--bg-3); }
+nav a.active { color: var(--gold-2); background: var(--bg-3); }
+
+/* ---------- Hero ---------- */
+.hero {
+  text-align: center; padding: 110px 22px 90px;
+  background:
+    radial-gradient(ellipse 70% 55% at 50% -10%, rgba(201,162,39,.16), transparent 60%),
+    radial-gradient(ellipse 40% 45% at 85% 110%, rgba(201,162,39,.07), transparent 60%),
+    var(--bg);
+}
+.hero .mirror { font-size: 3.4rem; line-height: 1; margin-bottom: 18px; }
+.hero .sub { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1.4rem; color: var(--muted); margin-top: 10px; }
+.hero .masters { margin-top: 26px; font-size: .95rem; color: var(--gold-2); letter-spacing: 2px; }
+.bismillah { font-size: 2rem; color: var(--gold-3); margin-bottom: 22px; }
+
+/* ---------- Boutons ---------- */
+.btn {
+  display: inline-block; padding: 13px 30px; border-radius: 999px;
+  border: 1px solid var(--gold); color: var(--gold-3); text-decoration: none;
+  font-size: 1rem; letter-spacing: .6px; transition: .2s;
+}
+.btn:hover, .btn.solid { background: var(--gold); color: #0a0f1c; font-weight: 600; }
+
+/* ---------- Cartes & grilles ---------- */
+.grid { display: grid; gap: 20px; }
+.grid-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.grid-3 { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+.grid-4 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.card {
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 26px;
+}
+.card h3, .card h4 { margin-top: 0; }
+.card p { color: var(--muted); font-size: .96rem; }
+.card .num { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 2rem; color: var(--gold); }
+.pill {
+  display: inline-block; font-size: .76rem; letter-spacing: 1.5px; text-transform: uppercase;
+  color: var(--gold-2); border: 1px solid var(--line); border-radius: 999px;
+  padding: 4px 12px; margin-bottom: 12px;
+}
+.pill.warn { color: var(--warn); border-color: var(--warn); }
+
+/* ---------- Verset ---------- */
+.verse-box {
+  background: linear-gradient(160deg, var(--bg-3), var(--card));
+  border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 34px 30px; margin: 30px 0; text-align: center;
+}
+.verse-box .verse { display: block; font-size: 1.75rem; color: var(--gold-3); line-height: 2.1; }
+.verse-box .trans { display: block; margin-top: 16px; color: var(--ink-soft); font-style: italic; }
+.verse-box .ref { display: block; margin-top: 10px; color: var(--gold-2); font-size: .85rem; letter-spacing: 2px; }
+
+/* ---------- Listes & pratiques ---------- */
+ul.clean { list-style: none; padding: 0; }
+ul.clean li {
+  padding: 12px 16px 12px 38px; position: relative; color: var(--ink-soft);
+  border-bottom: 1px dashed rgba(212,175,106,.15);
+}
+ul.clean li::before { content: "✦"; position: absolute; left: 8px; color: var(--gold); }
+ol.steps { list-style: none; counter-reset: s; padding: 0; }
+ol.steps li {
+  counter-increment: s; padding: 14px 16px 14px 62px; position: relative;
+  color: var(--ink-soft); border-bottom: 1px dashed rgba(212,175,106,.15);
+}
+ol.steps li::before {
+  content: counter(s); position: absolute; left: 12px; top: 13px;
+  width: 32px; height: 32px; border-radius: 50%;
+  border: 1px solid var(--gold); color: var(--gold-2);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.05rem;
+}
+blockquote.sufi {
+  border-left: 3px solid var(--gold); padding: 6px 0 6px 22px;
+  margin: 26px 0; font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic; font-size: 1.25rem; color: var(--gold-3);
+}
+blockquote.sufi .who { display: block; font-size: .9rem; color: var(--muted); margin-top: 8px; font-family: 'Inter', sans-serif; font-style: normal; }
+
+/* ---------- Tableaux ---------- */
+table.spec { width: 100%; border-collapse: collapse; margin: 22px 0; font-size: .94rem; }
+table.spec th, table.spec td { padding: 12px 14px; border: 1px solid var(--line); text-align: left; }
+table.spec th { color: var(--gold-2); font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.05rem; background: var(--bg-3); }
+table.spec td { color: var(--ink-soft); }
+
+/* ---------- Alerte ---------- */
+.alert {
+  border: 1px solid var(--warn); border-radius: var(--radius);
+  background: rgba(224,167,94,.07); padding: 24px 26px; margin: 26px 0;
+}
+.alert h3 { color: var(--warn); margin-top: 0; }
+.alert p { color: var(--ink-soft); }
+
+/* ---------- Parcours / footer ---------- */
+.path { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; margin-top: 30px; }
+.path .node {
+  border: 1px solid var(--line); border-radius: 999px; padding: 10px 22px;
+  color: var(--gold-2); background: var(--card); font-size: .95rem;
+}
+footer {
+  border-top: 1px solid var(--line); margin-top: 60px;
+  padding: 40px 22px 60px; text-align: center;
+}
+footer .verse { font-size: 1.6rem; color: var(--gold-3); display: block; margin-bottom: 12px; }
+footer p { color: var(--muted); font-size: .88rem; }
+footer .gold { color: var(--gold-2); }
+
+/* ---------- Impression ---------- */
+@media print {
+  body { background: #fff; color: #1a1a1a; }
+  .card, .verse-box, .alert { border-color: #ccc; background: #fff; page-break-inside: avoid; }
+  nav, .btn, .path { display: none; }
+  h1, h2, h3, th { color: #6b5310 !important; }
+}
+@media (max-width: 640px) {
+  nav .wrap { flex-direction: column; gap: 8px; }
+  .hero { padding: 70px 18px 60px; }
+}

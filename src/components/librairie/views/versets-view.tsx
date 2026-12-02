@@ -1,0 +1,107 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import { useQuery } from "@tanstack/react-query";
+import { ScrollText, Search } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
+import { Input } from "@/components/ui/input";
+import { Skeleton } from "@/components/ui/skeleton";
+import { fetchJson } from "@/lib/api";
+import { cn } from "@/lib/utils";
+
+export function VersetsView() {
+  const [theme, setTheme] = useState<string>("all");
+  const [q, setQ] = useState("");
+  const { data, isLoading } = useQuery({ queryKey: ["versets"], queryFn: fetchJson.versets });
+
+  const normAr = (s: string) => s.replace(/[\u064B-\u065F\u0670\u0640]/g, "");
+
+  const filtered = useMemo(() => {
+    if (!data) return [];
+    return data.versets.filter((v) => {
+      if (theme !== "all" && v.theme !== theme) return false;
+      if (!q) return true;
+      const nq = normAr(q.toLowerCase());
+      return normAr(`${v.ref} ${v.theme} ${v.french} ${v.arabic}`.toLowerCase()).includes(nq);
+    });
+  }, [data, theme, q]);
+
+  return (
+    <div className="fade-up mx-auto max-w-4xl px-5 py-12 pb-20">
+      <div className="flex items-center gap-3">
+        <ScrollText className="h-7 w-7 text-[#d9b356]" aria-hidden />
+        <div>
+          <p className="text-[#d9b356] tracking-[0.26em] uppercase text-xs">Le corpus des versets</p>
+          <h1 className="font-titre text-2xl sm:text-3xl font-semibold mt-1">
+            57 versets d&apos;ancrage, référencés
+          </h1>
+        </div>
+      </div>
+      <p className="text-sm text-muted-foreground mt-4 max-w-2xl leading-relaxed">
+        Corpus reconstruit ; texte arabe saisi avec soin en vocalisation courante — contrôle sourcière
+        obligatoire avant publication (comparaison au muṣḥaf).
+      </p>
+
+      <div className="mt-6 relative">
+        <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" aria-hidden />
+        <Input
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          placeholder="Chercher un verset (référence, thème, traduction, arabe…)"
+          className="pl-9 bg-card/60"
+          aria-label="Rechercher un verset"
+        />
+      </div>
+
+      <div className="flex gap-2 flex-wrap mt-3">
+        <button
+          onClick={() => setTheme("all")}
+          className={cn(
+            "rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors",
+            theme === "all" ? "border-[#c9a227] text-[#d9b356] bg-[#c9a227]/10" : "border-border text-muted-foreground hover:text-foreground"
+          )}
+        >
+          Tout
+        </button>
+        {data?.themes.map((t) => (
+          <button
+            key={t}
+            onClick={() => setTheme(t)}
+            className={cn(
+              "rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors",
+              theme === t ? "border-[#c9a227] text-[#d9b356] bg-[#c9a227]/10" : "border-border text-muted-foreground hover:text-foreground"
+            )}
+          >
+            {t}
+          </button>
+        ))}
+      </div>
+
+      {isLoading ? (
+        <div className="mt-6 space-y-4">
+          {Array.from({ length: 5 }).map((_, i) => <Skeleton key={i} className="h-40 rounded-xl" />)}
+        </div>
+      ) : (
+        <div className="mt-6 space-y-4">
+          {filtered.map((v) => (
+            <article key={v.id} className="rounded-xl border border-[#907521]/40 bg-card/50 p-5 sm:p-6">
+              <div className="flex items-center justify-between gap-2 flex-wrap">
+                <Badge variant="outline" className="border-[#c9a227]/50 text-[#d9b356]">{v.ref}</Badge>
+                <Badge variant="outline" className="border-border text-muted-foreground">{v.theme}</Badge>
+              </div>
+              <p dir="rtl" lang="ar" className="font-arabic text-xl sm:text-2xl leading-loose text-[#efe0b0] mt-4 text-right">
+                {v.arabic}
+              </p>
+              <p className="text-sm text-muted-foreground mt-3 leading-relaxed border-t border-border/50 pt-3">
+                {v.french}
+              </p>
+            </article>
+          ))}
+          {filtered.length === 0 && (
+            <p className="text-sm text-muted-foreground py-10 text-center">Aucun verset ne correspond.</p>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}

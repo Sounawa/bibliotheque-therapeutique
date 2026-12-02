@@ -1,0 +1,402 @@
+     1→     1→/**
+     2→     2→ * Seed des masterclasses — Pilier CŒUR (lot A). Six intensifs de 2h en direct + replay.
+     3→     3→ * Rédaction intégrale dans le style de l'écosystème (tadabbur / murāqaba, pratique + journal).
+     4→     4→ * Contrat de types : seed-mc-types.ts — aucune modification de slug, prix ou durée.
+     5→     5→ */
+     6→     6→import type { MCSeed } from "./seed-mc-types";
+     7→     7→
+     8→     8→const P = (...paras: string[]) => paras.join("<br><br>");
+     9→     9→
+    10→    10→export const DATA: MCSeed[] = [
+    11→    11→  /* ————————————————— 1. Anxiété — Protocole B (13:28) ————————————————— */
+    12→    12→  {
+    13→    13→    slug: "mc-anxiete-presence-apaisante",
+    14→    14→    title: "Anxiété : la Présence apaisante",
+    15→    15→    tagline: "Deux heures pour comprendre la mécanique de votre anxiété et apprendre à la traverser par la présence, pas par la lutte.",
+    16→    16→    pillar: "coeur",
+    17→    17→    audience: "Adultes musulmans en quête d’apaisement",
+    18→    18→    duration: 2,
+    19→    19→    price: 49,
+    20→    20→    method: "Protocole B — La Présence Apaisante (13:28)",
+    21→    21→    promise:
+    22→    22→      "Une séance de travail complet sur l’anxiété : ce qu’elle fait au corps, à la pensée et au cœur, et le protocole coranique de l’apaisement par la présence. Vous repartez avec une pratique guidée que vous savez mener seul et un plan de vingt et un jours. Sobre, concret, sans promesse médicale.",
+    23→    23→    outcomes: [
+    24→    24→      "Diagnostiquer votre profil d’anxiété : peur de l’avenir, peur du regard, angoisse diffuse ou besoin de contrôle.",
+    25→    25→      "Expliquer en vos mots le mécanisme du verset 13:28 et ce que « l’évocation » fait concrètement au corps et à la pensée.",
+    26→    26→      "Pratiquer seul l’ancrage de la présence en quinze minutes : posture, respiration, récitation lente, retour au corps.",
+    27→    27→      "Repérer les déclencheurs de vos montées d’angoisse et appliquer le protocole au moment où elles surgissent.",
+    28→    28→      "Installer un plan de 21 jours avec deux temps quotidiens courts, une mesure simple et un critère de continuation.",
+    29→    29→    ],
+    30→    30→    forWho:
+    31→    31→      "Adultes musulmans qui vivent de l’inquiétude récurrente, des anticipations catastrophiques ou une angoisse diffuse, et qui veulent une voie précise articulant foi et fonctionnement intérieur. Aucun bagage nécessaire : les versets sont traduits et les pratiques sont guidées pas à pas. Ce n’est pas pour vous si vous cherchez un substitut à un traitement en cours, si vous traversez une crise aiguë avec attaques de panique répétées ou des idées noires — dans ce cas, consultez d’abord un médecin ou un psychothérapeute —, ou si vous attendez une séance de motivations générales : ici, on travaille.",
+    32→    32→    segments: [
+    33→    33→      {
+    34→    34→        t: "00:00 — 00:15",
+    35→    35→        title: "Ouverture — votre anxiété a une logique",
+    36→    36→        objective:
+    37→    37→          "À la fin de ce bloc, vous connaissez le plan de travail de la séance et vous avez nommé votre anxiété par écrit.",
+    38→    38→        content: P(
+    39→    39→          "Cette masterclass ne promet pas de supprimer votre anxiété : elle vous apprend à la traverser avec une méthode. <strong>On ne gagne pas contre une vague en la frappant : on gagne en cessant d’être emporté.</strong> Le Protocole B — la Présence Apaisante, construit autour du verset 13:28, repose sur cette idée exacte. Deux heures de travail réel, avec une pratique guidée complète et un plan de vingt et un jours à repartir.",
+    40→    40→          "L’anxiété a une structure constante que nous allons démonter. Une pensée quitte le présent et court vers un futur incertain ; le corps croit à la pensée et se prépare à un danger qui n’existe pas encore ; le cœur accélère, les épaules se ferment, la respiration se raccourcit. Le système d’alerte n’est pas cassé : il est déclenché au mauvais moment, par un scénario plutôt que par un événement. C’est pourquoi la lutte directe échoue, et pourquoi la méthode passe par trois niveaux à la fois : la pensée qui court, le corps qui s’arme, le cœur qui se dépose. On ne nie aucun des trois ; on les reprend ensemble. <strong>L’anxiété est une alarme déclenchée au mauvais moment, pas une panne.</strong>",
+    41→    41→          "Une cadre de trente-huit ans que j’ai accompagnée en novembre dernier décrit parfaitement le mécanisme inversé : elle gérait des équipes exigeantes sans trembler, et s’effondrait chaque dimanche soir devant une seule phrase — « demain, ils vont voir que je ne suis pas à la hauteur ». Sa montée n’attendait pas la réunion : elle démarrait au coucher du soleil, sur un scénario écrit deux cents fois. Le protocole ne lui a pas demandé d’affronter sa réunion ; il lui a appris à reprendre la main sur les quatre-vingt-dix premières secondes du dimanche soir — là où la vague prenait son élan.",
+    42→    42→          "Une objection honnête d’abord : « l’anxiété ne se commande pas, alors comment suivre une méthode ? » Juste — on ne commande pas la vague, on entraîne le retour ; la méthode ne réclame pas de calme préalable, dix minutes et une phrase écrite. Un cadre aussi, posé dès l’ouverture : si vos crises sont fréquentes et invalidantes, cette séance s’ajoute à un suivi médical ou psychothérapeutique, elle ne le remplace pas. <em>Micro-instruction : écrivez en une phrase ce que votre anxiété vous répète le plus souvent cette semaine.</em> Cette phrase sera votre matériel de travail dans la pratique guidée. Ce que l’on écrit cesse de tourner en rond ; ce que l’on nomme commence à devenir manipulable."
+    43→    43→        ),
+    44→    44→      },
+    45→    45→      {
+    46→    46→        t: "00:15 — 00:35",
+    47→    47→        title: "Anatomie de l’anxiété : le futur qui envahit",
+    48→    48→        objective:
+    49→    49→          "À la fin de ce bloc, vous distinguez les quatre profils d’anxiété et vous savez lequel pilote vos montées.",
+    50→    50→        content: P(
+    51→    51→          "Toute montée d’angoisse suit le même circuit : un déclencheur, une pensée d’interprétation, une réaction du corps, puis un comportement d’évitement. Le point crucial est le dernier maillon : <strong>l’évitement soulage sur l’instant et nourrit l’angoisse sur la durée.</strong> Chaque situation fuie confirme au système que le danger était réel, et la liste des territoires interdits s’agrandit. Comprendre ce circuit, c’est déjà le desserrer : là où l’on croyait affronter mille dangers, il n’y a qu’un seul mécanisme à traiter.",
+    52→    52→          "Le Coran décrit la peur comme une épreuve réelle, jamais comme une honte : <blockquote>« Nous vous éprouverons par un peu de peur et par la faim, et par des pertes de biens, de personnes et de fruits. Annonce la bonne nouvelle à ceux qui sont patients. » (2:155)</blockquote> La bonne nouvelle annoncée aux patients est précisément ce que fait le protocole : la peur n’est pas retirée d’abord, elle est traversée. Quatre profils couvrent la quasi-totalité des cas, et vous allez diagnostiquer le vôtre : <strong>1.</strong> la peur de l’avenir — argent, santé, travail, une catastrophe anticipée qui tourne en boucle dès que l’attention se relâche ; <br> <strong>2.</strong> la peur du regard — avant un appel, une réunion, une entrée en salle : un jury imaginaire déjà installé ; <br> <strong>3.</strong> l’angoisse diffuse — sans objet précis, une tension de fond qui monte le soir et gâche les veillées ; <br> <strong>4.</strong> le besoin de contrôle — tout vérifier, tout anticiper, et s’épuiser à vouloir tenir l’imprévisible.",
+    53→    53→          "Le diagnostic n’est pas un exercice d’étiquetage : il choisit le levier. Un contrôleur de gestion de quarante-cinq ans, que j’ai suivi en février, devait présenter un compte-rendu le lendemain : dès le matin, la pensée « ils vont juger » déclenchait la boucle, et le corps passait en alerte avant même la scène — profil deux, peur du regard. Pour lui, la méthode ne commençait pas par la veillée d’armes sur le dossier, mais par un ancrage court avant l’événement et la réduction de la scène à sa plus petite unité — une seule phrase à dire, pas un discours parfait. <strong>Un profil identifié donne une cible, pas une croyance.</strong>",
+    54→    54→          "Une nuance pour finir : les profils se mélangent dans la vraie vie, et le dominant peut changer de saison — le diagnostic est une photo, pas un verdict ; on la refait quand le paysage bouge. <em>Micro-instruction : notez votre profil dominant en une ligne, puis le contexte où il frappe le plus fort.</em> La précision de ce contexte — salle, heure, personne — fera la différence entre un plan vague et un plan utilisable."
+    55→    55→        ),
+    56→    56→      },
+    57→    57→      {
+    58→    58→        t: "00:35 — 00:55",
+    59→    59→        title: "Le verset 13:28 : le mécanisme de l’apaisement",
+    60→    60→        objective:
+    61→    61→          "À la fin de ce bloc, vous expliquez ce que l’évocation d’Allah fait au cœur, et ce qu’elle n’est pas censée faire.",
+    62→    62→        content: P(
+    63→    63→          "Le verset fondateur du protocole : <blockquote>« Ce sont ceux qui ont cru et dont les cœurs s’apaisent à l’évocation d’Allah. N’est-ce pas qu’à l’évocation d’Allah les cœurs s’apaisent ? » (13:28)</blockquote> Le verset décrit un mécanisme, pas une formule magique. <strong>L’apaisement ne vient pas de ce que la situation change d’abord : il vient de ce que le cœur retrouve son ancrage pendant que la situation est encore en cours.</strong> La mention — le dhikr — ramène l’attention dans le présent réel, là où Dieu est, alors que la pensée s’était enfuie dans un scénario catastrophe qui, lui, n’existe nulle part. C’est un déplacement de lieu, avant d’être un changement d’état.",
+    64→    64→          "Ce déplacement a une traduction physiologique précise. La pensée catastrophe maintient le système d’alerte en service : le corps traite un futur imaginaire comme un présent dangereux. La récitation lente — surtout au rythme de l’expiration — freine le rythme cardiaque, allonge le souffle, et l’attention posée sur un contenu sûr sort la pensée de sa boucle. Ce n’est ni suggestion ni distraction. Et le verset dit la condition : « ceux qui ont cru » — le sens reçu nourrit la pratique ; on ne récite pas un mot vide, on s’adresse à Celui qui entend. <strong>La récitation lente est un frein physiologique autant qu’un acte de foi.</strong>",
+    65→    65→          "Concrètement, une sage-femme de trente-deux ans que j’ai accompagnée en avril utilisait le fragment « à l’évocation d’Allah les cœurs s’apaisent » dans le couloir de sa maternité, entre deux urgences. Elle ne se cachait pas, elle ne fermait pas les yeux : trois respirations longues répété au rythme de l’expiration, puis le retour au geste professionnel. Ce qui a changé : la vitesse de retour — de vingt minutes de tension résiduelle à environ deux. Le dhikr n’a pas transformé la salle d’accouchement ; il a transformé son temps de redressement.",
+    66→    66→          "Deux précisions pour éviter les impasses. Première : l’évocation n’exige pas l’absence d’émotion — le verbe est un verbe de mouvement ; l’agitation peut exister au début, le calme vient dans la durée. Deuxième : le dhikr ne remplace pas les moyens permis. Se soigner, dormir, limiter les écrans, traiter par écrit un vrai dossier sont des actes de confiance, pas des actes de doute. <strong>La main qui agit et le cœur qui se rappellent ne se contredisent pas.</strong> Et une autorisation du Prophète ﷺ à reprendre telle quelle : <blockquote>Selon le sens du hadith rapporté par al-Bukhârî : « Ô Allah, je cherche refuge auprès de Toi contre l’anxiété et la tristesse, contre l’impuissance et la paresse, contre l’avarice et la lâcheté, contre le poids de la dette et la domination des hommes. »</blockquote> L’anxiété a le droit d’être nommée devant Allah — une réalité à traiter, pas une honte à cacher. <em>Micro-instruction : recopiez le fragment « à l’évocation d’Allah les cœurs s’apaisent » en tête de votre feuille — c’est lui que la pratique guidée répètera.</em>"
+    67→    67→        ),
+    68→    68→      },
+    69→    69→      {
+    70→    70→        t: "00:55 — 01:10",
+    71→    71→        title: "Pratique guidée : l’ancrage de la présence",
+    72→    72→        objective:
+    73→    73→          "À la fin de ce bloc, vous savez mener seul les cinq étapes de l’ancrage, en quinze minutes chrono.",
+    74→    74→        content: P(
+    75→    75→          "Vous pratiquez maintenant, quinze minutes, sur la phrase d’anxiété notée à l’ouverture. Installez-vous assis, pieds à plat au sol, mains sur les cuisses, dos droit sans raideur, yeux mi-clos. Le rythme du guidage est lent et les silences sont des étapes à part entière : ne les comblez pas. Si une pensée de performance arrive — « est-ce que je fais bien ? » — traitez-la comme toute autre pensée : nommez-la, revenez au geste.",
+    76→    76→          "Le déroulé complet : <strong>1.</strong> Deux minutes de respiration lente — inspirez sur quatre temps, expirez sur six, sans forcer ; l’expiration longue est le frein naturel du système d’alerte. <br> <strong>2.</strong> Nommez une seule fois, en silence, votre phrase d’anxiété, puis lâchez la suite ; si elle revient, revenez simplement à la respiration, sans vous gronder. <br> <strong>3.</strong> Cinq sens, trente secondes chacun : trois sons, deux points de contact du corps avec le siège, un détail visuel, une odeur, le goût dans la bouche — chaque sens vous ramène dans la pièce où vous êtes réellement. <br> <strong>4.</strong> Récitation lente du verset 13:28 en traduction, puis répétition du fragment « à l’évocation d’Allah les cœurs s’apaisent », sept fois, au rythme de l’expiration. <br> <strong>5.</strong> Une note de deux lignes : intensité avant sur dix, intensité après sur dix, ce qui a le plus aidé.",
+    77→    77→          "Un critère de réussite juste : ce n’est pas le calme maximal, c’est la répétition du retour. Une montée d’angoisse dure rarement plus de quelques minutes quand on ne la nourrit pas de scénarios ; votre travail est de ne plus la nourrir. Chaque retour à la respiration est une répétition d’entraînement, pas un échec à punir. <strong>La réussite se mesure aux retours, jamais à la perfection du geste.</strong>",
+    78→    78→          "Une précaution honnête pour finir : si la pratique fait monter la panique plutôt que la baisser — cela arrive après des périodes de crises rapprochées — réduisez la durée de moitié et consultez en parallèle ; la méthode s’ajuste au corps réel, jamais l’inverse. Et une règle de reprise : si vous interrompez la séance, notez-le à l’étape cinq comme « adaptée » — l’interrompu documenté compte comme une séance tenue, l’interrompu nié se transforme en culpabilité."
+    79→    79→        ),
+    80→    80→      },
+    81→    81→      {
+    82→    82→        t: "01:10 — 01:25",
+    83→    83→        title: "Obstacles : quand le dhikr ne suffit pas (encore)",
+    84→    84→        objective:
+    85→    85→          "À la fin de ce bloc, vous savez traiter les trois blocages classiques et adapter le protocole à votre profil.",
+    86→    86→        content: P(
+    87→    87→          "Trois blocages reviennent dans presque toutes les séances, et chacun a sa parade précise. Le premier : « je récite et rien ne change ». Souvent, la mesure est mal prise — <strong>le dhikr agit d’abord sur la montée, le sommeil et la rumination nocturne, pas sur la disparition d’un dossier réel.</strong> À un vrai problème répondent une vraie action et, si besoin, une vraie consultation, avec le dhikr à côté. Le deuxième : « je n’arrive pas à me concentrer ». Normal : une mentalité anxieuse produit des interruptions en série ; le protocole compte les retours, jamais les échecs. Le troisième : « je me sens coupable d’être anxieux » — l’angoisse n’est ni un péché ni un défaut de foi, c’est une charge à porter avec les moyens donnés, dont le dhikr et le médecin.",
+    88→    88→          "Un étudiant en troisième année de médecine que j’ai suivi en mai résumait le deuxième blocage : dix minutes d’ancrage, trente interruptions, la conviction d’avoir échoué. Nous avons changé une seule chose — compter les retours au lieu de compter les pensées — et noter le chiffre chaque soir. Deux semaines plus tard, le chiffre n’avait pas beaucoup baissé ; mais son rapport à la pratique avait changé : il ne se jugeait plus, il s’entraînait. <strong>Le compteur de retours remplace le tribunal intérieur.</strong> C’est exactement le passage de la performance à l’entraînement, et il se produit par écrit, pas par décision de volonté.",
+    89→    89→          "L’adaptation au profil fait le reste. Peur du regard : pratiquez l’ancrage avant l’événement redouté, pas après, et réduisez la scène à sa plus petite unité — une seule phrase à dire, pas un discours parfait. Peur de l’avenir : fixez une heure de souci, quinze minutes pour traiter le dossier par écrit ; le reste de la journée, la pensée est renvoyée à cette heure. Angoisse diffuse : ancrez deux séances à heures fixes, surtout le matin et avant le sommeil. Besoin de contrôle : laissez délibérément une petite chose non vérifiée chaque jour, et notez le soir que le monde a tenu. Et si la peur du regard reste paralysante après trois semaines d’entraînement, un accompagnement spécialisé s’ajoute au protocole — la honte sociale sévère se soigne, et le demander est un acte de lucidité.",
+    90→    90→          "Quand la peur du regard parle le plus fort, le verset répond : <blockquote>« Ceux à qui l’on a dit : les gens se sont rassemblés contre vous, craignez-les — et dont la foi en a augmenté — répondirent : Allah nous suffit, et Il est notre meilleur garant. » (3:173)</blockquote> Ce n’est pas une interdiction de préparer : c’est une répartition — la main prépare la réunion, le cœur ne prépare pas le verdict des gens. <em>Micro-instruction de la semaine : une seule montée d’angoisse travaillée par jour avec l’audio guidé.</em> La qualité du retour compte plus que le nombre de séances empilées."
+    91→    91→        ),
+    92→    92→      },
+    93→    93→      {
+    94→    94→        t: "01:25 — 01:35",
+    95→    95→        title: "Pause — dix minutes sans écran, sans effort",
+    96→    96→        objective:
+    97→    97→          "À la fin de ce bloc, votre corps a redescendu un niveau et vous savez réutiliser cette micro-pause un jour de pleine charge.",
+    98→    98→        content: P(
+    99→    99→          "La pause fait partie de l’enseignement : on n’apprend pas l’apaisement dans l’empilement continu. Dix minutes, debout si possible, sans écran, sans actualité, sans conversation de travail. Le but n’est pas de se reposer parfaitement, mais de prouver à votre système qu’un arrêt court et volontaire est sûr.",
+   100→   100→          "Le déroulé : <strong>1.</strong> Levez-vous et marchez dans la pièce ou sur le palier, au rythme naturel, sans objectif de performance. <br> <strong>2.</strong> Buvez un verre d’eau lentement, en pleine attention sur le geste. <br> <strong>3.</strong> Près d’une fenêtre si possible, trois cycles de respiration quatre-six. <br> <strong>4.</strong> Une phrase de dhikr au fil de la marche, sans compter, sans effort : « subḥānallāh wa-bi-ḥamdih », ou le fragment du verset du jour. <br> <strong>5.</strong> Au retour, notez une seule chose : où était votre attention pendant la marche — dans la pièce, ou déjà dans la suite du programme.",
+   101→   101→          "Cette micro-pause est directement réutilisable : c’est la version debout de l’ancrage, deux à trois minutes, pour les journées sans répit. Vous venez de l’apprendre par le corps plutôt que par les mots — c’est exactement la voie du protocole."
+   102→   102→        ),
+   103→   103→      },
+   104→   104→      {
+   105→   105→        t: "01:35 — 01:50",
+   106→   106→        title: "Votre plan 21 jours — installer la présence",
+   107→   107→        objective:
+   108→   108→          "À la fin de ce bloc, vous repartez avec un plan de trois semaines écrit, daté, mesuré, avec un critère de suite.",
+   109→   109→        content: P(
+   110→   110→          "Trois semaines, une progression : comprendre, expérimenter, installer. Semaine un — le diagnostic tenu. Chaque soir, trois lignes : le déclencheur du jour, le profil concerné, la pratique faite ou non. Aucun jugement, des données seulement : <strong>on ne corrige bien que ce qu’on voit clairement.</strong> C’est cette colonne de faits qui rendra les semaines suivantes utiles — un journal qui juge s’abandonne, un journal qui relève se lit.",
+   111→   111→          "Semaine deux — l’expérimentation. Deux ancrages quotidiens fixes : dix minutes le matin après la prière, puis un second moment choisi, avec l’audio guidé ou la pratique seule ; plus un ancrage d’urgence à chaque montée notable. Notez intensité avant, intensité après, à chaque fois — la moyenne de la semaine dira plus que n’importe quel ressenti isolé. Une mère de famille que j’ai suivie en janvier a tenu ce protocole entre deux emplois : son ancrage du matin était greffé sur la première prière, celui du soir sur la vaisselle finie ; aucun des deux n’a jamais été « trouvé », ils étaient attachés à des poteaux existants. <strong>Une habitude se fixe sur un poteau existant, jamais dans le vide.</strong>",
+   112→   112→          "Semaine trois — l’installation. Une seule pratique quotidienne, celle qui vous a le plus aidé, à heure fixe, dans un lieu fixe ; et la règle de relance : <strong>un jour manqué ne se rattrape pas, le lendemain reprend sans dette.</strong> Le jalon final : relire vos vingt et un jours et écrire trois lignes honnêtes — ce qui a fait descendre la fréquence des montées, ce qui n’a rien fait, ce que vous gardez.",
+   113→   113→          "Le critère de suite, posé clairement : si après trois semaines les montées restent fréquentes et envahissantes, ajoutez un accompagnement professionnel au protocole. Les deux voies se renforcent ; elles ne s’opposent jamais. Et une nuance sur la mesure : le plan ne cherche pas l’absence d’angoisse — irréaliste —, il cherche la descente du pic et la réduction du temps de récupération : moins souvent, moins fort, plus vite redressé. C’est cette triple courbe que vos trois lignes quotidiennes rendront visible."
+   114→   114→        ),
+   115→   115→      },
+   116→   116→      {
+   117→   117→        t: "01:50 — 02:00",
+   118→   118→        title: "Questions-réponses et clôture",
+   119→   119→        objective:
+   120→   120→          "À la fin de ce bloc, vos questions les plus urgentes ont une réponse actionnable et vous savez exactement où commencer demain.",
+   121→   121→        content: P(
+   122→   122→          "Trois questions reviennent toujours. « Le dhikr à quelle heure, si mes journées sont pleines ? » — greffez-le sur un existant : après une prière déjà tenue, dans la voiture avant de rentrer, à la première pause. Une habitude se fixe sur un poteau, jamais dans le vide. « Puis-je méditer le verset en français ? » — oui pour le travail thérapeutique ; gardez l’arabe pour la récitation de la prière, et alternez les deux pour que le sens nourrisse la lettre. « Et si l’angoisse revient au bout de deux jours ? » — c’est prévu : un plan n’est pas une ligne descendante, c’est un entraînement ; les jours de retour font partie de la courbe, ils ne l’annulent pas.",
+   123→   123→          "Clôture. Vous repartez avec trois choses : un profil d’anxiété écrit, une pratique de quinze minutes que vous savez mener seul, un plan daté de vingt et un jours. La présence apaisante n’est pas un état à atteindre une fois pour toutes : c’est un muscle qui se teste à chaque montée, et qui grossit à chaque retour réussi. Demain matin, une seule séance — le reste suit. Le replay reste disponible trente jours : refaites la pratique guidée en autonomie dès la première semaine, c’est elle qui porte le protocole."
+   124→   124→        ),
+   125→   125→      },
+   126→   126→    ],
+   127→   127→    bonus: [
+   128→   128→      "Le PDF feuille de route 21 jours : les trois temps quotidiens, les versets traduits et le tableau de suivi.",
+   129→   129→      "L’audio guidé de l’ancrage de la présence (15 minutes), à utiliser le matin ou au moment des montées d’angoisse.",
+   130→   130→      "La checklist hebdomadaire pour mesurer fréquence, intensité et récupération, sans vous transformer en cas clinique.",
+   131→   131→      "Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.",
+   132→   132→    ],
+   133→   133→    upsellFormation: "formation-1-musulman",
+   134→   134→    upsellNote:
+   135→   135→      "Pour prolonger ce travail semaine après semaine, la formation F1 « Méditer le Coran — Musulman » déploie la même méthode de méditation coranique sur 24 épisodes guidés.",
+   136→   136→  },
+   137→   137→
+   138→   138→  /* ————————————————— 2. Tristesse — Protocole C (93:1-11) ————————————————— */
+   139→   139→  {
+   140→   140→    slug: "mc-tristesse-aube-apres-nuit",
+   141→   141→    title: "Tristesse et déprime : l’Aube après la nuit",
+   142→   142→    tagline: "Deux heures pour trier la tristesse de la déprime, comprendre la logique de la sourate Ad-Duha et reconquérir le matin.",
+   143→   143→    pillar: "coeur",
+   144→   144→    audience: "Adultes musulmans en quête d’apaisement",
+   145→   145→    duration: 2,
+   146→   146→    price: 49,
+   147→   147→    method: "Protocole C — L’Aube après la Nuit (93:1-11)",
+   148→   148→    promise:
+   149→   149→      "Un travail complet sur la tristesse et la déprime, guidé par le Protocole C — l’Aube après la Nuit, construit sur la sourate Ad-Duha. Vous apprenez à nommer votre état, à distinguer ce qui relève du chagrin ordinaire et ce qui demande un médecin, et à installer une routine d’aube sur vingt et un jours. Le cadre est posé dès l’ouverture : le soin médical ne se remplace pas, il s’accompagne.",
+   150→   150→    outcomes: [
+   151→   151→      "Distinguer la tristesse réactionnelle, la déprime installée et la dépression qui exige un suivi médical.",
+   152→   152→      "Expliquer les trois mouvements de la sourate Ad-Duha : le réconfort, la promesse, la mission.",
+   153→   153→      "Pratiquer la méditation de la promesse (93:4-5) en quinze minutes, seul, au matin de préférence.",
+   154→   154→      "Identifier votre micro-action d’aube et la tenir sans surcharge ni perfectionnisme.",
+   155→   155→      "Repérer les signaux d’alerte — anhédonie durable, idées noires — et savoir vers qui tourner en premier.",
+   156→   156→    ],
+   157→   157→    forWho:
+   158→   158→      "Adultes musulmans qui traversent une période basse — tristesse persistante, perte de goût, matins lourds — et qui veulent un cadre précis, à la fois spirituel et lucide. Aucune condition préalable : les versets sont traduits, les pratiques guidées pas à pas. Ce n’est pas pour vous si vous traversez une dépression installée — humeur effondrée ou anhédonie depuis plus de trois semaines, idées noires même passagères — sans suivi : le rendez-vous médical précède cette séance ; il n’y a aucune contre-indication à faire les deux, mais le soin d’abord.",
+   159→   159→    segments: [
+   160→   160→      {
+   161→   161→        t: "00:00 — 00:10",
+   162→   162→        title: "Ouverture — la nuit a une fin annoncée",
+   163→   163→        objective:
+   164→   164→          "À la fin de ce bloc, vous connaissez le cadre de la séance, ses garde-fous, et vous avez posé par écrit l’état de votre semaine.",
+   165→   165→        content: P(
+   166→   166→          "La sourate Ad-Duha ouvre la séance et en fixe la logique : <strong>l’aube vient après la nuit, par structure, pas par mérite.</strong> Le Protocole C — l’Aube après la Nuit — travaille cette promesse pour la rendre praticable : nommer l’état, trier ce qui relève du chagrin ordinaire et ce qui demande un soin, puis reconquérir le matin par des gestes mesurés. Deux heures de travail, une pratique guidée complète, un plan de vingt et un jours. Rien dans cette séance ne demande d’être positif : tout demande de nommer, de trier, d’agir petit.",
+   167→   167→          "Pourquoi commencer par le matin ? Parce que la période basse détruit d’abord les seuils du jour : le réveil est le moment où l’humeur se dit la plus vraie, avant que les obligations et les visages ne la masquent. Travailler l’aube, c’est travailler le terrain où tout le reste pousse. Et pourquoi un protocole plutôt qu’un conseil ? Parce qu’en déprime, la volonté reste disponible mais l’organisation ne l’est plus : les décisions les plus simples — se lever, s’habiller, répondre — coûtent un effort que l’entourage ignore. La méthode ne remplace pas cette énergie ; elle la dose et la place. <strong>En période basse, la dose vaut mieux que le programme.</strong>",
+   168→   168→          "Un enseignant de quarante et un ans, consulté en février, résumait son état en trois mots : lourd, gris, coupé. Ce que la méthode a changé pour lui n’a pas été une vague d’enthousiasme — elle n’est jamais venue en promesse — mais une structure : lumière à la fenêtre dès le réveil, trois lignes de journal, un message envoyé à un ami le mardi. Au jour dix-huit, son humeur n’était pas « réparée » ; ses matinées avaient cessé d’être un tunnel. <strong>La structure remplace l’inspiration là où l’inspiration ne vient pas</strong> — c’est ce genre de déplacement, mesurable et humble, que vise la séance.",
+   169→   169→          "Un cadre posé avant tout, sans détour : cette masterclass ne remplace pas un suivi médical ou psychothérapeutique. Si vous traversez un effondrement installé — humeur basse ou perte de plaisir qui dure depuis plus de trois semaines, sommeil et appétit déréglés, idées noires même passagères — le premier pas est de consulter un médecin. Le protocole coranique s’ajoute au soin ; il ne s’y substitue jamais, et la méthode coranique elle-même invite à prendre les moyens. <em>Micro-instruction : écrivez en une phrase l’état de votre semaine — pas son analyse, son état.</em> Un mot suffit : lourd, gris, vide, instable, coupé des autres, ou simplement « ça va ». Cette phrase ouvre votre journal de travail ; elle sera relue au jour vingt et un pour mesurer le chemin réel, sans imagination ni complaisance."
+   170→   170→        ),
+   171→   171→      },
+   172→   172→      {
+   173→   173→        t: "00:10 — 00:35",
+   174→   174→        title: "Tristesse, déprime, dépression : le triple tri",
+   175→   175→        objective:
+   176→   176→          "À la fin de ce bloc, vous savez classer votre état dans l’une des trois cases et connaître la démarche que chacune appelle.",
+   177→   177→        content: P(
+   178→   178→          "Le monde confond trois réalités que le protocole sépare. La tristesse réactionnelle répond à une perte réelle : elle a une cause datée, des ondes qui montent et descendent, et elle laisse passer des moments de répit — elle est humaine, permise, et son traitement est le temps, l’accompagnement et la parole à Allah. La déprime installée descend d’un cran : la baisse d’humeur s’installe sans cause nette, le goût des choses s’affaiblit, les matins deviennent lourds. La dépression, elle, est clinique : deux semaines au moins d’humeur effondrée ou d’anhédonie, avec retentissement sur le corps et le fonctionnement — elle appelle le médecin en premier, avant tout protocole. <strong>Trier l’état, c’est déjà choisir la bonne porte.</strong>",
+   179→   179→          "Un test simple pour trier, à faire sur votre semaine : <strong>1.</strong> puis-je encore ressentir du bien, même bref, dans une rencontre ou une activité ? <br> <strong>2.</strong> mon état a-t-il une cause identifiable et datée ? <br> <strong>3.</strong> est-ce que le sommeil, l’appétit ou l’énergie sont déréglés depuis plus de trois semaines ? <br> Deux réponses négatives à la première question, ou oui à la troisième, orientent vers un avis médical — c’est une décision de lucidité, pas un abandon. Et le cadre spirituel de l’épreuve soutient au lieu de condamner : <blockquote>Selon le sens du hadith rapporté par Muslim : la situation du croyant est étonnante — tout ce qui le touche est un bien ; si le bonheur le touche, il remercie, et c’est un bien pour lui ; si le malheur le touche, il est patient, et c’est un bien pour lui.</blockquote>",
+   180→   180→          "Une mère de famille à Rabat que j’ai accompagnée en janvier illustre le coût de l’absence de tri. Elle se disait « ingrate » depuis des mois : mari présent, enfants en bonne santé, maison tenue — et une nuit sans saveur. Son tri réel : une déprime installée après un deuil de six mois plus tôt, jamais nommée. Une fois la case nommée, la culpabilité a perdu son poste — elle n’était pas ingrate, elle était endeuillée — et le plan a pu se construire sur la bonne porte : lumière, micro-action, et un rendez-vous de suivi en parallèle. <strong>Nommer la bonne case retire la fausse accusation.</strong>",
+   181→   181→          "La foi ne s’oppose à aucune de ces cases. Le Prophète ﷺ lui-même a traversé l’année appelée l’année de la tristesse : la déprime n’est pas un scandale de foi, c’est une condition humaine à traiter avec ses moyens. Et une objection à traiter : « et si je me trompe de case ? » — le test se refait chaque semaine ; le tri n’est pas un diagnostic définitif, c’est une boussole à relire. <em>Micro-instruction : écrivez votre case probable et la première démarche qu’elle demande.</em>"
+   182→   182→        ),
+   183→   183→      },
+   184→   184→      {
+   185→   185→        t: "00:35 — 00:55",
+   186→   186→        title: "La sourate Ad-Duha : trois mouvements vers l’aube",
+   187→   187→        objective:
+   188→   188→          "À la fin de ce bloc, vous connaissez les trois mouvements de la sourate et savez lequel est le vôtre aujourd’hui.",
+   189→   189→        content: P(
+   190→   190→          "Contexte d’abord. La sourate répond à une période où la révélation s’était interrompue et où les moqueurs s’en emparaient. Elle ouvre par un double serment : <blockquote>« Par le matin, et par la nuit quand elle couvre de son obscurité : ton Seigneur ne t’a pas abandonné et Il ne t’a pas haï. » (93:1-3)</blockquote> La nuit est jurée comme partie du cycle, pas comme punition — et la réponse est au futur, tout de suite posée : <blockquote>« Et pour l’avenir, ton Seigneur te donnera bientôt ce qui te comblera. » (93:5)</blockquote>",
+   191→   191→          "Trois mouvements structurent ensuite le texte, et le protocole les reprend pas à pas. <strong>Un — le réconfort :</strong> avant toute consigne, la relation est réparée ; <strong>personne ne se reconstruit en étant d’abord sommé de performer.</strong> <strong>Deux — la promesse :</strong> 93:5 — une promesse datée dans la langue, sans date précise dans le calendrier : c’est une attente active, pas une certitude magique. <strong>Trois — la mission :</strong> <blockquote>« Quant à l’orphelin, ne le contrarie pas ; quant au mendiant, ne le repousse pas ; et proclame la grâce de ton Seigneur. » (93:9-11)</blockquote> Le mouvement de sortie passe par les mains, pas seulement par la tête. Pourquoi cet ordre fonctionne-t-il ? Parce qu’il respecte la séquence réelle du rétablissement — d’abord le lien, ensuite l’horizon, enfin l’action ; l’inverse — exiger l’action avant le réconfort — est l’erreur la plus commune de l’entourage bienveillant, et elle produit de la honte en plus de la fatigue.",
+   192→   192→          "Le verset 93:5 mérite un arrêt : la promesse de ce qui « comblera » est la colonne vertébrale du protocole. Elle ne dit pas que la douleur disparaîtra d’un coup ; elle dit que Dieu a déjà placé pour vous une chose qui la dépassera. Une participante de vingt-sept ans que j’ai suivie en avril a traduit cette promesse en une phrase écrite sur son bureau : « quelque chose m’attend plus loin que cette nuit » — et elle relisait cette phrase les matins où la sourate paraissait lointaine. <strong>La promesse se récite, elle ne se fabrique pas.</strong> Ce qui a changé pour elle : le matin n’avait plus à produire une émotion, seulement à relire une phrase — la charge du réveil a baissé d’elle-même.",
+   193→   193→          "Une nuance honnête : certains jours, aucun des trois mouvements ne se sent — les trois se traversent quand même, à dose minimale ; c’est précisément ce que la pratique guidée va installer. <em>Micro-instruction : identifiez votre mouvement du jour — réconfort à recevoir, promesse à tenir, mission à accomplir — et écrivez-le en une ligne ; les trois se suivent, ils ne se sautent pas.</em>"
+   194→   194→        ),
+   195→   195→      },
+   196→   196→      {
+   197→   197→        t: "00:55 — 01:10",
+   198→   198→        title: "Pratique guidée : méditer la promesse de l’aube",
+   199→   199→        objective:
+   200→   200→          "À la fin de ce bloc, vous savez pratiquer seul la méditation de l’aube, quinze minutes, au matin de préférence.",
+   201→   201→        content: P(
+   202→   202→          "Pratique guidée, quinze minutes, de préférence au matin près d’une source de lumière naturelle ; si vous êtes en séance le soir, la même pratique vaut, la lumière revenant au plan de demain. Assis, dos droit, pieds au sol, la feuille de votre phrase d’état posée devant vous. La règle du jeu est unique : on ne cherche pas à produire un sentiment, on cherche à réciter vraiment — le reste est le travail d’Allah, pas le vôtre.",
+   203→   203→          "Le déroulé : <strong>1.</strong> Trois minutes de respiration quatre-six, sans objectif d’humeur — on ne cherche pas à se forcer le sourire, seulement à poser le corps. <br> <strong>2.</strong> Lecture lente, deux fois, des versets 93:1 à 93:5 en traduction, au rythme de l’expiration ; laissez chaque phrase finir avant d’enchaîner. <br> <strong>3.</strong> Arrêt sur le fragment « ton Seigneur te donnera bientôt ce qui te comblera », répété sept fois, en silence ; si la phrase paraît lointaine, c’est normal — on la récite, on ne la fabrique pas. <br> <strong>4.</strong> Une munājāt de trois lignes, dans vos mots : nommez l’état, demandez l’aube, remettez le calendrier à Allah. <br> <strong>5.</strong> Une note de deux lignes : l’état avant et après, et l’image — si faible soit-elle — que la promesse a fait surgir.",
+   204→   204→          "Règle de réalisme : certains jours, la séance sera sèche, sans goût ni lumière intérieure. La sécheresse fait partie du chemin ; la fidélité sans goût vaut plus que l’enthousiasme qui fuit. Ce que vous notez le soir n’est pas le score du jour, c’est le fait du jour : séance tenue, voilà la donnée. <strong>Le carnet enregistre la saison, il ne la précipite pas.</strong>",
+   205→   205→          "Un cas d’école pour tenir la règle : une participante que j’ai accompagnée en mars notait « rien » pendant huit jours d’affilée ; au neuvième, elle a écrit une image — une porte entrouverte. Elle n’avait rien forcé ; elle avait continué de noter. Et le garde-fou, répété à chaque étape : si des idées noires apparaissent pendant ou après la pratique, le rendez-vous médical précède tout ajustement — c’est la décision la plus conforme à la méthode : prendre les moyens."
+   206→   206→        ),
+   207→   207→      },
+   208→   208→      {
+   209→   209→        t: "01:10 — 01:25",
+   210→   210→        title: "Le levier de l’action : sortir par les mains",
+   211→   211→        objective:
+   212→   212→          "À la fin de ce bloc, vous savez choisir et tenir une micro-action quotidienne qui remet le corps en mouvement avant l’envie.",
+   213→   213→        content: P(
+   214→   214→          "La logique du troisième mouvement de la sourate est contre-intuitive : quand l’humeur s’effondre, on attend de retrouver l’envie pour agir — et elle ne revient pas, parce que l’attente vide le calendrier. Le levier fonctionne dans l’autre sens : <strong>l’action remet le corps en mouvement, et le goût suit souvent après, jamais avant.</strong> Ce n’est pas un slogan de motivation, c’est la mécanique observée : une action finie, même minuscule, produit une trace de réussite que la rumination ne peut pas occuper. La psychologie l’atteste depuis des décennies — l’activation comportementale précède l’amélioration de l’humeur — et la sourate l’écrit depuis toujours : la sortie passe par l’orphelin et le demandeur, c’est-à-dire par les mains.",
+   215→   215→          "Le protocole C en tire trois familles de micro-actions, à choisir petites au point d’être impossibles à rater : <strong>1.</strong> lumière et mouvement — dix minutes de marche au matin, fenêtre ouverte au réveil ; <br> <strong>2.</strong> une tâche finie — un seul dossier mené jusqu’au bout, plutôt que cinq entamés ; <br> <strong>3.</strong> un acte vers autrui — un message, un appel, une aide, en écho direct aux versets sur l’orphelin et le demandeur (93:9-10). Et une règle de constance qui protège la dose : <blockquote>Selon le sens du hadith rapporté par al-Bukhârî et Muslim : les actes les plus aimés d’Allah sont les plus constants, même s’ils sont légers.</blockquote> En période basse, la constance légère est la seule ambition tenable — et la seule qui plaise.",
+   216→   216→          "Une participante de trente-quatre ans, en déprime depuis novembre, a installé « café à la fenêtre et trois lignes de journal » comme unique rituel du matin pendant une semaine. Rien d’héroïque — et c’est précisément le point : la dose est fixée pour être tenue les mauvais jours, pas les bons. Ce qui a changé pour elle : au jour cinq, elle a anticipé le rituel la veille — signe que le matin avait cessé d’être une falaise. <strong>La micro-action réussie réécrit la prévision du lendemain.</strong>",
+   217→   217→          "Et une objection à traiter, très fréquente : « si c’est si petit, est-ce que ça compte ? » — oui, et c’est vérifiable : le verset 93:11 demande de proclamer la grâce, pas l’ampleur ; le carnet des petites doses le prouvera au jour vingt et un. <em>Micro-instruction : choisissez dès maintenant votre micro-action d’aube pour demain, une seule, et notez-la dans le plan de vingt et un jours.</em>"
+   218→   218→        ),
+   219→   219→      },
+   220→   220→      {
+   221→   221→        t: "01:25 — 01:35",
+   222→   222→        title: "Pause — lumière, mouvement, silence",
+   223→   223→        objective:
+   224→   224→          "À la fin de ce bloc, vous avez testé la pause d’aube du protocole et vous savez la réutiliser à chaque matin lourd.",
+   225→   225→        content: P(
+   226→   226→          "Dix minutes de pause, conçues comme la répétition générale de votre rituel d’aube. Levez-vous, ouvrez une fenêtre ou allez près d’une source de lumière. Pas d’écran, pas d’actualité, pas de liste mentale : la pause est un acte, pas une consommation.",
+   227→   227→          "Le déroulé : <strong>1.</strong> Deux minutes de regard vers la lumière, sans fixer, paupières souples — laissez la lumière atteindre les yeux, c’est un signal direct pour l’humeur. <br> <strong>2.</strong> Une marche lente, cinq minutes, dans la pièce ou le couloir, au rythme naturel. <br> <strong>3.</strong> Une phrase de dhikr au fil des pas, sans compter : « lā ḥawla wa-lā quwwata illā billāh », ou le fragment de la promesse de la sourate. <br> <strong>4.</strong> Au retour, une ligne : l’état d’avant la pause, l’état d’après, en un mot chacun.",
+   228→   228→          "Cette pause est votre première micro-action d’aube, déjà faite. Le plan de vingt et un jours la reprendra telle quelle : lumière, mouvement, dhikr, une ligne. Ce que vous venez de tester ne demande ni énergie ni inspiration — c’est exactement le critère d’une pratique tenable dans une période basse."
+   229→   229→        ),
+   230→   230→      },
+   231→   231→      {
+   232→   232→        t: "01:35 — 01:50",
+   233→   233→        title: "Votre plan 21 jours — reconquérir l’aube",
+   234→   234→        objective:
+   235→   235→          "À la fin de ce bloc, vous repartez avec un plan de trois semaines écrit, dosé bas, avec jalon de fin et critère médical.",
+   236→   236→        content: P(
+   237→   237→          "Le plan est volontairement dosé bas : en période basse, <strong>la fidélité à une petite dose vaut mieux qu’un programme impressionnant abandonné au jour quatre.</strong> Semaine un — l’aube minimale : chaque matin, lumière dès le réveil, votre micro-action unique, et une ligne de journal — l’état du jour en un mot. Aucun objectif d’humeur : des données seulement. Si la ligne dit « lourd » quinze fois de suite, ce n’est pas un échec du plan : c’est une information qui a déjà un usage — orienter vers le suivi médical si elle s’aggrave.",
+   238→   238→          "Semaine deux — la méditation et la mission : la pratique guidée de l’aube chaque matin, et une micro-action vers autrui par jour, même minuscule — un message, une aide, une écoute. C’est la semaine où la promesse de 93:5 devient un calendrier actif : on ne compte pas les jours qui restent, on remplit le jour présent. Un retraité de cinquante-sept ans que j’ai accompagné en décembre a choisi pour toute mission hebdomadaire : arroser les plantes de la mosquée du quartier, le mardi. Modestie totale, effet réel : une sortie datée, un lieu, des gens qui le saluent. <strong>La mission se choisit à la taille du jour, pas à la taille du rêve.</strong>",
+   239→   239→          "Semaine trois — la consolidation : la pratique passe à heure fixe, la micro-action d’aube reste, et vous ajoutez la règle de relance — un jour manqué ne se rattrape pas, le lendemain reprend. Le jalon final : relire la phrase d’état de l’ouverture, relire les vingt et un jours, et écrire trois lignes honnêtes — ce qui a bougé, ce qui n’a rien fait, ce que vous gardez.",
+   240→   240→          "Le critère médical, répété en clair : si après trois semaines l’anhédonie persiste, si le sommeil et l’appétit restent déréglés, ou si des idées noires apparaissent — même passagères — le rendez-vous médical précède tout ajustement du protocole. C’est la décision la plus conforme à la méthode : prendre les moyens. Et le garde-fou vaut aussi pendant les trois semaines : le plan ne remplace jamais une prescription en cours — il se construit autour d’elle, jamais contre."
+   241→   241→        ),
+   242→   242→      },
+   243→   243→      {
+   244→   244→        t: "01:50 — 02:00",
+   245→   245→        title: "Questions-réponses et clôture",
+   246→   246→        objective:
+   247→   247→          "À la fin de ce bloc, vos questions reçoivent des réponses franches et vous savez exactement quoi faire demain à l’aube.",
+   248→   248→        content: P(
+   249→   249→          "Trois questions récurrentes, en réponses franches. « Si je prie et rien ne change, est-ce que je prie mal ? » — non : la prière n’est pas un distributeur dont le ticket serait votre humeur ; elle est le lieu où l’état se dépose, et le protocole est le lieu où il se traite. « Ressentir de la tristesse, est-ce un péché ? » — non ; la plainte contre le décret est à retirer, le chagrin déposé devant Allah est un droit que les prophètes ont exercé. « Quand consulter, exactement ? » — dès que l’état dure plus de trois semaines ou qu’il empiète sur le fonctionnement ; le protocole continue en parallèle, jamais à la place.",
+   250→   250→          "Clôture. Vous repartez avec un triple tri écrit, une pratique guidée que vous savez mener seul, une micro-action d’aube choisie et un plan daté de vingt et un jours. L’aube après la nuit n’est pas une métaphore consolante : c’est une structure — la nuit finit parce qu’elle est créée pour finir. Demain matin : lumière, micro-action, une ligne de journal. Le replay reste disponible trente jours ; refaites la pratique guidée au matin, dès la première semaine."
+   251→   251→        ),
+   252→   252→      },
+   253→   253→    ],
+   254→   254→    bonus: [
+   255→   255→      "Le PDF feuille de route 21 jours : le rituel d’aube minimal, les versets de la sourate traduits et le journal d’état.",
+   256→   256→      "L’audio guidé de la méditation de la promesse (15 minutes), à faire au matin près d’une source de lumière.",
+   257→   257→      "La checklist hebdomadaire avec le triple tri et le tableau des micro-actions, dosée pour être tenue les mauvais jours.",
+   258→   258→      "Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.",
+   259→   259→    ],
+   260→   260→    upsellFormation: "formation-1-musulman",
+   261→   261→    upsellNote:
+   262→   262→      "La formation F1 « Méditer le Coran — Musulman » prolonge ce chemin sur 24 épisodes guidés, dont un trésor de versets consacré à la tristesse et au deuil.",
+   263→   263→  },
+   264→   264→
+   265→   265→  /* ————————————————— 3. Colère — Protocole D (3:134) ————————————————— */
+   266→   266→  {
+   267→   267→    slug: "mc-colere-miroir-relationnel",
+   268→   268→    title: "Colère : le Miroir relationnel",
+   269→   269→    tagline: "Deux heures pour comprendre vos montées de colère, les retenir à temps, lire ce qu’elles révèlent et réparer ce qu’elles ont abîmé.",
+   270→   270→    pillar: "coeur",
+   271→   271→    audience: "Adultes musulmans en quête d’apaisement",
+   272→   272→    duration: 2,
+   273→   273→    price: 39,
+   274→   274→    method: "Protocole D — Le Miroir Relationnel (3:134)",
+   275→   275→    promise:
+   276→   276→      "Une séance complète sur la colère : physiologie de la montée, lecture du miroir relationnel, et les deux gestes du verset 3:134 — retenir, puis pardonner. Vous repartez avec un protocole en trois temps, une scène réelle déjà travaillée et un plan de vingt et un jours axé sur le journal du miroir. Garde posé d’entrée : si la colère devient violence, l’accompagnement spécialisé précède tout.",
+   277→   277→    outcomes: [
+   278→   278→      "Décrire la courbe de votre montée de colère et repérer vos signaux d’alerte avant le seuil.",
+   279→   279→      "Lire une colère comme un miroir : attente blessée, peur sous-jacente, besoin non dit.",
+   280→   280→      "Appliquer les gestes de retenue du Protocole D pendant la montée : silence, posture, respiration, déplacement.",
+   281→   281→      "Conduire une réparation relationnelle en trois phrases, sans fuite ni capitulation.",
+   282→   282→      "Installer le journal du miroir sur 21 jours, avec des règles de prévention et un critère de réussite mesurable.",
+   283→   283→    ],
+   284→   284→    forWho:
+   285→   285→      "Adultes musulmans qui débordent au moment de la montée — mots trop durs, messages regrettés, silences punitifs — et qui veulent un protocole concret plutôt que des serments de volonté. Aucun prérequis : les versets sont traduits, la pratique se fait sur votre propre scène, notée à l’ouverture. Ce n’est pas pour vous si la colère a déjà produit des violences physiques ou une atmosphère de terreur à la maison — un accompagnement spécialisé passe avant cette séance, qui peut ensuite s’y ajouter —, ou si vous cherchez des techniques pour gagner les conflits : le protocole ne fabrique pas des champions du débat.",
+   286→   286→    segments: [
+   287→   287→      {
+   288→   288→        t: "00:00 — 00:15",
+   289→   289→        title: "Ouverture — la colère n’est pas votre ennemie",
+   290→   290→        objective:
+   291→   291→          "À la fin de ce bloc, vous avez le cadre de la séance et votre dernière scène de colère est notée comme matériel de travail.",
+   292→   292→        content: P(
+   293→   293→          "Le cadre de la séance tient en une phrase : la colère n’est pas un ennemi à éradiquer, c’est une énergie d’alerte qui signale une atteinte perçue — <strong>le problème commence quand elle prend le volant.</strong> Le Protocole D — le Miroir Relationnel, construit sur le verset 3:134 — apprend trois gestes : retenir la montée avant l’éclat, lire ce que la colère révèle de vos attentes, puis réparer ce qu’elle a abîmé. Deux heures de travail, une pratique guidée sur une scène réelle, un plan de vingt et un jours. La séance ne promet pas une personne « calme » à la fin : elle promet une personne qui sait ce qu’elle fait pendant les quatre-vingt-dix secondes où tout se décide.",
+   294→   294→          "Pourquoi « miroir » ? Parce que chaque colère pointe quelque chose qui vous tient : un respect attendu, une justice espérée, un contrôle menacé, une considération blessée. La colère est donc une source d’information rare sur soi — à condition de la lire au calme, jamais au pic. Et les personnes qui disent « je n’ai pas de problème de colère, les autres me provoquent » travaillent le même miroir, à une différence près : leur lecture s’arrête à l’attitude des autres et ne descend jamais à la leur. Le mécanisme est celui d’une dette perçue : l’attente non dite crée un manquement imaginé, le manquement crée l’offense, l’offense appelle la sanction. <strong>La colère traduit une dette perçue : le travail remonte jusqu’à l’attente</strong> — le seul maillon qui se négocie.",
+   295→   295→          "Un père de famille de quarante-quatre ans que j’ai suivi en octobre dernier résumait le piège : il « explosait » une fois par mois sur ses enfants pour des choses minuscules — un sac au sol, une vaisselle non faite — puis passait trois jours à se mépriser. La scène travaillée au ralenti a montré l’attente réelle : sous le sac, la phrase « on ne respecte rien de ce que je fais ». L’éclat n’a jamais porté sur le sac. Le protocole lui a donné deux remplacements : la phrase du calme, préparée et écrite, et la réparation en trois phrases avec ses enfants — que la maison n’avait jamais entendue. <strong>Ce que la colère refuse de dire, la réparation le dit.</strong>",
+   296→   296→          "Premier geste, maintenant : écrivez votre dernière scène de colère en trois informations — qui était présent, ce qui s’est passé, et le premier moment où vous avez senti la montée. Sans jugement, sans version définitive : c’est un document de travail, il sera relu au ralenti dans la pratique guidée. Ce que l’on raconte une fois en désordre, on peut le replacer ensuite image par image. Et un garde posé d’entrée : si la colère a déjà produit des violences physiques ou une atmosphère de terreur à la maison, un accompagnement spécialisé passe avant cette séance — qui peut ensuite s’y ajouter."
+   297→   297→        ),
+   298→   298→      },
+   299→   299→      {
+   300→   300→        t: "00:15 — 00:30",
+   301→   301→        title: "La montée : physiologie et miroir relationnel",
+   302→   302→        objective:
+   303→   303→          "À la fin de ce bloc, vous décrivez la courbe de votre montée et vous avez identifié vos trois premiers signaux d’alerte.",
+   304→   304→        content: P(
+   305→   305→          "La montée de colère suit une courbe physiologique que vous pouvez apprendre à lire : déclencheur, charge, pic, puis redescente. Le système d’alerte se met en service en secondes ; si la vague n’est pas alimentée — par des phrases intérieures qui rejouent l’offense —, elle redescend souvent en moins de deux minutes. C’est un fait décisif : la plupart des regrets de colère sont produits dans les quatre-vingt-dix premières secondes, quand la phrase lâchée ou le geste posé dépassent l’intention. <strong>Tenir les quatre-vingt-dix premières secondes est le cœur du protocole.</strong>",
+   306→   306→          "Le mécanisme tient dans le rapport entre corps et pensée. Le corps réagit d’abord — adrénaline, chaleur, mâchoire — parce qu’il traite la scène comme une menace physique ; la pensée arrive ensuite, et c’est elle qui décide d’alimenter ou non : « comment ose-t-il », « encore une fois », « il le fait exprès ». Chaque phrase rejouée relance la décharge hormonale ; c’est pourquoi la montée entretenue peut durer des heures alors que la vague brute dure deux minutes. Les signaux d’alerte sont corporels et précoces : chaleur au visage, mâchoire qui se serre, voix qui monte, main qui gesticule, pulsation aux tempes. Chacun a les siens, dans un ordre stable. Les repérer est un avantage tactique considérable : <strong>on ne décide pas de se calmer au pic, on décide au signal.</strong> <em>Micro-instruction : notez vos trois premiers signaux, dans l’ordre où ils apparaissent — ce sera votre détecteur personnel pour les vingt et un jours.</em>",
+   307→   307→          "Le miroir, maintenant. Reprenez votre scène : derrière l’éclat, il y a presque toujours une attente blessée — « il devait me respecter », « elle devait répondre », « on devait me remercier ». Un développeur de trente et un ans que j’ai suivi en mai en a fourni le cas d’école : un message laissé sans réponse pendant deux jours ne le blessait pas par le silence lui-même, mais par ce qu’il semblait dire — « tu n’es pas prioritaire ». La montée était venue par message vocal, la honte par le même canal une heure après. La méthode lui a appris à écrire l’attente avant la relance : une phrase — « j’ai besoin d’une réponse pour caler ma semaine » — envoyée au calme. Le conflit a perdu son combustible ; le silence de l’autre n’était plus une insulte à venger mais une information à relayer. <strong>On ne répare pas une relation en criant sur un silence : on reparle de l’attente qui a saigné.</strong>",
+   308→   308→          "Lire cette attente ne justifie pas l’éclat — la nuance est capitale : comprendre la dette ne remet pas le volant à la colère. Et le Coran donne la voie du haut de la courbe : <blockquote>« Repousse le mal par ce qui est plus beau : celui contre qui tu as de l’inimitié deviendra alors comme un ami chaleureux. » (41:34)</blockquote> Ce n’est pas une injonction à l’innocence : c’est une tactique — répondre un cran au-dessus du ton reçu coupe l’escalade là où elle naît."
+   309→   309→        ),
+   310→   310→      },
+   311→   311→      {
+   312→   312→        t: "00:30 — 00:55",
+   313→   313→        title: "Retenir, pardonner : les deux gestes du verset",
+   314→   314→        objective:
+   315→   315→          "À la fin de ce bloc, vous savez distinguer retenir et étouffer, et pardonner ne signifie pas capituler.",
+   316→   316→        content: P(
+   317→   317→          "Le verset fondateur : <blockquote>« Ceux qui dépensent dans l’aisance comme dans la gêne, qui retiennent leur colère et pardonnent aux gens — Allah aime les bienfaisants. » (3:134)</blockquote> Deux gestes sont nommés, dans cet ordre : retenir la montée, puis pardonner. Le premier mot décrit un geste physiologique — al-kāẓimīn, ceux qui avalent la vague avant l’éclat. Le second décrit une décision prise plus tard, au calme. <strong>Retenir n’est pas étouffer : on reporte le dossier au calme.</strong>",
+   318→   318→          "La distinction est capitale. Étouffer, c’est faire comme si de rien n’était : la dette s’accumule, la colère froide s’installe, et elle sortira par un autre chemin — distance, ironie, silences punitifs. Retenir, c’est ne rien faire pendant la montée — pas de décision, pas de message, pas de verdict — et garder le dossier pour le calme. La sunna en donne la mesure exacte : <blockquote>Selon le sens du hadith rapporté par al-Bukhârî et Muslim : le fort n’est pas celui qui renverse les gens ; le fort est celui qui se possède dans sa colère.</blockquote> Selon le sens du hadith rapporté par Ahmad, dans la montée : se taire. La parole suspendue n’est pas de l’hypocrisie, c’est un délai technique.",
+   319→   319→          "Une enseignante de trente-six ans que j’ai accompagnée en mars en a fait la démonstration inversée. Elle « retenait » depuis des années — jamais un éclat, toujours un silence — et son équipe la décrivait comme « impossible à lire ». Sa retenue était de l’étouffement : la colère sortait en froideur. Le protocole lui a appris la seconde moitié du verset : après la montée traversée, la réparation en trois phrases, dite. Au terme des vingt et un jours, son directeur a noté le changement — « tu dis enfin quand quelque chose ne va pas ». <strong>La retenue sans réparation fabrique la colère froide ; la retenue avec réparation fabrique la confiance.</strong>",
+   320→   320→          "Le pardon, ensuite, n’est pas la capitulation. Trois échelons existent : renoncer à exiger la réparation, pardonner de cœur, faire du bien en retour — le verset les contient dans l’iḥsān. On peut garder une limite et pardonner l’offense : « ce comportement ne passera plus », sans rumination. Le Coran mesure la valeur du geste : <blockquote>« La rétribution d’une mauvaise action est une action pareille à elle : quiconque pardonne et réforme, son salaire est auprès d’Allah. » (42:40)</blockquote> La dépense qui ouvre le verset 3:134 n’est pas décorative : donner son temps, son aide, son pardon entraîne directement l’élasticité du cœur. Selon le sens du hadith rapporté par Abû Dâwûd, celui qui est debout dans la colère change de position : le corps est le premier levier du cœur. <em>Micro-instruction : écrivez la phrase exacte que vous vous direz au premier signal — une seule, mémorisable.</em>"
+   321→   321→        ),
+   322→   322→      },
+   323→   323→      {
+   324→   324→        t: "00:55 — 01:10",
+   325→   325→        title: "Pratique guidée : ralentir une scène réelle",
+   326→   326→        objective:
+   327→   327→          "À la fin de ce bloc, vous savez rouler une scène de colère au ralenti et produire la réponse du calme en trois phrases.",
+   328→   328→        content: P(
+   329→   329→          "Pratique guidée, quinze minutes, sur la scène notée à l’ouverture. Assis, pieds au sol, mains détendues sur les cuisses. La consigne générale : tout se passe au ralenti — aucune décision rapide ne se prend pendant la séance, seulement des lectures. Si la charge monte en rejouant la scène, arrêtez une étape : trois respirations, puis reprenez ; la séance doit rester une salle d’analyse, pas une salle de revanche.",
+   330→   330→          "Le déroulé : <strong>1.</strong> Deux minutes de respiration quatre-six, épaules relâchées, pour installer le terrain calme avant de rouvrir le dossier. <br> <strong>2.</strong> Reprenez la scène image par image : où était le premier signal corporel ? Nommez-le précisément — chaleur, mâchoire, voix. <br> <strong>3.</strong> Relevez la phrase intérieure exacte de ce moment, celle qui a nourri la charge — écrivez-la, elle sera plus utile que dix analyses. <br> <strong>4.</strong> Descendez à l’attente blessée : quelle dette perçue le comportement de l’autre touchait-il ? Une phrase. <br> <strong>5.</strong> Écrivez maintenant la réponse du calme en trois phrases : ce que j’ai observé, ce que cela m’a fait, ce que je demande désormais. Pas de « mais » qui efface, pas d’ironie, pas de dossier historique : trois phrases.",
+   331→   331→          "Vérification finale : relisez vos trois phrases et demandez-vous si elles seraient dicibles en face à face, à voix posée. Si oui, elles sont prêtes pour la réparation de la semaine trois. Si non, c’est le signe que la scène a été rejouée à chaud : refaites l’étape cinq après quelques respirations. La réponse du calme est un texte court — <strong>les longues plaidoiries appartiennent au pic, jamais à la réparation.</strong>",
+   332→   332→          "Et un critère de qualité pour finir : <strong>une réparation qui veut gagner le débat a déjà perdu la relation.</strong> Si vos trois phrases contiennent un « tu as toujours » ou un dossier remontant à deux ans, elles se préparent à gagner, pas à réparer — reprenez l’étape quatre : la dette perçue du moment, pas l’historique du couple."
+   333→   333→        ),
+   334→   334→      },
+   335→   335→      {
+   336→   336→        t: "01:10 — 01:25",
+   337→   337→        title: "Le protocole au quotidien : trois temps de travail",
+   338→   338→        objective:
+   339→   339→          "À la fin de ce bloc, vous savez appliquer le protocole aux trois temps — la montée, la soirée, la semaine — et adapter le cas de la colère froide.",
+   340→   340→        content: P(
+   341→   341→          "Le protocole D se déploie sur trois temps, et chacun a ses gestes. <strong>Temps un — dans la montée :</strong> au premier signal, silence volontaire, changement de posture — s’asseoir si l’on est debout —, respiration longue, déplacement si possible ; l’ablution, quand elle est accessible, double le signal au corps qu’une autre voie est ouverte. Rien ne se décide ici : on retient, on ne juge pas. Ce temps n’a pas d’ambition : il ne cherche ni le calme ni la sagesse, il cherche la suspension — quelques minutes où rien d’irréversible ne se produit.",
+   342→   342→          "<strong>Temps deux — la soirée :</strong> le journal du miroir, cinq lignes maximum — la scène, le premier signal, la phrase intérieure, l’attente blessée, la réponse du calme. Cinq lignes tiennent parce qu’elles sont bornées ; les journaux infinis s’arrêtent au jour trois. <strong>Temps trois — la semaine :</strong> la réparation là où il y a eu éclat — les trois phrases écrites, dites en face à face si c’est possible, compensées par un acte si les mots ne suffisent pas. Un cas réel : une infirmière de vingt-neuf ans que j’ai suivie en juin tenait son journal avec une régularité parfaite et ne réparait jamais — « ça va passer tout seul ». Au jour quatorze, son mari a dit la phrase exacte : « tu écris tout et tu ne dis rien ». Le journal sans réparation est une doublure ; la réparation est le vêtement qui se porte devant les gens. <strong>Cinq lignes tiennent parce qu’elles sont bornées ; la réparation les rend vraies.</strong>",
+   343→   343→          "Deux adaptations à prévoir. La colère froide — distances, silences punitifs, ironie — suit le même protocole, avec un accent sur le temps deux : elle est moins une explosion qu’une accumulation, et le journal en révèle les gouttes. Et la limite sérieuse, posée sans détour : si la montée devient violence physique, cassure d’objets, terreur dans la maison, l’accompagnement spécialisé précède tout — <strong>la sécurité de l’entourage passe avant toute méthode</strong>, et c’est une question de sécurité, pas de spiritualité.",
+   344→   344→          "<em>Micro-instruction : choisissez votre heure de journal — la soirée seule protège la nuit des ruminations de colère.</em> Et une nuance sur le temps trois : la réparation ne se décrète pas pour tout — on répare les éclats réels, pas chaque irritation notée ; le tri se fait sur les scènes qui ont blessé quelqu’un, pas sur celles qui vous ont irrité seul."
+   345→   345→        ),
+   346→   346→      },
+   347→   347→      {
+   348→   348→        t: "01:25 — 01:35",
+   349→   349→        title: "Pause — marcher, boire, se laver les mains",
+   350→   350→        objective:
+   351→   351→          "À la fin de ce bloc, votre corps connaît la version courte du protocole de montée et vous savez la réutiliser en pleine journée.",
+   352→   352→        content: P(
+   353→   353→          "Dix minutes de pause, utilisées comme un entraînement déguisé : vous allez exécuter la version courte du protocole de montée, dans un contexte calme, pour qu’elle soit disponible dans un contexte chargé. Le corps retient ce qu’il a répété au calme ; au pic, il ne découvre rien, il rejoue.",
+   354→   354→          "Le déroulé : <strong>1.</strong> Levez-vous et marchez trois minutes, au rythme naturel, sans destination ni téléphone. <br> <strong>2.</strong> Buvez de l’eau lentement, par petites gorgées, attention pleine sur la fraîcheur. <br> <strong>3.</strong> Passez les mains sous l’eau, les avant-bras aussi, comme une ablution allégée — le geste rattache le protocole à son ancrage cultuel. <br> <strong>4.</strong> Trois cycles de respiration quatre-six, puis une phrase de dhikr au fil des pas : « lā ḥawla wa-lā quwwata illā billāh », dite comme un rappel, pas comme un sortilège. <br> <strong>5.</strong> Au retour, une ligne : quel signal corporel a le plus lâché pendant la pause.",
+   355→   355→          "Cette pause est votre répétition générale : la prochaine montée réelle appellera exactement ces gestes — marcher, boire, l’eau, respirer, la phrase. Cinq minutes suffisent ; c’est leur taille même qui les rend disponibles au moment où tout le reste déborde."
+   356→   356→        ),
+   357→   357→      },
+   358→   358→      {
+   359→   359→        t: "01:35 — 01:50",
+   360→   360→        title: "Votre plan 21 jours — le journal du miroir",
+   361→   361→        objective:
+   362→   362→          "À la fin de ce bloc, vous repartez avec un plan de trois semaines daté, avec réparation programmée et critère de réussite mesurable.",
+   363→   363→        content: P(
+   364→   364→          "Semaine un — la cartographie. Chaque irritation, même petite, est notée le soir en trois informations : déclencheur, premier signal, intensité sur dix. Pas de changement de comportement exigé cette semaine : on apprend à voir. À la fin de la semaine, deux constats s’imposent d’eux-mêmes — vos situations à haut risque et votre heure à haut risque. Un chauffeur-livreur de quarante-deux ans que j’ai suivi en août a découvert la sienne en une semaine : la fin de tournée, entre dix-sept et dix-huit heures, la faim et la circulation. <strong>L’heure à haut risque se gère comme une zone de travaux : on la ralentit, on ne la traverse pas à pleine vitesse.</strong>",
+   365→   365→          "Semaine deux — la retenue et le journal. Au premier signal de chaque montée : silence, posture, respiration, déplacement. Le soir, le journal du miroir en cinq lignes. Objectif mesurable : moins d’éclats qu’en semaine un, pas zéro — <strong>le zéro n’est pas une étape, c’est un mythe.</strong> Chaque montée traversée sans éclat se note comme une répétition d’entraînement réussie.",
+   366→   366→          "Semaine trois — la réparation et la prévention. Conduisez une réparation réelle avec vos trois phrases — face à face si possible, acte compensatoire si les mots ne passent pas. Puis écrivez vos règles personnelles de prévention : pas de discussion lourde à telle heure, pas de réponse immédiate aux messages qui piquent, une pause systématique au premier signal. Le jalon final : relire les vingt et un jours et écrire trois lignes honnêtes — ce qui a descendu l’intensité, ce qui n’a rien fait, ce que vous gardez.",
+   367→   367→          "Le critère de suite : si les éclats violents persistent ou s’aggravent malgré l’entraînement, l’accompagnement spécialisé s’ajoute au protocole — la sécurité de l’entourage passe avant toute méthode. Et une nuance de lucidité pour finir : le plan ne vise pas un homme « calme » — les montées continueront de venir ; il vise un homme qui ne délègue plus ses décisions à son sang. C’est une compétence d’entraînement : elle se mesure en répétitions, pas en traits de caractère."
+   368→   368→        ),
+   369→   369→      },
+   370→   370→      {
+   371→   371→        t: "01:50 — 02:00",
+   372→   372→        title: "Questions-réponses et clôture",
+   373→   373→        objective:
+   374→   374→          "À la fin de ce bloc, vos questions les plus fréquentes ont des réponses franches et vous savez quoi faire à la première montée.",
+   375→   375→        content: P(
+   376→   376→          "Trois questions, des réponses franches. « Retenir sa colère, n’est-ce pas hypocrite ? » — non : l’hypocrisie cache le dossier, la retenue le reporte ; le verset ordonne les deux gestes séparés — retenir d’abord, traiter ensuite. « Et si l’autre recommence ? » — le pardon ne supprime pas les limites : on peut avoir pardonné l’offense passée et poser une règle claire pour l’avenir ; les deux phrases se disent au calme, jamais au pic. « Et la colère contre soi-même ? » — c’est le même miroir retourné, avec la rumination en face ; elle se traite dans la séance consacrée à la culpabilité, et le journal du miroir fonctionne aussi pour elle.",
+   377→   377→          "Clôture. Vous repartez avec trois choses : vos trois signaux d’alerte écrits, une scène réelle déjà travaillée au ralenti avec sa réponse en trois phrases, et un plan daté de vingt et un jours. La maîtrise de la colère n’est pas une vertu de caractère — c’est une compétence d’entraînement, qui se gagne en répétitions courtes. À la prochaine montée, vous n’aurez qu’une seule mission : tenir les quatre-vingt-dix premières secondes. Le replay reste disponible trente jours ; la pratique guidée de la scène se refait en autonomie dès la première semaine."
+   378→   378→        ),
+   379→   379→      },
+   380→   380→    ],
+   381→   381→    bonus: [
+   382→   382→      "Le PDF feuille de route 21 jours : cartographie des déclencheurs, journal du miroir en cinq lignes, règles de prévention.",
+   383→   383→      "L’audio guidé de la scène au ralenti (15 minutes), à refaire sur une nouvelle situation dès la première semaine.",
+   384→   384→      "La checklist hebdomadaire : signaux d’alerte, montées traversées, réparations engagées.",
+   385→   385→      "Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.",
+   386→   386→    ],
+   387→   387→    upsellFormation: "formation-1-musulman",
+   388→   388→    upsellNote:
+   389→   389→      "La formation F1 « Méditer le Coran — Musulman » prolonge ce travail sur 24 épisodes guidés, avec un module dédié aux versets de la colère et de la culpabilité.",
+   390→   390→  },
+   391→   391→
+   392→   392→  /* ————————————————— 4. Culpabilité — Protocoles R + K (39:53) ————————————————— */
+   393→   393→  {
+   394→   394→    slug: "mc-culpabilite-tawba-trois-actes",
+   395→   395→    title: "Culpabilité : la Tawba en trois actes",
+   396→   396→    tagline: "Deux heures pour transformer le remords en réparation, arrêter la rumination et déposer le poids du passé.",
+   397→   397→    pillar: "coeur",
+   398→   398→    audience: "Adultes musulmans en quête d’apaisement",
+   399→   399→    duration: 2,
+   400→   400→    price: 39,
+
+[showing lines 1-400 of 772; use offset=401 with limit to continue reading]

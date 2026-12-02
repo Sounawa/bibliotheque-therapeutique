@@ -1,0 +1,745 @@
+     1→/**
+     2→ * Seed des masterclasses — Pilier CŒUR (lot A). Six intensifs de 2h en direct + replay.
+     3→ * Rédaction intégrale dans le style de l'écosystème (tadabbur / murāqaba, pratique + journal).
+     4→ * Contrat de types : seed-mc-types.ts — aucune modification de slug, prix ou durée.
+     5→ */
+     6→import type { MCSeed } from "./seed-mc-types";
+     7→
+     8→const P = (...paras: string[]) => paras.join("<br><br>");
+     9→
+    10→export const DATA: MCSeed[] = [
+    11→  /* ————————————————— 1. Anxiété — Protocole B (13:28) ————————————————— */
+    12→  {
+    13→    slug: "mc-anxiete-presence-apaisante",
+    14→    title: "Anxiété : la Présence apaisante",
+    15→    tagline: "Deux heures pour comprendre la mécanique de votre anxiété et apprendre à la traverser par la présence, pas par la lutte.",
+    16→    pillar: "coeur",
+    17→    audience: "Adultes musulmans en quête d’apaisement",
+    18→    duration: 2,
+    19→    price: 49,
+    20→    method: "Protocole B — La Présence Apaisante (13:28)",
+    21→    promise:
+    22→      "Une séance de travail complet sur l’anxiété : ce qu’elle fait au corps, à la pensée et au cœur, et le protocole coranique de l’apaisement par la présence. Vous repartez avec une pratique guidée que vous savez mener seul et un plan de vingt et un jours. Sobre, concret, sans promesse médicale.",
+    23→    outcomes: [
+    24→      "Diagnostiquer votre profil d’anxiété : peur de l’avenir, peur du regard, angoisse diffuse ou besoin de contrôle.",
+    25→      "Expliquer en vos mots le mécanisme du verset 13:28 et ce que « l’évocation » fait concrètement au corps et à la pensée.",
+    26→      "Pratiquer seul l’ancrage de la présence en quinze minutes : posture, respiration, récitation lente, retour au corps.",
+    27→      "Repérer les déclencheurs de vos montées d’angoisse et appliquer le protocole au moment où elles surgissent.",
+    28→      "Installer un plan de 21 jours avec deux temps quotidiens courts, une mesure simple et un critère de continuation.",
+    29→    ],
+    30→    forWho:
+    31→      "Adultes musulmans qui vivent de l’inquiétude récurrente, des anticipations catastrophiques ou une angoisse diffuse, et qui veulent une voie précise articulant foi et fonctionnement intérieur. Aucun bagage nécessaire : les versets sont traduits et les pratiques sont guidées pas à pas. Ce n’est pas pour vous si vous cherchez un substitut à un traitement en cours, si vous traversez une crise aiguë avec attaques de panique répétées ou des idées noires — dans ce cas, consultez d’abord un médecin ou un psychothérapeute —, ou si vous attendez une séance de motivations générales : ici, on travaille.",
+    32→    segments: [
+    33→      {
+    34→        t: "00:00 — 00:15",
+    35→        title: "Ouverture — votre anxiété a une logique",
+    36→        objective:
+    37→          "À la fin de ce bloc, vous connaissez le plan de travail de la séance et vous avez nommé votre anxiété par écrit.",
+    38→        content: P(
+    39→          "Cette masterclass ne promet pas de supprimer votre anxiété : elle vous apprend à la traverser avec une méthode. Le Protocole B — la Présence Apaisante, construit autour du verset 13:28, repose sur une idée simple : on ne gagne pas contre une vague en la frappant, on gagne en apprenant à ne plus être emporté par elle. Deux heures de travail réel, avec une pratique guidée complète et un plan de vingt et un jours à repartir.",
+    40→          "L’anxiété a une structure constante que nous allons démonter. Une pensée quitte le présent et court vers un futur incertain ; le corps croit à la pensée et se prépare à un danger qui n’existe pas encore ; le cœur accélère, les épaules se ferment, la respiration se raccourcit. Rien n’est cassé dans ce circuit : votre système d’alerte fait très bien son travail, simplement au mauvais moment. La méthode consiste donc à reprendre la main à trois niveaux — la pensée, le corps, le cœur — sans en nier aucun.",
+    41→          "Une limite honnête, posée dès l’ouverture : si vos crises sont fréquentes et invalidantes, cette séance s’ajoute à un suivi médical ou psychothérapeutique, elle ne le remplace pas. Et maintenant, premier geste : écrivez en une phrase ce que votre anxiété vous répète le plus souvent cette semaine. Cette phrase sera votre matériel de travail dans la pratique guidée. Ce que l’on écrit cesse de tourner en rond ; ce que l’on nomme commence à devenir manipulable."
+    42→        ),
+    43→      },
+    44→      {
+    45→        t: "00:15 — 00:35",
+    46→        title: "Anatomie de l’anxiété : le futur qui envahit",
+    47→        objective:
+    48→          "À la fin de ce bloc, vous distinguez les quatre profils d’anxiété et vous savez lequel pilote vos montées.",
+    49→        content: P(
+    50→          "Toute montée d’angoisse suit le même circuit : un déclencheur, une pensée d’interprétation, une réaction du corps, puis un comportement d’évitement. Le point crucial est le dernier maillon : l’évitement soulage sur l’instant et nourrit l’angoisse sur la durée. Chaque situation fuie confirme au système que le danger était réel, et la liste des territoires interdits s’agrandit. Comprendre ce circuit, c’est déjà le desserrer : là où l’on croyait affronter mille dangers, il n’y a qu’un seul mécanisme à traiter.",
+    51→          "Quatre profils couvrent la quasi-totalité des cas, et vous allez diagnostiquer le vôtre : <strong>1.</strong> la peur de l’avenir — argent, santé, travail, une catastrophe anticipée qui tourne en boucle dès que l’attention se relâche ; <br> <strong>2.</strong> la peur du regard — avant un appel, une réunion, une entrée en salle : un jury imaginaire déjà installé ; <br> <strong>3.</strong> l’angoisse diffuse — sans objet précis, une tension de fond qui monte le soir et gâche les veillées ; <br> <strong>4.</strong> le besoin de contrôle — tout vérifier, tout anticiper, et s’épuiser à vouloir tenir l’imprévisible.",
+    52→          "Exemple concret : un professionnel doit présenter un compte-rendu le lendemain. Dès le matin, la pensée « ils vont juger » déclenche la boucle ; le corps passe en alerte avant même la scène. C’est le profil deux — et le levier ne sera pas le même que pour le profil un. D’où l’intérêt du diagnostic : une méthode générale donne des résultats lents ; un profil identifié donne une cible. <em>Micro-instruction :</em> notez votre profil dominant en une ligne, puis le contexte où il frappe le plus fort."
+    53→        ),
+    54→      },
+    55→      {
+    56→        t: "00:35 — 00:55",
+    57→        title: "Le verset 13:28 : le mécanisme de l’apaisement",
+    58→        objective:
+    59→          "À la fin de ce bloc, vous expliquez ce que l’évocation d’Allah fait au cœur, et ce qu’elle n’est pas censée faire.",
+    60→        content: P(
+    61→          "Le verset fondateur du protocole : <blockquote>« Ce sont ceux qui ont cru et dont les cœurs s’apaisent à l’évocation d’Allah. N’est-ce pas qu’à l’évocation d’Allah les cœurs s’apaisent ? » (13:28)</blockquote>",
+    62→          "Le verset décrit un mécanisme, pas une formule magique. L’apaisement ne vient pas de ce que la situation change d’abord ; il vient de ce que le cœur retrouve son ancrage pendant que la situation est encore en cours. La mention — le dhikr — ramène l’attention dans le présent réel, là où Dieu est, alors que la pensée s’était enfuie dans un scénario catastrophe qui, lui, n’existe nulle part. C’est un déplacement de lieu, avant d’être un changement d’état.",
+    63→          "Deux précisions pour éviter les impasses. Première : l’évocation n’exige pas l’absence d’émotion. Le verbe du verset est un verbe de mouvement — les cœurs s’apaisent —, pas un état figé : l’agitation peut exister au début du dhikr, le calme vient dans sa durée. Deuxième : le dhikr ne remplace pas les moyens permis. Se soigner, dormir, limiter les écrans, traiter par écrit un vrai dossier sont des actes de confiance, pas des actes de doute. La main qui agit et le cœur qui se rappellent ne se contredisent pas.",
+    64→          "Une donnée de terrain pour finir : selon le sens du hadith rapporté par al-Bukhârî, le Prophète ﷺ demandait refuge contre « l’anxiété et la tristesse » dans ses invocations. L’anxiété a donc le droit d’être nommée devant Allah, comme une réalité à traiter — pas comme une honte à cacher."
+    65→        ),
+    66→      },
+    67→      {
+    68→        t: "00:55 — 01:10",
+    69→        title: "Pratique guidée : l’ancrage de la présence",
+    70→        objective:
+    71→          "À la fin de ce bloc, vous savez mener seul les cinq étapes de l’ancrage, en quinze minutes chrono.",
+    72→        content: P(
+    73→          "Vous pratiquez maintenant, quinze minutes, sur la phrase d’anxiété notée à l’ouverture. Installez-vous assis, pieds à plat au sol, mains sur les cuisses, dos droit sans raideur, yeux mi-clos. Le rythme du guidage est lent et les silences sont des étapes à part entière : ne les comblez pas.",
+    74→          "Le déroulé complet : <strong>1.</strong> Deux minutes de respiration lente — inspirez sur quatre temps, expirez sur six, sans forcer ; l’expiration longue est le frein naturel du système d’alerte. <br> <strong>2.</strong> Nommez une seule fois, en silence, votre phrase d’anxiété, puis lâchez la suite ; si elle revient, revenez simplement à la respiration, sans vous gronder. <br> <strong>3.</strong> Cinq sens, trente secondes chacun : trois sons, deux points de contact du corps avec le siège, un détail visuel, une odeur, le goût dans la bouche — chaque sens vous ramène dans la pièce où vous êtes réellement. <br> <strong>4.</strong> Récitation lente du verset 13:28 en traduction, puis répétition du fragment « à l’évocation d’Allah les cœurs s’apaisent », sept fois, au rythme de l’expiration. <br> <strong>5.</strong> Une note de deux lignes : intensité avant sur dix, intensité après sur dix, ce qui a le plus aidé.",
+    75→          "Un critère de réussite juste : ce n’est pas le calme maximal, c’est la répétition du retour. Une montée d’angoisse dure rarement plus de quelques minutes quand on ne la nourrit pas de scénarios ; votre travail est de ne plus la nourrir. Chaque retour à la respiration est une répétition d’entraînement, pas un échec à punir."
+    76→        ),
+    77→      },
+    78→      {
+    79→        t: "01:10 — 01:25",
+    80→        title: "Obstacles : quand le dhikr ne suffit pas (encore)",
+    81→        objective:
+    82→          "À la fin de ce bloc, vous savez traiter les trois blocages classiques et adapter le protocole à votre profil.",
+    83→        content: P(
+    84→          "Trois blocages reviennent dans presque toutes les séances. Le premier : « je récite et rien ne change ». Souvent, la mesure est mal prise — le dhikr agit d’abord sur la montée, le sommeil et la rumination nocturne, pas sur la disparition d’un dossier réel ; à un vrai problème répondent une vraie action et, si besoin, une vraie consultation, avec le dhikr à côté. Le deuxième : « je n’arrive pas à me concentrer ». Normal : une mentalité anxieuse produit des interruptions en série ; le protocole compte les retours, jamais les échecs. Le troisième : « je me sens coupable d’être anxieux » — l’angoisse n’est ni un péché ni un défaut de foi, c’est une charge à porter avec les moyens donnés, dont le dhikr et le médecin.",
+    85→          "L’adaptation au profil fait le reste. Peur du regard : pratiquez l’ancrage avant l’événement redouté, pas après, et réduisez la scène à sa plus petite unité — une seule phrase à dire, pas un discours parfait. Peur de l’avenir : fixez une heure de souci, quinze minutes pour traiter le dossier par écrit ; le reste de la journée, la pensée est renvoyée à cette heure. Angoisse diffuse : ancrez deux séances à heures fixes, surtout le matin et avant le sommeil. Besoin de contrôle : laissez délibérément une petite chose non vérifiée chaque jour, et notez le soir que le monde a tenu.",
+    86→          "<em>Micro-instruction de la semaine :</em> une seule montée d’angoisse travaillée par jour avec l’audio guidé. La qualité du retour compte plus que le nombre de séances empilées."
+    87→        ),
+    88→      },
+    89→      {
+    90→        t: "01:25 — 01:35",
+    91→        title: "Pause — dix minutes sans écran, sans effort",
+    92→        objective:
+    93→          "À la fin de ce bloc, votre corps a redescendu un niveau et vous savez réutiliser cette micro-pause un jour de pleine charge.",
+    94→        content: P(
+    95→          "La pause fait partie de l’enseignement : on n’apprend pas l’apaisement dans l’empilement continu. Dix minutes, debout si possible, sans écran, sans actualité, sans conversation de travail. Le but n’est pas de se reposer parfaitement, mais de prouver à votre système qu’un arrêt court et volontaire est sûr.",
+    96→          "Le déroulé : <strong>1.</strong> Levez-vous et marchez dans la pièce ou sur le palier, au rythme naturel, sans objectif de performance. <br> <strong>2.</strong> Buvez un verre d’eau lentement, en pleine attention sur le geste. <br> <strong>3.</strong> Près d’une fenêtre si possible, trois cycles de respiration quatre-six. <br> <strong>4.</strong> Une phrase de dhikr au fil de la marche, sans compter, sans effort : « subḥānallāh wa-bi-ḥamdih », ou le fragment du verset du jour. <br> <strong>5.</strong> Au retour, notez une seule chose : où était votre attention pendant la marche — dans la pièce, ou déjà dans la suite du programme.",
+    97→          "Cette micro-pause est directement réutilisable : c’est la version debout de l’ancrage, deux à trois minutes, pour les journées sans répit. Vous venez de l’apprendre par le corps plutôt que par les mots — c’est exactement la voie du protocole."
+    98→        ),
+    99→      },
+   100→      {
+   101→        t: "01:35 — 01:50",
+   102→        title: "Votre plan 21 jours — installer la présence",
+   103→        objective:
+   104→          "À la fin de ce bloc, vous repartez avec un plan de trois semaines écrit, daté, mesuré, avec un critère de suite.",
+   105→        content: P(
+   106→          "Trois semaines, une progression : comprendre, expérimenter, installer. Semaine un — le diagnostic tenu. Chaque soir, trois lignes : le déclencheur du jour, le profil concerné, la pratique faite ou non. Aucun jugement, des données seulement : c’est cette colonne de faits qui rendra les semaines suivantes utiles, car on ne corrige bien que ce qu’on voit clairement.",
+   107→          "Semaine deux — l’expérimentation. Deux ancrages quotidiens fixes : dix minutes le matin après la prière, puis un second moment choisi, avec l’audio guidé ou la pratique seule ; plus un ancrage d’urgence à chaque montée notable. Notez intensité avant, intensité après, à chaque fois — la moyenne de la semaine dira plus que n’importe quel ressenti isolé.",
+   108→          "Semaine trois — l’installation. Une seule pratique quotidienne, celle qui vous a le plus aidé, à heure fixe, dans un lieu fixe ; et la règle de relance : un jour manqué ne se rattrape pas, le lendemain reprend sans dette. Le jalon final : relire vos vingt et un jours et écrire trois lignes honnêtes — ce qui a fait descendre la fréquence des montées, ce qui n’a rien fait, ce que vous gardez.",
+   109→          "Le critère de suite, posé clairement : si après trois semaines les montées restent fréquentes et envahissantes, ajoutez un accompagnement professionnel au protocole. Les deux voies se renforcent ; elles ne s’opposent jamais."
+   110→        ),
+   111→      },
+   112→      {
+   113→        t: "01:50 — 02:00",
+   114→        title: "Questions-réponses et clôture",
+   115→        objective:
+   116→          "À la fin de ce bloc, vos questions les plus urgentes ont une réponse actionnable et vous savez exactement où commencer demain.",
+   117→        content: P(
+   118→          "Trois questions reviennent toujours. « Le dhikr à quelle heure, si mes journées sont pleines ? » — greffez-le sur un existant : après une prière déjà tenue, dans la voiture avant de rentrer, à la première pause. Une habitude se fixe sur un poteau, jamais dans le vide. « Puis-je méditer le verset en français ? » — oui pour le travail thérapeutique ; gardez l’arabe pour la récitation de la prière, et alternez les deux pour que le sens nourrisse la lettre. « Et si l’angoisse revient au bout de deux jours ? » — c’est prévu : un plan n’est pas une ligne descendante, c’est un entraînement ; les jours de retour font partie de la courbe, ils ne l’annulent pas.",
+   119→          "Clôture. Vous repartez avec trois choses : un profil d’anxiété écrit, une pratique de quinze minutes que vous savez mener seul, un plan daté de vingt et un jours. La présence apaisante n’est pas un état à atteindre une fois pour toutes : c’est un muscle qui se teste à chaque montée, et qui grossit à chaque retour réussi. Demain matin, une seule séance — le reste suit. Le replay reste disponible trente jours : refaites la pratique guidée en autonomie dès la première semaine, c’est elle qui porte le protocole."
+   120→        ),
+   121→      },
+   122→    ],
+   123→    bonus: [
+   124→      "Le PDF feuille de route 21 jours : les trois temps quotidiens, les versets traduits et le tableau de suivi.",
+   125→      "L’audio guidé de l’ancrage de la présence (15 minutes), à utiliser le matin ou au moment des montées d’angoisse.",
+   126→      "La checklist hebdomadaire pour mesurer fréquence, intensité et récupération, sans vous transformer en cas clinique.",
+   127→      "Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.",
+   128→    ],
+   129→    upsellFormation: "formation-1-musulman",
+   130→    upsellNote:
+   131→      "Pour prolonger ce travail semaine après semaine, la formation F1 « Méditer le Coran — Musulman » déploie la même méthode de méditation coranique sur 24 épisodes guidés.",
+   132→  },
+   133→
+   134→  /* ————————————————— 2. Tristesse — Protocole C (93:1-11) ————————————————— */
+   135→  {
+   136→    slug: "mc-tristesse-aube-apres-nuit",
+   137→    title: "Tristesse et déprime : l’Aube après la nuit",
+   138→    tagline: "Deux heures pour trier la tristesse de la déprime, comprendre la logique de la sourate Ad-Duha et reconquérir le matin.",
+   139→    pillar: "coeur",
+   140→    audience: "Adultes musulmans en quête d’apaisement",
+   141→    duration: 2,
+   142→    price: 49,
+   143→    method: "Protocole C — L’Aube après la Nuit (93:1-11)",
+   144→    promise:
+   145→      "Un travail complet sur la tristesse et la déprime, guidé par le Protocole C — l’Aube après la Nuit, construit sur la sourate Ad-Duha. Vous apprenez à nommer votre état, à distinguer ce qui relève du chagrin ordinaire et ce qui demande un médecin, et à installer une routine d’aube sur vingt et un jours. Le cadre est posé dès l’ouverture : le soin médical ne se remplace pas, il s’accompagne.",
+   146→    outcomes: [
+   147→      "Distinguer la tristesse réactionnelle, la déprime installée et la dépression qui exige un suivi médical.",
+   148→      "Expliquer les trois mouvements de la sourate Ad-Duha : le réconfort, la promesse, la mission.",
+   149→      "Pratiquer la méditation de la promesse (93:4-5) en quinze minutes, seul, au matin de préférence.",
+   150→      "Identifier votre micro-action d’aube et la tenir sans surcharge ni perfectionnisme.",
+   151→      "Repérer les signaux d’alerte — anhédonie durable, idées noires — et savoir vers qui tourner en premier.",
+   152→    ],
+   153→    forWho:
+   154→      "Adultes musulmans qui traversent une période basse — tristesse persistante, perte de goût, matins lourds — et qui veulent un cadre précis, à la fois spirituel et lucide. Aucune condition préalable : les versets sont traduits, les pratiques guidées pas à pas. Ce n’est pas pour vous si vous traversez une dépression installée — humeur effondrée ou anhédonie depuis plus de trois semaines, idées noires même passagères — sans suivi : le rendez-vous médical précède cette séance ; il n’y a aucune contre-indication à faire les deux, mais le soin d’abord.",
+   155→    segments: [
+   156→      {
+   157→        t: "00:00 — 00:10",
+   158→        title: "Ouverture — la nuit a une fin annoncée",
+   159→        objective:
+   160→          "À la fin de ce bloc, vous connaissez le cadre de la séance, ses garde-fous, et vous avez posé par écrit l’état de votre semaine.",
+   161→        content: P(
+   162→          "La sourate Ad-Duha ouvre la séance et en fixe la logique : l’aube vient après la nuit, par structure, pas par mérite. Le Protocole C — l’Aube après la Nuit — travaille cette promesse pour la rendre praticable : nommer l’état, trier ce qui relève du chagrin ordinaire et ce qui demande un soin, puis reconquérir le matin par des gestes mesurés. Deux heures de travail, une pratique guidée complète, un plan de vingt et un jours.",
+   163→          "Un cadre posé avant tout, sans détour : cette masterclass ne remplace pas un suivi médical ou psychothérapeutique. Si vous traversez un effondrement installé — humeur basse ou perte de plaisir qui dure depuis plus de trois semaines, sommeil et appétit déréglés, idées noires même passagères — le premier pas est de consulter un médecin. Le protocole coranique s’ajoute au soin ; il ne s’y substitue jamais, et la méthode coranique elle-même invite à prendre les moyens.",
+   164→          "Premier geste, maintenant : écrivez en une phrase l’état de votre semaine — pas son analyse, son état. Un mot suffit : lourd, gris, vide, instable, coupé des autres, ou simplement « ça va ». Cette phrase ouvre votre journal de travail ; elle sera relue au jour vingt et un pour mesurer le chemin réel, sans imagination ni complaisance."
+   165→        ),
+   166→      },
+   167→      {
+   168→        t: "00:10 — 00:35",
+   169→        title: "Tristesse, déprime, dépression : le triple tri",
+   170→        objective:
+   171→          "À la fin de ce bloc, vous savez classer votre état dans l’une des trois cases et connaître la démarche que chacune appelle.",
+   172→        content: P(
+   173→          "Le monde confond trois réalités que le protocole sépare. La tristesse réactionnelle répond à une perte réelle : elle a une cause datée, des ondes qui montent et descendent, et elle laisse passer des moments de répit — elle est humaine, permise, et son traitement est le temps, l’accompagnement et la parole à Allah. La déprime installée descend d’un cran : la baisse d’humeur s’installe sans cause nette, le goût des choses s’affaiblit, les matins deviennent lourds. La dépression, elle, est clinique : deux semaines au moins d’humeur effondrée ou d’anhédonie, avec retentissement sur le corps et le fonctionnement — elle appelle le médecin en premier, avant tout protocole.",
+   174→          "Un test simple pour trier, à faire sur votre semaine : <strong>1.</strong> puis-je encore ressentir du bien, même bref, dans une rencontre ou une activité ? <br> <strong>2.</strong> mon état a-t-il une cause identifiable et datée ? <br> <strong>3.</strong> est-ce que le sommeil, l’appétit ou l’énergie sont déréglés depuis plus de trois semaines ? <br> Deux réponses négatives à la première question, ou oui à la troisième, orientent vers un avis médical — c’est une décision de lucidité, pas un abandon.",
+   175→          "La foi ne s’oppose à aucune de ces cases. Selon le sens du hadith rapporté par Muslim, la situation du croyant est étonnante : tout ce qui lui arrive est un bien — l’épreuve donne, elle ne vous condamne pas à l’insensibilité. Le Prophète ﷺ lui-même a traversé l’année appelée l’année de la tristesse : la déprime n’est pas un scandale de foi, c’est une condition humaine à traiter avec ses moyens. <em>Micro-instruction :</em> écrivez votre case probable et la première démarche qu’elle demande."
+   176→        ),
+   177→      },
+   178→      {
+   179→        t: "00:35 — 00:55",
+   180→        title: "La sourate Ad-Duha : trois mouvements vers l’aube",
+   181→        objective:
+   182→          "À la fin de ce bloc, vous connaissez les trois mouvements de la sourate et savez lequel est le vôtre aujourd’hui.",
+   183→        content: P(
+   184→          "Contexte d’abord. La sourate répond à une période où la révélation s’était interrompue et où les moqueurs s’en emparaient. Elle ouvre par un double serment : <blockquote>« Par le matin, et par la nuit quand elle couvre de son obscurité : ton Seigneur ne t’a pas abandonné et Il ne t’a pas haï. » (93:1-3)</blockquote> La nuit est jurée comme partie du cycle, pas comme punition — et la réponse est au futur : l’aube est déjà annoncée.",
+   185→          "Trois mouvements structurent ensuite le texte, et le protocole les reprend pas à pas. <strong>Un — le réconfort :</strong> avant toute consigne, la relation est réparée ; personne ne se reconstruit en étant d’abord sommé de performer. <strong>Deux — la promesse :</strong> « ton Seigneur te donnera bientôt ce qui te comblera » (93:5) — une promesse datée dans la langue, sans date précise dans le calendrier : c’est une attente active, pas une certitude magique. <strong>Trois — la mission :</strong> l’orphelin, ne le repousse pas ; le demandeur, ne le tance pas ; la grâce de ton Seigneur, proclame-la (93:9-11) — le mouvement de sortie passe par les mains, pas seulement par la tête.",
+   186→          "Le verset 93:5 mérite un arrêt : la promesse de ce qui « comblera » est la colonne vertébrale du protocole. Elle ne dit pas que la douleur disparaîtra d’un coup ; elle dit que Dieu a déjà placé pour vous une chose qui la dépassera. <em>Micro-instruction :</em> identifiez votre mouvement du jour — réconfort à recevoir, promesse à tenir, mission à accomplir — et écrivez-le en une ligne ; les trois se suivent, ils ne se sautent pas."
+   187→        ),
+   188→      },
+   189→      {
+   190→        t: "00:55 — 01:10",
+   191→        title: "Pratique guidée : méditer la promesse de l’aube",
+   192→        objective:
+   193→          "À la fin de ce bloc, vous savez pratiquer seul la méditation de l’aube, quinze minutes, au matin de préférence.",
+   194→        content: P(
+   195→          "Pratique guidée, quinze minutes, de préférence au matin près d’une source de lumière naturelle ; si vous êtes en séance le soir, la même pratique vaut, la lumière revenant au plan de demain. Assis, dos droit, pieds au sol, la feuille de votre phrase d’état posée devant vous.",
+   196→          "Le déroulé : <strong>1.</strong> Trois minutes de respiration quatre-six, sans objectif d’humeur — on ne cherche pas à se forcer le sourire, seulement à poser le corps. <br> <strong>2.</strong> Lecture lente, deux fois, des versets 93:1 à 93:5 en traduction, au rythme de l’expiration ; laissez chaque phrase finir avant d’enchaîner. <br> <strong>3.</strong> Arrêt sur le fragment « ton Seigneur te donnera bientôt ce qui te comblera », répété sept fois, en silence ; si la phrase paraît lointaine, c’est normal — on la récite, on ne la fabrique pas. <br> <strong>4.</strong> Une munājāt de trois lignes, dans vos mots : nommez l’état, demandez l’aube, remettez le calendrier à Allah. <br> <strong>5.</strong> Une note de deux lignes : l’état avant et après, et l’image — si faible soit-elle — que la promesse a fait surgir.",
+   197→          "Règle de réalisme : certains jours, la séance sera sèche, sans goût ni lumière intérieure. La sécheresse fait partie du chemin ; la fidélité sans goût vaut plus que l’enthousiasme qui fuit. Ce que vous notez le soir n’est pas le score du jour, c’est le fait du jour : séance tenue, voilà la donnée."
+   198→        ),
+   199→      },
+   200→      {
+   201→        t: "01:10 — 01:25",
+   202→        title: "Le levier de l’action : sortir par les mains",
+   203→        objective:
+   204→          "À la fin de ce bloc, vous savez choisir et tenir une micro-action quotidienne qui remet le corps en mouvement avant l’envie.",
+   205→        content: P(
+   206→          "La logique du troisième mouvement de la sourate est contre-intuitive : quand l’humeur s’effondre, on attend de retrouver l’envie pour agir — et elle ne revient pas, parce que l’attente vide le calendrier. Le levier fonctionne dans l’autre sens : l’action remet le corps en mouvement, et le goût suit souvent après, jamais avant. Ce n’est pas un slogan de motivation, c’est la mécanique observée : une action finie, même minuscule, produit une trace de réussite que la rumination ne peut pas occuper.",
+   207→          "Le protocole C en tire trois familles de micro-actions, à choisir petites au point d’être impossibles à rater : <strong>1.</strong> lumière et mouvement — dix minutes de marche au matin, fenêtre ouverte au réveil ; <br> <strong>2.</strong> une tâche finie — un seul dossier mené jusqu’au bout, plutôt que cinq entamés ; <br> <strong>3.</strong> un acte vers autrui — un message, un appel, une aide, en écho direct aux versets sur l’orphelin et le demandeur (93:9-10).",
+   208→          "Exemple concret : une participante en déprime installe « café à la fenêtre et trois lignes de journal » comme unique rituel du matin pendant une semaine. Rien d’héroïque — et c’est précisément le point : la dose est fixée pour être tenue les mauvais jours, pas les bons. <em>Micro-instruction :</em> choisissez dès maintenant votre micro-action d’aube pour demain, une seule, et notez-la dans le plan de vingt et un jours."
+   209→        ),
+   210→      },
+   211→      {
+   212→        t: "01:25 — 01:35",
+   213→        title: "Pause — lumière, mouvement, silence",
+   214→        objective:
+   215→          "À la fin de ce bloc, vous avez testé la pause d’aube du protocole et vous savez la réutiliser à chaque matin lourd.",
+   216→        content: P(
+   217→          "Dix minutes de pause, conçues comme la répétition générale de votre rituel d’aube. Levez-vous, ouvrez une fenêtre ou allez près d’une source de lumière. Pas d’écran, pas d’actualité, pas de liste mentale : la pause est un acte, pas une consommation.",
+   218→          "Le déroulé : <strong>1.</strong> Deux minutes de regard vers la lumière, sans fixer, paupières souples — laissez la lumière atteindre les yeux, c’est un signal direct pour l’humeur. <br> <strong>2.</strong> Une marche lente, cinq minutes, dans la pièce ou le couloir, au rythme naturel. <br> <strong>3.</strong> Une phrase de dhikr au fil des pas, sans compter : « lā ḥawla wa-lā quwwata illā billāh », ou le fragment de la promesse de la sourate. <br> <strong>4.</strong> Au retour, une ligne : l’état d’avant la pause, l’état d’après, en un mot chacun.",
+   219→          "Cette pause est votre première micro-action d’aube, déjà faite. Le plan de vingt et un jours la reprendra telle quelle : lumière, mouvement, dhikr, une ligne. Ce que vous venez de tester ne demande ni énergie ni inspiration — c’est exactement le critère d’une pratique tenable dans une période basse."
+   220→        ),
+   221→      },
+   222→      {
+   223→        t: "01:35 — 01:50",
+   224→        title: "Votre plan 21 jours — reconquérir l’aube",
+   225→        objective:
+   226→          "À la fin de ce bloc, vous repartez avec un plan de trois semaines écrit, dosé bas, avec jalon de fin et critère médical.",
+   227→        content: P(
+   228→          "Le plan est volontairement dosé bas : en période basse, la fidélité à une petite dose vaut mieux qu’un programme impressionnant abandonné au jour quatre. Semaine un — l’aube minimale : chaque matin, lumière dès le réveil, votre micro-action unique, et une ligne de journal — l’état du jour en un mot. Aucun objectif d’humeur : des données seulement.",
+   229→          "Semaine deux — la méditation et la mission : la pratique guidée de l’aube chaque matin, et une micro-action vers autrui par jour, même minuscule — un message, une aide, une écoute. C’est la semaine où la promesse de 93:5 devient un calendrier actif : on ne compte pas les jours qui restent, on remplit le jour présent.",
+   230→          "Semaine trois — la consolidation : la pratique passe à heure fixe, la micro-action d’aube reste, et vous ajoutez la règle de relance — un jour manqué ne se rattrape pas, le lendemain reprend. Le jalon final : relire la phrase d’état de l’ouverture, relire les vingt et un jours, et écrire trois lignes honnêtes — ce qui a bougé, ce qui n’a rien fait, ce que vous gardez.",
+   231→          "Le critère médical, répété en clair : si après trois semaines l’anhédonie persiste, si le sommeil et l’appétit restent déréglés, ou si des idées noires apparaissent — même passagères — le rendez-vous médical précède tout ajustement du protocole. C’est la décision la plus conforme à la méthode : prendre les moyens."
+   232→        ),
+   233→      },
+   234→      {
+   235→        t: "01:50 — 02:00",
+   236→        title: "Questions-réponses et clôture",
+   237→        objective:
+   238→          "À la fin de ce bloc, vos questions reçoivent des réponses franches et vous savez exactement quoi faire demain à l’aube.",
+   239→        content: P(
+   240→          "Trois questions récurrentes, en réponses franches. « Si je prie et rien ne change, est-ce que je prie mal ? » — non : la prière n’est pas un distributeur dont le ticket serait votre humeur ; elle est le lieu où l’état se dépose, et le protocole est le lieu où il se traite. « Ressentir de la tristesse, est-ce un péché ? » — non ; la plainte contre le décret est à retirer, le chagrin déposé devant Allah est un droit que les prophètes ont exercé. « Quand consulter, exactement ? » — dès que l’état dure plus de trois semaines ou qu’il empiète sur le fonctionnement ; le protocole continue en parallèle, jamais à la place.",
+   241→          "Clôture. Vous repartez avec un triple tri écrit, une pratique guidée que vous savez mener seul, une micro-action d’aube choisie et un plan daté de vingt et un jours. L’aube après la nuit n’est pas une métaphore consolante : c’est une structure — la nuit finit parce qu’elle est créée pour finir. Demain matin : lumière, micro-action, une ligne de journal. Le replay reste disponible trente jours ; refaites la pratique guidée au matin, dès la première semaine."
+   242→        ),
+   243→      },
+   244→    ],
+   245→    bonus: [
+   246→      "Le PDF feuille de route 21 jours : le rituel d’aube minimal, les versets de la sourate traduits et le journal d’état.",
+   247→      "L’audio guidé de la méditation de la promesse (15 minutes), à faire au matin près d’une source de lumière.",
+   248→      "La checklist hebdomadaire avec le triple tri et le tableau des micro-actions, dosée pour être tenue les mauvais jours.",
+   249→      "Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.",
+   250→    ],
+   251→    upsellFormation: "formation-1-musulman",
+   252→    upsellNote:
+   253→      "La formation F1 « Méditer le Coran — Musulman » prolonge ce chemin sur 24 épisodes guidés, dont un trésor de versets consacré à la tristesse et au deuil.",
+   254→  },
+   255→
+   256→  /* ————————————————— 3. Colère — Protocole D (3:134) ————————————————— */
+   257→  {
+   258→    slug: "mc-colere-miroir-relationnel",
+   259→    title: "Colère : le Miroir relationnel",
+   260→    tagline: "Deux heures pour comprendre vos montées de colère, les retenir à temps, lire ce qu’elles révèlent et réparer ce qu’elles ont abîmé.",
+   261→    pillar: "coeur",
+   262→    audience: "Adultes musulmans en quête d’apaisement",
+   263→    duration: 2,
+   264→    price: 39,
+   265→    method: "Protocole D — Le Miroir Relationnel (3:134)",
+   266→    promise:
+   267→      "Une séance complète sur la colère : physiologie de la montée, lecture du miroir relationnel, et les deux gestes du verset 3:134 — retenir, puis pardonner. Vous repartez avec un protocole en trois temps, une scène réelle déjà travaillée et un plan de vingt et un jours axé sur le journal du miroir. Garde posé d’entrée : si la colère devient violence, l’accompagnement spécialisé précède tout.",
+   268→    outcomes: [
+   269→      "Décrire la courbe de votre montée de colère et repérer vos signaux d’alerte avant le seuil.",
+   270→      "Lire une colère comme un miroir : attente blessée, peur sous-jacente, besoin non dit.",
+   271→      "Appliquer les gestes de retenue du Protocole D pendant la montée : silence, posture, respiration, déplacement.",
+   272→      "Conduire une réparation relationnelle en trois phrases, sans fuite ni capitulation.",
+   273→      "Installer le journal du miroir sur 21 jours, avec des règles de prévention et un critère de réussite mesurable.",
+   274→    ],
+   275→    forWho:
+   276→      "Adultes musulmans qui débordent au moment de la montée — mots trop durs, messages regrettés, silences punitifs — et qui veulent un protocole concret plutôt que des serments de volonté. Aucun prérequis : les versets sont traduits, la pratique se fait sur votre propre scène, notée à l’ouverture. Ce n’est pas pour vous si la colère a déjà produit des violences physiques ou une atmosphère de terreur à la maison — un accompagnement spécialisé passe avant cette séance, qui peut ensuite s’y ajouter —, ou si vous cherchez des techniques pour gagner les conflits : le protocole ne fabrique pas des champions du débat.",
+   277→    segments: [
+   278→      {
+   279→        t: "00:00 — 00:15",
+   280→        title: "Ouverture — la colère n’est pas votre ennemie",
+   281→        objective:
+   282→          "À la fin de ce bloc, vous avez le cadre de la séance et votre dernière scène de colère est notée comme matériel de travail.",
+   283→        content: P(
+   284→          "Le cadre de la séance tient en une phrase : la colère n’est pas un ennemi à éradiquer, c’est une énergie d’alerte qui signale une atteinte perçue — le problème commence quand elle prend le volant. Le Protocole D — le Miroir Relationnel, construit sur le verset 3:134, apprend trois gestes : retenir la montée avant l’éclat, lire ce que la colère révèle de vos attentes, puis réparer ce qu’elle a abîmé. Deux heures de travail, une pratique guidée sur une scène réelle, un plan de vingt et un jours.",
+   285→          "Pourquoi « miroir » ? Parce que chaque colère pointe quelque chose qui vous tient : un respect attendu, une justice espérée, un contrôle menacé, une considération blessée. La colère est donc une source d’information rare sur soi — à condition de la lire au calme, jamais au pic. Et les personnes qui disent « je n’ai pas de problème de colère, les autres me provoquent » travaillent le même miroir, à une différence près : leur lecture s’arrête à l’attitude des autres et ne descend jamais à la leur.",
+   286→          "Premier geste, maintenant : écrivez votre dernière scène de colère en trois informations — qui était présent, ce qui s’est passé, et le premier moment où vous avez senti la montée. Sans jugement, sans version définitive : c’est un document de travail, il sera relu au ralenti dans la pratique guidée. Ce que l’on raconte une fois en désordre, on peut le replacer ensuite image par image."
+   287→        ),
+   288→      },
+   289→      {
+   290→        t: "00:15 — 00:30",
+   291→        title: "La montée : physiologie et miroir relationnel",
+   292→        objective:
+   293→          "À la fin de ce bloc, vous décrivez la courbe de votre montée et vous avez identifié vos trois premiers signaux d’alerte.",
+   294→        content: P(
+   295→          "La montée de colère suit une courbe physiologique que vous pouvez apprendre à lire : déclencheur, charge, pic, puis redescente. Le système d’alerte se met en service en secondes ; si la vague n’est pas alimentée — par des phrases intérieures qui rejouent l’offense —, elle redescend souvent en moins de deux minutes. C’est un fait décisif : la plupart des regrets de colère sont produits dans les quatre-vingt-dix premières secondes, quand la phrase lâchée ou le geste posé dépassent l’intention. Tenir ce temps-là est le cœur du protocole.",
+   296→          "Les signaux d’alerte sont corporels et précoces : chaleur au visage, mâchoire qui se serre, voix qui monte, main qui gesticule, pulsation aux tempes. Chacun a les siens, dans un ordre stable. Les repérer est un avantage tactique considérable : on ne décide pas de se calmer au pic, on décide au signal. <em>Micro-instruction :</em> notez vos trois premiers signaux, dans l’ordre où ils apparaissent — ce sera votre détecteur personnel pour les vingt et un jours.",
+   297→          "Le miroir, maintenant. Reprenez votre scène : derrière l’éclat, il y a presque toujours une attente blessée — « il devait me respecter », « elle devait répondre », « on devait me remercier ». La colère traduit une dette perçue. Exemple concret : un message laissé sans réponse pendant deux jours ne blesse pas par le silence lui-même, mais par ce qu’il semble dire — « tu n’es pas prioritaire ». Lire cette attente ne justifie pas l’éclat ; elle déplace le travail : on ne répare pas une relation en criant sur un silence, on reparle de l’attente qui a saigné."
+   298→        ),
+   299→      },
+   300→      {
+   301→        t: "00:30 — 00:55",
+   302→        title: "Retenir, pardonner : les deux gestes du verset",
+   303→        objective:
+   304→          "À la fin de ce bloc, vous savez distinguer retenir et étouffer, et pardonner ne signifie pas capituler.",
+   305→        content: P(
+   306→          "Le verset fondateur : <blockquote>« Ceux qui dépensent dans l’aisance comme dans la gêne, qui retiennent leur colère et pardonnent aux gens — Allah aime les bienfaisants. » (3:134)</blockquote> Deux gestes sont nommés, dans cet ordre : retenir la montée, puis pardonner. Le premier mot décrit un geste physiologique — al-kāẓimīn, ceux qui avalent la vague avant l’éclat. Le second décrit une décision prise plus tard, au calme.",
+   307→          "Retenir n’est pas étouffer — la distinction est capitale. Étouffer, c’est faire comme si de rien n’était : la dette s’accumule, la colère froide s’installe, et elle sortira par un autre chemin — distance, ironie, silences punitifs. Retenir, c’est ne rien faire pendant la montée — pas de décision, pas de message, pas de verdict — et garder le dossier pour le calme. Selon le sens du hadith rapporté par al-Bukhârî et Muslim, le fort n’est pas celui qui renverse : c’est celui qui se possède dans sa colère. Selon le sens du hadith rapporté par Ahmad, dans la montée : se taire. La parole suspendue n’est pas de l’hypocrisie, c’est un délai technique.",
+   308→          "Le pardon, ensuite, n’est pas la capitulation. Trois échelons existent : renoncer à exiger la réparation, pardonner de cœur, faire du bien en retour — le verset les contient dans l’iḥsān. On peut garder une limite et pardonner l’offense : « ce comportement ne passera plus », sans rumination. La dépense qui ouvre le verset n’est pas décorative : donner son temps, son aide, son pardon entraîne directement l’élasticité du cœur. Selon le sens du hadith rapporté par Abû Dâwûd, celui qui est debout dans la colère change de position : le corps est le premier levier du cœur. <em>Micro-instruction :</em> écrivez la phrase exacte que vous vous direz au premier signal — une seule, mémorisable."
+   309→        ),
+   310→      },
+   311→      {
+   312→        t: "00:55 — 01:10",
+   313→        title: "Pratique guidée : ralentir une scène réelle",
+   314→        objective:
+   315→          "À la fin de ce bloc, vous savez rouler une scène de colère au ralenti et produire la réponse du calme en trois phrases.",
+   316→        content: P(
+   317→          "Pratique guidée, quinze minutes, sur la scène notée à l’ouverture. Assis, pieds au sol, mains détendues sur les cuisses. La consigne générale : tout se passe au ralenti — aucune décision rapide ne se prend pendant la séance, seulement des lectures.",
+   318→          "Le déroulé : <strong>1.</strong> Deux minutes de respiration quatre-six, épaules relâchées, pour installer le terrain calme avant de rouvrir le dossier. <br> <strong>2.</strong> Reprenez la scène image par image : où était le premier signal corporel ? Nommez-le précisément — chaleur, mâchoire, voix. <br> <strong>3.</strong> Relevez la phrase intérieure exacte de ce moment, celle qui a nourri la charge — écrivez-la, elle sera plus utile que dix analyses. <br> <strong>4.</strong> Descendez à l’attente blessée : quelle dette perçue le comportement de l’autre touchait-il ? Une phrase. <br> <strong>5.</strong> Écrivez maintenant la réponse du calme en trois phrases : ce que j’ai observé, ce que cela m’a fait, ce que je demande désormais. Pas de « mais » qui efface, pas d’ironie, pas de dossier historique : trois phrases.",
+   319→          "Vérification finale : relisez vos trois phrases et demandez-vous si elles seraient dicibles en face à face, à voix posée. Si oui, elles sont prêtes pour la réparation de la semaine trois. Si non, c’est le signe que la scène a été rejouée à chaud : refaites l’étape cinq après quelques respirations. La réponse du calme est un texte court — les longs plaidoiries appartiennent au pic, jamais à la réparation."
+   320→        ),
+   321→      },
+   322→      {
+   323→        t: "01:10 — 01:25",
+   324→        title: "Le protocole au quotidien : trois temps de travail",
+   325→        objective:
+   326→          "À la fin de ce bloc, vous savez appliquer le protocole aux trois temps — la montée, la soirée, la semaine — et adapter le cas de la colère froide.",
+   327→        content: P(
+   328→          "Le protocole D se déploie sur trois temps, et chacun a ses gestes. <strong>Temps un — dans la montée :</strong> au premier signal, silence volontaire, changement de posture — s’asseoir si l’on est debout —, respiration longue, déplacement si possible ; l’ablution, quand elle est accessible, double le signal au corps qu’une autre voie est ouverte. Rien ne se décide ici : on retient, on ne juge pas.",
+   329→          "<strong>Temps deux — la soirée :</strong> le journal du miroir, cinq lignes maximum — la scène, le premier signal, la phrase intérieure, l’attente blessée, la réponse du calme. Cinq lignes tiennent parce qu’elles sont bornées ; les journaux infinis s’arrêtent au jour trois. <strong>Temps trois — la semaine :</strong> la réparation là où il y a eu éclat — les trois phrases écrites, dites en face à face si c’est possible, compensées par un acte si les mots ne suffisent pas.",
+   330→          "Deux adaptations à prévoir. La colère froide — distances, silences punitifs, ironie — suit le même protocole, avec un accent sur le temps deux : elle est moins une explosion qu’une accumulation, et le journal en révèle les gouttes. Et la limite sérieuse, posée sans détour : si la montée devient violence physique, cassure d’objets, terreur dans la maison, l’accompagnement spécialisé précède tout — c’est une question de sécurité, pas de spiritualité. <em>Micro-instruction :</em> choisissez votre heure de journal — la soirée seule protège la nuit des ruminations de colère."
+   331→        ),
+   332→      },
+   333→      {
+   334→        t: "01:25 — 01:35",
+   335→        title: "Pause — marcher, boire, se laver les mains",
+   336→        objective:
+   337→          "À la fin de ce bloc, votre corps connaît la version courte du protocole de montée et vous savez la réutiliser en pleine journée.",
+   338→        content: P(
+   339→          "Dix minutes de pause, utilisées comme un entraînement déguisé : vous allez exécuter la version courte du protocole de montée, dans un contexte calme, pour qu’elle soit disponible dans un contexte chargé. Le corps retient ce qu’il a répété au calme ; au pic, il ne découvre rien, il rejoue.",
+   340→          "Le déroulé : <strong>1.</strong> Levez-vous et marchez trois minutes, au rythme naturel, sans destination ni téléphone. <br> <strong>2.</strong> Buvez de l’eau lentement, par petites gorgées, attention pleine sur la fraîcheur. <br> <strong>3.</strong> Passez les mains sous l’eau, les avant-bras aussi, comme une ablution allégée — le geste rattache le protocole à son ancrage cultuel. <br> <strong>4.</strong> Trois cycles de respiration quatre-six, puis une phrase de dhikr au fil des pas : « lā ḥawla wa-lā quwwata illā billāh », dite comme un rappel, pas comme un sortilège. <br> <strong>5.</strong> Au retour, une ligne : quel signal corporel a le plus lâché pendant la pause.",
+   341→          "Cette pause est votre répétition générale : la prochaine montée réelle appellera exactement ces gestes — marcher, boire, l’eau, respirer, la phrase. Cinq minutes suffisent ; c’est leur taille même qui les rend disponibles au moment où tout le reste déborde."
+   342→        ),
+   343→      },
+   344→      {
+   345→        t: "01:35 — 01:50",
+   346→        title: "Votre plan 21 jours — le journal du miroir",
+   347→        objective:
+   348→          "À la fin de ce bloc, vous repartez avec un plan de trois semaines daté, avec réparation programmée et critère de réussite mesurable.",
+   349→        content: P(
+   350→          "Semaine un — la cartographie. Chaque irritation, même petite, est notée le soir en trois informations : déclencheur, premier signal, intensité sur dix. Pas de changement de comportement exigé cette semaine : on apprend à voir. À la fin de la semaine, deux constats s’imposent d’eux-mêmes — vos situations à haut risque et votre heure à haut risque.",
+   351→          "Semaine deux — la retenue et le journal. Au premier signal de chaque montée : silence, posture, respiration, déplacement. Le soir, le journal du miroir en cinq lignes. Objectif mesurable : moins d’éclats qu’en semaine un, pas zéro — le zéro n’est pas une étape, c’est un mythe. Chaque montée traversée sans éclat se note comme une répétition d’entraînement réussie.",
+   352→          "Semaine trois — la réparation et la prévention. Conduisez une réparation réelle avec vos trois phrases — face à face si possible, acte compensatoire si les mots ne passent pas. Puis écrivez vos règles personnelles de prévention : pas de discussion lourde à telle heure, pas de réponse immédiate aux messages qui piquent, une pause systématique au premier signal. Le jalon final : relire les vingt et un jours et écrire trois lignes honnêtes — ce qui a descendu l’intensité, ce qui n’a rien fait, ce que vous gardez.",
+   353→          "Le critère de suite : si les éclats violents persistent ou s’aggravent malgré l’entraînement, l’accompagnement spécialisé s’ajoute au protocole — la sécurité de l’entourage passe avant toute méthode."
+   354→        ),
+   355→      },
+   356→      {
+   357→        t: "01:50 — 02:00",
+   358→        title: "Questions-réponses et clôture",
+   359→        objective:
+   360→          "À la fin de ce bloc, vos questions les plus fréquentes ont des réponses franches et vous savez quoi faire à la première montée.",
+   361→        content: P(
+   362→          "Trois questions, des réponses franches. « Retenir sa colère, n’est-ce pas hypocrite ? » — non : l’hypocrisie cache le dossier, la retenue le reporte ; le verset ordonne les deux gestes séparés — retenir d’abord, traiter ensuite. « Et si l’autre recommence ? » — le pardon ne supprime pas les limites : on peut avoir pardonné l’offense passée et poser une règle claire pour l’avenir ; les deux phrases se disent au calme, jamais au pic. « Et la colère contre soi-même ? » — c’est le même miroir retourné, avec la rumination en face ; elle se traite dans la séance consacrée à la culpabilité, et le journal du miroir fonctionne aussi pour elle.",
+   363→          "Clôture. Vous repartez avec trois choses : vos trois signaux d’alerte écrits, une scène réelle déjà travaillée au ralenti avec sa réponse en trois phrases, et un plan daté de vingt et un jours. La maîtrise de la colère n’est pas une vertu de caractère — c’est une compétence d’entraînement, qui se gagne en répétitions courtes. À la prochaine montée, vous n’aurez qu’une seule mission : tenir les quatre-vingt-dix premières secondes. Le replay reste disponible trente jours ; la pratique guidée de la scène se refait en autonomie dès la première semaine."
+   364→        ),
+   365→      },
+   366→    ],
+   367→    bonus: [
+   368→      "Le PDF feuille de route 21 jours : cartographie des déclencheurs, journal du miroir en cinq lignes, règles de prévention.",
+   369→      "L’audio guidé de la scène au ralenti (15 minutes), à refaire sur une nouvelle situation dès la première semaine.",
+   370→      "La checklist hebdomadaire : signaux d’alerte, montées traversées, réparations engagées.",
+   371→      "Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.",
+   372→    ],
+   373→    upsellFormation: "formation-1-musulman",
+   374→    upsellNote:
+   375→      "La formation F1 « Méditer le Coran — Musulman » prolonge ce travail sur 24 épisodes guidés, avec un module dédié aux versets de la colère et de la culpabilité.",
+   376→  },
+   377→
+   378→  /* ————————————————— 4. Culpabilité — Protocoles R + K (39:53) ————————————————— */
+   379→  {
+   380→    slug: "mc-culpabilite-tawba-trois-actes",
+   381→    title: "Culpabilité : la Tawba en trois actes",
+   382→    tagline: "Deux heures pour transformer le remords en réparation, arrêter la rumination et déposer le poids du passé.",
+   383→    pillar: "coeur",
+   384→    audience: "Adultes musulmans en quête d’apaisement",
+   385→    duration: 2,
+   386→    price: 39,
+   387→    method: "Protocoles R + K — Tawba en trois actes, Le Poids du Passé (39:53)",
+   388→    promise:
+   389→      "Une séance complète sur la culpabilité : distinguer le remords qui construit de la rumination qui broie, comprendre ce que la tawba ouvre en trois actes, et traiter le poids du passé par écrit. Vous repartez avec une lettre en trois colonnes, une réparation engagée et un plan de vingt et un jours. Garde posé d’entrée : quand la culpabilité devient obsessionnelle, elle relève d’un accompagnement, pas d’un effort de volonté.",
+   390→    outcomes: [
+   391→      "Trier votre culpabilité en trois catégories : remords sain, rumination sans acte, honte identitaire.",
+   392→      "Expliquer les trois actes de la tawba et les répartir entre droits d’Allah et droits des gens.",
+   393→      "Rédiger la lettre des trois colonnes pour un passé précis, sans minimiser ni vous écraser.",
+   394→      "Conduire une réparation réelle : nommer, reconnaître, compenser, à la mesure du possible.",
+   395→      "Installer 21 jours d’actes au lieu de ruminations, avec une règle anti-rumination et un critère de passage vers l’accompagnement.",
+   396→    ],
+   397→    forWho:
+   398→      "Adultes musulmans qui portent un passé lourd — actes regrettés, paroles non réparées, dossiers qui tournent la nuit — et qui veulent transformer le sentiment en démarche. Aucun jugement dans cette salle : le verset fondateur s’adresse précisément à ceux qui se sont fait du tort. Ce n’est pas pour vous si la culpabilité est devenue obsessionnelle — confession répétée sans fin sur le même point, scrupules qui bloquent la prière et la vie quotidienne — : c’est un trouble du scrupule qui demande un accompagnement spécialisé d’abord ; cette séance peut ensuite s’y ajouter.",
+   399→    segments: [
+   400→      {
+   401→        t: "00:00 — 00:15",
+   402→        title: "Ouverture — remords ou rumination ?",
+   403→        objective:
+   404→          "À la fin de ce bloc, vous avez le cadre de la séance et votre dossier de culpabilité le plus lourd est posé par écrit.",
+   405→        content: P(
+   406→          "Le cadre de la séance tient en deux phrases. La culpabilité n’est pas votre ennemie : c’est la conscience qui signale qu’un acte a blessé — elle devient ennemie quand elle tourne en boucle sans jamais produire d’acte. La tawba n’est pas un sentiment à prolonger : c’est un protocole en trois actes, et le Protocole R — la Tawba en trois actes, appuyé sur le verset 39:53 — va la rendre praticable, avec le Protocole K — le Poids du Passé — pour trier ce que vous portez encore.",
+   407→          "Une limite posée d’entrée : si la culpabilité est devenue obsessionnelle — confession répétée sans fin sur le même péché, scrupules qui bloquent la vie quotidienne, incapacité de fonctionner — c’est un trouble du scrupule qui relève d’un accompagnement, pas d’un effort de volonté. Ce travail peut alors s’ajouter au soin, jamais le remplacer.",
+   408→          "Premier geste, maintenant : écrivez en une phrase le dossier qui vous occupe le plus — sans adjectifs qui jugent, juste les faits : qui, quoi, quand. Ne détaillez pas encore ; une phrase suffit. Ce dossier est votre matériel de travail pour la lettre des trois colonnes, et il restera votre document : ce que l’on écrit cesse de tourner, ce que l’on nomme peut enfin être traité acte par acte."
+   409→        ),
+   410→      },
+   411→      {
+   412→        t: "00:15 — 00:30",
+   413→        title: "Le triple tri : remords, rumination, honte",
+   414→        objective:
+   415→          "À la fin de ce bloc, vous savez classer votre culpabilité dans l’une des trois cases et connaître l’action que chacune appelle.",
+   416→        content: P(
+   417→          "Trois réalités partagent le même nom courant et demandent des voies différentes. Le remords sain dit : « j’ai fait quelque chose de mal » — il est daté, il pousse à l’acte, et il se dissout une fois la tawba faite et la réparation engagée. La rumination dit le même contenu sans jamais produire d’acte : elle rejoue la scène en boucle, ajoute des variantes, et son seul produit est l’épuisement — c’est une punition que l’on s’inflige au lieu d’accomplir la réparation. La honte, enfin, ne parle plus de l’acte mais de la personne : « je suis mauvais » — elle attaque l’identité, et elle est fausse théologiquement : l’acte est condamnable, pas l’âme que Dieu a créée et à qui Il propose Son pardon.",
+   418→          "Le test de tri, à faire sur votre dossier : <strong>1.</strong> est-ce que mes pensées sur ce dossier produisent un acte concret cette semaine ? <br> <strong>2.</strong> est-ce que la même scène est rejouée sans nouvelle information ? <br> <strong>3.</strong> est-ce que je parle de l’acte ou de mon être ? <br> La case un appelle la tawba ; la case deux appelle le protocole anti-rumination de cette séance ; la case trois appelle le recadrage par le verset — et parfois un accompagnement quand elle occupe tout le terrain.",
+   419→          "Selon le sens du hadith rapporté par at-Tirmidhî, tout fils d’Adam péche, et les meilleurs parmi les repentants sont les meilleurs des pécheurs revenus — non les plus immaculés. La règle du terrain découle de là : ce n’est pas l’intensité du sentiment qui mesure la tawba, c’est le changement de direction. <em>Micro-instruction :</em> écrivez la case de votre dossier et l’action que cette case appelle."
+   420→        ),
+   421→      },
+   422→      {
+   423→        t: "00:30 — 00:50",
+   424→        title: "39:53 : la tawba en trois actes",
+   425→        objective:
+   426→          "À la fin de ce bloc, vous connaissez les trois actes de la tawba et la répartition entre droits d’Allah et droits des gens.",
+   427→        content: P(
+   428→          "Le verset qui ouvre tout le protocole : <blockquote>« Dis : Ô Mes serviteurs qui avez été injustes envers eux-mêmes, ne désespérez pas de la miséricorde d’Allah. Allah pardonne tous les péchés. C’est Lui le Pardonneur, le Très Miséricordieux. » (39:53)</blockquote>",
+   429→          "Le verset a un contexte connu : selon le sens du hadith rapporté par al-Bukhârî et Muslim, il fut révélé à propos d’un homme qui avait tué cent âmes — et le texte visé ne dit pas « certains péchés », il dit tous. Il s’adresse à ceux qui se sont fait du tort à eux-mêmes : la porte s’ouvre depuis l’intérieur de la faute, pas depuis une absence de faute.",
+   430→          "La tawba classique se décrit en trois actes, et le protocole les rend concrets. <strong>Acte un — l’arrêt et le regret :</strong> le sentiment ne compte que s’il produit un arrêt immédiat ; le regret est un acte de décision, pas un état à prolonger. <strong>Acte deux — l’abandon :</strong> sortir du péché dans l’instant, sans négociation de calendrier, avec les moyens du terrain — changer de lieu, de téléphone, de compagnie si nécessaire. <strong>Acte trois — la résolution ferme :</strong> la décision de ne pas revenir, écrite, avec le plan de relance pour le jour de rechute — la rechute relance le protocole, elle ne le vide pas.",
+   431→          "Et la répartition capitale : les droits d’Allah se traitent par la tawba directe ; les droits des gens exigent la réparation — rendre, excuser, compenser. Le pardon d’Allah ne remplace pas la dette humaine ; il la rend supportable et possible. <em>Micro-instruction :</em> écrivez pour votre dossier la répartition — ce qui relève d’Allah, ce qui relève des gens."
+   432→        ),
+   433→      },
+   434→      {
+   435→        t: "00:50 — 01:10",
+   436→        title: "Pratique guidée : la lettre des trois colonnes",
+   437→        objective:
+   438→          "À la fin de ce bloc, vous avez transformé votre dossier le plus lourd en un document en trois colonnes avec un acte daté.",
+   439→        content: P(
+   440→          "Pratique guidée, vingt minutes, sur le dossier noté à l’ouverture. Assis, papier en main, sans téléphone. Le principe : la rumination tourne parce qu’elle n’a pas de format borné — la lettre en donne un, et le format fait le soin.",
+   441→          "Le déroulé : <strong>1.</strong> Trois minutes de respiration quatre-six, épaules relâchées — on n’écrit pas sous charge, on écrit après avoir posé le corps. <br> <strong>2.</strong> Colonne un — les faits : ce qui s’est passé, en phrases courtes, sans adjectifs de jugement ni récits des pensées de l’autre ; cinq lignes maximum. <br> <strong>3.</strong> Colonne deux — la tawba : les trois actes pour ce dossier — l’arrêt déjà fait ou à faire, l’abandon concret avec ses moyens, la résolution écrite et le plan de relance. <br> <strong>4.</strong> Colonne trois — la réparation ou le dépôt : l’acte envers la personne si elle est atteignable ; sinon une compensation — ṣadaqa, bienfait en son nom ; et à part, la liste de ce qui ne relève d’aucun acte : les rejeux de la rumination, déposés explicitement par écrit. <br> <strong>5.</strong> Fermez par une munājāt de trois lignes : nommez l’acte, demandez le pardon, remerciez pour la porte ouverte — puis relisez la colonne trois : ce qui y reste est traitable, ce qui est déposé est déposé.",
+   442→          "Vérification finale : votre document contient-il au moins un acte daté — cette semaine ? Si oui, le protocole est lancé ; si non, le dossier est encore un sentiment. La tawba se reconnaît à son calendrier, pas à son niveau de larmes."
+   443→        ),
+   444→      },
+   445→      {
+   446→        t: "01:10 — 01:25",
+   447→        title: "Le poids du passé : droits d’Allah, droits des gens",
+   448→        objective:
+   449→          "À la fin de ce bloc, vous savez traiter les dossiers anciens et bloquer la rumination par une règle simple et tenable.",
+   450→        content: P(
+   451→          "Le Protocole K — le Poids du Passé — s’applique aux dossiers qui datent. Trois cas reviennent. Le passé récent et actif : tawba complète plus réparation directe. La personne injoignable — disparue, éloignée, introuvable : la réparation se déporte — ṣadaqa à son nom, bienfait réel rendu à quelqu’un d’autre, lettre d’excuse écrite et jamais envoyée si l’envoi blesserait. Le passé très ancien, y compris d’avant la pratique religieuse ou d’enfance : ce qu’on ne pouvait pas savoir ne se juge pas avec la conscience d’aujourd’hui ; la tawba s’applique au regret sincère, et l’énergie passe dans le bien présent.",
+   452→          "La rumination, ensuite, se bloque par une règle simple : l’heure de souci. Quinze minutes par jour, à heure fixe, pour traiter le dossier par écrit — en colonnes, pas en cercle ; le reste de la journée, la pensée est renvoyée à cette heure. La règle paraît étrange et elle fonctionne : la rumination exige l’illégalité de l’horloge pour tourner ; bornée, elle devient un travail. Et un rappel théologique ferme : selon le sens du hadith rapporté par Muslim, celui qui se repent sincèrement d’un péché est comme celui qui n’en a pas — repasser la tawba sur un dossier déjà clos relève du scrupule, non de la dévotion.",
+   453→          "La limite sérieuse, répétée : si les confessions se répètent sans fin sur le même point, si la vie quotidienne se bloque, l’accompagnement spécialisé précède l’effort de volonté — le scrupule est un trouble connu, et il se soigne. <em>Micro-instruction :</em> fixez l’heure exacte de votre heure de souci, à partir de demain."
+   454→        ),
+   455→      },
+   456→      {
+   457→        t: "01:25 — 01:35",
+   458→        title: "Pause — déposer la plume",
+   459→        objective:
+   460→          "À la fin de ce bloc, votre corps est posé après l’écriture et vous savez clôturer une séance de travail sur le passé sans la rouvrir.",
+   461→        content: P(
+   462→          "Dix minutes de pause, après l’effort d’écriture : le travail sur le passé fatigue, et la clôture d’une séance s’apprend comme son ouverture. On ne relit pas la lettre, on ne la partage pas maintenant, on ne la photocopie pas dans la tête. La séance est close ; la pause le prouve au corps.",
+   463→          "Le déroulé : <strong>1.</strong> Levez-vous, plume posée, feuilles retournées face contre table — un geste concret de dépôt. <br> <strong>2.</strong> Marchez trois minutes, au rythme naturel, sans destination. <br> <strong>3.</strong> Buvez de l’eau lentement, par petites gorgées. <br> <strong>4.</strong> Une formule légère d’istighfār, trois fois, sans comptage anxieux ni rejeu du dossier : la demande de pardon se fait sans rouvrir les colonnes. <br> <strong>5.</strong> Au retour, une ligne : ce que je laisse ce soir à la colonne trois — nommez-le une fois, puis laissez-le à son heure fixée.",
+   464→          "Cette micro-pause s’exporte telle quelle après chaque séance de travail sur le passé : le corps doit savoir qu’une séance a une fin, sinon l’esprit la prolonge en toute la nuit. Le dépôt concret — la feuille retournée, la marche, l’eau — est exactement ce que le plan de vingt et un jours réutilisera."
+   465→        ),
+   466→      },
+   467→      {
+   468→        t: "01:35 — 01:50",
+   469→        title: "Votre plan 21 jours — agir au lieu de ruminer",
+   470→        objective:
+   471→          "À la fin de ce bloc, vous repartez avec un plan de trois semaines écrit où chaque rumination possible a un acte qui la remplace.",
+   472→        content: P(
+   473→          "Semaine un — la tawba réelle et la lettre. Une tawba complète sur un point précis : les trois actes, datés, écrits. Puis la lettre des trois colonnes sur votre dossier principal, refaite au propre. Et l’heure de souci installée : quinze minutes, heure fixe, format borné. Objectif de la semaine : que chaque rejeu de rumination ait un renvoi — à l’heure fixe ou à la colonne trois.",
+   474→          "Semaine deux — la réparation. Engagez l’acte concret envers la personne atteignable : l’excuse en trois phrases, la restitution, la compensation ; ou le déport pour la personne injoignable — ṣadaqa à son nom, bienfait réel. Une seule réparation à la fois : la qualité passe avant la liste. Chaque acte fini se note au journal — ce sont les preuves accumulées qui font descendre la rumination, pas les résolutions.",
+   475→          "Semaine trois — la consolidation. La ṣadaqa régulière prend sa place — petite et fixe. La règle de relance s’écrit pour la rechute : si le péché revient, la tawba se refait sans abîme, en un jour, avec les mêmes trois actes. Le jalon final : relire la lettre du début et les vingt et un jours, puis écrire trois lignes honnêtes — ce qui est réellement réparé, ce qui reste à faire, ce qui a été déposé pour de bon.",
+   476→          "Le critère médical, posé en clair : si le scrupule bloque toujours la vie — prière refaite sans fin, confession répétée, insomnie d’auto-accusation — le rendez-vous spécialisé précède tout ajustement. C’est la voie lucide, pas l’échec."
+   477→        ),
+   478→      },
+   479→      {
+   480→        t: "01:50 — 02:00",
+   481→        title: "Questions-réponses et clôture",
+   482→        objective:
+   483→          "À la fin de ce bloc, vos questions reçoivent des réponses franches et vous savez quoi faire dès demain matin.",
+   484→        content: P(
+   485→          "Trois questions récurrentes, en réponses franches. « Comment savoir si c’est vraiment pardonné ? » — la tawba acceptée se reconnaît à ses signes, pas à un reçu : la direction a changé, les moyens ont bougé, la vie avance ; attendre la sensation de pardon, c’est réinstaller la rumination sous un autre nom. « On ne peut pas se pardonner soi-même, alors ? » — juste : le pardon ne vous vient pas de vous ; votre travail est l’acte, le dépôt et la réparation — le verdict appartient à Allah, et le verset l’a déjà annoncé du côté de la miséricorde. « Et le péché majeur ? » — le verset 39:53 dit tous les péchés ; la porte n’est pas graduée selon la taille de la faute, elle est ouverte selon la condition du cœur qui revient.",
+   486→          "Clôture. Vous repartez avec un triple tri écrit, les trois actes de la tawba appliqués à un dossier réel, une lettre en trois colonnes, une heure de souci fixée et un plan daté de vingt et un jours. La culpabilité ne se dissout pas par la volonté de ne plus y penser : elle se transforme en actes, puis elle n’a plus d’objet. Demain : la tawba écrite, puis l’heure de souci. Le replay reste disponible trente jours ; refaites la lettre des trois colonnes sur un second dossier dès la semaine deux."
+   487→        ),
+   488→      },
+   489→    ],
+   490→    bonus: [
+   491→      "Le PDF feuille de route 21 jours : les trois actes de la tawba, la lettre en trois colonnes et la règle de l’heure de souci.",
+   492→      "L’audio guidé de la lettre des trois colonnes (20 minutes), à refaire sur un second dossier dès la semaine deux.",
+   493→      "La checklist hebdomadaire : actes de tawba, réparations engagées, ruminations renvoyées à l’heure fixe.",
+   494→      "Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.",
+   495→    ],
+   496→    upsellFormation: "formation-1-musulman",
+   497→    upsellNote:
+   498→      "La formation F1 « Méditer le Coran — Musulman » reprend cette méthode sur 24 épisodes guidés, dont un trésor de versets dédié à la culpabilité et au pardon.",
+   499→  },
+   500→
+   501→  /* ————————————————— 5. Deuil — Protocole F (12:86, 93:4-5) ————————————————— */
+   502→  {
+   503→    slug: "mc-deuil-mer-de-l-ame",
+   504→    title: "Deuil : traverser la mer de l’âme",
+   505→    tagline: "Deux heures pour traverser le chagrin sans le nier ni l’étouffer, avec le protocole de la Mer de l’Âme.",
+   506→    pillar: "coeur",
+   507→    audience: "Adultes musulmans en quête d’apaisement",
+   508→    duration: 2,
+   509→    price: 39,
+   510→    method: "Protocole F — La Mer de l’Âme (12:86, 93:4-5)",
+   511→    promise:
+   512→      "Une séance sobre pour vivre le deuil avec son cadre : le droit au chagrin, la distinction entre chagrin déposé devant Allah et plainte contre le décret, et les rituels qui maintiennent le lien avec le défunt sans figer la vie. Vous repartez avec la munājāt du chagrin et un plan de vingt et un jours. Garde répété d’entrée : cette masterclass ne remplace ni un médecin ni un psychothérapeute quand les signaux d’alerte sont là.",
+   513→    outcomes: [
+   514→      "Nommer votre phase de deuil et les vagues qui la déclenchent : dates, objets, lieux, rêves.",
+   515→      "Distinguer le chagrin déposé devant Allah, la plainte contre le décret et le désespoir qui demande du soin.",
+   516→      "Pratiquer la munājāt du chagrin en quinze à vingt minutes, seul, sans mise en scène.",
+   517→      "Mettre en place trois rituels de souvenir : invocation régulière, ṣadaqa au nom du défunt, mémoire choisie.",
+   518→      "Repérer les signaux qui imposent un suivi médical avant tout protocole — et savoir vers qui tourner.",
+   519→    ],
+   520→    forWho:
+   521→      "Adultes musulmans endeuillés — récemment ou depuis des années — qui veulent traverser le chagrin avec un cadre, sans qu’on leur demande de « bien aller » trop vite. La séance ne suppose ni date précise de perte ni récit public : tout se fait par écrit, pour soi. Ce n’est pas pour vous si la perte s’accompagne d’un effondrement installé — anhédonie depuis plus de trois semaines, fonctionnement cassé, idées noires même passagères — sans suivi : le rendez-vous médical ou psychothérapeutique précède cette séance ; les deux peuvent ensuite avancer ensemble.",
+   522→    segments: [
+   523→      {
+   524→        t: "00:00 — 00:10",
+   525→        title: "Ouverture — le chagrin n’est pas une panne de foi",
+   526→        objective:
+   527→          "À la fin de ce bloc, vous connaissez le cadre de la séance, ses garde-fous, et vous avez posé par écrit ce que la perte a laissé.",
+   528→        content: P(
+   529→          "Le cadre de la séance, posé dès la première minute. Le deuil n’est pas une panne de foi : c’est le prix réel d’un lien réel — et le Coran n’a jamais demandé de ne pas chagriner ; il a demandé de ne pas désespérer. Le Protocole F — la Mer de l’Âme, construit sur le verset 12:86 et la promesse de 93:4-5 — vous apprend à traverser : nommer la vague, déposer le chagrin au bon destinataire, maintenir le lien avec le défunt par des rituels qui ne figent pas la vie.",
+   530→          "Le garde-fou, avant tout le reste : cette masterclass ne remplace pas un suivi médical ou psychothérapeutique. Si le plaisir des choses a disparu depuis plus de trois semaines, si le sommeil, l’appétit ou le travail ne tiennent plus, ou si des idées noires sont passées — même une seule fois — le rendez-vous médical précède tout protocole. C’est un critère de lucidité, pas un aveu d’échec : la méthode coranique prend les moyens, tous.",
+   531→          "Premier geste, maintenant : écrivez en une phrase ce que la perte a laissé — un vide précis si vous pouvez : les appels du matin, la voix dans la maison, le numéro que l’on ne compose plus. Pas d’analyse, une donnée. Cette phrase ouvrira la munājāt du chagrin dans la pratique guidée, et elle sera relue au jour vingt et un pour mesurer ce qui a bougé réellement."
+   532→        ),
+   533→      },
+   534→      {
+   535→        t: "00:10 — 00:30",
+   536→        title: "Ce que le deuil fait au cœur et au corps",
+   537→        objective:
+   538→          "À la fin de ce bloc, vous savez décrire vos vagues de deuil et trier le chagrin permis de la plainte et du désespoir.",
+   539→        content: P(
+   540→          "Le deuil ne suit pas des étapes en ligne droite : il avance en vagues. Une date approche, un objet surgit, une chanson passe, un rêve s’ouvre — et la vague déferle, même des années après. Ce n’est pas une régression : c’est la forme normale du chagrin. Le corps, lui, porte sa part — sommeil cassé, appétit flottant, fatigue sans cause, maladies banales qui s’installent. Savoir cela évite un double piège : se croire anormal quand on est normal, ou croire qu’une vague qui revient veut dire que rien n’a avancé.",
+   541→          "Le cadre religieux est précis, et il libère plus qu’il ne pèse. À la mort de son fils Ibrāhīm, selon le sens du hadith rapporté par al-Bukhârî, le Prophète ﷺ a dit en substance : le cœur s’attriste, l’œil verse des larmes, et nous ne disons que ce qui agrée le Seigneur. Les larmes sont permises, l’attristement est humain ; ce qui est retiré, c’est autre chose. Trois formes à trier : <strong>1.</strong> le chagrin déposé devant Allah — permis, encouragé même, quand il s’exprime en invocation ; <br> <strong>2.</strong> la plainte contre le décret — à retirer, car elle accuse Celui qui donne et reprend avec sagesse ; <br> <strong>3.</strong> le désespoir — interdit, et signal d’accompagnement quand il s’installe.",
+   542→          "<em>Micro-instruction :</em> écrivez vos trois déclencheurs de vague — une date, un objet, un lieu par exemple — et la case où votre chagrin se tient le plus souvent. Ce que l’on nomme se traverse ; ce qui reste flou déborde à l’improviste."
+   543→        ),
+   544→      },
+   545→      {
+   546→        t: "00:30 — 00:50",
+   547→        title: "Yaʿqūb : dire le chagrin au bon destinataire",
+   548→        objective:
+   549→          "À la fin de ce bloc, vous savez distinguer la patience admirable de la répression du chagrin, et vous avez votre verset d’ancrage.",
+   550→        content: P(
+   551→          "Le modèle de la séance est un prophète en deuil depuis des décennies. <blockquote>« Il dit : je ne me plains qu’à Allah de mon chagrin et de ma douleur, et je sais de la part d’Allah ce que vous ne savez pas. » (12:86)</blockquote> Yaʿqūb a perdu Yūsuf, il pleure jusqu’à perdre la vue — et il reste un prophète. Le Coran ne corrige pas ses larmes ; il corrige la destination : le chagrin remonte vers Allah, il ne se répand pas en accusations contre le décret.",
+   552→          "C’est le sens de la patience admirable — ṣabr jamīl — que Yaʿqūb revendique lui-même : une patience sans plainte contre Dieu, pas une patience sans chagrin. La distinction est capitale pour tout endeuillé : on ne vous demande pas de ne rien sentir, on vous propose un canal. Le chagrin qui monte vers Allah nourrit la relation ; le chagrin qui tourne contre le décret, contre soi, ou contre les vivants use les trois à la fois.",
+   553→          "Et la promesse qui tient la mer entière : <blockquote>« La vie dernière est meilleure pour toi que la vie présente, et ton Seigneur te donnera bientôt ce qui te comblera. » (93:4-5)</blockquote> Ces versets adressés au Prophète ﷺ valent règle générale : la perte n’est pas le dernier mot du dossier. La mer de l’âme se traverse avec cette carte : on ne navigue pas contre les vagues, on traverse par étapes, avec un cap. <em>Micro-instruction :</em> écrivez le fragment que vous retiendrez comme ancre — 12:86 pour déposer, 93:5 pour tenir le cap."
+   554→        ),
+   555→      },
+   556→      {
+   557→        t: "00:50 — 01:10",
+   558→        title: "Pratique guidée : la munājāt du chagrin",
+   559→        objective:
+   560→          "À la fin de ce bloc, vous savez pratiquer seul la munājāt du chagrin, quinze à vingt minutes, sans mise en scène.",
+   561→        content: P(
+   562→          "Pratique guidée, quinze à vingt minutes, au moment calme de votre journée — le soir souvent, près d’une lumière douce. Assis, pieds au sol, mains ouvertes sur les cuisses. La munājāt est le dialogue confidentiel : pas de mise en scène, pas de longues préfaces ; on parle comme à Celui qui connaît déjà.",
+   563→          "Le déroulé : <strong>1.</strong> Trois minutes de respiration quatre-six, épaules relâchées — le corps d’abord, la parole ensuite. <br> <strong>2.</strong> Nommez la personne et le vide précis, une phrase : « ce qui me manque, c’est… » — reprenez la phrase écrite à l’ouverture. <br> <strong>3.</strong> Déposez trois mots restés non dits : ce que vous auriez voulu dire et n’avez pas eu le temps de dire — chacun en une phrase, sans rejeu de la scène. <br> <strong>4.</strong> Priez pour le défunt dans vos mots : le pardon, la lumière, la largeur de la demeure — en écho aux invocations rapportées du Prophète ﷺ, selon le sens du hadith rapporté par Muslim : « la paix sur vous, habitants des demeures croyantes », et la demande que Dieu tienne Sa promesse aux défunts. <br> <strong>5.</strong> Reprenez lentement le verset 12:86, sept fois, au rythme de l’expiration — le chagrin remonte vers son destinataire à chaque répétition. <br> <strong>6.</strong> Une note de deux lignes : l’état avant et après, et le mot non dit qui a pesé le plus.",
+   564→          "Règle de réalisme : certains soirs, il n’y aura rien à ressentir — la séance vaut quand même, parce que le canal est entretenu. Ce que l’on note n’est pas le score du chagrin, c’est le fait du dépôt."
+   565→        ),
+   566→      },
+   567→      {
+   568→        t: "01:10 — 01:25",
+   569→        title: "Traverser : rituels, vagues et souvenirs",
+   570→        objective:
+   571→          "À la fin de ce bloc, vous avez choisi vos trois rituels de souvenir et savez préparer vos dates à vagues.",
+   572→        content: P(
+   573→          "Traverser la mer ne veut pas dire oublier : le lien continue, mais il change de canal. Le protocole installe trois rituels de souvenir, choisis pour être tenables et non douloureux par excès : <strong>1.</strong> l’invocation régulière pour le défunt — après la prière, à un moment fixe, en vos mots ou avec les invocations rapportées ; <br> <strong>2.</strong> la ṣadaqa en son nom — un bienfait réel et continu, petite somme fixe, parce que l’invocation jointe au geste pèse plus que l’émotion seule ; <br> <strong>3.</strong> la mémoire choisie — un moment mensuel dédié : raconter une histoire, préparer un plat, revoir des photos à date fixée, jamais au fil des envies nocturnes.",
+   574→          "Les vagues se préparent : anniversaires, fêtes, dates d’hôpital — notez-les toutes au calendrier avec un plan simple pour chacune : un rituel prévu, une personne à joindre ce jour-là. Et les vivants : le deuil isole quand chacun pleure en silence ; un appel hebdomadaire à quelqu’un qui a connu la personne tient le pont. Reprendre la vie n’est pas une trahison — continuer à vivre, aimer, travailler, même rire, c’est rendre à celui qui est parti une vie qui n’a pas été annulée avec lui.",
+   575→          "<em>Micro-instruction :</em> choisissez vos trois rituels — un de chaque famille — et la première date à vague à préparer. Écrivez les trois dans le plan de vingt et un jours, ils en sont la colonne vertébrale."
+   576→        ),
+   577→      },
+   578→      {
+   579→        t: "01:25 — 01:35",
+   580→        title: "Pause — respirer au bord de la mer",
+   581→        objective:
+   582→          "À la fin de ce bloc, votre corps connaît la respiration étirée des nuits de deuil et vous savez la réutiliser les soirées lourdes.",
+   583→        content: P(
+   584→          "Dix minutes de pause, pensées comme un bord de mer : le deuil fatigue, et le corps a besoin d’un arrêt qui ne rouvre rien. Debout ou assis près d’une fenêtre, sans écran, sans photos, sans conversation sur la perte.",
+   585→          "Le déroulé : <strong>1.</strong> Respiration étirée, trois minutes : inspirez sur quatre temps, expirez sur huit si le souffle suit — l’expiration longue est le frein direct du système d’alerte, et les nuits de deuil en manquent. <br> <strong>2.</strong> Regard au loin, deux minutes, paupières souples — laisser les yeux reposer de ce qu’ils ont porté. <br> <strong>3.</strong> Marche lente, trois minutes, au rythme naturel. <br> <strong>4.</strong> Le verset du retour au fil des pas, une fois puis une fois encore, sans compter : « nous appartenons à Allah et c’est vers Lui que nous retournons » (2:156) — dit comme un rappel, pas comme une ordre. <br> <strong>5.</strong> Au retour, une ligne : le lieu où votre corps s’est le plus détendu.",
+   586→          "Cette pause se réutilise telle quelle les nuits d’insomnie de deuil, au lit, sans la marche : respiration étirée, la phrase du retour. Le corps apprend par répétition au calme ce qu’il rejouera aux heures lourdes."
+   587→        ),
+   588→      },
+   589→      {
+   590→        t: "01:35 — 01:50",
+   591→        title: "Votre plan 21 jours — traverser par étapes",
+   592→        objective:
+   593→          "À la fin de ce bloc, vous repartez avec un plan de trois semaines écrit, en étapes tenables, avec les rituels installés et le garde-fou rappelé.",
+   594→        content: P(
+   595→          "Semaine un — le canal du dépôt : la munājāt du chagrin cinq à sept fois sur la semaine, au moment calme ; le journal des vagues chaque soir, une ligne — la vague du jour, son déclencheur, son intensité sur dix. Aucune exigence de mieux : des données, et un canal ouvert.",
+   596→          "Semaine deux — les trois rituels : l’invocation régulière à heure fixe, la première ṣadaqa en son nom, le premier moment de mémoire choisi — daté, borné, avec quelqu’un si possible. Chaque rituel fini se note ; ce sont les pierres du chemin, pas des obligations de plus : si un rituel broie, il s’allège, il ne s’abandonne pas.",
+   597→          "Semaine trois — les vivants et le cap : un appel à quelqu’un qui a connu la personne, une sortie préparée à l’avance, et la première date à vague traitée selon son plan. Le jalon final : relire la phrase d’ouverture, relire les vingt et un jours, et écrire trois lignes honnêtes — ce qui a allégé la mer, ce qui n’a rien changé, ce que vous gardez.",
+   598→          "Le garde-fou, rappelé en clair au jalon final : si l’anhédonie persiste au-delà de trois semaines, si le fonctionnement ne revient pas, ou si des idées noires sont passées — le rendez-vous médical précède tout. La traversée prend les moyens ; c’est exactement ce que la méthode coranique demande : faire confiance, et agir."
+   599→        ),
+   600→      },
+   601→      {
+   602→        t: "01:50 — 02:00",
+   603→        title: "Questions-réponses et clôture",
+   604→        objective:
+   605→          "À la fin de ce bloc, vos questions reçoivent des réponses franches et vous savez quoi faire dès le soir même.",
+   606→        content: P(
+   607→          "Trois questions récurrentes, en réponses franches. « Faut-il arrêter de pleurer, à un moment ? » — non : les larmes restent permises toute la vie ; ce qui change, c’est le canal — les pleurs qui déposent devant Allah et les pleurs qui accusent le décret ne sont pas le même événement. « Les rêves du défunt, qu’en faire ? » — on les accueille avec douceur, on en tire une invocation pour lui, et on n’y construit ni doctrine ni verdict ; le confort reçu est un don, pas un message à décoder. « Comment parler de lui sans rouvrir la plaie à chaque fois ? » — avec les rituels choisis : la mémoire a une date et un format, et le reste de la semaine reprend.",
+   608→          "Clôture. Vous repartez avec trois choses : vos vagues et leurs déclencheurs écrits, une munājāt du chagrin que vous savez mener seul, trois rituels de souvenir choisis et un plan daté de vingt et un jours. La mer de l’âme ne se vide pas : elle se traverse, à chaque vague, avec un cap tenu — le chagrin déposé au bon destinataire ne noie pas, il porte. Ce soir, si le cœur en a la force : la munājāt, une seule fois. Le replay reste disponible trente jours ; la pratique se refait en autonomie dès la première semaine."
+   609→        ),
+   610→      },
+   611→    ],
+   612→    bonus: [
+   613→      "Le PDF feuille de route 21 jours : le journal des vagues, la munājāt du chagrin pas à pas et les trois rituels de souvenir.",
+   614→      "L’audio guidé de la munājāt du chagrin (15-20 minutes), à refaire au moment calme de la journée.",
+   615→      "La checklist hebdomadaire avec le calendrier des dates à vagues et le tableau des rituels tenus.",
+   616→      "Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.",
+   617→    ],
+   618→    upsellFormation: "formation-1-musulman",
+   619→    upsellNote:
+   620→      "La formation F1 « Méditer le Coran — Musulman » prolonge cette traversée sur 24 épisodes guidés, avec un module entier sur les versets de la tristesse et du deuil.",
+   621→  },
+   622→
+   623→  /* ————————————————— 6. Estime de soi — Protocole E (16:97) ————————————————— */
+   624→  {
+   625→    slug: "mc-estime-miroir-interieur",
+   626→    title: "Estime de soi : ce que Dieu dit de vous",
+   627→    tagline: "Deux heures pour cesser de mesurer votre valeur au regard des autres et apprendre le miroir qui ne ment pas.",
+   628→    pillar: "coeur",
+   629→    audience: "Adultes musulmans en quête d’apaisement",
+   630→    duration: 2,
+   631→    price: 39,
+   632→    method: "Protocole E — Le Miroir Intérieur (16:97)",
+   633→    promise:
+   634→      "Une séance de travail sur l’image de soi : les trois miroirs qui cassent — regard des autres, comparaison, performance — et le miroir que Dieu tient sur vous, verset après verset. Vous repartez avec une pratique de recadrage écrite et un journal des preuves sur vingt et un jours. Le ton est sobre : ni complaisance, ni dénigrement — un comptable honnête de votre valeur.",
+   635→    outcomes: [
+   636→      "Identifier lequel des trois miroirs cassés pilote votre dévalorisation du moment.",
+   637→      "Citer et expliquer quatre déclarations coraniques sur votre valeur : honneur, capacité, considération, vie bonne.",
+   638→      "Recadrer une auto-critique brutale en langue coranique, par écrit, en cinq minutes.",
+   639→      "Distinguer l’humilité du dénigrement de soi dans trois situations réelles de votre semaine.",
+   640→      "Tenir 21 jours le journal des preuves : une déclaration, un fait daté, une action bonne.",
+   641→    ],
+   642→    forWho:
+   643→      "Adultes musulmans dont l’image de soi dépend du feedback — likes, retours professionnels, silences d’autrui — et qui veulent une source de mesure qui ne s’écroule pas à chaque réaction extérieure. Aucun prérequis : les versets sont traduits, la pratique se fait sur vos propres phrases, notées à l’ouverture. Ce n’est pas pour vous si l’auto-dévalorisation est massive et envahit le sommeil, les relations et le travail depuis longtemps — un accompagnement psychothérapeutique s’ajoute alors au protocole, il ne s’y remplace pas —, ou si vous cherchez une séance d’auto-encouragement sans travail : ici, on écrit, on vérifie, on prouve.",
+   644→    segments: [
+   645→      {
+   646→        t: "00:00 — 00:15",
+   647→        title: "Ouverture — qui vous dit ce que vous valez ?",
+   648→        objective:
+   649→          "À la fin de ce bloc, vous savez comment la séance va travailler et votre dernière phrase de dévalorisation est notée.",
+   650→        content: P(
+   651→          "La question d’ouverture est littérale : qui vous dit ce que vous valez ? Chacun porte une estimation de soi — jamais un fait, toujours une estimation — et cette estimation dépend entièrement de la source à laquelle elle se réfère. Changez la source, et le chiffre change. La séance travaille exactement là : remplacer progressivement les miroirs qui cassent par le miroir qui tient, celui que Dieu tient sur vous, verset après verset. Le Protocole E — le Miroir Intérieur, construit sur le verset 16:97 — donne la méthode complète en deux heures : diagnostic, déclarations, recadrage écrit, plan de vingt et un jours.",
+   652→          "Une précision de cadre : l’estime de soi ne se répare pas par la pensée positive ni par les compliments empilés. Elle se répare en changeant la source de mesure, puis en rassemblant des preuves réelles contre les phrases qui mesurent mal. C’est un travail de comptable honnête plus que de motivation — sobre, vérifiable, daté.",
+   653→          "Premier geste, maintenant : écrivez mot pour mot la dernière phrase de dévalorisation entendue dans votre tête cette semaine — la formulation exacte, pas son résumé. « Je suis nul » ne vaut pas « je n’ai pas su répondre à cette question précise ». La formulation exacte sera votre matériel de recadrage dans la pratique guidée, et sa réécriture à la fin du plan mesurera le chemin réel."
+   654→        ),
+   655→      },
+   656→      {
+   657→        t: "00:15 — 00:40",
+   658→        title: "Les trois miroirs cassés du regard sur soi",
+   659→        objective:
+   660→          "À la fin de ce bloc, vous identifiez le miroir cassé qui pilote votre dévalorisation et vous savez pourquoi il ment.",
+   661→        content: P(
+   662→          "Trois miroirs cassés produisent la quasi-totalité des effondrements d’estime. <strong>Un — le regard des autres :</strong> un jury variable, jamais clos ; les mêmes actes reçoivent des verdicts opposés selon la salle, l’humeur, l’intérêt de chacun — bâtir sa valeur sur un tribunal aussi instable garantit l’instabilité. <strong>Deux — la comparaison :</strong> elle mesure l’intérieur d’un — vos doutes, vos nuits, vos échecs — contre l’extérieur des autres — leur vitrine, leurs réussites affichées, leurs images choisies ; la comparaison est un calcul déformé par construction, jamais un relevé honnête. <strong>Trois — la performance :</strong> la valeur indexée au rendu — celui qui ne produit plus ne vaudrait plus ; le chômage, la maladie, l’âge deviennent des condamnations d’être, alors qu’ils sont des situations.",
+   663→          "Le mécanisme commun, à retenir : ces trois miroirs rendent votre valeur dépendante de variables que vous ne contrôlez pas — l’humeur d’autrui, la vitrine d’autrui, le rendu du jour. Une valeur dépendante est une valeur prisonnière : elle monte avec les likes et s’écroule avec un silence. Exemple concret : la publication sans réponse, ou la réunion où votre phrase n’a pas été relevée — rien d’objectif n’a changé, la source de mesure a juste affiché son vrai prix : zéro fiabilité.",
+   664→          "<em>Micro-instruction :</em> écrivez le miroir dominant — regard, comparaison ou performance — et la dernière situation où il a tranché votre valeur sans preuve. Ce diagnostic guidera tout le reste : on ne recadre pas une phrase au hasard, on la recadre dans le miroir qui l’a produite."
+   665→        ),
+   666→      },
+   667→      {
+   668→        t: "00:40 — 00:55",
+   669→        title: "Le miroir divin : quatre déclarations à l’épreuve",
+   670→        objective:
+   671→          "À la fin de ce bloc, vous connaissez quatre déclarations coraniques sur votre valeur et savez les distinguer de l’orgueil.",
+   672→        content: P(
+   673→          "Le miroir que Dieu tient ne se devine pas : il se cite. Quatre déclarations, à l’épreuve de votre semaine. <blockquote>« Nous avons honoré les fils d’Adam. » (17:70)</blockquote> L’honneur est donné au genre humain entier, avant toute performance : il n’est pas gagné, donc il ne peut pas être perdu par un échec de rendu. <blockquote>« Allah n’impose à une âme que selon sa capacité. » (2:286)</blockquote> La charge est calibrée par Celui qui connaît le mieux la capacité réelle : ce que vous portez n’est pas une preuve de faiblesse, c’est une mesure prise par une science plus juste que la vôtre. <blockquote>« Et Nous avons élevé pour toi ton renom. » (94:4)</blockquote> La considération est un don annoncé, pas un verdict à arracher au jury humain.",
+   674→          "Et la déclaration centrale du protocole : <blockquote>« Quiconque accomplit une action bonne, croyant homme ou femme, Nous lui ferons vivre une vie bonne. Et Nous rétribuerons selon le meilleur de ce qu’ils faisaient. » (16:97)</blockquote> La vie bonne est liée à la foi et à l’action, pas au rang social, pas au rendu spectaculaire — et la rétribution se prend au meilleur acte, pas au pire : Dieu compte autrement que le miroir cassé.",
+   675→          "Une distinction à tenir ferme : cette estime n’est pas l’orgueil. L’orgueil compare et se hisse ; l’estime ici ne compare pas — elle reçoit un rang donné gratuitement et le vérifie dans les faits. L’humilité, elle non plus, n’est pas le dénigrement de soi : dire de soi plus mal que réalité n’est pas humilité, c’est une autre forme d’injustice. <em>Micro-instruction :</em> recopiez les quatre déclarations en tête de votre journal des preuves."
+   676→        ),
+   677→      },
+   678→      {
+   679→        t: "00:55 — 01:10",
+   680→        title: "Pratique guidée : méditer ce que Dieu dit de vous",
+   681→        objective:
+   682→          "À la fin de ce bloc, vous savez mener seul la méditation du miroir intérieur et produire votre premier recadrage écrit.",
+   683→        content: P(
+   684→          "Pratique guidée, quinze minutes, sur la phrase de dévalorisation notée à l’ouverture. Assis, dos droit, la feuille devant vous, stylo prêt — cette pratique écrit, elle ne rôde pas.",
+   685→          "Le déroulé : <strong>1.</strong> Trois minutes de respiration quatre-six, épaules relâchées — le corps posé avant la phrase traitée. <br> <strong>2.</strong> Relisez votre phrase de dévalorisation, une fois, à voix intérieure ; notez le miroir cassé qui la prononce — regard, comparaison, performance. <br> <strong>3.</strong> Lecture lente, deux fois, du verset 16:97 en traduction, au rythme de l’expiration ; laissez la condition se préciser : foi et action bonne, rien d’autre exigé. <br> <strong>4.</strong> Réécrivez la phrase de dévalorisation en réponse alignée au verset : la charge réelle d’un côté — ce qui est factuel et traitable — et le rang donné de l’autre ; la réécriture se fait sur le papier, jamais dans la tête. <br> <strong>5.</strong> Répétez le fragment « Nous lui ferons vivre une vie bonne », sept fois, au rythme de l’expiration. <br> <strong>6.</strong> Une note de deux lignes : l’intensité de la phrase avant, l’intensité après, et le fait réel — si petit soit-il — qui soutient la réécriture.",
+   686→          "Le critère de réussite est précis : une réécriture honnête contient toujours un fait daté et une déclaration coranique. Une phrase d’auto-encouragement sans preuve ni verset n’est pas un recadrage, c’est un pansement qui tombera à la prochaine douche froide."
+   687→        ),
+   688→      },
+   689→      {
+   690→        t: "01:10 — 01:25",
+   691→        title: "La voix critique : la reconnaître, lui répondre",
+   692→        objective:
+   693→          "À la fin de ce bloc, vous savez identifier la voix critique, nommer ses mensonges récurrents et lui répondre en deux temps.",
+   694→        content: P(
+   695→          "La voix critique a une signature : elle parle au « tu », elle généralise vite — « toujours », « jamais », « comme tout le monde » — et elle recycle trois mensonges de base. Premier mensonge : « tu es ce que tu produis » — votre valeur serait votre dernier rendu. Deuxième : « tout le monde fait mieux que toi » — calcul du comparateur, vitrine contre coulisses. Troisième : « il est trop tard » — votre historique serait un verdict définitif. Reconnaître la signature est la première défense : une voix qui généralise n’est pas un relevé de vérité, c’est un miroir cassé qui parle.",
+   696→          "La réponse se fait en deux temps, toujours par écrit. Temps un : nommer la voix — « c’est le miroir de la comparaison qui parle », en une ligne. Temps deux : répondre par le couple complet — une déclaration du miroir divin, et un fait daté qui l’atteste : « Allah n’impose à une âme que selon sa capacité (2:286) — hier, j’ai tenu ce dossier avec ce que j’avais ». La déclaration sans fait est un slogan ; le fait sans déclaration est un chiffre sans sens : l’estime se reconstruit par le couple.",
+   697→          "Ce que ce travail n’est pas : ni déni des défauts, ni auto-complaisance. Le miroir divin ne dit pas que tout est parfait chez vous ; il remet les défauts à leur place — des charges à travailler, listées, datées — et il retire à la critique son pouvoir d’identité. <em>Micro-instruction :</em> écrivez les trois mensonges que votre voix recycle le plus, avec vos formulations exactes."
+   698→        ),
+   699→      },
+   700→      {
+   701→        t: "01:25 — 01:35",
+   702→        title: "Pause — une marche sans téléphone",
+   703→        objective:
+   704→          "À la fin de ce bloc, votre corps a pratiqué la marche d’observation et vous savez attraper les comparaisons en plein vol.",
+   705→        content: P(
+   706→          "Dix minutes de pause, conçues comme un exercice d’observation déguisé : une marche, sans téléphone, dans la pièce, le couloir ou le quartier selon la place disponible. Pas de but, pas de podcast, pas de messages — la marche est nue.",
+   707→          "Le déroulé : <strong>1.</strong> Marchez au rythme naturel, regard souple, sans ralentir ni accélérer. <br> <strong>2.</strong> Attrapez les comparaisons en plein vol : dès qu’une pensée mesure — untel, son avancement, son confort, son image — nommez-la en silence : « comparaison ». Ne la discutez pas, nommez-la et revenez au pas. <br> <strong>3.</strong> Au retour, une ligne : combien de prises, et laquelle a pesé le plus.",
+   708→          "La ligne notée vous a probablement surpris : les comparaisons courent en continu, et la marche sans distraction les expose toutes. C’est exactement le but — on ne répare pas ce qu’on ne voit pas. Cette micro-pratique se réutilise telle quelle dans le plan de vingt et un jours : trois minutes de marche-observation quand la comparaison commence, le nommage comme seul outil. Le corps apprend au calme ce que la journée chargée rejouera sans prévenir."
+   709→        ),
+   710→      },
+   711→      {
+   712→        t: "01:35 — 01:50",
+   713→        title: "Votre plan 21 jours — le journal des preuves",
+   714→        objective:
+   715→          "À la fin de ce bloc, vous repartez avec un plan de trois semaines écrit où chaque jour produit une déclaration, un fait et une action.",
+   716→        content: P(
+   717→          "Semaine un — la déclaration et le fait : chaque matin, une déclaration du miroir divin — les quatre en rotation — et, chaque soir, un fait qui l’atteste, daté et court : « j’ai aidé untel », « j’ai tenu la séance malgré la fatigue ». Une ligne par jour, pas plus : le format court est celui qui se tient.",
+   718→          "Semaine deux — le recadrage et l’action : à chaque phrase de dévalorisation notée, le recadrage écrit en deux temps — nommer le miroir, répondre par le couple déclaration plus fait. Et une action bonne réelle par jour, petite et précise, en écho direct au verset 16:97 : la vie bonne suit les actes, donc on sème des actes. Ce sont les preuves du mois prochain que vous écrivez aujourd’hui.",
+   719→          "Semaine trois — la consolidation : le journal passe à trois lignes — déclaration, fait, action — et la règle de relance s’écrit : un jour manqué ne se rattrape pas, le lendemain reprend. Le jalon final : relire la phrase d’ouverture de la séance, relire les vingt et un jours, puis écrire trois lignes honnêtes — quel miroir a perdu du terrain, ce qui n’a rien fait, ce que vous gardez.",
+   720→          "Le critère de suite : si l’auto-dévalorisation reste massive et occupe la vie — sommeil, relations, travail — l’accompagnement psychothérapeutique s’ajoute au protocole ; l’estime profondément blessée par un passé lourd se soigne avec des moyens, pas avec de la volonté."
+   721→        ),
+   722→      },
+   723→      {
+   724→        t: "01:50 — 02:00",
+   725→        title: "Questions-réponses et clôture",
+   726→        objective:
+   727→          "À la fin de ce bloc, vos questions reçoivent des réponses franches et vous savez quoi faire dès demain matin.",
+   728→        content: P(
+   729→          "Trois questions récurrentes, en réponses franches. « Et si j’ai réellement des défauts, des échecs, des fautes ? » — le miroir divin ne les nie pas : il les déplace — des charges à travailler, listées et datées, jamais une identité ; l’acte se corrige, l’âme ne se condamne pas. « Est-ce que ce travail contredit la tawba et l’humilité ? » — non : reconnaître un acte fautif n’autorise pas à condamner la personne ; la tawba traite l’acte, le miroir répare l’estime, les deux protocoles se complètent sans se marcher dessus. « Et si les gens continuent à me dévaloriser ? » — leur verdict reste un miroir cassé ; vous pouvez poser des limites concrètes et laisser la valeur au seul tribunal qui ne ment pas.",
+   730→          "Clôture. Vous repartez avec trois choses : votre miroir cassé dominant identifié, un premier recadrage écrit selon la méthode — déclaration, fait — et un plan daté de vingt et un jours, journal des preuves compris. L’estime de soi ne se reconstruit pas en se répétant qu’on vaut quelque chose : elle se reconstruit en changeant de source de mesure et en rassemblant ce que la nouvelle source dit vrai. Demain matin : une déclaration. Demain soir : un fait. Le replay reste disponible trente jours ; refaites la pratique guidée sur une seconde phrase dès la première semaine."
+   731→        ),
+   732→      },
+   733→    ],
+   734→    bonus: [
+   735→      "Le PDF feuille de route 21 jours : les quatre déclarations traduites, le journal des preuves et le protocole de recadrage.",
+   736→      "L’audio guidé de la méditation du miroir intérieur (15 minutes), à refaire sur une nouvelle phrase dès la semaine une.",
+   737→      "La checklist hebdomadaire : déclarations tenues, faits datés, actions bonnes, comparaisons attrapées.",
+   738→      "Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.",
+   739→    ],
+   740→    upsellFormation: "formation-1-musulman",
+   741→    upsellNote:
+   742→      "La formation F1 « Méditer le Coran — Musulman » prolonge ce réapprentissage sur 24 épisodes guidés, pour ancrer la méditation coranique dans toute la vie spirituelle.",
+   743→  },
+   744→];
+   745→

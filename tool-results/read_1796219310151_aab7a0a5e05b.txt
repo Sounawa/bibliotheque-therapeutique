@@ -1,0 +1,222 @@
+   379→  {
+   380→    slug: "mc-culpabilite-tawba-trois-actes",
+   381→    title: "Culpabilité : la Tawba en trois actes",
+   382→    tagline: "Deux heures pour transformer le remords en réparation, arrêter la rumination et déposer le poids du passé.",
+   383→    pillar: "coeur",
+   384→    audience: "Adultes musulmans en quête d’apaisement",
+   385→    duration: 2,
+   386→    price: 39,
+   387→    method: "Protocoles R + K — Tawba en trois actes, Le Poids du Passé (39:53)",
+   388→    promise:
+   389→      "Une séance complète sur la culpabilité : distinguer le remords qui construit de la rumination qui broie, comprendre ce que la tawba ouvre en trois actes, et traiter le poids du passé par écrit. Vous repartez avec une lettre en trois colonnes, une réparation engagée et un plan de vingt et un jours. Garde posé d’entrée : quand la culpabilité devient obsessionnelle, elle relève d’un accompagnement, pas d’un effort de volonté.",
+   390→    outcomes: [
+   391→      "Trier votre culpabilité en trois catégories : remords sain, rumination sans acte, honte identitaire.",
+   392→      "Expliquer les trois actes de la tawba et les répartir entre droits d’Allah et droits des gens.",
+   393→      "Rédiger la lettre des trois colonnes pour un passé précis, sans minimiser ni vous écraser.",
+   394→      "Conduire une réparation réelle : nommer, reconnaître, compenser, à la mesure du possible.",
+   395→      "Installer 21 jours d’actes au lieu de ruminations, avec une règle anti-rumination et un critère de passage vers l’accompagnement.",
+   396→    ],
+   397→    forWho:
+   398→      "Adultes musulmans qui portent un passé lourd — actes regrettés, paroles non réparées, dossiers qui tournent la nuit — et qui veulent transformer le sentiment en démarche. Aucun jugement dans cette salle : le verset fondateur s’adresse précisément à ceux qui se sont fait du tort. Ce n’est pas pour vous si la culpabilité est devenue obsessionnelle — confession répétée sans fin sur le même point, scrupules qui bloquent la prière et la vie quotidienne — : c’est un trouble du scrupule qui demande un accompagnement spécialisé d’abord ; cette séance peut ensuite s’y ajouter.",
+   399→    segments: [
+   400→      {
+   401→        t: "00:00 — 00:15",
+   402→        title: "Ouverture — remords ou rumination ?",
+   403→        objective:
+   404→          "À la fin de ce bloc, vous avez le cadre de la séance et votre dossier de culpabilité le plus lourd est posé par écrit.",
+   405→        content: P(
+   406→          "Le cadre de la séance tient en deux phrases. La culpabilité n’est pas votre ennemie : c’est la conscience qui signale qu’un acte a blessé — elle devient ennemie quand elle tourne en boucle sans jamais produire d’acte. La tawba n’est pas un sentiment à prolonger : c’est un protocole en trois actes, et le Protocole R — la Tawba en trois actes, appuyé sur le verset 39:53 — va la rendre praticable, avec le Protocole K — le Poids du Passé — pour trier ce que vous portez encore.",
+   407→          "Une limite posée d’entrée : si la culpabilité est devenue obsessionnelle — confession répétée sans fin sur le même péché, scrupules qui bloquent la vie quotidienne, incapacité de fonctionner — c’est un trouble du scrupule qui relève d’un accompagnement, pas d’un effort de volonté. Ce travail peut alors s’ajouter au soin, jamais le remplacer.",
+   408→          "Premier geste, maintenant : écrivez en une phrase le dossier qui vous occupe le plus — sans adjectifs qui jugent, juste les faits : qui, quoi, quand. Ne détaillez pas encore ; une phrase suffit. Ce dossier est votre matériel de travail pour la lettre des trois colonnes, et il restera votre document : ce que l’on écrit cesse de tourner, ce que l’on nomme peut enfin être traité acte par acte."
+   409→        ),
+   410→      },
+   411→      {
+   412→        t: "00:15 — 00:30",
+   413→        title: "Le triple tri : remords, rumination, honte",
+   414→        objective:
+   415→          "À la fin de ce bloc, vous savez classer votre culpabilité dans l’une des trois cases et connaître l’action que chacune appelle.",
+   416→        content: P(
+   417→          "Trois réalités partagent le même nom courant et demandent des voies différentes. Le remords sain dit : « j’ai fait quelque chose de mal » — il est daté, il pousse à l’acte, et il se dissout une fois la tawba faite et la réparation engagée. La rumination dit le même contenu sans jamais produire d’acte : elle rejoue la scène en boucle, ajoute des variantes, et son seul produit est l’épuisement — c’est une punition que l’on s’inflige au lieu d’accomplir la réparation. La honte, enfin, ne parle plus de l’acte mais de la personne : « je suis mauvais » — elle attaque l’identité, et elle est fausse théologiquement : l’acte est condamnable, pas l’âme que Dieu a créée et à qui Il propose Son pardon.",
+   418→          "Le test de tri, à faire sur votre dossier : <strong>1.</strong> est-ce que mes pensées sur ce dossier produisent un acte concret cette semaine ? <br> <strong>2.</strong> est-ce que la même scène est rejouée sans nouvelle information ? <br> <strong>3.</strong> est-ce que je parle de l’acte ou de mon être ? <br> La case un appelle la tawba ; la case deux appelle le protocole anti-rumination de cette séance ; la case trois appelle le recadrage par le verset — et parfois un accompagnement quand elle occupe tout le terrain.",
+   419→          "Selon le sens du hadith rapporté par at-Tirmidhî, tout fils d’Adam péche, et les meilleurs parmi les repentants sont les meilleurs des pécheurs revenus — non les plus immaculés. La règle du terrain découle de là : ce n’est pas l’intensité du sentiment qui mesure la tawba, c’est le changement de direction. <em>Micro-instruction :</em> écrivez la case de votre dossier et l’action que cette case appelle."
+   420→        ),
+   421→      },
+   422→      {
+   423→        t: "00:30 — 00:50",
+   424→        title: "39:53 : la tawba en trois actes",
+   425→        objective:
+   426→          "À la fin de ce bloc, vous connaissez les trois actes de la tawba et la répartition entre droits d’Allah et droits des gens.",
+   427→        content: P(
+   428→          "Le verset qui ouvre tout le protocole : <blockquote>« Dis : Ô Mes serviteurs qui avez été injustes envers eux-mêmes, ne désespérez pas de la miséricorde d’Allah. Allah pardonne tous les péchés. C’est Lui le Pardonneur, le Très Miséricordieux. » (39:53)</blockquote>",
+   429→          "Le verset a un contexte connu : selon le sens du hadith rapporté par al-Bukhârî et Muslim, il fut révélé à propos d’un homme qui avait tué cent âmes — et le texte visé ne dit pas « certains péchés », il dit tous. Il s’adresse à ceux qui se sont fait du tort à eux-mêmes : la porte s’ouvre depuis l’intérieur de la faute, pas depuis une absence de faute.",
+   430→          "La tawba classique se décrit en trois actes, et le protocole les rend concrets. <strong>Acte un — l’arrêt et le regret :</strong> le sentiment ne compte que s’il produit un arrêt immédiat ; le regret est un acte de décision, pas un état à prolonger. <strong>Acte deux — l’abandon :</strong> sortir du péché dans l’instant, sans négociation de calendrier, avec les moyens du terrain — changer de lieu, de téléphone, de compagnie si nécessaire. <strong>Acte trois — la résolution ferme :</strong> la décision de ne pas revenir, écrite, avec le plan de relance pour le jour de rechute — la rechute relance le protocole, elle ne le vide pas.",
+   431→          "Et la répartition capitale : les droits d’Allah se traitent par la tawba directe ; les droits des gens exigent la réparation — rendre, excuser, compenser. Le pardon d’Allah ne remplace pas la dette humaine ; il la rend supportable et possible. <em>Micro-instruction :</em> écrivez pour votre dossier la répartition — ce qui relève d’Allah, ce qui relève des gens."
+   432→        ),
+   433→      },
+   434→      {
+   435→        t: "00:50 — 01:10",
+   436→        title: "Pratique guidée : la lettre des trois colonnes",
+   437→        objective:
+   438→          "À la fin de ce bloc, vous avez transformé votre dossier le plus lourd en un document en trois colonnes avec un acte daté.",
+   439→        content: P(
+   440→          "Pratique guidée, vingt minutes, sur le dossier noté à l’ouverture. Assis, papier en main, sans téléphone. Le principe : la rumination tourne parce qu’elle n’a pas de format borné — la lettre en donne un, et le format fait le soin.",
+   441→          "Le déroulé : <strong>1.</strong> Trois minutes de respiration quatre-six, épaules relâchées — on n’écrit pas sous charge, on écrit après avoir posé le corps. <br> <strong>2.</strong> Colonne un — les faits : ce qui s’est passé, en phrases courtes, sans adjectifs de jugement ni récits des pensées de l’autre ; cinq lignes maximum. <br> <strong>3.</strong> Colonne deux — la tawba : les trois actes pour ce dossier — l’arrêt déjà fait ou à faire, l’abandon concret avec ses moyens, la résolution écrite et le plan de relance. <br> <strong>4.</strong> Colonne trois — la réparation ou le dépôt : l’acte envers la personne si elle est atteignable ; sinon une compensation — ṣadaqa, bienfait en son nom ; et à part, la liste de ce qui ne relève d’aucun acte : les rejeux de la rumination, déposés explicitement par écrit. <br> <strong>5.</strong> Fermez par une munājāt de trois lignes : nommez l’acte, demandez le pardon, remerciez pour la porte ouverte — puis relisez la colonne trois : ce qui y reste est traitable, ce qui est déposé est déposé.",
+   442→          "Vérification finale : votre document contient-il au moins un acte daté — cette semaine ? Si oui, le protocole est lancé ; si non, le dossier est encore un sentiment. La tawba se reconnaît à son calendrier, pas à son niveau de larmes."
+   443→        ),
+   444→      },
+   445→      {
+   446→        t: "01:10 — 01:25",
+   447→        title: "Le poids du passé : droits d’Allah, droits des gens",
+   448→        objective:
+   449→          "À la fin de ce bloc, vous savez traiter les dossiers anciens et bloquer la rumination par une règle simple et tenable.",
+   450→        content: P(
+   451→          "Le Protocole K — le Poids du Passé — s’applique aux dossiers qui datent. Trois cas reviennent. Le passé récent et actif : tawba complète plus réparation directe. La personne injoignable — disparue, éloignée, introuvable : la réparation se déporte — ṣadaqa à son nom, bienfait réel rendu à quelqu’un d’autre, lettre d’excuse écrite et jamais envoyée si l’envoi blesserait. Le passé très ancien, y compris d’avant la pratique religieuse ou d’enfance : ce qu’on ne pouvait pas savoir ne se juge pas avec la conscience d’aujourd’hui ; la tawba s’applique au regret sincère, et l’énergie passe dans le bien présent.",
+   452→          "La rumination, ensuite, se bloque par une règle simple : l’heure de souci. Quinze minutes par jour, à heure fixe, pour traiter le dossier par écrit — en colonnes, pas en cercle ; le reste de la journée, la pensée est renvoyée à cette heure. La règle paraît étrange et elle fonctionne : la rumination exige l’illégalité de l’horloge pour tourner ; bornée, elle devient un travail. Et un rappel théologique ferme : selon le sens du hadith rapporté par Muslim, celui qui se repent sincèrement d’un péché est comme celui qui n’en a pas — repasser la tawba sur un dossier déjà clos relève du scrupule, non de la dévotion.",
+   453→          "La limite sérieuse, répétée : si les confessions se répètent sans fin sur le même point, si la vie quotidienne se bloque, l’accompagnement spécialisé précède l’effort de volonté — le scrupule est un trouble connu, et il se soigne. <em>Micro-instruction :</em> fixez l’heure exacte de votre heure de souci, à partir de demain."
+   454→        ),
+   455→      },
+   456→      {
+   457→        t: "01:25 — 01:35",
+   458→        title: "Pause — déposer la plume",
+   459→        objective:
+   460→          "À la fin de ce bloc, votre corps est posé après l’écriture et vous savez clôturer une séance de travail sur le passé sans la rouvrir.",
+   461→        content: P(
+   462→          "Dix minutes de pause, après l’effort d’écriture : le travail sur le passé fatigue, et la clôture d’une séance s’apprend comme son ouverture. On ne relit pas la lettre, on ne la partage pas maintenant, on ne la photocopie pas dans la tête. La séance est close ; la pause le prouve au corps.",
+   463→          "Le déroulé : <strong>1.</strong> Levez-vous, plume posée, feuilles retournées face contre table — un geste concret de dépôt. <br> <strong>2.</strong> Marchez trois minutes, au rythme naturel, sans destination. <br> <strong>3.</strong> Buvez de l’eau lentement, par petites gorgées. <br> <strong>4.</strong> Une formule légère d’istighfār, trois fois, sans comptage anxieux ni rejeu du dossier : la demande de pardon se fait sans rouvrir les colonnes. <br> <strong>5.</strong> Au retour, une ligne : ce que je laisse ce soir à la colonne trois — nommez-le une fois, puis laissez-le à son heure fixée.",
+   464→          "Cette micro-pause s’exporte telle quelle après chaque séance de travail sur le passé : le corps doit savoir qu’une séance a une fin, sinon l’esprit la prolonge en toute la nuit. Le dépôt concret — la feuille retournée, la marche, l’eau — est exactement ce que le plan de vingt et un jours réutilisera."
+   465→        ),
+   466→      },
+   467→      {
+   468→        t: "01:35 — 01:50",
+   469→        title: "Votre plan 21 jours — agir au lieu de ruminer",
+   470→        objective:
+   471→          "À la fin de ce bloc, vous repartez avec un plan de trois semaines écrit où chaque rumination possible a un acte qui la remplace.",
+   472→        content: P(
+   473→          "Semaine un — la tawba réelle et la lettre. Une tawba complète sur un point précis : les trois actes, datés, écrits. Puis la lettre des trois colonnes sur votre dossier principal, refaite au propre. Et l’heure de souci installée : quinze minutes, heure fixe, format borné. Objectif de la semaine : que chaque rejeu de rumination ait un renvoi — à l’heure fixe ou à la colonne trois.",
+   474→          "Semaine deux — la réparation. Engagez l’acte concret envers la personne atteignable : l’excuse en trois phrases, la restitution, la compensation ; ou le déport pour la personne injoignable — ṣadaqa à son nom, bienfait réel. Une seule réparation à la fois : la qualité passe avant la liste. Chaque acte fini se note au journal — ce sont les preuves accumulées qui font descendre la rumination, pas les résolutions.",
+   475→          "Semaine trois — la consolidation. La ṣadaqa régulière prend sa place — petite et fixe. La règle de relance s’écrit pour la rechute : si le péché revient, la tawba se refait sans abîme, en un jour, avec les mêmes trois actes. Le jalon final : relire la lettre du début et les vingt et un jours, puis écrire trois lignes honnêtes — ce qui est réellement réparé, ce qui reste à faire, ce qui a été déposé pour de bon.",
+   476→          "Le critère médical, posé en clair : si le scrupule bloque toujours la vie — prière refaite sans fin, confession répétée, insomnie d’auto-accusation — le rendez-vous spécialisé précède tout ajustement. C’est la voie lucide, pas l’échec."
+   477→        ),
+   478→      },
+   479→      {
+   480→        t: "01:50 — 02:00",
+   481→        title: "Questions-réponses et clôture",
+   482→        objective:
+   483→          "À la fin de ce bloc, vos questions reçoivent des réponses franches et vous savez quoi faire dès demain matin.",
+   484→        content: P(
+   485→          "Trois questions récurrentes, en réponses franches. « Comment savoir si c’est vraiment pardonné ? » — la tawba acceptée se reconnaît à ses signes, pas à un reçu : la direction a changé, les moyens ont bougé, la vie avance ; attendre la sensation de pardon, c’est réinstaller la rumination sous un autre nom. « On ne peut pas se pardonner soi-même, alors ? » — juste : le pardon ne vous vient pas de vous ; votre travail est l’acte, le dépôt et la réparation — le verdict appartient à Allah, et le verset l’a déjà annoncé du côté de la miséricorde. « Et le péché majeur ? » — le verset 39:53 dit tous les péchés ; la porte n’est pas graduée selon la taille de la faute, elle est ouverte selon la condition du cœur qui revient.",
+   486→          "Clôture. Vous repartez avec un triple tri écrit, les trois actes de la tawba appliqués à un dossier réel, une lettre en trois colonnes, une heure de souci fixée et un plan daté de vingt et un jours. La culpabilité ne se dissout pas par la volonté de ne plus y penser : elle se transforme en actes, puis elle n’a plus d’objet. Demain : la tawba écrite, puis l’heure de souci. Le replay reste disponible trente jours ; refaites la lettre des trois colonnes sur un second dossier dès la semaine deux."
+   487→        ),
+   488→      },
+   489→    ],
+   490→    bonus: [
+   491→      "Le PDF feuille de route 21 jours : les trois actes de la tawba, la lettre en trois colonnes et la règle de l’heure de souci.",
+   492→      "L’audio guidé de la lettre des trois colonnes (20 minutes), à refaire sur un second dossier dès la semaine deux.",
+   493→      "La checklist hebdomadaire : actes de tawba, réparations engagées, ruminations renvoyées à l’heure fixe.",
+   494→      "Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.",
+   495→    ],
+   496→    upsellFormation: "formation-1-musulman",
+   497→    upsellNote:
+   498→      "La formation F1 « Méditer le Coran — Musulman » reprend cette méthode sur 24 épisodes guidés, dont un trésor de versets dédié à la culpabilité et au pardon.",
+   499→  },
+   500→
+   501→  /* ————————————————— 5. Deuil — Protocole F (12:86, 93:4-5) ————————————————— */
+   502→  {
+   503→    slug: "mc-deuil-mer-de-l-ame",
+   504→    title: "Deuil : traverser la mer de l’âme",
+   505→    tagline: "Deux heures pour traverser le chagrin sans le nier ni l’étouffer, avec le protocole de la Mer de l’Âme.",
+   506→    pillar: "coeur",
+   507→    audience: "Adultes musulmans en quête d’apaisement",
+   508→    duration: 2,
+   509→    price: 39,
+   510→    method: "Protocole F — La Mer de l’Âme (12:86, 93:4-5)",
+   511→    promise:
+   512→      "Une séance sobre pour vivre le deuil avec son cadre : le droit au chagrin, la distinction entre chagrin déposé devant Allah et plainte contre le décret, et les rituels qui maintiennent le lien avec le défunt sans figer la vie. Vous repartez avec la munājāt du chagrin et un plan de vingt et un jours. Garde répété d’entrée : cette masterclass ne remplace ni un médecin ni un psychothérapeute quand les signaux d’alerte sont là.",
+   513→    outcomes: [
+   514→      "Nommer votre phase de deuil et les vagues qui la déclenchent : dates, objets, lieux, rêves.",
+   515→      "Distinguer le chagrin déposé devant Allah, la plainte contre le décret et le désespoir qui demande du soin.",
+   516→      "Pratiquer la munājāt du chagrin en quinze à vingt minutes, seul, sans mise en scène.",
+   517→      "Mettre en place trois rituels de souvenir : invocation régulière, ṣadaqa au nom du défunt, mémoire choisie.",
+   518→      "Repérer les signaux qui imposent un suivi médical avant tout protocole — et savoir vers qui tourner.",
+   519→    ],
+   520→    forWho:
+   521→      "Adultes musulmans endeuillés — récemment ou depuis des années — qui veulent traverser le chagrin avec un cadre, sans qu’on leur demande de « bien aller » trop vite. La séance ne suppose ni date précise de perte ni récit public : tout se fait par écrit, pour soi. Ce n’est pas pour vous si la perte s’accompagne d’un effondrement installé — anhédonie depuis plus de trois semaines, fonctionnement cassé, idées noires même passagères — sans suivi : le rendez-vous médical ou psychothérapeutique précède cette séance ; les deux peuvent ensuite avancer ensemble.",
+   522→    segments: [
+   523→      {
+   524→        t: "00:00 — 00:10",
+   525→        title: "Ouverture — le chagrin n’est pas une panne de foi",
+   526→        objective:
+   527→          "À la fin de ce bloc, vous connaissez le cadre de la séance, ses garde-fous, et vous avez posé par écrit ce que la perte a laissé.",
+   528→        content: P(
+   529→          "Le cadre de la séance, posé dès la première minute. Le deuil n’est pas une panne de foi : c’est le prix réel d’un lien réel — et le Coran n’a jamais demandé de ne pas chagriner ; il a demandé de ne pas désespérer. Le Protocole F — la Mer de l’Âme, construit sur le verset 12:86 et la promesse de 93:4-5 — vous apprend à traverser : nommer la vague, déposer le chagrin au bon destinataire, maintenir le lien avec le défunt par des rituels qui ne figent pas la vie.",
+   530→          "Le garde-fou, avant tout le reste : cette masterclass ne remplace pas un suivi médical ou psychothérapeutique. Si le plaisir des choses a disparu depuis plus de trois semaines, si le sommeil, l’appétit ou le travail ne tiennent plus, ou si des idées noires sont passées — même une seule fois — le rendez-vous médical précède tout protocole. C’est un critère de lucidité, pas un aveu d’échec : la méthode coranique prend les moyens, tous.",
+   531→          "Premier geste, maintenant : écrivez en une phrase ce que la perte a laissé — un vide précis si vous pouvez : les appels du matin, la voix dans la maison, le numéro que l’on ne compose plus. Pas d’analyse, une donnée. Cette phrase ouvrira la munājāt du chagrin dans la pratique guidée, et elle sera relue au jour vingt et un pour mesurer ce qui a bougé réellement."
+   532→        ),
+   533→      },
+   534→      {
+   535→        t: "00:10 — 00:30",
+   536→        title: "Ce que le deuil fait au cœur et au corps",
+   537→        objective:
+   538→          "À la fin de ce bloc, vous savez décrire vos vagues de deuil et trier le chagrin permis de la plainte et du désespoir.",
+   539→        content: P(
+   540→          "Le deuil ne suit pas des étapes en ligne droite : il avance en vagues. Une date approche, un objet surgit, une chanson passe, un rêve s’ouvre — et la vague déferle, même des années après. Ce n’est pas une régression : c’est la forme normale du chagrin. Le corps, lui, porte sa part — sommeil cassé, appétit flottant, fatigue sans cause, maladies banales qui s’installent. Savoir cela évite un double piège : se croire anormal quand on est normal, ou croire qu’une vague qui revient veut dire que rien n’a avancé.",
+   541→          "Le cadre religieux est précis, et il libère plus qu’il ne pèse. À la mort de son fils Ibrāhīm, selon le sens du hadith rapporté par al-Bukhârî, le Prophète ﷺ a dit en substance : le cœur s’attriste, l’œil verse des larmes, et nous ne disons que ce qui agrée le Seigneur. Les larmes sont permises, l’attristement est humain ; ce qui est retiré, c’est autre chose. Trois formes à trier : <strong>1.</strong> le chagrin déposé devant Allah — permis, encouragé même, quand il s’exprime en invocation ; <br> <strong>2.</strong> la plainte contre le décret — à retirer, car elle accuse Celui qui donne et reprend avec sagesse ; <br> <strong>3.</strong> le désespoir — interdit, et signal d’accompagnement quand il s’installe.",
+   542→          "<em>Micro-instruction :</em> écrivez vos trois déclencheurs de vague — une date, un objet, un lieu par exemple — et la case où votre chagrin se tient le plus souvent. Ce que l’on nomme se traverse ; ce qui reste flou déborde à l’improviste."
+   543→        ),
+   544→      },
+   545→      {
+   546→        t: "00:30 — 00:50",
+   547→        title: "Yaʿqūb : dire le chagrin au bon destinataire",
+   548→        objective:
+   549→          "À la fin de ce bloc, vous savez distinguer la patience admirable de la répression du chagrin, et vous avez votre verset d’ancrage.",
+   550→        content: P(
+   551→          "Le modèle de la séance est un prophète en deuil depuis des décennies. <blockquote>« Il dit : je ne me plains qu’à Allah de mon chagrin et de ma douleur, et je sais de la part d’Allah ce que vous ne savez pas. » (12:86)</blockquote> Yaʿqūb a perdu Yūsuf, il pleure jusqu’à perdre la vue — et il reste un prophète. Le Coran ne corrige pas ses larmes ; il corrige la destination : le chagrin remonte vers Allah, il ne se répand pas en accusations contre le décret.",
+   552→          "C’est le sens de la patience admirable — ṣabr jamīl — que Yaʿqūb revendique lui-même : une patience sans plainte contre Dieu, pas une patience sans chagrin. La distinction est capitale pour tout endeuillé : on ne vous demande pas de ne rien sentir, on vous propose un canal. Le chagrin qui monte vers Allah nourrit la relation ; le chagrin qui tourne contre le décret, contre soi, ou contre les vivants use les trois à la fois.",
+   553→          "Et la promesse qui tient la mer entière : <blockquote>« La vie dernière est meilleure pour toi que la vie présente, et ton Seigneur te donnera bientôt ce qui te comblera. » (93:4-5)</blockquote> Ces versets adressés au Prophète ﷺ valent règle générale : la perte n’est pas le dernier mot du dossier. La mer de l’âme se traverse avec cette carte : on ne navigue pas contre les vagues, on traverse par étapes, avec un cap. <em>Micro-instruction :</em> écrivez le fragment que vous retiendrez comme ancre — 12:86 pour déposer, 93:5 pour tenir le cap."
+   554→        ),
+   555→      },
+   556→      {
+   557→        t: "00:50 — 01:10",
+   558→        title: "Pratique guidée : la munājāt du chagrin",
+   559→        objective:
+   560→          "À la fin de ce bloc, vous savez pratiquer seul la munājāt du chagrin, quinze à vingt minutes, sans mise en scène.",
+   561→        content: P(
+   562→          "Pratique guidée, quinze à vingt minutes, au moment calme de votre journée — le soir souvent, près d’une lumière douce. Assis, pieds au sol, mains ouvertes sur les cuisses. La munājāt est le dialogue confidentiel : pas de mise en scène, pas de longues préfaces ; on parle comme à Celui qui connaît déjà.",
+   563→          "Le déroulé : <strong>1.</strong> Trois minutes de respiration quatre-six, épaules relâchées — le corps d’abord, la parole ensuite. <br> <strong>2.</strong> Nommez la personne et le vide précis, une phrase : « ce qui me manque, c’est… » — reprenez la phrase écrite à l’ouverture. <br> <strong>3.</strong> Déposez trois mots restés non dits : ce que vous auriez voulu dire et n’avez pas eu le temps de dire — chacun en une phrase, sans rejeu de la scène. <br> <strong>4.</strong> Priez pour le défunt dans vos mots : le pardon, la lumière, la largeur de la demeure — en écho aux invocations rapportées du Prophète ﷺ, selon le sens du hadith rapporté par Muslim : « la paix sur vous, habitants des demeures croyantes », et la demande que Dieu tienne Sa promesse aux défunts. <br> <strong>5.</strong> Reprenez lentement le verset 12:86, sept fois, au rythme de l’expiration — le chagrin remonte vers son destinataire à chaque répétition. <br> <strong>6.</strong> Une note de deux lignes : l’état avant et après, et le mot non dit qui a pesé le plus.",
+   564→          "Règle de réalisme : certains soirs, il n’y aura rien à ressentir — la séance vaut quand même, parce que le canal est entretenu. Ce que l’on note n’est pas le score du chagrin, c’est le fait du dépôt."
+   565→        ),
+   566→      },
+   567→      {
+   568→        t: "01:10 — 01:25",
+   569→        title: "Traverser : rituels, vagues et souvenirs",
+   570→        objective:
+   571→          "À la fin de ce bloc, vous avez choisi vos trois rituels de souvenir et savez préparer vos dates à vagues.",
+   572→        content: P(
+   573→          "Traverser la mer ne veut pas dire oublier : le lien continue, mais il change de canal. Le protocole installe trois rituels de souvenir, choisis pour être tenables et non douloureux par excès : <strong>1.</strong> l’invocation régulière pour le défunt — après la prière, à un moment fixe, en vos mots ou avec les invocations rapportées ; <br> <strong>2.</strong> la ṣadaqa en son nom — un bienfait réel et continu, petite somme fixe, parce que l’invocation jointe au geste pèse plus que l’émotion seule ; <br> <strong>3.</strong> la mémoire choisie — un moment mensuel dédié : raconter une histoire, préparer un plat, revoir des photos à date fixée, jamais au fil des envies nocturnes.",
+   574→          "Les vagues se préparent : anniversaires, fêtes, dates d’hôpital — notez-les toutes au calendrier avec un plan simple pour chacune : un rituel prévu, une personne à joindre ce jour-là. Et les vivants : le deuil isole quand chacun pleure en silence ; un appel hebdomadaire à quelqu’un qui a connu la personne tient le pont. Reprendre la vie n’est pas une trahison — continuer à vivre, aimer, travailler, même rire, c’est rendre à celui qui est parti une vie qui n’a pas été annulée avec lui.",
+   575→          "<em>Micro-instruction :</em> choisissez vos trois rituels — un de chaque famille — et la première date à vague à préparer. Écrivez les trois dans le plan de vingt et un jours, ils en sont la colonne vertébrale."
+   576→        ),
+   577→      },
+   578→      {
+   579→        t: "01:25 — 01:35",
+   580→        title: "Pause — respirer au bord de la mer",
+   581→        objective:
+   582→          "À la fin de ce bloc, votre corps connaît la respiration étirée des nuits de deuil et vous savez la réutiliser les soirées lourdes.",
+   583→        content: P(
+   584→          "Dix minutes de pause, pensées comme un bord de mer : le deuil fatigue, et le corps a besoin d’un arrêt qui ne rouvre rien. Debout ou assis près d’une fenêtre, sans écran, sans photos, sans conversation sur la perte.",
+   585→          "Le déroulé : <strong>1.</strong> Respiration étirée, trois minutes : inspirez sur quatre temps, expirez sur huit si le souffle suit — l’expiration longue est le frein direct du système d’alerte, et les nuits de deuil en manquent. <br> <strong>2.</strong> Regard au loin, deux minutes, paupières souples — laisser les yeux reposer de ce qu’ils ont porté. <br> <strong>3.</strong> Marche lente, trois minutes, au rythme naturel. <br> <strong>4.</strong> Le verset du retour au fil des pas, une fois puis une fois encore, sans compter : « nous appartenons à Allah et c’est vers Lui que nous retournons » (2:156) — dit comme un rappel, pas comme une ordre. <br> <strong>5.</strong> Au retour, une ligne : le lieu où votre corps s’est le plus détendu.",
+   586→          "Cette pause se réutilise telle quelle les nuits d’insomnie de deuil, au lit, sans la marche : respiration étirée, la phrase du retour. Le corps apprend par répétition au calme ce qu’il rejouera aux heures lourdes."
+   587→        ),
+   588→      },
+   589→      {
+   590→        t: "01:35 — 01:50",
+   591→        title: "Votre plan 21 jours — traverser par étapes",
+   592→        objective:
+   593→          "À la fin de ce bloc, vous repartez avec un plan de trois semaines écrit, en étapes tenables, avec les rituels installés et le garde-fou rappelé.",
+   594→        content: P(
+   595→          "Semaine un — le canal du dépôt : la munājāt du chagrin cinq à sept fois sur la semaine, au moment calme ; le journal des vagues chaque soir, une ligne — la vague du jour, son déclencheur, son intensité sur dix. Aucune exigence de mieux : des données, et un canal ouvert.",
+   596→          "Semaine deux — les trois rituels : l’invocation régulière à heure fixe, la première ṣadaqa en son nom, le premier moment de mémoire choisi — daté, borné, avec quelqu’un si possible. Chaque rituel fini se note ; ce sont les pierres du chemin, pas des obligations de plus : si un rituel broie, il s’allège, il ne s’abandonne pas.",
+   597→          "Semaine trois — les vivants et le cap : un appel à quelqu’un qui a connu la personne, une sortie préparée à l’avance, et la première date à vague traitée selon son plan. Le jalon final : relire la phrase d’ouverture, relire les vingt et un jours, et écrire trois lignes honnêtes — ce qui a allégé la mer, ce qui n’a rien changé, ce que vous gardez.",
+   598→          "Le garde-fou, rappelé en clair au jalon final : si l’anhédonie persiste au-delà de trois semaines, si le fonctionnement ne revient pas, ou si des idées noires sont passées — le rendez-vous médical précède tout. La traversée prend les moyens ; c’est exactement ce que la méthode coranique demande : faire confiance, et agir."
+
+[showing lines 379-598 of 745; use offset=599 with limit to continue reading]

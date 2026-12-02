@@ -1,0 +1,312 @@
+   156→    tagline:
+   157→      "Trois heures pour apprendre à méditer sans dogme ni magie : body scan, respiration 4-6, bienveillance séculière — et un plan de 21 jours qui tient au-delà de la motivation.",
+   158→    pillar: "public",
+   159→    voie: "universel",
+   160→    pairSlug: "mc-dhikr-du-coeur-methode",
+   161→    audience: "Adultes de toute culture et conviction, sans prérequis religieux",
+   162→    duration: 3,
+   163→    price: 59,
+   164→    method: "Pleine conscience séculière (MBSR) : respiration, body scan, bienveillance",
+   165→    promise:
+   166→      "Trois heures pour apprendre à méditer sans dogme ni jargon : body scan, respiration 4-6, bienveillance séculière — trois pratiques que vous savez mener seul. Vous repartez avec un plan de 21 jours dimensionné sur votre journée réelle. La séance est séculière de bout en bout : aucun prérequis, aucune croyance demandée.",
+   167→    outcomes: [
+   168→      "mener seul un body scan complet de vingt-cinq minutes, avec ou sans audio ;",
+   169→      "pratiquer la respiration 4-6 pour descendre une montée de tension en cinq cycles ;",
+   170→      "conduire une méditation de bienveillance séculière avec vos trois phrases personnelles ;",
+   171→      "traiter les cinq blocages classiques — bruit, somnolence, impatience, inconfort, doute ;",
+   172→      "installer votre plan de 21 jours : dose de plancher, lieu fixe, déclencheur daté.",
+   173→    ],
+   174→    forWho:
+   175→      "Pour adultes de toute culture et de toute conviction, sans prérequis religieux : aucune expérience de méditation n’est demandée, chaque geste est guidé et expliqué. Convient aussi à ceux qui ont abandonné des applications après deux semaines et veulent comprendre pourquoi. Ce n’est pas pour vous si vous cherchez une thérapie pour une souffrance psychique installée — ces pratiques s’ajoutent aux soins, elles ne s’y substituent pas —, ni si vous attendez un cadre confessionnel : la séance est séculière de bout en bout.",
+   176→    segments: [
+   177→      {
+   178→        t: "00:00 — 00:15",
+   179→        title: "Ouverture — méditer n’est pas vider sa tête",
+   180→        objective:
+   181→          "À la fin de ce bloc, vous connaissez les trois pratiques de la séance et la règle qui les rend praticables dès ce soir.",
+   182→        content: P(
+   183→          "Commençons par démonter le mythe le plus coûteux : méditer ne consiste pas à vider sa tête. Demandez à un esprit de ne plus penser, il pense plus fort — ce n’est ni votre faute ni un échec, c’est le fonctionnement normal d’un organe fait pour produire des pensées. La pleine conscience séculière, issue des programmes dits MBSR, ne combat pas ce flux : elle vous apprend à le remarquer, puis à revenir. <strong>Le retour est l’exercice ; le calme n’est que son effet secondaire</strong>, parfois immédiat, souvent différé.",
+   184→          "Le fil des trois heures : un body scan complet en pratique guidée, une séance de respiration 4-6, une méditation de bienveillance séculière à personnaliser, puis la construction de votre pratique — dose, lieu, déclencheur — et un plan de 21 jours. Deux pauses rythment la séance ; elles font partie de la méthode : l’attention s’entraîne mieux dans un corps qui a bougé.",
+   185→          "Pour rendre cela concret : une ingénieure de 33 ans, venue en mai dernier après trois applications abandonnées. Deux minutes par jour, cinq heures du soir, chaise de cuisine — rien de spectaculaire. Au bout d’un mois, elle ne méditait pas « mieux » : elle revenait plus vite. À trois mois, elle interceptait la montée des tensions au bureau avant qu’elles ne débordent. C’est le seul résultat que cette séance garantit — la mécanique du retour — et c’est celui qui change les journées.",
+   186→          "Objection classique d’entrée : « je n’ai jamais rien médité ». C’est le meilleur profil de départ — aucune méthode à désapprendre. Ce que la séance demande : une dose honnête de dix minutes par jour et l’acceptation d’un esprit qui part. <strong>Micro-instruction : écrivez votre dose de plancher</strong> et l’heure du premier essai, ce soir. La séance se charge du reste.",
+   187→          "<blockquote>« Demandez le silence, vous aurez des pensées ; demandez le retour, vous aurez une pratique. »</blockquote>",
+   188→          "Une règle unique pour toute la séance : rien n’est exigé de votre ressenti. <strong>Ne pas « sentir quelque chose » fait partie de l’entraînement, pas son échec.</strong> Et une phrase d’accueil, dite une fois pour toutes. Si vous avez une tradition spirituelle, elle pourra nourrir votre pratique — sinon la méthode tient entièrement par elle-même."
+   189→        ),
+   190→      },
+   191→      {
+   192→        t: "00:15 — 00:40",
+   193→        title: "Pratique guidée 1 : le body scan complet",
+   194→        objective:
+   195→          "À la fin de ce bloc, vous avez vécu un body scan complet de vingt-cinq minutes et vous savez le rejouer sans audio.",
+   196→        content: P(
+   197→          "Première grande pratique, vingt-cinq minutes. Installez-vous allongé, ou assis avec le dos soutenu ; les yeux se ferment ; le téléphone est en mode avion, hors de la pièce si possible. Le body scan est l’exercice fondateur : passer chaque région du corps en revue, avec une attention curieuse et sans intention de changer quoi que ce soit. Ce que vous allez remarquer — picotements, chaleur, lourdeur, rien — est la bonne réponse ; il n’y a pas d’autre réponse attendue.",
+   198→          "Le déroulé : <strong>1.</strong> Trois minutes d’arrivée — respiration libre, puis cinq cycles où l’expiration s’allonge naturellement. <strong>2.</strong> Jambe gauche, du pied à la hanche : contact, poids, température ; puis la même chose à droite. <strong>3.</strong> Bassin et dos : zones de contact avec le support, creux et appuis. <strong>4.</strong> Ventre : il se soulève à l’inspiration — laissez-le faire, regardez-le faire. <strong>5.</strong> Poitrine et haut du dos : le rythme du souffle, sans le commander. <strong>6.</strong> Mains, bras, épaules, cou, mâchoire, visage : les régions qui stockent la journée ; aucune à forcer, chacune à visiter. <strong>7.</strong> Cinq minutes de corps entier — une seule vague qui respire. <strong>8.</strong> Sortie : trois respirations plus vives, bouger les doigts, ouvrir les yeux.",
+   199→          "Notez ensuite trois lignes : la région la plus « bruyante », la région la plus silencieuse, l’état de sortie en un mot. Vous disposez maintenant du premier pilier de votre pratique. Refaites-le seul dès ce soir, même en cinq minutes — la version courte est le même exercice, pas une version affaiblie : <strong>c’est la répétition qui instruit, pas la durée</strong>."
+   200→        ),
+   201→      },
+   202→      {
+   203→        t: "00:40 — 00:50",
+   204→        title: "Pause — dix minutes pour laisser déposer",
+   205→        objective:
+   206→          "À la fin de ce bloc, vous avez laissé la pratique se déposer dans un corps qui a bougé — et vous savez pourquoi la pause fait partie du protocole.",
+   207→        content: P(
+   208→          "Levez-vous. Dix minutes sans écran : marcher, ouvrir une fenêtre, boire un verre d’eau, regarder au loin. Après un body scan, l’œil a besoin d’un point lointain et le corps de circulation — la pratique se dépose pendant que vous bougez, pas pendant que vous faites défiler un flux. Ce n’est pas un temps mort : la transition fait partie de l’entraînement. Reprenez place à votre rythme, sans courir."
+   209→        ),
+   210→      },
+   211→      {
+   212→        t: "00:50 — 01:10",
+   213→        title: "L’esprit vagabonde : l’ancre et le retour",
+   214→        objective:
+   215→          "À la fin de ce bloc, vous expliquez pourquoi l’esprit vagabonde et vous maîtrisez le geste de retour, cœur de toute pratique d’attention.",
+   216→        content: P(
+   217→          "Pendant le body scan, votre esprit est parti — souvent, longtemps. Voici la bonne nouvelle : c’est exactement le sujet de la séance. Les travaux sur l’attention décrivent un mode par défaut du cerveau : quand rien ne le capte, il vagabonde — passé, futur, scénarios. Ce mode n’est pas un défaut de fabrication : il sert à planifier et à apprendre. <strong>Le problème n’est pas le vagabondage, c’est l’absence de retour.</strong>",
+   218→          "D’où la structure de tout exercice d’attention : une ancre — la respiration, le corps, un son — et le retour. L’esprit part ; vous remarquez qu’il est parti ; vous ramenez l’attention à l’ancre, sans récit ni reproche. Chaque retour est une répétition d’entraînement. Un entraînement où l’esprit resterait posé dix minutes d’affilée n’apprendrait rien : <strong>dix partants et dix retours valent mieux qu’un parfait immobilisme.</strong>",
+   219→          "L’ancre la plus disponible est le souffle, et elle se règle : la respiration 4-6 — quatre temps à l’inspiration, six à l’expiration. L’expiration longue agit comme un frein naturel sur le système d’alerte : le rythme cardiaque décélère, les épaules descendent. Ce n’est pas une croyance, c’est une mécanique : vérifiez-la sur vous, maintenant — cinq cycles, et notez ce qui a changé d’un cran.",
+   220→          "Un cas, pour désamorcer le verdict sévère. Un développeur de 29 ans, séance de dix minutes l’hiver dernier : « ça ne fait rien du tout », disait-il — son compteur affichait quarante retours. Six semaines plus tard, il interceptait la rumination au bureau au lieu de la suivre, et la séance produisait enfin un plateau de calme. Le muscle avait grandi pendant les quarante retours, invisible, exactement comme prévu.",
+   221→          "<strong>Micro-travail :</strong> pour le reste de la séance, chaque fois que vous remarquez que l’esprit est parti, notez mentalement « retour » — c’est tout. Vous compterez à la fin ; le chiffre est une mesure d’entraînement, pas une note.",
+   222→          "Nuance honnête : le mode par défaut ne disparaît pas avec l’entraînement — il devient familier. Vous ne gagnez pas un esprit immobile ; vous gagnez un retour plus court : d’une digression de dix minutes à une digression de dix secondes. C’est cette vitesse-là qui se transfère hors du coussin, dans les réunions comme dans les insomnies.",
+   223→          "<blockquote>« L’exercice n’est pas de ne pas partir : c’est de revenir. »</blockquote>"
+   224→        ),
+   225→      },
+   226→      {
+   227→        t: "01:10 — 01:30",
+   228→        title: "Pratique guidée 2 : la respiration 4-6",
+   229→        objective:
+   230→          "À la fin de ce bloc, vous pratiquez la respiration 4-6 en autonomie et vous savez l’utiliser en situation réelle, hors du coussin.",
+   231→        content: P(
+   232→          "Deuxième grande pratique, vingt minutes, assis cette fois : dos droit sans raideur, pieds au sol, mains sur les cuisses, yeux mi-clos ou fermés. La respiration 4-6 se pratique sans force — si six temps d’expiration raccourcissent votre souffle, prenez trois et cinq ; le rythme compte plus que la longueur.",
+   233→          "Le déroulé : <strong>1.</strong> Deux minutes d’installation — percevoir le souffle tel qu’il est, sans le toucher. <strong>2.</strong> Cinq minutes de respiration 4-6, en comptant silencieusement : quatre à l’inspire, six à l’expire ; si le compte s’égare, reprenez au chiffre un, sans commentaire. <strong>3.</strong> Cinq minutes d’attention posée sur l’air qui touche les narines — plus fine, plus difficile, plus intéressante. <strong>4.</strong> Cinq minutes où l’ancre s’élargit au corps entier qui respire. <strong>5.</strong> Sortie : trois cycles libres, notez l’état en un mot.",
+   234→          "L’essentiel arrive après la séance : le transfert hors du coussin. Choisissez dès maintenant deux contextes réels où la respiration 4-6 précédera une chose que vous faites déjà — avant d’ouvrir votre messagerie, à l’arrêt de la porte avant de rentrer, au début d’une réunion. C’est le principe de l’ancrage contextuel : on ne compte pas sur la motivation, on compte sur le contexte. Deux cycles suffisent dans la vraie vie ; la séance longue construit la force, l’usage court la dépense utilement.",
+   235→          "Une nuance d’honnêteté : la 4-6 n’est pas une technique d’apaisement magique, c’est un réglage — certains jours elle descend la tension d’un cran, d’autres à peine. Ce qui compte est la répétition en contexte réel, pas la sensation du moment. <strong>Micro-instruction : notez vos deux contextes de transfert</strong> et le nombre de cycles que vous y ferez — deux suffisent — puis appliquez dès ce soir, avant la première messagerie."
+   236→        ),
+   237→      },
+   238→      {
+   239→        t: "01:30 — 01:40",
+   240→        title: "Pause — dix minutes sans écran",
+   241→        objective:
+   242→          "À la fin de ce bloc, vous avez offert à votre attention une coupure vraie, réutilisable telle quelle un jour chargé.",
+   243→        content: P(
+   244→          "Deuxième pause, dix minutes, même protocole : debout, marcher, boire, regarder au loin, aucune notification. Si vous devez traiter quelque chose d’urgent, faites-le debout, puis revenez — la pause tolère la vie, elle n’exige pas la perfection. Remarquez une chose en revenant : votre niveau d’envie de la suite. C’est souvent ici que les participants se surprennent à vouloir méditer encore — effet secondaire honorable."
+   245→        ),
+   246→      },
+   247→      {
+   248→        t: "01:40 — 02:05",
+   249→        title: "La bienveillance séculière : se traiter en allié",
+   250→        objective:
+   251→          "À la fin de ce bloc, vous connaissez la structure de la méditation de bienveillance séculière et vous avez choisi vos trois phrases.",
+   252→        content: P(
+   253→          "Troisième pilier de la méthode : la méditation de bienveillance, dans sa version entièrement séculière. Le principe tient en une phrase : <strong>on ne s’apaise pas en se sermonnant, on s’apaise en changeant de ton intérieur</strong>. L’expérience converge — la voix qui rabaisse n’améliore rien ; elle apprend au système que le refuge n’existe pas ici. La bienveillance séculière construit ce refuge sans aucune croyance : c’est un entraînement de la voix, pas une conviction à acquérir.",
+   254→          "La structure est simple et se personnalise. Vous choisissez trois phrases courtes, à la première personne : par exemple « que je sois en sécurité », « que je sois traité avec justesse », « que je traverse cette période avec le moins de dureté possible ». Aucune phrase n’est imposée : les vôtres doivent sonner vrai dans votre bouche, pas dans celle d’un livre. On les adresse d’abord à soi ; plus tard, à un proche, puis à une personne neutre — jamais en commençant par la personne difficile : c’est la progression qui protège.",
+   255→          "Une aide-soignante de 42 ans, suivie à l’automne dernier, choisit une seule phrase : « que je me traite comme je traite les autres ». Six semaines de répétitions courtes, deux minutes le matin. Son constat : l’auto-critique du soir durait trois minutes au lieu d’une heure, et elle reprenait les gardes sans la corde serrée de la veille. Les circonstances n’avaient pas changé ; le ton intérieur, lui, avait baissé d’un cran.",
+   256→          "<strong>Mini-pratique guidée, cinq minutes :</strong> assis, respiration libre ; adressez vos trois phrases, lentement, à trois reprises, en laissant un silence entre chacune ; si rien ne se passe, c’est réussi — <strong>la répétition installe, le résultat suit</strong>. Ce n’est pas de la pensée magique : aucune phrase ne change l’extérieur ; elle change le ton avec lequel vous vous traversez. Beaucoup constatent, au bout de quelques semaines, que l’auto-critique perd sa vitesse — c’est tout l’objectif.",
+   257→          "Objection légitime : « se dire des phrases, c’est du conditionnement ». C’est exactement l’hypothèse — et elle se teste : adressez vos phrases pendant trois semaines et observez la vitesse de l’auto-critique, rien d’autre. <strong>Micro-instruction : écrivez vos trois phrases</strong>, à la première personne, dans votre vocabulaire à vous, et notez-les au dos de votre feuille de mesures ; elles serviront dans le plan de 21 jours.",
+   258→          "<blockquote>« La voix qui rabaisse n’améliore rien ; la voix qui accompagne fait tenir. »</blockquote>"
+   259→        ),
+   260→      },
+   261→      {
+   262→        t: "02:05 — 02:25",
+   263→        title: "Construire sa pratique : dose, lieu, déclencheur",
+   264→        objective:
+   265→          "À la fin de ce bloc, vous avez dimensionné votre pratique : durée réaliste, lieu fixe, déclencheur contextuel, rattachés à votre journée réelle.",
+   266→        content: P(
+   267→          "Une pratique durable ne dépend pas de l’inspiration : elle dépend d’une dose honnête, d’un lieu fixe et d’un déclencheur. <strong>La dose honnête est celle que vous tiendrez un mauvais jour</strong> — cinq minutes tenues pendant six mois construisent plus que vingt minutes tenues deux semaines. <strong>Choisissez votre dose de plancher, jamais votre dose de rêve.</strong>",
+   268→          "Le lieu : une chaise, toujours la même si possible — pas le lit, où l’attention confond entraînement et endormissement. Le déclencheur : un événement existant de votre journée qui deviendra le signal de séance — le café du matin, la fermeture de l’ordinateur, le coucher des enfants. C’est l’ancrage contextuel : l’habitude se greffe sur un poteau déjà planté, jamais dans le vide du « quand j’aurai le temps ». Et si vous voulez verrouiller, empilez : juste après votre dose de méditation, une action agréable déjà installée — le premier café, quelques lignes de journal — pour que la boucle d’habitude ait sa récompense.",
+   269→          "Un chef de cuisine de 45 ans, lever à 5 h 30, a posé sa pratique en une phrase : après le premier café, je m’assois à la chaise de l’office pour cinq minutes. Ni coussin, ni silence parfait : la cuisine avant le service. Au jour 40, la séance tournait sans décision — le décor portait la pratique à sa place. La phrase, la chaise, le café : trois décisions une fois, zéro décision chaque matin.",
+   270→          "<blockquote>« Une intention formulée se teste ; une intention vague s’évapore. »</blockquote>",
+   271→          "Écrivez maintenant la phrase complète de votre pratique : <em>après [déclencheur], je m’assois à [lieu] pour [dose]</em>. Datez le premier jour. Une intention non formulée s’évapore ; une phrase datée se teste. Et prévoyez la variation du jour difficile : trois respirations 4-6 au réveil valent mieux que zéro — la pratique courte n’annule pas la série, elle la préserve."
+   272→        ),
+   273→      },
+   274→      {
+   275→        t: "02:25 — 02:45",
+   276→        title: "Obstacles : les cinq blocages classiques",
+   277→        objective:
+   278→          "À la fin de ce bloc, vous savez traiter les cinq blocages qui arrêtent la plupart des pratiques dans leurs trois premières semaines.",
+   279→        content: P(
+   280→          "Cinq blocages arrêtent presque toutes les pratiques naissantes. Le premier : « je n’y arrive pas, ma tête n’arrête pas » — c’est le fonctionnement normal de l’esprit ; <strong>votre réussite se mesure aux retours, pas au silence</strong>. Le deuxième : la somnolence — pratiquez assis, plus tôt dans la journée, les yeux mi-clos ; l’endormissement répété signale souvent une dette de sommeil à traiter pour elle-même.",
+   281→          "Le troisième : l’impatience des résultats — l’entraînement de l’attention ressemble à celui du muscle : invisible pendant des semaines, puis évident quand vous remarquez que la montée de stress redescend plus vite. Le quatrième : le dos, les jambes, l’inconfort — ajustez la posture sans culpabiliser ; bouger n’est pas échouer, rester figé dans la douleur n’est pas de la rigueur. Le cinquième : le doute — « est-ce que cela sert à quelque chose ? » ; tenez le cap des 21 jours avant de statuer, car <strong>une pratique jugée à la semaine trois est toujours jugée trop tôt</strong>.",
+   282→          "Un cas de dépannage réel. Une mère de trois enfants, 36 ans, suivie au printemps dernier : somnolence systématique à 21 h 30, pratique abandonnée trois soirs sur quatre. Nous avons déplacé la séance à 7 h 10, assise, les yeux mi-clos — et traité la somnolence pour ce qu’elle était : une dette de sommeil, pas un échec de méditation. Même personne, même durée, autre créneau : la série a tenu quarante jours.",
+   283→          "Nuance : aucun blocage ne se corrige par plus de volonté — chacun se corrige par un réglage : heure, posture, dose, attente. <strong>Micro-instruction : écrivez le blocage qui vous coûte le plus</strong> et son réglage en une ligne — « si X se produit, je fais Y ». Cette ligne vaut mieux qu’une résolution : elle est déjà un protocole.",
+   284→          "<blockquote>« Une pratique jugée à la semaine trois est toujours jugée trop tôt. »</blockquote>",
+   285→          "Une limite d’honnêteté, valable pour tout le programme : si une pratique fait remonter une souffrance intense ou persistante, raccourcissez, ouvrez les yeux, et parlez-en à un professionnel de santé — la méditation s’ajoute aux soins, elle ne s’y substitue pas."
+   286→        ),
+   287→      },
+   288→      {
+   289→        t: "02:45 — 03:00",
+   290→        title: "Plan 21 jours, questions et clôture",
+   291→        objective:
+   292→          "À la fin de ce bloc, vous avez écrit votre plan de 21 jours avec ses règles de survie et vous savez exactement où commencer demain.",
+   293→        content: P(
+   294→          "Votre plan tient sur trois paliers de sept jours. Semaine un : la dose de plancher, au lieu fixe, après le déclencheur — la seule case à cocher est « fait » ou « non fait ». Semaine deux : la dose monte d’un cran si la semaine un a tenu au moins cinq jours sur sept, et la note de trois lignes s’ajoute — retours, région bruyante, état de sortie. Semaine trois : la méditation de bienveillance remplace une séance sur deux, et une respiration 4-6 de deux cycles s’ancre sur un second contexte de la journée.",
+   295→          "Trois règles de survie : un jour manqué ne se rattrape jamais — le lendemain reprend sans dette ; jamais deux changements en même temps ; le critère de réussite du soir est la case cochée, jamais la qualité ressentie. Une séance agitée et cochée construit la pratique ; une séance « parfaite » non faite ne construit rien.",
+   296→          "Questions rapides avant de partir : « les applications suffisent-elles ? » — oui pour démarrer, à condition de garder le corps et la régularité au centre ; la méthode n’appartient à aucun service. « Combien de temps avant de sentir un changement ? » — tenez trois semaines avant de statuer, et jugez sur des faits : endormissement, ton intérieur, vitesse de récupération. Clôture : vous repartez avec trois pratiques que vous savez mener seul — body scan, respiration 4-6, bienveillance —, une phrase d’ancrage datée et un plan de 21 jours. Demain, une seule séance à votre dose de plancher. Le replay reste disponible trente jours : rejouez les pratiques guidées en autonomie dès la première semaine."
+   297→        ),
+   298→      },
+   299→    ],
+   300→    bonus: [
+   301→      "Le déroulé complet du body scan, étape par étape, pour pratiquer sans audio.",
+   302→      "Le script de la méditation de bienveillance, à personnaliser avec vos trois phrases.",
+   303→      "Le plan de 21 jours prérempli : dose de plancher, lieu, déclencheur, cases à cocher.",
+   304→      "Le replay intégral des pratiques guidées, accessible trente jours.",
+   305→    ],
+   306→    upsellFormation: "formation-3-tout-public",
+   307→    upsellNote:
+   308→      "La formation F3 Tout public prolonge cette initiation sur 24 épisodes — attention, émotions, sommeil, relations — ouverte à tous, sans exigence de conviction. Vous y retrouvez la même pédagogie séculière et les mêmes pratiques, approfondies contexte par contexte. C’est la suite logique pour faire de trois heures de base une pratique qui tient l’année.",
+   309→  },
+   310→
+   311→  /* ————————————————— 3. Le rituel du matin et du soir (2h, universel) ————————————————— */
+   312→  {
+   313→    slug: "mc-rituel-matin-soir-ancrage",
+   314→    title: "Le rituel du matin et du soir",
+   315→    tagline:
+   316→      "Deux heures pour bâtir deux rituels courts qui cadrent vos journées et protègent vos nuits — par le design d’environnement, pas par la discipline héroïque.",
+   317→    pillar: "public",
+   318→    voie: "universel",
+   319→    pairSlug: "mc-qiyam-batir-ses-nuits",
+   320→    audience: "Adultes de toute culture et conviction, sans prérequis religieux",
+   321→    duration: 2,
+   322→    price: 39,
+   323→    method: "Design de rituel + ancrage contextuel + hygiène de sommeil",
+   324→    promise:
+   325→      "Deux heures pour bâtir deux rituels courts qui cadrent vos journées : trois blocs le matin, une hygiène de sommeil le soir. Vous repartez avec vos signaux choisis, votre décor aménagé et un plan de 21 jours avec ses versions courtes. La méthode repose sur le design d’environnement, pas sur la discipline héroïque.",
+   326→    outcomes: [
+   327→      "construire votre rituel du matin en trois blocs de cinq minutes, avec sa version courte ;",
+   328→      "pratiquer dix cycles de respiration 4-6 pour ouvrir la journée sans précipitation ;",
+   329→      "aménager votre décor du soir : feuille à soucis, lumière basse, téléphone hors de la chambre ;",
+   330→      "greffer vos deux rituels sur des signaux existants pour tenir sans motivation ;",
+   331→      "dérouler un plan de 21 jours matin-soir avec sa règle de reprise après jours manqués.",
+   332→    ],
+   333→    forWho:
+   334→      "Pour adultes de toute culture et de toute conviction, sans prérequis religieux, et pour tous ceux dont les journées commencent en courant et finissent en écran. Convient aux agendas décalés : le plan contient ses propres variantes. Ce n’est pas pour vous si vous souffrez d’un trouble du sommeil installé — l’hygiène de sommeil accompagne le repos, elle ne traite pas un trouble : consultez d’abord un médecin —, ni si vous attendez un cadre confessionnel : cette séance est séculière de bout en bout.",
+   335→    segments: [
+   336→      {
+   337→        t: "00:00 — 00:12",
+   338→        title: "Ouverture — les premiers et derniers quinze minutes",
+   339→        objective:
+   340→          "À la fin de ce bloc, vous avez repéré vos fenêtres réelles du matin et du soir et vous connaissez le plan de la séance.",
+   341→        content: P(
+   342→          "Votre journée se décide rarement à midi : elle se décide dans les quinze premières minutes et dans les quinze dernières. <strong>Le matin installe le ton — précipitation ou présence ; le soir clôt le dossier — ou le laisse ouvert jusqu’à l’insomnie.</strong> <strong>La plupart des journées désorganisées ne manquent pas de volonté : elles manquent de cadrage aux deux extrémités.</strong> C’est là que nous allons travailler, par le design plutôt que par la discipline.",
+   343→          "Une précision de méthode : un rituel n’est pas une cérémonie compliquée, c’est une séquence courte, toujours identique, qui ne dépend ni de l’humeur ni d’un moment libre. Nous allons construire la vôtre à partir de trois blocs le matin et d’une hygiène de sommeil le soir, avec des variantes courtes pour les jours sans. Aucun prérequis, aucun matériel : une chaise, un verre d’eau, une feuille.",
+   344→          "Une phrase d’accueil, dite une seule fois. Si vous avez une tradition spirituelle, elle pourra nourrir votre pratique — sinon la méthode tient entièrement par elle-même. Et maintenant, écrivez deux heures réelles : celle où vous vous réveillez en moyenne cette semaine — pas celle que vous voudriez — et celle où vous éteignez tout. Ces deux heures sont votre terrain de travail.",
+   345→          "Un cas pour cadrer l’ambition. Une gestionnaire de paie de 39 ans, suivie en février dernier : des journées qui commençaient par le réveil des enfants et finissaient par un écran au lit. Deux semaines après ses deux rituels — trois blocs de cinq minutes le matin, une séquence courte le soir —, elle décrivait la même vie « avec des rives » : un bord au réveil, un bord au coucher. Rien n’a été ajouté à son agenda ; les extrémités ont été réclamées.",
+   346→          "Objection courante : « je n’ai pas quinze minutes de plus ». Juste — et vous n’en aurez pas besoin : le rituel ne s’ajoute pas à la journée, il la cadence. Le verre d’eau remplace le geste égaré du réveil ; la feuille du soir remplace la rumination de l’oreiller. <strong>Micro-instruction : écrivez vos deux fenêtres réelles</strong> — l’heure moyenne de votre réveil et celle où vous éteignez tout —, elles encadrent tout le travail de la séance.",
+   347→          "<blockquote>« Le matin fixe le ton ; le soir referme le dossier. »</blockquote>"
+   348→        ),
+   349→      },
+   350→      {
+   351→        t: "00:12 — 00:32",
+   352→        title: "Pourquoi les rituels tiennent : signal et contexte",
+   353→        objective:
+   354→          "À la fin de ce bloc, vous expliquez la boucle signal-routine-récompense et vous avez choisi vos deux signaux d’ancrage.",
+   355→        content: P(
+   356→          "Les habitudes ne tiennent pas par la motivation — elle ment, elle disparaît au premier jour de fatigue. <strong>Elles tiennent par la boucle d’habitude : un signal qui déclenche, une routine qui s’exécute, une récompense qui referme.</strong> Le signal est le maillon que tout le monde néglige : sans lui, la routine attend un moment libre qui n’arrive jamais.",
+   357→          "L’ancrage contextuel exploite cela : on greffe la routine voulue sur un signal qui existe déjà et qui revient tous les jours. Le café, la sonnerie du réveil, la fermeture de la porte, la lumière de la salle de bain : autant de poteaux déjà plantés. <strong>La règle d’or : un signal pour une routine.</strong> Le café déclenche la respiration 4-6, pas « la journée parfaite ».",
+   358→          "La récompense referme la boucle et apprend au cerveau que cela valait le coup : la première gorgée de café après la séance, la lumière basse et la couverture le soir. Elle doit être immédiate et honnête — un plaisir réel, pas un certificat de vertu. Et l’environnement travaille pour vous : préparer la veille la chaise, le verre, la feuille, c’est déléguer la décision au décor. Le matin, votre esprit encore endormi n’aura qu’à suivre les meubles.",
+   359→          "Le signal bien choisi voyage mieux que l’horloge. Un chauffeur-livreur de 48 ans, aux horaires mouvants, retint le sien en une seconde : la clef de contact tournée — geste quotidien, court, impossible à rater. Après la clef, trois cycles de respiration 4-6 ; rien d’autre. Le rituel a suivi la clef dans tous les dépôts de sa région. Un signal qui revient chaque jour ne demande jamais l’heure.",
+   360→          "<strong>Micro-travail :</strong> choisissez maintenant votre signal du matin — un événement quotidien, stable, qui dure peu — et votre signal du soir. Écrivez-les : ce seront les portes d’entrée de vos deux rituels.",
+   361→          "Nuance : le signal peut échouer une fois — maladie, imprévu, oubli. Ce n’est pas l’échec du système, c’est un jour dans une série ; le lendemain, le signal est toujours là. Ce qui tue une boucle, c’est la conclusion « je ne suis pas fait pour ça », jamais le jour manqué lui-même.",
+   362→          "<blockquote>« La motivation prépare ; le signal exécute. »</blockquote>"
+   363→        ),
+   364→      },
+   365→      {
+   366→        t: "00:32 — 00:52",
+   367→        title: "Le rituel du matin : trois blocs de cinq minutes",
+   368→        objective:
+   369→          "À la fin de ce bloc, vous connaissez les trois blocs du matin — corps, souffle, intention — et leurs variantes courtes.",
+   370→        content: P(
+   371→          "Le rituel du matin tient en trois blocs de cinq minutes, dans cet ordre : corps, souffle, intention. Le corps d’abord, parce qu’on n’entre pas dans une journée depuis un corps encore en position de sommeil : un grand verre d’eau posé la veille, la lumière — fenêtre ouverte une minute, ou lumière forte si la saison est grise —, quelques mouvements debout : épaules, dos, une dizaine d’assouplissements. <strong>Rien de sportif : réveiller, pas performer.</strong>",
+   372→          "Le souffle ensuite : cinq cycles de respiration 4-6, assis, à votre signal choisi. Quatre temps à l’inspiration, six à l’expiration — l’expiration longue descend la tension et donne au réveil une vitesse choisie plutôt que subie. Si le réveil a été brutal — enfants, alerte, retard —, c’est précisément ce bloc qui remet la main sur le gouvernail.",
+   373→          "L’intention enfin, une ligne sur une feuille qui vit près du café : <em>aujourd’hui, la chose qui comptera</em>. Une seule. La journée en contient dix-sept ; votre rituel en choisit une, avant <strong>que les demandes des autres ne le fassent à votre place</strong>. Cette ligne est la récompense intellectuelle du rituel : elle referme la boucle en donnant un sens immédiat au geste.",
+   374→          "Et la variante courte pour les jours sans : deux minutes — un verre d’eau, trois cycles 4-6, la ligne d’intention à voix basse. <strong>Un rituel court fait reste une série ; un rituel sauté la casse.</strong> La version courte n’est pas la version affaiblie : c’est le garde-fou qui protège tous les autres jours.",
+   375→          "Une vendeuse de boulangerie de 29 ans, lever à 4 h 20, ramena son rituel à l’os : verre d’eau posé la veille, trois cycles 4-6 à la fenêtre, une ligne d’intention sur le carnet de caisse. Deux minutes, pas plus — et elle décrit des services qui « commencent par elle » au lieu de commencer par les clients. Le rituel n’a pas rallongé sa journée ; il lui a donné une première heure à elle.",
+   376→          "Objection : « et les jours où tout déraille dès 5 h ? ». C’est exactement le rôle de la variante courte : deux minutes tiennent dans le pire des réveils. <strong>Micro-instruction : écrivez vos trois blocs</strong> — corps, souffle, intention — avec leur version de trente secondes. Un rituel pensé pour ses mauvais jours survit ; un rituel pensé pour ses bons jours décore."
+   377→        ),
+   378→      },
+   379→      {
+   380→        t: "00:52 — 01:12",
+   381→        title: "Pratique guidée : votre matin répété en direct",
+   382→        objective:
+   383→          "À la fin de ce bloc, vous avez exécuté votre rituel du matin en miniature et vous savez le rejouer demain à l’identique.",
+   384→        content: P(
+   385→          "Nous répètons maintenant le rituel, en miniature et en direct, pour que demain matin il ne contienne aucune surprise. Asseyez-vous à l’endroit que vous choisiriez un vrai matin ; gardez une feuille et un stylo à portée ; le téléphone reste en mode avion pendant toute la pratique.",
+   386→          "Le déroulé, vingt minutes : <strong>1.</strong> Deux minutes de corps — se lever, ouvrir la fenêtre, boire de l’eau, rouler les épaules, sentir le sol sous les pieds. <strong>2.</strong> Huit minutes de souffle — dix cycles de respiration 4-6, en comptant silencieusement ; si l’esprit part, revenir au compte, sans reproche : les retours font l’exercice. <strong>3.</strong> Cinq minutes d’intention — écrire la ligne du jour, la relire deux fois, la formuler une fois à voix basse si l’endroit le permet. <strong>4.</strong> Cinq minutes de récompense et d’installation — faire l’action agréable choisie, puis préparer le décor du soir : feuille à soucis près du lit, lumière à tamiser, téléphone vers sa place de charge hors de la chambre.",
+   387→          "Notez ce qui a coincé : le froid, l’inconfort de la chaise, le stylo introuvable. Chaque accroc de ce soir est une décision d’environnement à prendre avant demain — déplacer la chaise, poser le stylo sur la tasse. Un rituel qui échoue n’échoue presque jamais sur la volonté : il échoue sur un détail de décor que cinq minutes d’arrangement règlent définitivement.",
+   388→          "Une nuance : la répétition en miniature n’est pas la répétition réelle — elle en est la répétition. Le corps retient la séquence ; demain, la séquence se rejouera à l’heure et à la lumière du vrai matin. <strong>Micro-instruction : programmez votre premier vrai matin</strong> — heure du réveil, chaise, feuille posée — avant de quitter cette séance."
+   389→        ),
+   390→      },
+   391→      {
+   392→        t: "01:12 — 01:22",
+   393→        title: "Pause — dix minutes de décélération",
+   394→        objective:
+   395→          "À la fin de ce bloc, vous avez offert à votre corps une vraie coupure et vous savez la réutiliser comme transition du soir.",
+   396→        content: P(
+   397→          "Levez-vous. Dix minutes sans écran ni conversation d’effort : marcher, boire, regarder au loin. Cette pause est aussi une démonstration de votre futur rituel du soir : c’est exactement le genre de transition qui annonce au corps que la journée ferme. Remarquez la tentation de vérifier une chose sur le téléphone — c’est elle que votre hygiène du soir apprendra à déplacer. Reprenez place à votre rythme."
+   398→        ),
+   399→      },
+   400→      {
+   401→        t: "01:22 — 01:42",
+   402→        title: "Le rituel du soir : l’hygiène de sommeil",
+   403→        objective:
+   404→          "À la fin de ce bloc, vous avez construit votre séquence du soir et choisi trois leviers d’hygiène de sommeil à installer cette semaine.",
+   405→        content: P(
+   406→          "Le soir, le problème n’est pas de s’endormir : c’est d’arrêter la journée. <strong>Le rituel du soir ferme ce qui traîne — dans la tête, dans la pièce, dans le corps</strong> — et laisse le sommeil venir, au lieu de le chasser. La séquence tient en quatre temps, trente à quarante minutes avant votre heure de coucher habituelle.",
+   407→          "Les quatre temps : <strong>1.</strong> La feuille à soucis — écrire trois lignes : ce qui reste ouvert, la première action de demain, une chose qui a bien tenu aujourd’hui. Le papier retient mieux que l’oreiller. <strong>2.</strong> La lumière — tout ce qui éclaire baisse d’un cran : <strong>la lumière du soir repousse l’endormissement, celle du matin l’appelle plus tôt</strong> ; votre horloge interne se règle sur ce contraste. <strong>3.</strong> Le corps — douche ou étirements ; la température qui descend après la chaleur aide la bascule du sommeil. <strong>4.</strong> L’atterrissage — au lit, si l’esprit tourne, un scan express : pieds, jambes, ventre, mains, visage, en laissant chaque région se poser ; trois cycles de respiration 4-6 si le tourbillon reprend.",
+   408→          "L’hygiène de sommeil complète le rituel par le décor : une chambre fraîche, sombre et calme ; le lit réservé au sommeil — pas aux dossiers ni aux séries ; le téléphone qui charge hors de la chambre, ou à bout de bras si un appel familial l’exige ; une fenêtre de coucher à heure à peu près fixe, week-end compris à un quart d’heure près. Choisissez trois leviers seulement — celui du téléphone, celui de la lumière, celui de la feuille : les trois qui changent le plus de nuits pour le moins d’effort.",
+   409→          "Un développeur freelance de 34 ans, suivi en novembre dernier, ne manquait pas de sommeil : il manquait de fin. Des dossiers ouverts jusqu’à minuit dans la tête, des nuits qui prolongeaient la journée. La feuille à soucis à 22 h 15, la lumière à 10 %, le téléphone en charge dans le couloir : trois leviers, un mois. Endormissement passé d’une heure de rotation à vingt minutes ; il décrit des nuits qui réparent au lieu de continuer la journée.",
+   410→          "<blockquote>« On n’attrape pas le sommeil : on lui fait de la place. »</blockquote>"
+   411→        ),
+   412→      },
+   413→      {
+   414→        t: "01:42 — 01:52",
+   415→        title: "Dépannage : enfants, horaires décalés, jours sans",
+   416→        objective:
+   417→          "À la fin de ce bloc, vous savez maintenir vos rituels malgré les réveils décalés, les nuits hachées et les semaines sans structure.",
+   418→        content: P(
+   419→          "<strong>Un rituel conçu pour des journées parfaites est un rituel mort.</strong> Trois situations cassent tout — prévoyons-les maintenant. Les horaires décalés : travail posté, nourrisson, astreinte. Dans ce cas, le rituel se raccroche non pas à l’horloge mais à la séquence : <em>après le premier verre d’eau de mon réveil</em>, <em>après la dernière lumière éteinte</em> — <strong>le signal voyage avec vous, quelle que soit l’heure.</strong>",
+   420→          "Les jours sans : maladie, deuil, semaine de surcharge. La règle est la version minimale — un verre d’eau et trois cycles 4-6, trente secondes au total. Une série se préserve par son plus petit maillon : jour sans rituel complet mais avec sa version minimale, la chaîne n’est pas cassée. Et la règle de reprise : un jour manqué ne se rattrape jamais ; le lendemain reprend à la version normale, sans dette ni double séance.",
+   421→          "Les environnements hostiles ensuite : famille qui déjeune bruyamment, colocations, petits enfants qui réveillent tôt. Deux réponses : le casque à réduction de bruit posé la veille à côté de la tasse, et le rituel déplacé — il ne faut pas un silence parfait pour trois cycles de respiration ; le monde peut faire du bruit pendant que vous respirez. Un rituel robuste absorbe l’imparfait : c’est sa définition, pas son échec.",
+   422→          "Une maman en congé parental de 35 ans, réveillée deux fois par nuit par un nourrisson, a accroché son rituel du matin au premier verre d’eau de la deuxième nuit — pas à l’horloge. Version minimale de trente secondes les nuits de tempête, version complète les autres. Six semaines plus tard, la chaîne n’avait pas cassé une seule fois : ni l’astreinte, ni la grippe, ni le week-end écourté n’ont eu le dernier mot.",
+   423→          "Nuance : dans le dépannage, la question n’est jamais « comment tout maintenir » mais « que faut-il pour que la série survive ». Souvent : trente secondes et un signal déplacé. <strong>Micro-instruction : écrivez votre version minimale</strong> — un geste, trente secondes, non négociable — et le signal de secours pour vos jours décalés.",
+   424→          "<blockquote>« Tenez la séquence, l’horloge suivra. »</blockquote>"
+   425→        ),
+   426→      },
+   427→      {
+   428→        t: "01:52 — 02:00",
+   429→        title: "Plan 21 jours et clôture",
+   430→        objective:
+   431→          "À la fin de ce bloc, vous avez écrit votre plan matin-soir, daté, et votre premier matin a une heure.",
+   432→        content: P(
+   433→          "Votre plan de 21 jours tient en trois semaines. Semaine un : signal du matin et rituel complet une fois par jour ; le soir, un seul levier — la feuille à soucis. Les cases cochées du soir sont « matin fait » et « feuille faite », rien d’autre. Semaine deux : les deux autres leviers d’hygiène entrent — téléphone hors de la chambre, lumière baissée — et la version courte du matin est autorisée trois fois dans la semaine, sans commentaire. Semaine trois : consolidation — même heure, même séquence, puis une relecture de vos lignes d’intention : elles racontent déjà ce qui compte pour vous.",
+   434→          "Règles de survie : un jour manqué ne se rattrape pas ; <strong>jamais deux changements le même jour</strong> ; et si après trois semaines le sommeil reste fragmenté ou l’épuisement persiste, ajoutez un avis médical au plan — ces rituels accompagnent le repos, ils ne traitent pas un trouble du sommeil installé.",
+   435→          "Clôture. Vous repartez avec trois choses : <strong>un rituel du matin répété en direct, une séquence du soir construite pièce par pièce, un plan daté de 21 jours</strong> avec ses versions courtes. Demain matin, à votre signal : un verre d’eau, cinq cycles 4-6, une ligne d’intention. Le replay reste disponible trente jours — refaites la pratique guidée du matin en autonomie dès cette semaine.",
+   436→          "Un technicien de maintenance de 50 ans, avec astreintes mensuelles, a tenu ce plan à la lettre : semaine un, signal du matin et feuille à soucis ; semaine deux, téléphone hors de la chambre ; semaine trois, consolidation à heure quasi fixe. Son bilan à vingt et un jours : « rien d’héroïque, tout de tenu ». Sept nuits sur sept fermées par la feuille, des matins sans course, et un sommeil qu’il n’avait plus vu depuis des années.",
+   437→          "Nuance finale : ce plan accompagne le repos, il ne traite pas un trouble du sommeil installé — si les nuits restent fragmentées après trois semaines, ajoutez un avis médical au plan. <strong>Micro-instruction : écrivez vos trois dates de palier</strong> et la case de chaque soir — « matin fait », « feuille faite ». Deux cases, vingt et un jours : le plan le plus court de votre agenda sera peut-être le plus payant.",
+   438→          "<blockquote>« Le palier lent est le raccourci. »</blockquote>"
+   439→        ),
+   440→      },
+   441→    ],
+   442→    bonus: [
+   443→      "Les deux scripts de rituels — matin et soir — imprimables, avec variantes courtes.",
+   444→      "La checklist d’hygiène de sommeil : quinze leviers classés par coût d’effort.",
+   445→      "Le plan de 21 jours matin-soir prérempli, avec règle de reprise.",
+   446→      "Le replay intégral de la pratique guidée du matin, accessible trente jours.",
+   447→    ],
+   448→    upsellFormation: "formation-3-tout-public",
+   449→    upsellNote:
+   450→      "La formation F3 Tout public prolonge ce cadrage sur 24 épisodes — attention, émotions, sommeil, relations — ouverte à tous, sans exigence de conviction. Le module sommeil y approfondit l’hygiène du soir, le module attention celui du matin. C’est la suite naturelle pour que deux rituels deviennent une architecture de journée.",
+   451→  },
+   452→
+   453→  /* ————————————————— 4. Lâcher-prise : l'art d'accepter (2h, universel) ————————————————— */
+   454→  {
+   455→    slug: "mc-lacher-prise-art-d-accepter",
+   456→    title: "Lâcher-prise : l’art d’accepter",
+   457→    tagline:
+   458→      "Deux heures pour cesser de lutter contre ce qui résiste : défusion des pensées, acceptation des émotions, action guidée par vos valeurs — la méthode ACT, pas à pas.",
+   459→    pillar: "public",
+   460→    voie: "universel",
+   461→    pairSlug: "mc-tawakkul-lacher-prise",
+   462→    audience: "Adultes de toute culture et conviction, sans prérequis religieux",
+   463→    duration: 2,
+   464→    price: 39,
+   465→    method: "ACT : acceptation, défusion, contact avec le moment présent, valeurs",
+
+[showing lines 156-465 of 752; use offset=466 with limit to continue reading]

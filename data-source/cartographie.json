@@ -1,0 +1,918 @@
+{
+ "cats": [
+  "Émotions",
+  "Épreuves",
+  "Addictions",
+  "Relations",
+  "Maladies de l'âme"
+ ],
+ "tree": {
+  "start": {
+   "q": "Pour commencer : votre cœur est-il en sécurité ?",
+   "reps": [
+    {
+     "t": "Oui — je tiens debout, c'est un trouble intérieur ou une habitude à travailler",
+     "go": "nature"
+    },
+    {
+     "t": "Non — détresse forte, boucle rituelle, substances, ou pensées pesantes",
+     "go": "triage"
+    }
+   ]
+  },
+  "triage": {
+   "verdict": {
+    "titre": "Clinicien d'abord — la formation ensuite",
+    "text": "La sécurité passe avant tout chemin spirituel : médecin traitant ou psychologue en première ligne. Puis, en relais et sans se substituer au soin : Qalb Salim (assainissement en 12 séances calmes) comme porte, et la Comptabilité du Cœur en mode minimum (R1 seul, 21 jours). Le site n'est pas un premier soin.",
+    "comb": "Qalb Salim + Comptabilité (mode minimum) — sous regard clinicien",
+    "garde": "Triage non négociable (hérité de Qalb Salim) : boucle de waswas > 1 h/jour, addiction aux substances, dépression modérée et plus → prise en charge clinique. Pas d'exception, aucun diplôme ne la court-circuite."
+   },
+   "retry": true
+  },
+  "nature": {
+   "q": "De quelle famille est le trouble ?",
+   "reps": [
+    {
+     "t": "Une émotion qui me dépasse (colère, tristesse, anxiété, peur, honte, jalousie…)",
+     "go": "emotion"
+    },
+    {
+     "t": "Une habitude qui me tient (téléphone, écrans, nourriture, contenus…) ou une addiction vraie",
+     "go": "addiction"
+    },
+    {
+     "t": "Un rapport aux autres qui se tend (couple, enfants, rancune, image…)",
+     "go": "foyer"
+    },
+    {
+     "t": "Une maladie spirituelle du moi-même (orgueil, ostentation, waswas, sécheresse…)",
+     "go": "esprit"
+    },
+    {
+     "t": "Une épreuve qui m'ébranle (deuil, maladie, perte, épuisement)",
+     "go": "epreuve"
+    }
+   ]
+  },
+  "emotion": {
+   "q": "L'émotion est-elle constante ou vient-elle par vagues ?",
+   "reps": [
+    {
+     "t": "Plutôt constante — un fond, chaque jour",
+     "go": "fond"
+    },
+    {
+     "t": "Par vagues ou par déclencheurs — elle culmine puis redescend",
+     "go": "vague"
+    }
+   ]
+  },
+  "fond": {
+   "verdict": {
+    "titre": "Qalb Salim en porte — la Comptabilité en maintenance",
+    "text": "Les émotions constantes veulent un assainissement progressif, pas une inspection rude : Qalb Salim — 12 séances de 90 minutes, 27 maladies adressées une à une — puis capstone : à la séance 12, bascule naturelle vers la Comptabilité du Cœur (registres 1 et 2) pour tenir l'état.",
+    "comb": "Qalb Salim (toutes séances) → Comptabilité (R1+R2, R3 dès stabilisation)",
+    "garde": "Si le fond devient lourd ou engourdissant (anhédonie, perte d'intérêt durable), c'est un indicateur clinique : médecin."
+   },
+   "retry": true
+  },
+  "vague": {
+   "verdict": {
+    "titre": "Protocole ciblé — puis Qalb Salim",
+    "text": "Pour les vagues (colère, anxiété, rumination, honte…), le protocole ciblé de la Comptabilité s'ouvre tout de suite (colère, anxiété, envie, orgueil, honte : voir Bibliothèque des protocoles) — 7 jours de R1 ciblée, audit R2 le soir. Puis Qalb Salim pour la racine à moyen terme.",
+    "comb": "Comptabilité (protocole ciblé) + Qalb Salim (la séance correspondante)",
+    "garde": "Crise déclenchée plus de 3 fois dans la semaine : écrire la fiche-code, ne pas empiler les protocoles."
+   },
+   "retry": true
+  },
+  "addiction": {
+   "q": "Écran/contenu — ou substance ?",
+   "reps": [
+    {
+     "t": "Écrans, téléphone, réseaux, contenus — habitude forte",
+     "go": "ecran"
+    },
+    {
+     "t": "Substance (tabac, alcool, drogues) — addiction vraie",
+     "go": "substance"
+    }
+   ]
+  },
+  "ecran": {
+   "verdict": {
+    "titre": "Madārij al-Qalb en porte — la Comptabilité en régime",
+    "text": "La dérive d'écran est une histoire de porte : Madārij fait réhabiter les seuils (porte du foyer, porte du regard) — la Comptabilité tient le régime quotidien (R1 sur la première minute allumée, fenêtre fixe, mini-rituel de passage). Le podcast Madārij (adolescents) ou parents/enfants est la porte douce si c'est la jeunesse.",
+    "comb": "Madārij al-Qalb + Comptabilité (R1+R2) ; podcast famille si 7-17 ans",
+    "garde": "Si le contenu est compulsif au point de manger les nuits et les actes — clinicien ; la formation reste compagnon, pas combat."
+   },
+   "retry": true
+  },
+  "substance": {
+   "verdict": {
+    "titre": "Médecin en première ligne — formations en compagnie",
+    "text": "Toute addiction aux substances exige une prise en charge médicale (médecin traitant, addictologue) : elle n'est pas un manquement de foi, c'est une maladie. Les formations tiennent la part spirituelle : dégoût raisonné, gratitude de santé, compagnie du seuil (Madārij) — aux côtés du soin, jamais à sa place.",
+    "comb": "Clinicien → Madārij + Qalb Salim (séances épreuve/retour) en appui",
+    "garde": "Aucune promesse de guérison spirituelle ne peut être donnée pour une substance — c'est une règle des formations, pas une prudence."
+   },
+   "retry": true
+  },
+  "foyer": {
+   "verdict": {
+    "titre": "PARTIE 6 de la Comptabilité — puis Madārij en rituel familial",
+    "text": "Les tensions de foyer trouvent leur grammaire dans les 8 règles et la partie 6 : règle du couple (zéro trophée), une phrase au foyer, le tiroir sacré, le mini-carnet de l'enfant. Madārij en fait le rituel familial (podcast 30 épisodes : parents, ados, initiation). Pour la rancune : protocole pardon de Qalb Salim (ʿafw).",
+    "comb": "Comptabilité (Partie 6 + R6-R8) + Madārij (rituels de la porte et du seuil)",
+    "garde": "Violence, y compris verbale habituelle ou contrôle : protection et conseil tiers — le foyer n'est pas un théâtre de démonstration spirituelle."
+   },
+   "retry": true
+  },
+  "esprit": {
+   "q": "Quelle est la pointe la plus présente ?",
+   "reps": [
+    {
+     "t": "Le regard des autres (ostentation, image) ou le regard sur soi (orgueil)",
+     "go": "regard"
+    },
+    {
+     "t": "Les doutes et les boucles (waswas, scrupules) ou la sécheresse",
+     "go": "boucle"
+    }
+   ]
+  },
+  "regard": {
+   "verdict": {
+    "titre": "Comptabilité du Cœur, œuvre vive — double remède paginé",
+    "text": "L'arbre-racine du maître (TT p. 232) : l'amour de la renommée est la tête des fléaux ; le remède complet est paginé (cacher les œuvres + surveiller l'intention dans le secret, TT p. 386-389 ; trois degrés de gravité TT p. 250). C'est exactement le cœur de la Comptabilité du Cœur : Registres 1-2-3 avec fiches-codes.",
+    "comb": "Comptabilité (cœur complet) ; Qalb Salim S. sincérité en amont",
+    "garde": "Ne jamais rendre public le registre — la vertu exhibée est le vecteur même de la maladie."
+   },
+   "retry": true
+  },
+  "boucle": {
+   "verdict": {
+    "titre": "Protocole waswas dédié — ou voie d'approfondissement",
+    "text": "Waswas/scrupules : protocole dédié de la Comptabilité (verrouillage thématique, prescription minimale, limites dures) — triage clinicien dès que la boucle dépasse l'heure. Sécheresse/volonté d'approfondir : l'Alchimie du Miroir (10 formations, 152 épisodes) est la voie longue — le monde intérieur comme œuvre, au-delà de la maintenance.",
+    "comb": "Comptabilité (mode waswas) OU Alchimie du Miroir (approfondissement)",
+    "garde": "Waswas : R3 interdit, une seule ablution, une seule prière — les limites ne se négocient pas."
+   },
+   "retry": true
+  },
+  "epreuve": {
+   "verdict": {
+    "titre": "Qalb Salim — séances épreuve &amp; retour",
+    "text": "L'épreuve n'est pas un échec de la formation : Qalb Salim la prend de front (séances épreuve, retour, maintenance). Comptabilité : registre R2 à l'épreuve (localiser, clôturer par l'espérance), protocole deuil ; mode minimum en sas de repos.",
+    "comb": "Qalb Salim (épreuve/retour) + Comptabilité (R2 + mode minimum)",
+    "garde": "Deuil profond ou données sombres : entourage humain et si utile clinicien — la chapelle du cœur s'ouvre, parfois en compagnie."
+   },
+   "retry": true
+  }
+ },
+ "cartes": [
+  {
+   "cat": "Émotions",
+   "ar": "غَضَب",
+   "n": "Colère",
+   "d": "Feu de l'instant, regret du lendemain. Porte : protocole colère de la Comptabilité (délai, wuḍū', déplacement) — Qalb Salim en séance fond.",
+   "combo": "Comptabilité P. colère + Qalb Salim",
+   "garde": "Violence ou faits commis sous le feu : tiers de confiance d'abord.",
+   "v": [
+    {
+     "a": "وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ",
+     "f": "« …ceux qui dominent leur colère et pardonnent aux gens… »",
+     "r": "3 Āl ʿImrān, 134"
+    }
+   ],
+   "h": "« Ne te mets pas en colère » — le Prophète (paix et salut sur lui) répéta trois fois. al-Bukhārī, Adab 6116.",
+   "_hay": "colere غضب feu de l'instant, regret du lendemain. porte : protocole colere de la comptabilite (delai, wudu', deplacement) — qalb salim en seance fond. comptabilite p. colere + qalb salim violence ou faits commis sous le feu : tiers de confiance d'abord. والكاظمين الغيظ والعافين عن الناس « …ceux qui dominent leur colere et pardonnent aux gens… » 3 al ʿimran, 134 « ne te mets pas en colere » — le prophete (paix et salut sur lui) repeta trois fois. al-bukhari, adab 6116."
+  },
+  {
+   "cat": "Émotions",
+   "ar": "حُزْن",
+   "n": "Tristesse",
+   "d": "Cœur bas sans décrochage. Porte : Qalb Salim (assainissement) — registre R2 le soir ; espoir textuel.",
+   "combo": "Qalb Salim → Comptabilité (R1+R2)",
+   "garde": "Perte d'intérêt durable, poids ou pleurs sans fin : clinicien.",
+   "v": [
+    {
+     "a": "إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+     "f": "« Car avec la difficulté vient certes une facilité. »",
+     "r": "94 ash-Sharḥ, 6"
+    }
+   ],
+   "_hay": "tristesse حزن cœur bas sans decrochage. porte : qalb salim (assainissement) — registre r2 le soir ; espoir textuel. qalb salim → comptabilite (r1+r2) perte d'interet durable, poids ou pleurs sans fin : clinicien. إن مع العسر يسرا « car avec la difficulte vient certes une facilite. » 94 ash-sharh, 6 "
+  },
+  {
+   "cat": "Émotions",
+   "ar": "قَلَق",
+   "n": "Anxiété / inquiétude",
+   "d": "Tempête de l'esprit, sans acte. Porte : protocole anxiété Comptabilité — distinguer l'inquiétude d'action de l'impuissante.",
+   "combo": "Comptabilité P. anxiété + Madārij (portes)",
+   "garde": "Panique ou envahissement durable : médecin.",
+   "v": [
+    {
+     "a": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+     "f": "« Certes, c'est par l'évocation de Dieu que les cœurs s'apaisent. »",
+     "r": "13 ar-Raʿd, 28"
+    }
+   ],
+   "_hay": "anxiete / inquietude قلق tempete de l'esprit, sans acte. porte : protocole anxiete comptabilite — distinguer l'inquietude d'action de l'impuissante. comptabilite p. anxiete + madarij (portes) panique ou envahissement durable : medecin. ألا بذكر الله تطمئن القلوب « certes, c'est par l'evocation de dieu que les cœurs s'apaisent. » 13 ar-raʿd, 28 "
+  },
+  {
+   "cat": "Émotions",
+   "ar": "خَوْف",
+   "n": "Peur",
+   "d": "Devant l'inconnu, le jugement, l'avenir. Porte : Qalb Salim (espérance structurante) ; dhikr.",
+   "combo": "Qalb Salim → Comptabilité (R2 + espérance)",
+   "garde": "Phobie entravante : clinicien.",
+   "v": [
+    {
+     "a": "إِنَّ الَّذِينَ قَالُوا رَبُّنَا اللَّهُ ثُمَّ اسْتَقَامُوا فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+     "f": "« Certes ceux qui disent : Notre Seigneur est Allāh, puis qui se tiennent droits — pas de crainte sur eux, et ils ne seront point affligés. »",
+     "r": "46 al-Aḥqāf, 13"
+    }
+   ],
+   "_hay": "peur خوف devant l'inconnu, le jugement, l'avenir. porte : qalb salim (esperance structurante) ; dhikr. qalb salim → comptabilite (r2 + esperance) phobie entravante : clinicien. إن الذين قالوا ربنا الله ثم استقاموا فلا خوف عليهم ولا هم يحزنون « certes ceux qui disent : notre seigneur est allah, puis qui se tiennent droits — pas de crainte sur eux, et ils ne seront point affliges. » 46 al-ahqaf, 13 "
+  },
+  {
+   "cat": "Émotions",
+   "ar": "حَسَد",
+   "n": "Jalousie / envie",
+   "d": "Arrêt sur l'autre et ce qu'il a. Porte : protocole envie Comptabilité ; acte inverse à 24 h.",
+   "combo": "Comptabilité envie (fiche-code E1) + gratitude (shukr) de base",
+   "garde": "Si répétition : fiche-code E1, pas de débat.",
+   "v": [
+    {
+     "a": "وَلَا تَتَمَنَّوْا مَا فَضَّلَ اللَّهُ بِهِ بَعْضَكُمْ عَلَى بَعْضٍ",
+     "f": "« Ne convoitez pas ce par quoi Dieu a élevé certains au-dessus des autres. »",
+     "r": "4 an-Nisāʾ, 32"
+    }
+   ],
+   "h": "« L'envie dévore les bonnes actions comme le feu dévore le bois. » Abū Dāwūd, Adab 4903.",
+   "_hay": "jalousie / envie حسد arret sur l'autre et ce qu'il a. porte : protocole envie comptabilite ; acte inverse a 24 h. comptabilite envie (fiche-code e1) + gratitude (shukr) de base si repetition : fiche-code e1, pas de debat. ولا تتمنوا ما فضل الله به بعضكم على بعض « ne convoitez pas ce par quoi dieu a eleve certains au-dessus des autres. » 4 an-nisaʾ, 32 « l'envie devore les bonnes actions comme le feu devore le bois. » abu dawud, adab 4903."
+  },
+  {
+   "cat": "Émotions",
+   "ar": "عَار / خِزْيَة",
+   "n": "Honte / culpabilité",
+   "d": "Distinguer la honte qui garde de celle qui écrase. Porte : protocole sortie de crise (4 gestes).",
+   "combo": "Comptabilité crise + Qalb Salim S. retour",
+   "garde": "Honte qui rend le registre invivable : mode minimum (R1 seul).",
+   "v": [
+    {
+     "a": "قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ",
+     "f": "« Dis : Ô mes serviteurs qui avez commis des excès à votre propre détriment, ne désespérez pas de la miséricorde de Dieu. »",
+     "r": "39 az-Zumar, 53"
+    }
+   ],
+   "_hay": "honte / culpabilite عار / خزية distinguer la honte qui garde de celle qui ecrase. porte : protocole sortie de crise (4 gestes). comptabilite crise + qalb salim s. retour honte qui rend le registre invivable : mode minimum (r1 seul). قل يا عبادي الذين أسرفوا على أنفسهم لا تقنطوا من رحمة الله « dis : o mes serviteurs qui avez commis des exces a votre propre detriment, ne desesperez pas de la misericorde de dieu. » 39 az-zumar, 53 "
+  },
+  {
+   "cat": "Émotions",
+   "ar": "يَأْس",
+   "n": "Désespoir",
+   "d": "Chute après l'attente. Porte : clôture espérance textuelle à chaque registre ; Qalb Salim.",
+   "combo": "Qalb Salim + Comptabilité (clôture obligatoire)",
+   "garde": "Le désespoir lourd et fixe est un indicateur clinique avant d'être spirituel.",
+   "v": [
+    {
+     "a": "إِنَّهُ لَا يَيْأَسُ مِن رَّوْحِ اللَّهِ إِلَّا الْقَوْمُ الْكَافِرُونَ",
+     "f": "« …nul ne désespère de la miséricorde de Dieu que le peuple incrédule. » (Parole de Yaʿqūb à ses fils)",
+     "r": "12 Yūsuf, 87"
+    }
+   ],
+   "_hay": "desespoir يأس chute apres l'attente. porte : cloture esperance textuelle a chaque registre ; qalb salim. qalb salim + comptabilite (cloture obligatoire) le desespoir lourd et fixe est un indicateur clinique avant d'etre spirituel. إنه لا ييأس من روح الله إلا القوم الكافرون « …nul ne desespere de la misericorde de dieu que le peuple incredule. » (parole de yaʿqub a ses fils) 12 yusuf, 87 "
+  },
+  {
+   "cat": "Émotions",
+   "ar": "هَمٌّ وَشَكْوَى",
+   "n": "Rumination / plainte",
+   "d": "Le même dossier rouvert chaque nuit. Porte : protocole rumination (bannir le dossier à l'heure fixe) + R1 le matin.",
+   "combo": "Comptabilité P. rumination + Qalb Salim",
+   "garde": "Rumination qui empêche le sommeil durable : médecin.",
+   "v": [
+    {
+     "a": "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا",
+     "f": "« Dieu n'impose à aucune âme une charge supérieure à sa capacité. »",
+     "r": "2 al-Baqara, 286"
+    }
+   ],
+   "_hay": "rumination / plainte هم وشكوى le meme dossier rouvert chaque nuit. porte : protocole rumination (bannir le dossier a l'heure fixe) + r1 le matin. comptabilite p. rumination + qalb salim rumination qui empeche le sommeil durable : medecin. لا يكلف الله نفسا إلا وسعها « dieu n'impose a aucune ame une charge superieure a sa capacite. » 2 al-baqara, 286 "
+  },
+  {
+   "cat": "Émotions",
+   "ar": "خُمُول",
+   "n": "Paresse / procrastination",
+   "d": "Meilleur connu, geste reporté. Porte : R1 le matin (seul engagement) ; refuge contre le kasal.",
+   "combo": "Comptabilité R1 + Madārij (portes des actes)",
+   "garde": "Si couplée à l'indifférence durable : clinicien.",
+   "v": [
+    {
+     "a": "وَلَا تَهِنُوا وَلَا تَحْزَنُوا وَأَنتُمُ الْأَعْلَوْنَ",
+     "f": "« N'abandonnez pas, ne vous affligez pas, alors que vous êtes à la hauteur (si vous êtes croyants) »",
+     "r": "3 Āl ʿImrān, 139"
+    }
+   ],
+   "h": "« Ô Seigneur, je prends refuge auprès de Toi contre l'angoisse et la tristesse, l'incapacité et la paresse, la lâcheté et l'avarice… » al-Bukhārī, Daʿawāt 6369.",
+   "_hay": "paresse / procrastination خمول meilleur connu, geste reporte. porte : r1 le matin (seul engagement) ; refuge contre le kasal. comptabilite r1 + madarij (portes des actes) si couplee a l'indifference durable : clinicien. ولا تهنوا ولا تحزنوا وأنتم الأعلون « n'abandonnez pas, ne vous affligez pas, alors que vous etes a la hauteur (si vous etes croyants) » 3 al ʿimran, 139 « o seigneur, je prends refuge aupres de toi contre l'angoisse et la tristesse, l'incapacite et la paresse, la lachete et l'avarice… » al-bukhari, daʿawat 6369."
+  },
+  {
+   "cat": "Émotions",
+   "ar": "وَحْدَة",
+   "n": "Solitude",
+   "d": "Habitant des maisons sans présence. Porte : Madārij (porte de la compagnie — l'intérieur comme jardin) ; l'âme se rejoint.",
+   "combo": "Madārij + Comptabilité (R2 le soir, compagnie de l'espérance)",
+   "garde": "Isolement social sévère : lien humain d'abord — la formation habite la solitude, ne la soigne pas seule.",
+   "v": [
+    {
+     "a": "قَالَ كَلَّا ۖ إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ",
+     "f": "« Il dit : non ! Car mon Seigneur est avec moi, Il va me guider. » (Mūsā devant la mer)",
+     "r": "26 ash-Shuʿarāʾ, 62"
+    }
+   ],
+   "_hay": "solitude وحدة habitant des maisons sans presence. porte : madarij (porte de la compagnie — l'interieur comme jardin) ; l'ame se rejoint. madarij + comptabilite (r2 le soir, compagnie de l'esperance) isolement social severe : lien humain d'abord — la formation habite la solitude, ne la soigne pas seule. قال كلا ۖ إن معي ربي سيهدين « il dit : non ! car mon seigneur est avec moi, il va me guider. » (musa devant la mer) 26 ash-shuʿaraʾ, 62 "
+  },
+  {
+   "cat": "Émotions",
+   "ar": "قَلَّة / شُحّ",
+   "n": "Sentiment de manque / comparaison",
+   "d": "L'œil posé sur l'autre. Porte : gratitude (shukr) de base + réseau à fenêtre fixe.",
+   "combo": "Comptabilité R1 (shukr) + Madārij (portfolio de biens)",
+   "garde": "Aucune formation ne soigne la réalité ; elle soigne le regard.",
+   "v": [
+    {
+     "a": "لَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+     "f": "« Si vous Me rendez grâce, Je vous accroîtrai certes. »",
+     "r": "14 Ibrāhīm, 7"
+    }
+   ],
+   "_hay": "sentiment de manque / comparaison قلة / شح l'œil pose sur l'autre. porte : gratitude (shukr) de base + reseau a fenetre fixe. comptabilite r1 (shukr) + madarij (portfolio de biens) aucune formation ne soigne la realite ; elle soigne le regard. لئن شكرتم لأزيدنكم « si vous me rendez grace, je vous accroitrai certes. » 14 ibrahim, 7 "
+  },
+  {
+   "cat": "Épreuves",
+   "ar": "مُصِيبَة / حِزْن عَظِيم",
+   "n": "Deuil / perte",
+   "d": "Qalb Salim S. épreuve : le deuil honoré, la durée honorée ; registre R2 à l'épreuve.",
+   "combo": "Qalb Salim (épreuve) + Comptabilité (mode minimum si besoin)",
+   "garde": "Deuil profond : entourage, et si utile clinicien.",
+   "v": [
+    {
+     "a": "الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
+     "f": "« Ceux qui, lorsqu'un malheur les atteint, disent : certes nous sommes à Dieu et c'est à Lui que nous retournons. »",
+     "r": "2 al-Baqara, 156"
+    }
+   ],
+   "_hay": "deuil / perte مصيبة / حزن عظيم qalb salim s. epreuve : le deuil honore, la duree honoree ; registre r2 a l'epreuve. qalb salim (epreuve) + comptabilite (mode minimum si besoin) deuil profond : entourage, et si utile clinicien. الذين إذا أصابتهم مصيبة قالوا إنا لله وإنا إليه راجعون « ceux qui, lorsqu'un malheur les atteint, disent : certes nous sommes a dieu et c'est a lui que nous retournons. » 2 al-baqara, 156 "
+  },
+  {
+   "cat": "Épreuves",
+   "ar": "مَرَض",
+   "n": "Maladie",
+   "d": "Corps touché, cœur ébranlé. Porte : Qalb Salim « épreuve » + double portée (gratitude de santé, patience).",
+   "combo": "Qalb Salim + Comptabilité (R2 à dosage)",
+   "garde": "Maladie : médecin évidemment ; la formation habite le séjour, elle ne guérit pas à sa place.",
+   "v": [
+    {
+     "a": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+     "f": "« …et lorsque je suis malade, c'est Lui qui me guérit. » (Ibrāhīm)",
+     "r": "26 ash-Shuʿarāʾ, 80"
+    }
+   ],
+   "_hay": "maladie مرض corps touche, cœur ebranle. porte : qalb salim « epreuve » + double portee (gratitude de sante, patience). qalb salim + comptabilite (r2 a dosage) maladie : medecin evidemment ; la formation habite le sejour, elle ne guerit pas a sa place. وإذا مرضت فهو يشفين « …et lorsque je suis malade, c'est lui qui me guerit. » (ibrahim) 26 ash-shuʿaraʾ, 80 "
+  },
+  {
+   "cat": "Épreuves",
+   "ar": "إِعْيَاء / احْتِرَاق",
+   "n": "Épuisement / burn-out",
+   "d": "La flamme a brûlé le combustible : plus d'énergie, plus de goût. Triage spécial : le burn-out n'entre pas dans la formation, il se soigne (sommeil, charge, médecin).",
+   "combo": "Clinicien d'abord → mode minimum (R1) en sas",
+   "garde": "Ne jamais ajouter une formation sur un burn-out : d'abord décharger.",
+   "v": [
+    {
+     "a": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا * إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+     "f": "« Car avec la difficulté vient une facilité — oui, avec la difficulté vient une facilité. »",
+     "r": "94 ash-Sharḥ, 5-6"
+    }
+   ],
+   "h": "« Ton Seigneur a sur toi un droit ; ton corps a sur toi un droit ; ta famille a sur toi un droit — donne à chacun détenteur de droit son droit. » al-Bukhārī, Ṣawm 5199.",
+   "_hay": "epuisement / burn-out إعياء / احتراق la flamme a brule le combustible : plus d'energie, plus de gout. triage special : le burn-out n'entre pas dans la formation, il se soigne (sommeil, charge, medecin). clinicien d'abord → mode minimum (r1) en sas ne jamais ajouter une formation sur un burn-out : d'abord decharger. فإن مع العسر يسرا * إن مع العسر يسرا « car avec la difficulte vient une facilite — oui, avec la difficulte vient une facilite. » 94 ash-sharh, 5-6 « ton seigneur a sur toi un droit ; ton corps a sur toi un droit ; ta famille a sur toi un droit — donne a chacun detenteur de droit son droit. » al-bukhari, sawm 5199."
+  },
+  {
+   "cat": "Addictions",
+   "ar": "شَاشَة / هَاتِف",
+   "n": "Téléphone &amp; réseaux",
+   "d": "Le pouce qui décide avant l'esprit. Porte : Madārij porte du foyer + fenêtre fixe.",
+   "combo": "Madārij + Comptabilité (R1 première minute) ; podcast si 7-17 ans",
+   "garde": "Compulsion qui mange nuits et actes : clinicien ; formation = compagnon.",
+   "v": [
+    {
+     "a": "قُل لِّلْمُؤْمِنِينَ يَغُضُّوا مِنْ أَبْصَارِهِمْ",
+     "f": "« Dis aux croyants de baisser leurs regards. »",
+     "r": "24 an-Nūr, 30"
+    }
+   ],
+   "_hay": "telephone &amp; reseaux شاشة / هاتف le pouce qui decide avant l'esprit. porte : madarij porte du foyer + fenetre fixe. madarij + comptabilite (r1 premiere minute) ; podcast si 7-17 ans compulsion qui mange nuits et actes : clinicien ; formation = compagnon. قل للمؤمنين يغضوا من أبصارهم « dis aux croyants de baisser leurs regards. » 24 an-nur, 30 "
+  },
+  {
+   "cat": "Addictions",
+   "ar": "أَكْل",
+   "n": "Nourriture émotionnelle",
+   "d": "Manger pour apaiser, pas pour vivre. Porte : modération structurée (geste de la main, pas n'importe lequel).",
+   "combo": "Qalb Salim (retour au geste) + Comptabilité R1",
+   "garde": "Trouble des conduites (boulimie, anorexie…) : clinicien d'emblée.",
+   "v": [
+    {
+     "a": "وَكُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا",
+     "f": "« Mangez et buvez, mais ne commettez pas d'excès. »",
+     "r": "7 al-Aʿrāf, 31"
+    }
+   ],
+   "h": "« Nul fils d'Adam ne remplit un récipient pire que son ventre ; il suffit au fils d'Adam de quelques bouchées pour tenir debout… le tiers suffit : un tiers pour sa nourriture, un tiers pour sa boisson, un tiers pour son souffle. » at-Tirmidhī, Zuhd 2380.",
+   "_hay": "nourriture emotionnelle أكل manger pour apaiser, pas pour vivre. porte : moderation structuree (geste de la main, pas n'importe lequel). qalb salim (retour au geste) + comptabilite r1 trouble des conduites (boulimie, anorexie…) : clinicien d'emblee. وكلوا واشربوا ولا تسرفوا « mangez et buvez, mais ne commettez pas d'exces. » 7 al-aʿraf, 31 « nul fils d'adam ne remplit un recipient pire que son ventre ; il suffit au fils d'adam de quelques bouchees pour tenir debout… le tiers suffit : un tiers pour sa nourriture, un tiers pour sa boisson, un tiers pour son souffle. » at-tirmidhi, zuhd 2380."
+  },
+  {
+   "cat": "Addictions",
+   "ar": "تَبْغ / خَمْر / مُخَدِّر",
+   "n": "Tabac, alcool, drogues (substances)",
+   "d": "Le soin médical avant tout chemin spirituel : ici la formation accompagne le soin, elle ne le remplace pas.",
+   "combo": "Clinicien (addictologie) → Madārij + Qalb Salim en appui",
+   "garde": "C'est une MALADIE, pas un manquement de foi ; aucune promesse spirituelle ne peut être donnée.",
+   "v": [
+    {
+     "a": "وَلَا تُلْقُوا بِأَيْدِيكُمْ إِلَى التَّهْلُكَةِ",
+     "f": "« …ne vous exposez pas vous-mêmes à la destruction. »",
+     "r": "2 al-Baqara, 195"
+    }
+   ],
+   "_hay": "tabac, alcool, drogues (substances) تبغ / خمر / مخدر le soin medical avant tout chemin spirituel : ici la formation accompagne le soin, elle ne le remplace pas. clinicien (addictologie) → madarij + qalb salim en appui c'est une maladie, pas un manquement de foi ; aucune promesse spirituelle ne peut etre donnee. ولا تلقوا بأيديكم إلى التهلكة « …ne vous exposez pas vous-memes a la destruction. » 2 al-baqara, 195 "
+  },
+  {
+   "cat": "Addictions",
+   "ar": "مُحْتَوًى",
+   "n": "Contenus sensibles",
+   "d": "Le geste que l'on cache même au registre. Porte : baisse du regard en pratique (pas en slogan), soustraction des déclencheurs ; crise = protocole sortie de crise, sans honte paralysante.",
+   "combo": "Comptabilité (secret + crise) + Qalb Salim S. sincérité",
+   "garde": "Compulsion envahissante : clinicien ; la formation demeure auxiliaire.",
+   "v": [
+    {
+     "a": "قُل لِّلْمُؤْمِنِينَ يَغُضُّوا مِنْ أَبْصَارِهِمْ",
+     "f": "« Dis aux croyants de baisser leurs regards. »",
+     "r": "24 an-Nūr, 30"
+    }
+   ],
+   "_hay": "contenus sensibles محتوى le geste que l'on cache meme au registre. porte : baisse du regard en pratique (pas en slogan), soustraction des declencheurs ; crise = protocole sortie de crise, sans honte paralysante. comptabilite (secret + crise) + qalb salim s. sincerite compulsion envahissante : clinicien ; la formation demeure auxiliaire. قل للمؤمنين يغضوا من أبصارهم « dis aux croyants de baisser leurs regards. » 24 an-nur, 30 "
+  },
+  {
+   "cat": "Relations",
+   "ar": "بَيْنَ الزَّوْجَيْن",
+   "n": "Tensions de couple",
+   "d": "Deux registres dont aucun n'est trophée. Porte : règle du couple (zéro compte, tiroir sacré) + colère conjugal.",
+   "combo": "Comptabilité Partie 6 + Madārij (rituels foyer)",
+   "garde": "Mépris ou violence habituelle : protection / conseil tiers — le couple n'est pas un théâtre de démonstration spirituelle.",
+   "v": [
+    {
+     "a": "وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً",
+     "f": "« Il a établi entre vous affection et miséricorde. »",
+     "r": "30 ar-Rūm, 21"
+    }
+   ],
+   "_hay": "tensions de couple بين الزوجين deux registres dont aucun n'est trophee. porte : regle du couple (zero compte, tiroir sacre) + colere conjugal. comptabilite partie 6 + madarij (rituels foyer) mepris ou violence habituelle : protection / conseil tiers — le couple n'est pas un theatre de demonstration spirituelle. وجعل بينكم مودة ورحمة « il a etabli entre vous affection et misericorde. » 30 ar-rum, 21 "
+  },
+  {
+   "cat": "Relations",
+   "ar": "أَوْلَاد",
+   "n": "Enfants / parental",
+   "d": "Petits gardiens de grandes portes. Porte : podcast initiation (7-11 ans) + mini-carnet ; colère compte-jusqu'à-10.",
+   "combo": "Madārij initiation + podcast famille + mini-carnet 9-14 ans",
+   "garde": "Zéro code, zéro question de mort pour l'enfant — règle dure.",
+   "v": [
+    {
+     "a": "يَا أَيُّهَا الَّذِينَ آمَنُوا قُوا أَنفُسَكُمْ وَأَهْلِيكُمْ نَارًا",
+     "f": "« Ô vous qui croyez : protégez vous-mêmes et vos familles d'un feu… »",
+     "r": "66 at-Taḥrīm, 6"
+    }
+   ],
+   "_hay": "enfants / parental أولاد petits gardiens de grandes portes. porte : podcast initiation (7-11 ans) + mini-carnet ; colere compte-jusqu'a-10. madarij initiation + podcast famille + mini-carnet 9-14 ans zero code, zero question de mort pour l'enfant — regle dure. يا أيها الذين آمنوا قوا أنفسكم وأهليكم نارا « o vous qui croyez : protegez vous-memes et vos familles d'un feu… » 66 at-tahrim, 6 "
+  },
+  {
+   "cat": "Relations",
+   "ar": "حُبُّ الْمَدْح",
+   "n": "Recherche de reconnaissance",
+   "d": "Le like comme souffle vital. Porte : double remède (cacher les œuvres + surveiller l'intention dans le secret).",
+   "combo": "Comptabilité (cœur complet, TT p. 386-389) + réseau à fenêtre fixe",
+   "garde": "Ne jamais rendre public le registre — la vertu exhibée est le poison visé.",
+   "v": [
+    {
+     "a": "الَّذِينَ يُنفِقُونَ أَمْوَالَهُمْ رِئَاءَ النَّاسِ",
+     "f": "« …ceux qui dépensent leurs biens pour être regardés des gens. »",
+     "r": "4 an-Nisāʾ, 38"
+    }
+   ],
+   "_hay": "recherche de reconnaissance حب المدح le like comme souffle vital. porte : double remede (cacher les œuvres + surveiller l'intention dans le secret). comptabilite (cœur complet, tt p. 386-389) + reseau a fenetre fixe ne jamais rendre public le registre — la vertu exhibee est le poison vise. الذين ينفقون أموالهم رئاء الناس « …ceux qui depensent leurs biens pour etre regardes des gens. » 4 an-nisaʾ, 38 "
+  },
+  {
+   "cat": "Relations",
+   "ar": "حِقْد / عَفْو صَعِب",
+   "n": "Rancune / pardon difficile",
+   "d": "Tenir le livre des offenses. Porte : protocole pardon de Qalb Salim (ʿafw) + clôture R2.",
+   "combo": "Qalb Salim (ʿafw) + Comptabilité R2",
+   "garde": "Pardon n'est pas contact : rester distant est un droit, pas un péché.",
+   "v": [
+    {
+     "a": "وَلْيَعْفُوا وَلْيَصْفَحُوا أَلَا تُحِبُّونَ أَن يَغْفِرَ اللَّهُ لَكُمْ",
+     "f": "« Qu'ils pardonnent et passent — n'aimez-vous pas que Dieu vous pardonne ? » (révélé au sujet de l'affaire du mensonge)",
+     "r": "24 an-Nūr, 22"
+    }
+   ],
+   "_hay": "rancune / pardon difficile حقد / عفو صعب tenir le livre des offenses. porte : protocole pardon de qalb salim (ʿafw) + cloture r2. qalb salim (ʿafw) + comptabilite r2 pardon n'est pas contact : rester distant est un droit, pas un peche. وليعفوا وليصفحوا ألا تحبون أن يغفر الله لكم « qu'ils pardonnent et passent — n'aimez-vous pas que dieu vous pardonne ? » (revele au sujet de l'affaire du mensonge) 24 an-nur, 22 "
+  },
+  {
+   "cat": "Maladies de l'âme",
+   "ar": "كِبْر",
+   "n": "Orgueil",
+   "d": "Supériorité sur autrui, la tête haute contre toute tête. Porte : fiche-code K1 ; acte inverse discret.",
+   "combo": "Comptabilité (K1) + Muslim, Īmān 91 en rappel permanent",
+   "garde": "Un atome d'orgueil suffit à éloigner du Paradis — désir n'est pas permission de démolir.",
+   "v": [
+    {
+     "a": "وَلَا تُصَعِّرْ خَدَّكَ لِلنَّاسِ وَلَا تَمْشِ فِي الْأَرْضِ مَرَحًا",
+     "f": "« Ne détourne pas ta joue des hommes, et ne marche pas sur terre avec arrogance. » (Luqmān)",
+     "r": "31 Luqmān, 18"
+    }
+   ],
+   "h": "« N'entrera pas au Paradis celui qui porte au cœur le poids d'un atome d'orgueil. » Muslim, Īmān 91.",
+   "_hay": "orgueil كبر superiorite sur autrui, la tete haute contre toute tete. porte : fiche-code k1 ; acte inverse discret. comptabilite (k1) + muslim, iman 91 en rappel permanent un atome d'orgueil suffit a eloigner du paradis — desir n'est pas permission de demolir. ولا تصعر خدك للناس ولا تمش في الأرض مرحا « ne detourne pas ta joue des hommes, et ne marche pas sur terre avec arrogance. » (luqman) 31 luqman, 18 « n'entrera pas au paradis celui qui porte au cœur le poids d'un atome d'orgueil. » muslim, iman 91."
+  },
+  {
+   "cat": "Maladies de l'âme",
+   "ar": "عُجْب",
+   "n": "Admiration de soi (ʿujub)",
+   "d": "L'œuvre s'admire dans le miroir en secret — les 3 degrés paginés du maître.",
+   "combo": "Comptabilité (I1/I2) — TT p. 386-389 + acte inverse discret",
+   "garde": "Ne confondre ni avec la satisfaction légitime ni avec la gratitude.",
+   "v": [
+    {
+     "a": "فَلَا تُزَكُّوا أَنفُسَكُمْ",
+     "f": "« …ne vous déclarez pas purs vous-mêmes. »",
+     "r": "53 an-Najm, 32"
+    }
+   ],
+   "_hay": "admiration de soi (ʿujub) عجب l'œuvre s'admire dans le miroir en secret — les 3 degres pagines du maitre. comptabilite (i1/i2) — tt p. 386-389 + acte inverse discret ne confondre ni avec la satisfaction legitime ni avec la gratitude. فلا تزكوا أنفسكم « …ne vous declarez pas purs vous-memes. » 53 an-najm, 32 "
+  },
+  {
+   "cat": "Maladies de l'âme",
+   "ar": "رِيَاء",
+   "n": "Ostentation (riyāʾ)",
+   "d": "La tête de l'arbre-racine — celle qui corrompt l'œuvre par l'intention de départ.",
+   "combo": "Comptabilité (Registre 3 + R1/R2/K) — TT p. 232 + 250 + 252",
+   "garde": "Double remède du maître : cacher + surveiller ; l'abandon-systématique n'est pas le remède.",
+   "v": [
+    {
+     "a": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تُبْطِلُوا صَدَقَاتِكُم بِالْمَنِّ وَالْأَذَىٰ",
+     "f": "« Ô les croyants, n'invalidez pas vos aumônes par le rappel et l'offense… »",
+     "r": "2 al-Baqara, 264"
+    }
+   ],
+   "_hay": "ostentation (riyaʾ) رياء la tete de l'arbre-racine — celle qui corrompt l'œuvre par l'intention de depart. comptabilite (registre 3 + r1/r2/k) — tt p. 232 + 250 + 252 double remede du maitre : cacher + surveiller ; l'abandon-systematique n'est pas le remede. يا أيها الذين آمنوا لا تبطلوا صدقاتكم بالمن والأذى « o les croyants, n'invalidez pas vos aumones par le rappel et l'offense… » 2 al-baqara, 264 "
+  },
+  {
+   "cat": "Maladies de l'âme",
+   "ar": "وَسْوَاس",
+   "n": "Waswas / scrupules",
+   "d": "Boucles qui questionnent l'acte déjà fait. Porte : protocole waswas dédié ; jamais R3.",
+   "combo": "Comptabilité (mode waswas) + clinicien si boucle > 1 h/jour",
+   "garde": "Une seule ablution, une seule prière, zéro neutralisation — limites NON négociables.",
+   "v": [
+    {
+     "a": "وَقُل رَّبِّ أَعُوذُ بِكَ مِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَعُوذُ بِكَ رَبِّ أَن يَحْضُرُونِ",
+     "f": "« Et dis : Seigneur, je prends refuge auprès de Toi contre les suggestions des démons, et refuge auprès de Toi, Seigneur, contre leur présence. »",
+     "r": "23 al-Muʾminūn, 97-98"
+    },
+    {
+     "a": "مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ",
+     "f": "« …contre le mal du souffleur qui se retire. »",
+     "r": "114 an-Nās, 4"
+    }
+   ],
+   "_hay": "waswas / scrupules وسواس boucles qui questionnent l'acte deja fait. porte : protocole waswas dedie ; jamais r3. comptabilite (mode waswas) + clinicien si boucle > 1 h/jour une seule ablution, une seule priere, zero neutralisation — limites non negociables. وقل رب أعوذ بك من همزات الشياطين وأعوذ بك رب أن يحضرون « et dis : seigneur, je prends refuge aupres de toi contre les suggestions des demons, et refuge aupres de toi, seigneur, contre leur presence. » 23 al-muʾminun, 97-98 من شر الوسواس الخناس « …contre le mal du souffleur qui se retire. » 114 an-nas, 4 "
+  },
+  {
+   "cat": "Maladies de l'âme",
+   "ar": "شُكّ / جَحُود",
+   "n": "Ingratitude / déni des biens",
+   "d": "Voir le manque en pleine table. Porte : gratitude (shukr) — protocole 3 biens du matin.",
+   "combo": "Comptabilité R1 (shukr) + Madārij (portfolio)",
+   "garde": "La gratitude seule ne gouverne pas une table vraiment vide — soigner d'abord la réalité.",
+   "v": [
+    {
+     "a": "لَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+     "f": "« Si vous Me rendez grâce, Je vous accroîtrai certes. »",
+     "r": "14 Ibrāhīm, 7"
+    }
+   ],
+   "_hay": "ingratitude / deni des biens شك / جحود voir le manque en pleine table. porte : gratitude (shukr) — protocole 3 biens du matin. comptabilite r1 (shukr) + madarij (portfolio) la gratitude seule ne gouverne pas une table vraiment vide — soigner d'abord la realite. لئن شكرتم لأزيدنكم « si vous me rendez grace, je vous accroitrai certes. » 14 ibrahim, 7 "
+  },
+  {
+   "cat": "Maladies de l'âme",
+   "ar": "قَلْب قَاسٍ",
+   "n": "Sécheresse du cœur",
+   "d": "Ni élan ni feu — les prières debout, l'âme assise. Porte : bascule vers l'Alchimie du Miroir (approfondissement) ou mode minimum en repos.",
+   "combo": "Alchimie (10 formations) OU Comptabilité mode minimum",
+   "garde": "La sécheresse n'est ni faute ni fatigue seulement ; le diagnostic appartient au sage vivant.",
+   "v": [
+    {
+     "a": "أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَا",
+     "f": "« Ne contemplent-ils donc pas le Coran — ou sont-ce des cœurs et leurs verrous ? »",
+     "r": "47 Muḥammad, 24"
+    }
+   ],
+   "_hay": "secheresse du cœur قلب قاس ni elan ni feu — les prieres debout, l'ame assise. porte : bascule vers l'alchimie du miroir (approfondissement) ou mode minimum en repos. alchimie (10 formations) ou comptabilite mode minimum la secheresse n'est ni faute ni fatigue seulement ; le diagnostic appartient au sage vivant. أفلا يتدبرون القرآن أم على قلوب أقفالها « ne contemplent-ils donc pas le coran — ou sont-ce des cœurs et leurs verrous ? » 47 muhammad, 24 "
+  },
+  {
+   "cat": "Maladies de l'âme",
+   "ar": "شُبْهَة / فِتْنَة",
+   "n": "Doute / trouble sur la foi",
+   "d": "Questions qui pressent sans trouver encore. Porte : savant compétent vivant d'abord, formation en rang.",
+   "combo": "Savant vivant + Qalb Salim (assainissement calme)",
+   "garde": "Le site n'est ni fatwa ni savant : renvoi aux référents, règle héritée.",
+   "v": [
+    {
+     "a": "فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+     "f": "« Demandez donc aux gens du rappel, si vous ne savez pas. »",
+     "r": "16 an-Naḥl, 43"
+    }
+   ],
+   "_hay": "doute / trouble sur la foi شبهة / فتنة questions qui pressent sans trouver encore. porte : savant competent vivant d'abord, formation en rang. savant vivant + qalb salim (assainissement calme) le site n'est ni fatwa ni savant : renvoi aux referents, regle heritee. فاسألوا أهل الذكر إن كنتم لا تعلمون « demandez donc aux gens du rappel, si vous ne savez pas. » 16 an-nahl, 43 "
+  },
+  {
+   "cat": "Émotions",
+   "ar": "قَلَق اجْتِمَاعِيّ",
+   "n": "Peur sociale / jugement des autres",
+   "d": "Projetter le regard des autres avant toute chose — telle la riyāʾ, mais moins par calcul que par crainte. Porte : Comptabilité (double remède TT p. 386-389) + réseau à fenêtre.",
+   "combo": "Comptabilité (R1-R2-R3 sur la renommée) + Qalb Salim S. sincérité",
+   "garde": "Phobie sociale entravante (évite les rencontres de base) : clinicien.",
+   "v": [
+    {
+     "a": "وَلَا تُصَعِّرْ خَدَّكَ لِلنَّاسِ وَلَا تَمْشِ فِي الْأَرْضِ مَرَحًا",
+     "f": "« Ne détourne pas la joue des hommes, ne marche pas fièrement sur terre »",
+     "r": "31 Luqmān, 18"
+    }
+   ],
+   "_hay": "peur sociale / jugement des autres قلق اجتماعي projetter le regard des autres avant toute chose — telle la riyaʾ, mais moins par calcul que par crainte. porte : comptabilite (double remede tt p. 386-389) + reseau a fenetre. comptabilite (r1-r2-r3 sur la renommee) + qalb salim s. sincerite phobie sociale entravante (evite les rencontres de base) : clinicien. ولا تصعر خدك للناس ولا تمش في الأرض مرحا « ne detourne pas la joue des hommes, ne marche pas fierement sur terre » 31 luqman, 18 "
+  },
+  {
+   "cat": "Émotions",
+   "ar": "عَجَلَة",
+   "n": "Impatience",
+   "d": "Tout devrait être déjà — la prière, la réparation, le fruit. Porte : Comptabilité (retour au tempo du registre, une seule correction par jour).",
+   "combo": "Comptabilité (Rythme) + patience 2:153 en support",
+   "garde": "Impatience adossée au déni de la réalité du corps (sommeil, maladie) : médecin.",
+   "v": [
+    {
+     "a": "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ",
+     "f": "« Ô les croyants, cherchez assistance dans la patience et la prière — car Dieu est avec les patients. »",
+     "r": "2 al-Baqara, 153"
+    }
+   ],
+   "_hay": "impatience عجلة tout devrait etre deja — la priere, la reparation, le fruit. porte : comptabilite (retour au tempo du registre, une seule correction par jour). comptabilite (rythme) + patience 2:153 en support impatience adossee au deni de la realite du corps (sommeil, maladie) : medecin. يا أيها الذين آمنوا استعينوا بالصبر والصلاة « o les croyants, cherchez assistance dans la patience et la priere — car dieu est avec les patients. » 2 al-baqara, 153 "
+  },
+  {
+   "cat": "Émotions",
+   "ar": "الْمُقَارَنَة",
+   "n": "Comparaison &amp; sentiment d'injustice",
+   "d": "« Pourquoi lui et pas moi ? » — la mesure entre cœurs est fausse. Porte : confiance dans la répartition (rappel régulier) + shukr 3 biens du matin.",
+   "combo": "Comptabilité (shukr) + Madārij (portfolio des biens)",
+   "garde": "La gratitude sert le regard, pas de nier les tableaux réels (dette, chômage) : action d'abord.",
+   "v": [
+    {
+     "a": "وَلَا تَتَمَنَّوْا مَا فَضَّلَ اللَّهُ بِهِ بَعْضَكُمْ عَلَىٰ بَعْضٍ",
+     "f": "« Ne convoitez pas ce par quoi Dieu a élevé certains au-dessus des autres. »",
+     "r": "4 an-Nisāʾ, 32"
+    }
+   ],
+   "_hay": "comparaison &amp; sentiment d'injustice المقارنة « pourquoi lui et pas moi ? » — la mesure entre cœurs est fausse. porte : confiance dans la repartition (rappel regulier) + shukr 3 biens du matin. comptabilite (shukr) + madarij (portfolio des biens) la gratitude sert le regard, pas de nier les tableaux reels (dette, chomage) : action d'abord. ولا تتمنوا ما فضل الله به بعضكم على بعض « ne convoitez pas ce par quoi dieu a eleve certains au-dessus des autres. » 4 an-nisaʾ, 32 "
+  },
+  {
+   "cat": "Émotions",
+   "ar": "الْحَسَاسِيَّة",
+   "n": "Hypersensibilité / susceptibilité",
+   "d": "Paroles longues, blessures rapides. Porte : exercice de la porte (entendre avant de défendre) + R2 localisant la blessure.",
+   "combo": "Comptabilité (R2) + Qalb Salim S. retour",
+   "garde": "Si chaque échange devient blessure ou retrait : souvent une anxiété latente — clinicien, ne pas se soigner seul.",
+   "v": [
+    {
+     "a": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+     "f": "« Certes, c'est par l'évocation de Dieu que les cœurs s'apaisent. »",
+     "r": "13 ar-Raʿd, 28"
+    }
+   ],
+   "_hay": "hypersensibilite / susceptibilite الحساسية paroles longues, blessures rapides. porte : exercice de la porte (entendre avant de defendre) + r2 localisant la blessure. comptabilite (r2) + qalb salim s. retour si chaque echange devient blessure ou retrait : souvent une anxiete latente — clinicien, ne pas se soigner seul. ألا بذكر الله تطمئن القلوب « certes, c'est par l'evocation de dieu que les cœurs s'apaisent. » 13 ar-raʿd, 28 "
+  },
+  {
+   "cat": "Émotions",
+   "ar": "أَرَق",
+   "n": "Insomnie",
+   "d": "La nuit retournée comme un vêtement. Porte : rituel du coucher (éteindre les écrans, wuḍūʾ de retour, adhkar du soir, lit à heure fixe).",
+   "combo": "Madārij (porte du coucher) + Comptabilité (R2 clôturé avant le lit, heure fixe)",
+   "garde": "Insomnie chronique (>3 semaines, apnées suspectées) : médecin.",
+   "v": [
+    {
+     "a": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ",
+     "f": "« Dieu — point de divinité à part Lui, le Vivant, Celui qui soutient tout — ni somnolence ni sommeil ne Le saisissent. » (āyat al-kursī, lecture traditionnelle avant le sommeil)",
+     "r": "2 al-Baqara, 255 (āyat al-kursī)"
+    }
+   ],
+   "_hay": "insomnie أرق la nuit retournee comme un vetement. porte : rituel du coucher (eteindre les ecrans, wuduʾ de retour, adhkar du soir, lit a heure fixe). madarij (porte du coucher) + comptabilite (r2 cloture avant le lit, heure fixe) insomnie chronique (>3 semaines, apnees suspectees) : medecin. الله لا إله إلا هو الحي القيوم ۚ لا تأخذه سنة ولا نوم « dieu — point de divinite a part lui, le vivant, celui qui soutient tout — ni somnolence ni sommeil ne le saisissent. » (ayat al-kursi, lecture traditionnelle avant le sommeil) 2 al-baqara, 255 (ayat al-kursi) "
+  },
+  {
+   "cat": "Épreuves",
+   "ar": "طَلَاق / افْتِرَاق",
+   "n": "Rupture / divorce",
+   "d": "Les quatre cages du cœur brisé — registre à l'épreuve, zéro trophée entre anciens conjoints.",
+   "combo": "Comptabilité (R2 épreuve + Partie 6 si foyer) + Qalb Salim S. épreuve",
+   "garde": "Maltraitance, violence, doute grave sur l'équilibre d'un enfant : professionnels tiers.",
+   "v": [
+    {
+     "a": "وَعَسَىٰ أَن تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَّكُمْ",
+     "f": "« Il se peut que vous haïssiez une chose, et qu'elle soit un bien pour vous… »",
+     "r": "2 al-Baqara, 216"
+    }
+   ],
+   "_hay": "rupture / divorce طلاق / افتراق les quatre cages du cœur brise — registre a l'epreuve, zero trophee entre anciens conjoints. comptabilite (r2 epreuve + partie 6 si foyer) + qalb salim s. epreuve maltraitance, violence, doute grave sur l'equilibre d'un enfant : professionnels tiers. وعسى أن تكرهوا شيئا وهو خير لكم « il se peut que vous haissiez une chose, et qu'elle soit un bien pour vous… » 2 al-baqara, 216 "
+  },
+  {
+   "cat": "Épreuves",
+   "ar": "تَحَرُّش / ظُلْم",
+   "n": "Subjugation / injustice subie",
+   "d": "Harcèlement, oppression, dépendance réelle. La formation ne protège pas du réel : protection officielle d'abord.",
+   "combo": "Protection (plainte / tiers) → Comptabilité (R2 épreuve) + savant ou professionnel",
+   "garde": "Sécurité physique d'abord ; la patience n'est jamais l'amnésie du refus.",
+   "v": [
+    {
+     "a": "وَمَا لَكُمْ لَا تُقَاتِلُونَ فِي سَبِيلِ اللَّهِ وَالْمُسْتَضْعَفِينَ",
+     "f": "« …que ne combattez-vous dans le chemin de Dieu et pour les opprimés… » (au sujet des faibles et des opprimés)",
+     "r": "4 an-Nisāʾ, 75"
+    }
+   ],
+   "_hay": "subjugation / injustice subie تحرش / ظلم harcelement, oppression, dependance reelle. la formation ne protege pas du reel : protection officielle d'abord. protection (plainte / tiers) → comptabilite (r2 epreuve) + savant ou professionnel securite physique d'abord ; la patience n'est jamais l'amnesie du refus. وما لكم لا تقاتلون في سبيل الله والمستضعفين « …que ne combattez-vous dans le chemin de dieu et pour les opprimes… » (au sujet des faibles et des opprimes) 4 an-nisaʾ, 75 "
+  },
+  {
+   "cat": "Émotions",
+   "ar": "نَقْص ذَاتِيّ",
+   "n": "Estime de soi basse",
+   "d": "Se croire petit dans sa propre maison. Porte : rappel du karama inscrit, puis gratitude-devenir (un état, un geste).",
+   "combo": "Qalb Salim (assainissement) + Comptabilité R1 (shukr gestuel)",
+   "garde": "Dévalorisation chronique + évitements : clinicien.",
+   "v": [
+    {
+     "a": "وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ",
+     "f": "« Nous avons certes honoré les fils d'Adam. »",
+     "r": "17 al-Isrāʾ, 70"
+    }
+   ],
+   "_hay": "estime de soi basse نقص ذاتي se croire petit dans sa propre maison. porte : rappel du karama inscrit, puis gratitude-devenir (un etat, un geste). qalb salim (assainissement) + comptabilite r1 (shukr gestuel) devalorisation chronique + evitements : clinicien. ولقد كرمنا بني آدم « nous avons certes honore les fils d'adam. » 17 al-israʾ, 70 "
+  },
+  {
+   "cat": "Émotions",
+   "ar": "خَوْفُ الْفَقْر",
+   "n": "Peur du lendemain / subsistance",
+   "d": "Le frigo comme pensée permanente. Porte : équilibre travail/tawakkul structuré — planning de recherche (travail) + rappel du Rizq (foi).",
+   "combo": "Comptabilité (tempo) + rappels du matin (adhkar de la subsistance)",
+   "garde": "Précarité vraie : pas de rhétorique, assistance concrète (CROUS, aides, voisinage) d'abord.",
+   "v": [
+    {
+     "a": "وَمَا مِن دَابَّةٍ فِي الْأَرْضِ إِلَّا عَلَى اللَّهِ رِزْقُهَا",
+     "f": "« Il n'est créature sur terre dont la nourriture n'incombe à Dieu. »",
+     "r": "11 Hūd, 6"
+    }
+   ],
+   "_hay": "peur du lendemain / subsistance خوف الفقر le frigo comme pensee permanente. porte : equilibre travail/tawakkul structure — planning de recherche (travail) + rappel du rizq (foi). comptabilite (tempo) + rappels du matin (adhkar de la subsistance) precarite vraie : pas de rhetorique, assistance concrete (crous, aides, voisinage) d'abord. وما من دابة في الأرض إلا على الله رزقها « il n'est creature sur terre dont la nourriture n'incombe a dieu. » 11 hud, 6 "
+  },
+  {
+   "cat": "Addictions",
+   "ar": "قَمَار",
+   "n": "Jeux d'argent / paris",
+   "d": "L'excitation de l'aléatoire comme champ d'action. Interdit explicite : sevrage complet, pas de gestion douce.",
+   "combo": "Blocus concret (banque/applications) d'abord → Comptabilité (R1) + conseiller spécialisé",
+   "garde": "L'interdiction est claire, le sevrage est clinique et financier : aide spécialisée obligatoire.",
+   "v": [
+    {
+     "a": "إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالْأَنصَابُ وَالْأَزْلَامُ رِجْسٌ مِّنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوهُ",
+     "f": "« Le vin, les jeux de hasard, les pierres dressées et les flèches de divination ne sont que souillure, œuvre du Démon : écartez-vous-en. »",
+     "r": "5 al-Māʾida, 90"
+    }
+   ],
+   "_hay": "jeux d'argent / paris قمار l'excitation de l'aleatoire comme champ d'action. interdit explicite : sevrage complet, pas de gestion douce. blocus concret (banque/applications) d'abord → comptabilite (r1) + conseiller specialise l'interdiction est claire, le sevrage est clinique et financier : aide specialisee obligatoire. إنما الخمر والميسر والأنصاب والأزلام رجس من عمل الشيطان فاجتنبوه « le vin, les jeux de hasard, les pierres dressees et les fleches de divination ne sont que souillure, œuvre du demon : ecartez-vous-en. » 5 al-maʾida, 90 "
+  },
+  {
+   "cat": "Relations",
+   "ar": "أَطْفَالٌ غَاضِبُون",
+   "n": "Colère des enfants / préado",
+   "d": "Le volcan-compte-jusqu'à-10 — geste pédagogique avant parole.",
+   "combo": "Madārij initiation (7-11 ans) + podcast enfants (8 épisodes)",
+   "garde": "Zéro code, zéro question de mort pour l'enfant — règle dure PARTIE 6.",
+   "v": [
+    {
+     "a": "يَا أَيُّهَا الَّذِينَ آمَنُوا قُوا أَنفُسَكُمْ وَأَهْلِيكُمْ نَارًا",
+     "f": "« Ô les croyants : préservez-vous, vous-mêmes et vos familles, d'un feu… »",
+     "r": "66 at-Taḥrīm, 6"
+    }
+   ],
+   "_hay": "colere des enfants / preado أطفال غاضبون le volcan-compte-jusqu'a-10 — geste pedagogique avant parole. madarij initiation (7-11 ans) + podcast enfants (8 episodes) zero code, zero question de mort pour l'enfant — regle dure partie 6. يا أيها الذين آمنوا قوا أنفسكم وأهليكم نارا « o les croyants : preservez-vous, vous-memes et vos familles, d'un feu… » 66 at-tahrim, 6 "
+  },
+  {
+   "cat": "Maladies de l'âme",
+   "ar": "حُبُّ الدُّنْيَا / التَّكَاثُر",
+   "n": "Matérialisme / accumuler",
+   "d": "« Toujours plus » fait cœur mesquin. Porte : protocole « portefeuille » Madārij (celui qui compte les biens déjà donnés) + purgation des achats orgueilleux.",
+   "combo": "Comptabilité (R3 sur l'acquis) + Madārij (puissance du don)",
+   "garde": "Accumulation compulsive pathologique (syllogomanie sévère) : clinicien.",
+   "v": [
+    {
+     "a": "أَلْهَاكُمُ التَّكَاثُرُ * حَتَّىٰ زُرْتُمُ الْمَقَابِرَ",
+     "f": "« La course à toujours-plus vous a détournés — jusqu'à ce que vous visitiez les tombes. »",
+     "r": "102 at-Takāthur, 1-2"
+    }
+   ],
+   "_hay": "materialisme / accumuler حب الدنيا / التكاثر « toujours plus » fait cœur mesquin. porte : protocole « portefeuille » madarij (celui qui compte les biens deja donnes) + purgation des achats orgueilleux. comptabilite (r3 sur l'acquis) + madarij (puissance du don) accumulation compulsive pathologique (syllogomanie severe) : clinicien. ألهاكم التكاثر * حتى زرتم المقابر « la course a toujours-plus vous a detournes — jusqu'a ce que vous visitiez les tombes. » 102 at-takathur, 1-2 "
+  },
+  {
+   "cat": "Maladies de l'âme",
+   "ar": "شُحّ",
+   "n": "Avarice / centrage sur soi",
+   "d": "« Mon dû d'abord » — la main fermée contre soi d'abord. Porte : acte inverse secret (don caché régulier, modeste).",
+   "combo": "Comptabilité (R1 « je donne » + acte inverse)",
+   "garde": "Ne pas transformer l'avarice en culpabilité écrasante : acte inverse petite taille.",
+   "v": [
+    {
+     "a": "وَمَن يُوقَ شُحَّ نَفْسِهِ فَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ",
+     "f": "« Et quiconque est préservé de l'avarice de son âme — ceux-là sont les réussis. »",
+     "r": "59 al-Ḥashr, 9"
+    }
+   ],
+   "_hay": "avarice / centrage sur soi شح « mon du d'abord » — la main fermee contre soi d'abord. porte : acte inverse secret (don cache regulier, modeste). comptabilite (r1 « je donne » + acte inverse) ne pas transformer l'avarice en culpabilite ecrasante : acte inverse petite taille. ومن يوق شح نفسه فأولئك هم المفلحون « et quiconque est preserve de l'avarice de son ame — ceux-la sont les reussis. » 59 al-hashr, 9 "
+  },
+  {
+   "cat": "Maladies de l'âme",
+   "ar": "تَكَرُّر الذَّنْب",
+   "n": "Récurrence du péché privé",
+   "d": "Retomber, retomber — puis vouloir tout jeter. La boucle se rompt par le retour (4 gestes) jamais par la honte.",
+   "combo": "Comptabilité (sortie de crise → R1 ciblée 7 jours) + Qalb Salim S. retour",
+   "garde": "Si la récidive est portée par substances/compulsions : porte addiction, pas honte.",
+   "v": [
+    {
+     "a": "قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ",
+     "f": "« Dis : Ô mes serviteurs qui avez passé les limites à votre propre détriment, ne désespérez pas de la miséricorde de Dieu. »",
+     "r": "39 az-Zumar, 53"
+    }
+   ],
+   "_hay": "recurrence du peche prive تكرر الذنب retomber, retomber — puis vouloir tout jeter. la boucle se rompt par le retour (4 gestes) jamais par la honte. comptabilite (sortie de crise → r1 ciblee 7 jours) + qalb salim s. retour si la recidive est portee par substances/compulsions : porte addiction, pas honte. قل يا عبادي الذين أسرفوا على أنفسهم « dis : o mes serviteurs qui avez passe les limites a votre propre detriment, ne desesperez pas de la misericorde de dieu. » 39 az-zumar, 53 "
+  },
+  {
+   "cat": "Maladies de l'âme",
+   "ar": "تَشَتُّت",
+   "n": "Dispersion / inconsistance",
+   "d": "Commencer cent fois, finir deux. Porte : R1 du matin (UN engagement par jour) + rendez-vous fixe de l'inspection (vendredi).",
+   "combo": "Comptabilité (R1 + tempo hebdo fixe)",
+   "garde": "Si couplée à l'oubli continu et aux pertes d'objets : sommeil/charge — médecin.",
+   "v": [
+    {
+     "a": "إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ",
+     "f": "« Dieu ne change point l'état d'un peuple tant qu'il ne change pas ce qui est en eux-mêmes. »",
+     "r": "13 ar-Raʿd, 11"
+    }
+   ],
+   "_hay": "dispersion / inconsistance تشتت commencer cent fois, finir deux. porte : r1 du matin (un engagement par jour) + rendez-vous fixe de l'inspection (vendredi). comptabilite (r1 + tempo hebdo fixe) si couplee a l'oubli continu et aux pertes d'objets : sommeil/charge — medecin. إن الله لا يغير ما بقوم حتى يغيروا ما بأنفسهم « dieu ne change point l'etat d'un peuple tant qu'il ne change pas ce qui est en eux-memes. » 13 ar-raʿd, 11 "
+  },
+  {
+   "cat": "Maladies de l'âme",
+   "ar": "حُبُّ الذَّات / الأَنَانِيَّة",
+   "n": "Narcissisme / égocentrisme rampant",
+   "d": "Se voit centre, les autres figurants — la branche la plus intérieure de l'orgueil. Porte : acte inverse discret + limites d'exposition.",
+   "combo": "Comptabilité (fiches codes K/I) + Qalb Salim (sincérité)",
+   "garde": "Narcissisme blessant systématiquement l'entourage : clinicien pour le concerné — et pour les victimes, porte « subjugation ».",
+   "v": [
+    {
+     "a": "وَلَا تَمْشِ فِي الْأَرْضِ مَرَحًا ۖ إِنَّ اللَّهَ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ",
+     "f": "« Ne parcours pas la terre avec arrogance ; Dieu n'aime point le présomptueux vaniteux. »",
+     "r": "31 Luqmān, 18"
+    }
+   ],
+   "_hay": "narcissisme / egocentrisme rampant حب الذات / الأنانية se voit centre, les autres figurants — la branche la plus interieure de l'orgueil. porte : acte inverse discret + limites d'exposition. comptabilite (fiches codes k/i) + qalb salim (sincerite) narcissisme blessant systematiquement l'entourage : clinicien pour le concerne — et pour les victimes, porte « subjugation ». ولا تمش في الأرض مرحا ۖ إن الله لا يحب كل مختال فخور « ne parcours pas la terre avec arrogance ; dieu n'aime point le presomptueux vaniteux. » 31 luqman, 18 "
+  },
+  {
+   "cat": "Maladies de l'âme",
+   "ar": "شُعُور بِالذَّنْب الْوَالِدِيّ",
+   "n": "Culpabilité parentale",
+   "d": "« Ne pas faire assez pour mes enfants » — souvent foi de foi sans mesure. Porte : registre réduit au geste du soir (token), charge réelle avant foi imaginaire.",
+   "combo": "Comptabilité (mode minimum) + podcast parents (15-20')",
+   "garde": "Une culpabilité qui empêche de jouir de la présence d'enfants : entourage / médecin.",
+   "v": [
+    {
+     "a": "يَا أَيُّهَا الَّذِينَ آمَنُوا قُوا أَنفُسَكُمْ وَأَهْلِيكُمْ نَارًا",
+     "f": "« Ô les croyants : préservez-vous, vous-mêmes et vos familles, d'un feu… » (le soin d'abord)",
+     "r": "66 at-Taḥrīm, 6"
+    }
+   ],
+   "_hay": "culpabilite parentale شعور بالذنب الوالدي « ne pas faire assez pour mes enfants » — souvent foi de foi sans mesure. porte : registre reduit au geste du soir (token), charge reelle avant foi imaginaire. comptabilite (mode minimum) + podcast parents (15-20') une culpabilite qui empeche de jouir de la presence d'enfants : entourage / medecin. يا أيها الذين آمنوا قوا أنفسكم وأهليكم نارا « o les croyants : preservez-vous, vous-memes et vos familles, d'un feu… » (le soin d'abord) 66 at-tahrim, 6 "
+  }
+ ]
+}

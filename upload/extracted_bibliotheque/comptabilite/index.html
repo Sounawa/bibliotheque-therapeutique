@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Comptabilité du Cœur — Méthode des Trois Registres — Bibliothèque Thérapeutique Sounawa</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0f1c'/%3E%3Cpath d='M32 47 C19 37 13 29 13 21.5 a10.5 10.5 0 0 1 19-5.5 a10.5 10.5 0 0 1 19 5.5 c0 7.5-6 15.5-19 25.5z' fill='%23c9a227'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--nuit:#0a0f1c;--nuit2:#101828;--carte:#131c2e;--bord:#22304a;--or:#c9a227;--bronze:#907521;--teal:#66BB6A;--txt:#e9e4d8;--mut:#98a1b3;--danger:#c96a5e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--nuit);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.7;font-size:16px}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px 100px}
+header.top{padding:54px 0 30px;border-bottom:1px solid var(--bord)}
+.kicker{color:var(--or);letter-spacing:.26em;text-transform:uppercase;font-size:.72rem;margin-bottom:12px}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.2}
+h1 .ar{display:block;font-family:Amiri,'Traditional Arabic',serif;color:var(--or);font-size:.6em;margin-top:10px;direction:rtl}
+.lede{color:var(--mut);margin-top:14px;max-width:760px}
+nav.pill{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}
+nav.pill a{background:var(--carte);border:1px solid var(--bord);color:var(--mut);padding:8px 16px;border-radius:999px;font-size:.82rem;text-decoration:none}
+nav.pill a:hover{border-color:var(--or);color:var(--txt)}
+nav.pill a.brand{border-color:var(--or);color:var(--or)}
+.banniere{border:1px solid var(--bronze);background:rgba(144,117,33,.12);padding:14px 18px;border-radius:10px;font-size:.9rem;margin:18px 0}
+.banniere b{color:var(--or)}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem;color:var(--or);margin:42px 0 12px;scroll-margin-top:20px;padding-top:16px;border-top:1px solid var(--bord)}
+h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.28rem;color:var(--txt);margin:26px 0 8px}
+h4{font-size:1rem;color:var(--teal);margin:18px 0 6px}
+p{margin:10px 0;font-size:.95rem}
+ul,ol{margin:10px 0 10px 22px;font-size:.93rem}
+li{margin-bottom:6px}
+table{border-collapse:collapse;margin:14px 0;font-size:.87rem;width:100%}
+th,td{border:1px solid var(--bord);padding:7px 11px;text-align:left}
+th{background:var(--nuit2);color:var(--or)}
+blockquote{border-left:3px solid var(--bronze);padding-left:14px;color:var(--mut);margin:12px 0;font-style:italic}
+code{background:var(--carte);padding:2px 6px;border-radius:5px;font-size:.83rem}
+hr{border:none;border-top:1px dashed var(--bord);margin:26px 0}
+.statut{display:inline-block;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:2px 12px;margin-left:10px;vertical-align:middle}
+.statut.sommaire{border-color:var(--bronze);color:var(--bronze)}
+.doc-tabs{position:sticky;top:0;background:var(--nuit);padding:10px 0;border-bottom:1px solid var(--bord);z-index:10}
+.card{background:var(--carte);border:1px solid var(--bord);border-radius:14px;padding:22px}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:20px}
+footer{border-top:1px solid var(--bord);margin-top:60px;padding-top:20px;color:var(--mut);font-size:.8rem}
+.verse{background:var(--nuit2);border:1px solid var(--bronze);border-radius:10px;padding:14px 18px;margin:14px 0}
+</style></head>
+<body><div class="wrap">
+<header class="top"><div class="kicker">Bibliothèque Thérapeutique Sounawa</div>
+<h1>La Comptabilité du Cœur — Méthode des Trois Registres</h1><p class="lede">Maintenance hebdomadaire · 16 semaines + passerelle autonomie · 10 séances de 45-60 min · 8 règles · capstone de Qalb Salim S12. <span class="statut">livré</span></p>
+<nav class="pill"><a href="../index.html" class="brand">← Hub</a><a href="../madarij/index.html">Madārij</a><a href="../qalb-salim/index.html">Qalb Salim</a><a href="../comptabilite/index.html">Comptabilité du Cœur</a><a href="../alchimie/index.html">Alchimie du Miroir</a><a href="../cartographie.html">Aiguillage (Cartographie v3)</a><a href="./podcast.html">Podcast famille (30 ép.)</a></nav>
+</header>
+<div class="banniere">Sources : Trois Traités d’al-Muḥāsibī (OCR intégral 1287/1287 p.) et Bibliothèque Soufie V2 (1475/1475 p.) — chaque prescription paginée (convention « TT p. N » / « BS p. N »). Statut : audit 9/10, portes du 10 ouvertes (pilote réel, savant, clinicien, carnet PDF, plateau mobile).</div><nav class="pill doc-tabs"><a href="#d0">Accompagnement thérapeutique complet v1.2 (OCR intégral · 77 références paginées)</a><a href="#d1">Audit v1.2 — la mesure, portes du 10</a><a href="#d2">Carnet — 01-page-matin</a><a href="#d3">Carnet — 02-page-soir</a><a href="#d4">Carnet — 03-fiche-code</a><a href="#d5">Carnet — 04-dashboard-hebdo</a><a href="#d6">Carnet — 05-mode-minimum-et-retour</a></nav><h2 id="d0">Accompagnement thérapeutique complet v1.2 (OCR intégral · 77 références paginées)</h2>
+<p>LA COMPTABILITÉ DU CŒUR — ACCOMPANEMENT THÉRAPEUTIQUE COMPLET</p>
+<p>Méthode des Trois Registres · v1.2 · Sounawa MMXXVI</p>
+<p>(v1.1 : correctifs foyer intégrés — voir PARTIE 6.</p>
+<p>v1.2 : OCR INTÉGRAL des sources terminé (Trois Traités 1287/1287 p. ; Bibliothèque</p>
+<p>Soufie V2 1475/1475 p.) — codes d&#x27;alerte restructurés en ARBRE-RACINE (§3.3),</p>
+<p>toute prescription paginée sur la page réelle du volume, audit revu.)</p>
+<p>Sources : Risālat al-Mustarshidīn, Trois Traités d&#x27;al-Muhāsibī, Bibliothèque Soufie V2</p>
+<p>(éditions du propriétaire, collationnées — citations vérifiées à la page par OCR intégral)</p>
+<p>CONVENTION DE PAGINATION (v1.2) : « TT p. N » = Trois Traités d&#x27;al-Muhāsibī, édition</p>
+<p>bilingue, 1287 pages (LIVRE I Ādāb ~p.10-92 ; LIVRE II Mu&#x27;ātabat p.93-227 ; LIVRE III</p>
+<p>Ri&#x27;āya p.228-1287). « BS p. N » = Bibliothèque Soufie V2, 1475 pages (Seuil p.1-18 ;</p>
+<ol>
+<li>Qût al-Qulûb p.19-951 ; 2. al-Awārif al-Ma&#x27;ārif p.952-1287 ; 3. at-Tanwīr</li>
+</ol>
+<p>p.1288-1397 ; 4. Bayân al-Farq p.1398-1428 ; 5. Riyâdat an-Nafs p.1429-1456 ;</p>
+<ol>
+<li>Uyûb an-Nafs p.1457-1475). « Must. » = Risālat al-Mustarshidīn.</li>
+</ol>
+<p>═══════════════════════════════════════</p>
+<p>PARTIE 1 — LE CADRE</p>
+<p>═══════════════════════════════════════</p>
+<p>1.1 Carte d&#x27;identité</p>
+<p>Produit : accompagnement thérapeutique spirituel, 16 semaines + passerelle autonomie.</p>
+<p>Public : adulte, pratique de base installée (les cinq prières, jeûne connu), en bonne</p>
+<p>santé mentale ou stabilisé — après triage d&#x27;entrée. PAS un premier soin : c&#x27;est le</p>
+<p>plan de maintenance et d&#x27;approfondissement (capstone de Qalb Salim S12).</p>
+<p>Format : 10 séances accompagnées de 45 à 60 minutes (dans le plafond de l&#x27;accompagnateur)</p>
+<p>+ un régime solo quotidien (5 à 12 minutes) + une inspection hebdomadaire (30 à 45).</p>
+<p>Promesse honnête : « Un cœur sous surveillance aimante » — ni guérison, ni illumination :</p>
+<p>un état tenu, mesuré, corrigé chaque semaine, clôturé chaque fois par l&#x27;espérance.</p>
+<p>1.2 Triage d&#x27;entrée (hérité de Qalb Salim, tel quel)</p>
+<ul>
+<li>Dépression légère à modérée, anxiété, stress : admis, suivi psy éventuel en parallèle.</li>
+<li>Deuil, transition de vie : admis avec adaptation.</li>
+<li>Dépression sévère, idéation suicidaire, psychose, bipolarité non stabilisée :</li>
+</ul>
+<p>réorientation immédiate, méthode contre-indiquée.</p>
+<ul>
+<li>Waswas / troubles obsessionnels-compulsifs religieux : ADMISSION SANS REGISTRE 3,</li>
+</ul>
+<p>sous protocole dédié complet (§6.3 : verrouillage thématique, prescription minimale,</p>
+<p>checkpoints rapprochés, référent clinique informé).</p>
+<ul>
+<li>Crise de foi profonde : admission avec jumelage théologique.</li>
+</ul>
+<p>1.3 Les huit règles constitutives (non négociables, rappelées à chaque séance)</p>
+<p>R1 Une seule qualité à la fois — le matin, jamais deux corrections.</p>
+<p>R2 Toute inspection se clôt textuellement sur l&#x27;espérance :</p>
+<p>« Souviens-toi que Dieu pardonne tous les péchés » / « Ne désespère pas de la</p>
+<p>miséricorde de Dieu » (chapitres du LIVRE II Mu&#x27;ātabat, TT p.93-227, table vérifiée).</p>
+<p>R3 Le registre est œuvre secrète : montré uniquement à l&#x27;accompagnateur. Le publier,</p>
+<p>le raconter, le photographier = code d&#x27;alerte R-le-plus-grave (ostentation de registre).</p>
+<p>Fondement source du secret des œuvres : TT p.387 (§3.3b).</p>
+<p>R4 L&#x27;accompagnateur n&#x27;est ni thérapeute clinicien, ni mufti : il guide la pratique et</p>
+<p>réoriente dès qu&#x27;il sort de sa compétence.</p>
+<p>R5 Consentement écrit signé à la séance 0 : cadre, limites, confidentialité, droit de</p>
+<p>sortie à tout moment.</p>
+<p>R6 Règle du couple : jamais de chiffre de tenue entre conjoints ; le registre de</p>
+<p>l&#x27;autre ne se lit pas, même avec permission ; on ne compare sa tenue qu&#x27;à soi-même,</p>
+<p>semaine contre semaine. Violation involontaire = fiche-code R4 (soi), jamais débat.</p>
+<p>R7 Règle de présentation au foyer : UNE phrase de présentation, une fois (« je tiens</p>
+<p>un carnet de spiritualité, dix minutes le soir ») ; ensuite la constance silencieuse.</p>
+<p>Question d&#x27;enfant : une réponse d&#x27;une phrase, sans cours. Le registre n&#x27;a pas de</p>
+<p>version défensive ni promotionnelle.</p>
+<p>R8 Mode minimum officiel : R1 seul, 21 jours, sans dette, activable par le</p>
+<p>pratiquant lui-même une fois par trimestre ; le mode allégé programmé (R2 à 3 questions</p>
+<p>en semaine, 7 le week-end) est une version du régime, pas une triche. Aucune reprise</p>
+<p>de dette au retour : on recommence à zéro.</p>
+<p>═══════════════════════════════════════</p>
+<p>PARTIE 2 — LES 10 SÉANCES AVEC L&#x27;ACCOMPAGNATEUR (45-60 min)</p>
+<p>═══════════════════════════════════════</p>
+<p>Minutage type d&#x27;une séance : 5&#x27; accueil et humeur du cœur · 10&#x27; relecture du registre</p>
+<p>· 15&#x27; enseignement et exercice en séance · 10&#x27; prescription de la semaine</p>
+<p>· 5&#x27; clôture par l&#x27;invocation de l&#x27;espérance. Total 45&#x27; — extensible à 60&#x27; (20&#x27; de plus</p>
+<p>d&#x27;exercice en séance) sans changer la structure.</p>
+<p>S0 — ADMISSION (offerte, 30&#x27;) : triage (§1.2), consentement (R5), présentation de la</p>
+<p>porte étroite. Pas de registre encore. Question unique de sortie : « qu&#x27;attends-tu</p>
+<p>d&#x27;un cœur surveillé ? » — la réponse est versée au dossier et relue à la S10.</p>
+<p>SÉANCE 1 (45&#x27;) — LE BILAN DU MATIN (Ādāb al-Nufūs)</p>
+<p>Enseignement : la substitution singulière (TT p.19 : « quand tu te lèves le</p>
+<p>matin... faire mourir une qualité... il revivra à sa place une qualité que Dieu aime »).</p>
+<p>Exercice en séance : choisir LA qualité à faire mourir de la semaine ; la formuler en</p>
+<p>une phrase observable (pas « être meilleur » : « ne plus couper la parole »).</p>
+<p>Prescription : registre R1 chaque matin (grille §4.1) ; rien d&#x27;autre. La semaine 1 est</p>
+<p>volontairement étroite — celui qui ne tient pas R1 seul n&#x27;est pas prêt pour R2.</p>
+<p>SÉANCE 2 (45&#x27;) — INTENTION (Mustarshidīn II)</p>
+<p>Enseignement : « les actes ne valent que par leurs intentions » ; l&#x27;audit pré-acte.</p>
+<p>Appui paginé v1.2 : la note « niyya » qui scelle les préliminaires de la Mu&#x27;ātabat,</p>
+<p>TT p.95.</p>
+<p>Exercice en séance : rejeu — on prend 3 actes ordinaires du client (travail, repas,</p>
+<p>message envoyé) et on écrit le « pour qui ? pour quoi ? » de chacun, sans juger.</p>
+<p>Prescription : R1 + avant chaque acte marquant, la micro-pause d&#x27;intention (2 secondes,</p>
+<p>invisible, sans affectation — l&#x27;affectation elle-même est un signal, Mustarshidīn IV).</p>
+<p>SÉANCE 3 (45&#x27;) — L&#x27;AUDIENCE DU SOIR (Mu&#x27;ātabat)</p>
+<p>Enseignement : la transaction avec Dieu — bénéfice/perte de la journée, sans drame,</p>
+<p>comme un livre de comptes et non comme un procès. PAGINÉ : chapitre « La transaction</p>
+<p>avec Dieu », TT p.94 ; préliminaires du livre (purification préalable du cœur des</p>
+<p>attachements), TT p.93-94 ; crainte fondatrice « sachant que Dieu est proche de lui</p>
+<p>et qu&#x27;Il a pouvoir sur lui », TT p.95.</p>
+<p>Exercice en séance : l&#x27;accompagnateur guide la première Audience complète sur la</p>
+<p>journée même, avec les 7 questions (§3.2). Le client repart avec la grille écrite.</p>
+<p>Prescription : R1 + R2 chaque soir (7-10&#x27;). Point de vigilance : si le client dramatise,</p>
+<p>ramener à la ligne comptable — une Audience est froide, jamais larmoyante.</p>
+<p>SÉANCE 4 (45&#x27;) — LOCALISATION (Bayān al-Farq + six portes)</p>
+<p>Enseignement : poitrine / cœur / intime / moelle ; « cœur » est un nom collectif comme</p>
+<p>« œil » réunissant blanc, noir, pupille et lumière (PAGINÉ : Bayân al-Farq, BS p.1398,</p>
+<p>ouverture du traité p.1398+). Les six portes du Mustarshidīn (VI).</p>
+<p>Exercice en séance : reclasser 5 événements de la semaine du registre — « où cela</p>
+<p>s&#x27;est-il passé ? par quelle porte est-ce entré ? »</p>
+<p>Prescription : R1 + R2 avec localisation obligatoire. Sans adresse, pas de dossier.</p>
+<p>SÉANCE 5 (45&#x27;) — GOUVERNEMENT DES SENS (Mustarshidīn VII)</p>
+<p>Enseignement : les portes s&#x27;ouvrent et se ferment : regard, oreille, langue, ventre.</p>
+<p>Appui paginé v1.2 : « le gouvernement du cœur » — « Veille sur ton cœur par les causes</p>
+<p>de la demeure dernière ; expose-le à elles ; préserve-le des causes du bas monde et de</p>
+<p>toute évocation qui entraînerait la convoitise et le désir », TT p.107 ; « tiens pour</p>
+<p>beaucoup ce que tu as entre les mains », TT p.108 ; « n&#x27;autorise pas ton cœur à retenir</p>
+<p>ce dont l&#x27;obtention éteint la lumière du cœur », TT p.109.</p>
+<p>Exercice en séance : plan de fermeture — choisir UNE porte de la semaine (la plus</p>
+<p>perméable) et écrire ses 3 horaires de fermeture. Geste concret, daté, mesurable.</p>
+<p>Prescription : R1 + R2 + carnet de la porte gardée (cochage simple).</p>
+<p>SÉANCE 6 (60&#x27;) — PREMIÈRE INSPECTION GUIDÉE (Ri&#x27;āya)</p>
+<p>Enseignement : l&#x27;audit de second ordre — on n&#x27;inspecte pas les péchés (c&#x27;est le soir),</p>
+<p>on inspecte les vertus. Présentation de l&#x27;ARBRE-RACINE des codes (§3.3, PAGINÉ :</p>
+<p>TT p.232 pour la tête de l&#x27;arbre ; TT p.250 pour les trois degrés de gravité).</p>
+<p>Exercice en séance : inspection complète des 3 premières semaines de registre, guidée.</p>
+<p>DÉCLENCHEMENT OBLIGATOIRE : si zero code ne se déclenche, l&#x27;inspection est refaite —</p>
+<p>zéro fraude trouvée = inspection morte ou registre mensonger (déclaré au client).</p>
+<p>Appui : « le plus grand illusionné des gens est celui qui n&#x27;a pas discerné l&#x27;ostentation</p>
+<p>de son âme, et s&#x27;est cru au nombre des sincères » (PAGINÉ : parole des anciens, TT p.388).</p>
+<p>Prescription : R1 + R2 + R3 chaque semaine, seul, avec clôture espérance (règle R2).</p>
+<p>SÉANCE 7 (45&#x27;) — ISTIQĀMA (Mustarshidīn VIII)</p>
+<p>Enseignement : la droiture du pas — tenir la ligne dans la durée ordinaire, après</p>
+<p>l&#x27;enthousiasme. Le point le plus dangereux du parcours : semaines 7 à 9.</p>
+<p>Appui paginé v1.2 : la droiture (al-istiqāma) posée comme aphorisme fondateur des</p>
+<p>préliminaires, « La droiture et la bonne direction », TT p.94-95.</p>
+<p>Exercice en séance : écrire le serment de droiture — 3 lignes, daté, signé, versé au</p>
+<p>registre. L&#x27;accompagnateur le contresigne comme témoin, jamais comme garant.</p>
+<p>Prescription : régime complet + relecture du serment chaque matin.</p>
+<p>SÉANCE 8 (45&#x27;) — CONSEIL ET COMPAGNONNAGE (Mustarshidīn III)</p>
+<p>Enseignement : « celui dont la vue vous rappelle Dieu, dont la parole accroît votre</p>
+<p>science, dont l&#x27;acte vous évoque l&#x27;au-delà » (hadith cité, Must. p.14).</p>
+<p>Exercice en séance : cartographie des 5 fréquentations principales ; une à renforcer,</p>
+<p>une à espacer — avec douceur, jamais par rupture ostentatoire.</p>
+<p>Prescription : régime + un acte de conseil sincère (naṣīḥa) donné, pas reçu.</p>
+<p>SÉANCE 9 (45&#x27;) — RACINES DES ÉTATS : SINCÉRITÉ ET PURETÉ (Mustarshidīn IX-X)</p>
+<p>Enseignement : les racines et les quatre craintes ; distinction sincérité/pureté.</p>
+<p>Appui paginé v1.2 : « Ce qui aide à la sincérité » — les trois choses (Dieu connaît ton</p>
+<p>cœur ; Dieu seul rétribue ; oublier la vue des gens par le miroir de ton cœur),</p>
+<p>PAGINÉ : TT p.386. Chapitres jumeaux : « Ce qui aide à la sincérité dans l&#x27;œuvre »,</p>
+<p>TT p.389 ; « dans l&#x27;intention », TT p.392.</p>
+<p>Exercice en séance : revue des codes R1-R4 déclenchés depuis la S6 — quelle racine</p>
+<p>revient ? Le client écrit sa « racine dominante » : c&#x27;est l&#x27;ennemi nommé.</p>
+<p>Prescription : régime + inspection hebdo ciblée sur la racine dominante.</p>
+<p>SÉANCE 10 (60&#x27;) — CLÔTURE ET PASSERELLE (Mustarshidīn XI + Qalb Salīm)</p>
+<p>Relecture complète du registre des 16 semaines · comparaison avec la réponse de la S0</p>
+<p>· classement des codes déclenchés (fréquence, racine dominante, progrès de localisation)</p>
+<p>· rédaction du contrat d&#x27;autonomie (le régime solo continue 12 semaines sans séance)</p>
+<p>· décision : route des six maisons de la Bibliothèque (la Forge en premier, PAGINÉ :</p>
+<p>Riyâdat an-Nafs, BS p.1429-1430), ou entretien simple. Clôture par la du&#x27;a de</p>
+<p>l&#x27;espérance, ensemble, à voix haute.</p>
+<p>═══════════════════════════════════════</p>
+<p>PARTIE 3 — LE RÉGIME SOLO (exercices seuls, grilles complètes)</p>
+<p>═══════════════════════════════════════</p>
+<p>3.1 REGISTRE 1 — BILAN DU MATIN (5&#x27;, dès S1) — source : Ādāb, TT p.19</p>
+<p>Grille quotidienne (une page carnet) :</p>
+<p>Ce matin, je fais mourir : __________________ (UNE qualité, observable)</p>
+<p>Ce matin, je fais naître : __________________ (UNE qualité, observable)</p>
+<p>Mon intention avant le premier acte : __________________ (une phrase)</p>
+<p>Ce soir, verdict : tenue / glissée / oubliée (un mot, pas de commentaire)</p>
+<p>3.2 REGISTRE 2 — AUDIENCE DU SOIR (7-10&#x27;, dès S3) — les 7 questions fixes, PAGINÉES v1.2</p>
+<ol>
+<li>Transaction du jour : quel bénéfice pour l&#x27;au-delà ? quelle perte ?</li>
+</ol>
+<p>(source : « la transaction avec Dieu », TT p.94)</p>
+<ol>
+<li>Gouvernement de l&#x27;âme : quelle rébellion ? ai-je repris la main ?</li>
+</ol>
+<p>(source : « le gouvernement de l&#x27;âme », chapitre de la Mu&#x27;ātabat, LIVRE II TT p.107+)</p>
+<ol>
+<li>Gouvernement du cœur : dureté sentie ? à quelle heure, devant quoi ?</li>
+</ol>
+<p>(source : « le gouvernement du cœur », TT p.107 ; rappel des causes de la demeure</p>
+<p>dernière, TT p.107 ; de la convoitise qui éteint la lumière du cœur, TT p.108-109)</p>
+<ol>
+<li>Éloge et blâme reçus : qu&#x27;ont-ils fait en moi ? (localiser : poitrine/cœur/intime/</li>
+</ol>
+<p>moelle) (source : « l&#x27;éloge et le blâme », LIVRE II TT p.107+ ; 4 demeures BS p.1398)</p>
+<ol>
+<li>Mort rappelée : si cette nuit était la dernière, quelle ligne rougirait ?</li>
+</ol>
+<p>(source : « la crainte et le chagrin », LIVRE II, TT p.107+ — dosage §6.6)</p>
+<ol>
+<li>Sécurité trompeuse : où ai-je cru que « tout allait bien » ?</li>
+</ol>
+<p>(source : amn, illusion — codes A1/A2 de l&#x27;arbre §3.3b, chapitres Ri&#x27;āya)</p>
+<ol>
+<li>Grâce reçue : ai-je remercié, ou seulement consommé ?</li>
+</ol>
+<p>(source : « tenir pour beaucoup ce qu&#x27;on a » et gratitude faible, TT p.108-109)</p>
+<p>Clôture obligatoire, écrite de sa main : « Dieu pardonne tous les péchés ; je ne</p>
+<p>désespère pas de Sa miséricorde. » Une Audience sans cette ligne est invalide (R2).</p>
+<p>3.3 REGISTRE 3 — INSPECTION HEBDOMADAIRE (30-45&#x27;, dès S6, jour fixe conseillé : vendredi)</p>
+<p>3.3a L&#x27;ARBRE-RACINE DES CODES D&#x27;ALERTE (refonte v1.2, PAGINÉ : TT p.232)</p>
+<p>Texte-source vérifié à la page : « Garde-toi, ô mon frère, de l&#x27;amour de la renommée</p>
+<p>car il est la TÊTE de tout fléau. De lui se ramifient l&#x27;ostentation, l&#x27;admiration de</p>
+<p>soi, l&#x27;orgueil et la jalousie. » (Ri&#x27;āya, TT p.232). Les 12 codes ne sont donc plus une</p>
+<p>liste plate : c&#x27;est un arbre dont toute fiche commence par chercher la racine.</p>
+<p>N0 — AMOUR DE LA RENOMMÉE (la tête, la racine)</p>
+<p>(TT p.232 ; code-racine, jamais traité seul en surface)</p>
+<p>┌──────────────┼──────────────┬──────────────┐</p>
+<p>BRANCHE RIYĀ&#x27;   BRANCHE I&#x27;JĀB   BRANCHE KIBR   BRANCHE ḤASAD</p>
+<p>(ostentation)  (admiration     (orgueil)      (jalousie/envie)</p>
+<p>de soi)</p>
+<p>R1 ostentation  I1 i&#x27;jāb par    K1 orgueil par  E1 envie</p>
+<p>visible         l&#x27;œuvre         la science et</p>
+<p>R2 ostentation  I2 i&#x27;jāb par    l&#x27;œuvre         (vérifier avant</p>
+<p>cachée          le bas-monde  K2 orgueil par   de condamner :</p>
+<p>R3 s&#x27;ostenter                     l&#x27;obéissance   « ce qui est de</p>
+<p>de non-                         sur le        l&#x27;envie sans être</p>
+<p>ostentation                     désobéissant   l&#x27;envie » — table</p>
+<p>R4 amour d&#x27;être                                  Ri&#x27;āya)</p>
+<p>loué pour</p>
+<p>l&#x27;œuvre</p>
+<p>+ BRANCHE LATÉRALE OBSERVÉE : l&#x27;illusion (amn) — A1 sécurité trompeuse,</p>
+<p>A2 illusion du voile divin sur mes fautes (chapitres Ri&#x27;āya, aucune fiche</p>
+<p>hebdo sans vérifier A1, qui se cache par définition).</p>
+<p>3.3b LES TROIS DEGRÉS DE GRAVITÉ DE LA RIYĀ&#x27; (PAGINÉ : TT p.250 ; détails p.231 et p.252)</p>
+<p>Texte-source vérifié : « L&#x27;ostentation est de trois degrés : une ostentation qui FAIT</p>
+<p>SORTIR DE LA FOI ; une ostentation qui ne fait pas sortir de la foi mais ANNULE</p>
+<p>L&#x27;ŒUVRE ; et une ostentation qui DIMINUE LA RÉCOMPENSE sans annuler l&#x27;œuvre. »</p>
+<p>(TT p.250). La fiche-code distingue donc toujours :</p>
+<p>— CORROMPT L&#x27;ŒUVRE (annule) : l&#x27;intention initiale n&#x27;était pas pour Dieu, ou a basculé</p>
+<p>pendant l&#x27;œuvre — intention du début pour Dieu, puis « il te survient au moment de</p>
+<p>l&#x27;œuvre d&#x27;aimer que les gens y aient accès » (détail PAGINÉ : TT p.231).</p>
+<p>— DIMINUE LA RÉCOMPENSE (n&#x27;annule pas) : l&#x27;amour d&#x27;être connu survient APRÈS s&#x27;être</p>
+<p>acquitté de l&#x27;œuvre, « il y a été sincère pour Dieu, mais elle en diminue la</p>
+<p>récompense » (détail PAGINÉ : TT p.252).</p>
+<p>Conséquence de méthode : la fiche-code ne crie jamais catastrophe à la hâte — elle</p>
+<p>synchronise l&#x27;alarme sur le degré réel du texte (pésanteur : foi &gt; annulation &gt; diminution).</p>
+<p>3.3c LES TROIS DEGRÉS DE SUBTILITÉ DE LA RIYĀ&#x27; ET LE DOUBLE REMÈDE (PAGINÉ : TT p.386-389)</p>
+<p>La riyā&#x27; descend en finesse : (1) visible — prier ostensiblement en public ; (2) subtile —</p>
+<p>prier en public avec une ferveur qu&#x27;on n&#x27;a pas en privé ; (3) la plus cachée — « imaginer,</p>
+<p>MÊME SEUL, le regard admiratif des autres » : « le regard imaginaire des autres peut y</p>
+<p>entrer [dans le secret] » (PAGINÉ : TT p.387 ; motif repris p.389 et p.392). Elle « est</p>
+<p>cachée à l&#x27;œuvrant, au point qu&#x27;il ne la sent pas » : « si tu fais une œuvre et y es</p>
+<p>sincère pour Dieu, puis aimes que les gens la connaissent, l&#x27;ostentation est entrée en</p>
+<p>toi » (texte, TT p.387).</p>
+<p>LE DOUBLE REMÈDE CANONIQUE (PAGINÉ : TT p.386-389) :</p>
+<ol>
+<li>CACHER LES ŒUVRES (fondement de la règle R3 — registre secret) ;</li>
+<li>SURVEILLER L&#x27;INTENTION MÊME DANS LE SECRET — car le regard imaginé y entre.</li>
+</ol>
+<p>Remèdes par voies, table Ri&#x27;āya vérifiée : « Ce qui aide à la sincérité » (TT p.386 :</p>
+<p>trois choses — Dieu connaît ton cœur ; Dieu seul rétribue ; oublier la vue des gens par</p>
+<p>le miroir de ton cœur). « Ce qui aide à nier l&#x27;ostentation du cœur » (TT p.388 : trois</p>
+<p>choses — Dieu connaît ton cœur ; les gens ne possèdent pour toi ni profit ni nuisance ;</p>
+<p>l&#x27;ostentation est association à Dieu). Et la série des « Ce qui aide à délaisser</p>
+<p>l&#x27;ostentation » — par l&#x27;œuvre cachée, par l&#x27;œuvre apparente, par l&#x27;œuvre du cœur, par</p>
+<p>l&#x27;œuvre des membres, par l&#x27;intention, par la parole, par l&#x27;action, par le délaissement,</p>
+<p>par l&#x27;effort, par l&#x27;effort soutenu, par l&#x27;adoration, par l&#x27;obéissance (table au complet</p>
+<p>PAGINÉE : TT p.5-6, chapitres du corps à la suite du p.386+).</p>
+<p>Étape 1 (5&#x27;) : fermer le registre de la semaine, le relire une fois, sans commenter.</p>
+<p>Étape 2 (10&#x27;) : passer les 12 codes EN ARBRE, branche par branche, contre les lignes</p>
+<p>de la semaine.</p>
+<p>Étape 3 (10&#x27;) : pour chaque code déclenché, remplir la fiche-code (§4.3) : signe observé</p>
+<p>/ branche de l&#x27;arbre (§3.3a) / chapitre paginé du traité / degré de gravité (§3.3b) /</p>
+<p>remède prescrit pour 7 jours. Maximum DEUX fiches par semaine (au-delà, trier : les</p>
+<p>deux plus graves ; le reste attend — la précipitation est ruse de l&#x27;âme, Ādāb).</p>
+<p>Étape 4 (5&#x27;) : écrire la substitution de la semaine à venir (le BINÔME du matin).</p>
+<p>Étape 5 (5&#x27;) : clôture espérance, à voix haute.</p>
+<p>Zéro code déclenché pendant 3 semaines consécutives = inspection refaite en présence de</p>
+<p>l&#x27;accompagnateur au prochain checkpoint (règle de S6 ; « le plus grand illusionné »,</p>
+<p>TT p.388).</p>
+<p>3.4 REVUE MENSUELLE (20&#x27;, dès la semaine 5)</p>
+<p>Reclasser les événements marquants du mois par demeure (Bayān al-Farq, PAGINÉ :</p>
+<p>BS p.1398) : combien en poitrine (agitation), combien au cœur (mouvements), combien à</p>
+<p>l&#x27;intime (désirs purs), combien à la moelle (anciens, profonds) ? Le déplacement du</p>
+<p>centre vers le profond est le seul indicateur de fond — tout le reste est météo.</p>
+<p>3.5 REMISE TRIMESTRIELLE (30&#x27;, semaine 13, inspirée d&#x27;at-Tanwīr, PAGINÉ : BS p.1288 —</p>
+<p>la Porte ouverte ; « pas de vizir dans le royaume », introduction citée au Seuil BS p.8)</p>
+<p>Question unique : où ai-je micro-géré ma propre sanctification comme un administrateur</p>
+<p>gère un budget ? Écrire ce qu&#x27;on remet : le RESULTAT, jamais l&#x27;effort. (Le travers du</p>
+<p>praticien précis est identifié par le Seuil des Six Maisons, maison 4.)</p>
+<p>3.6 PROTOCOLES CIBLÉS (solo, déclenchés par fiche-code ou prescription) — PAGINÉS v1.2</p>
+<p>P-COLÈRE : le délai — 10 secondes, puis 30, puis une minute, avant toute réaction</p>
+<p>(échelle Qalb Salim, reprise autorisée). Appui : la colère et les trois choses</p>
+<p>salvatrices, Awārif partie 29 (renvoi Seuil, BS p.12).</p>
+<p>P-RUMINATION : la boucle écrite — quand la pensée tourne, la coucher en UNE ligne du</p>
+<p>registre avec sa demeure (les 4 demeures, BS p.1398) ; une pensée localisée cesse de</p>
+<p>tourner.</p>
+<p>P-ANXIÉTÉ : cercle de contrôle (ce qui est à moi / ce qui est à Lui) puis la ligne du</p>
+<p>matin « Hasbunā Allāh » ancrée à la prescription du médecin du cœur — jamais à la</p>
+<p>place d&#x27;un avis clinique. Appui : isqāt at-tadbīr, BS p.1288.</p>
+<p>P-I&#x27;JĀB (branche I1-I2) : attribuer chaque réussite de la journée à son Donateur par écrit</p>
+<p>avant de dormir ; l&#x27;i&#x27;jāb meurt de désappropriation, pas d&#x27;humiliation.</p>
+<p>P-RÉPUTATION (racine N0 + branche R1-R4) : une œuvre secrète par semaine, dont aucun</p>
+<p>humain ne saura jamais rien — l&#x27;antidote par définition. DOUBLE REMÈDE PAGINÉ :</p>
+<p>cacher les œuvres + surveiller l&#x27;intention même dans le secret (TT p.386-389) ;</p>
+<p>voies des « Ce qui aide à délaisser l&#x27;ostentation » (table TT p.5-6).</p>
+<p>P-ENVIE (branche E1) : du&#x27;a POUR la personne enviée, chaque jour, 7 jours — consigné au</p>
+<p>registre. (La table du traité distingue « ce qui est de l&#x27;envie sans être l&#x27;envie » :</p>
+<p>vérifier avant de se condamner — la fiche-code le rappelle.)</p>
+<p>P-SORTIE DE CRISE (si haut-le-cœur, sécheresse, envie de tout lâcher, semaines 7-9) :</p>
+<p>NE RIEN CHANGER le jour même ; régime minimal (matin seul) 3 jours ; appel checkpoint ;</p>
+<p>re-lecture du serment de S7. Règle : on ne décide jamais d&#x27;arrêter un jour de crise.</p>
+<p>═══════════════════════════════════════</p>
+<p>PARTIE 4 — LE CARNET-TYPE (modèles à imprimer — livrés dans carnet/ du zip v1.2)</p>
+<p>═══════════════════════════════════════</p>
+<p>4.1 PAGE MATIN — 31 lignes identiques par mois :</p>
+<p>[date] · mourir : ____ · naître : ____ · intention : ____ · verdict soir : ____</p>
+<p>4.2 PAGE SOIR — 7 lignes numérotées (questions §3.2) + ligne de clôture imprimée.</p>
+<p>4.3 FICHE-CODE v1.2 (deux pages vierges par semaine) :</p>
+<p>Code : __ · Branche de l&#x27;arbre : __ · Signe observé (fait, pas interprétation) : ____</p>
+<p>Degré de gravité (foi / annule / diminue — TT p.250) : ____</p>
+<p>Chapitre PAGINÉ du traité (Ri&#x27;āya) : ____ · Remède 7 jours : ____ · Bilan J+7 : ____</p>
+<p>4.4 DASHBOARD HEBDO (une ligne) : R1 tenue _/7 · R2 tenue _/7 · R3 fait oui/non ·</p>
+<p>codes déclenchés : __ · porte gardée _/7 · humeur du cœur (1-5) : _</p>
+<p>Le carnet tient sur 10 pages imprimées par mois — volontairement pauvre : un registre</p>
+<p>sophistiqué devient lui-même une œuvre d&#x27;ostentation (code R, branche ostentation,</p>
+<p>§3.3a).</p>
+<p>═══════════════════════════════════════</p>
+<p>PARTIE 5 — ÉTHIQUE, MESURE, STATUT</p>
+<p>═══════════════════════════════════════</p>
+<p>5.1 Éthique : reprise intégrale du cadre Qalb Salim (confidentialité absolue, consentement</p>
+<p>écrit, réorientation clinique, non-remplacement d&#x27;un soin, compétence de l&#x27;accompagnateur :</p>
+<p>100h minimum + pratique personnelle constante + supervision). Ligne rouge absolue :</p>
+<p>jamais l&#x27;inspection ne cible les fautes d&#x27;autrui — un registre qui nomme les péchés</p>
+<p>des autres est invalidé et refermé (règle §1.3, étendue).</p>
+<p>5.2 Mesure sans remplissage : (a) tenue du R2 ≥5/7 à la semaine 6 ; (b) ≥1 code d&#x27;alerte</p>
+<p>déclenché et traité en 12 semaines (zéro = alerte qualité, voir S6) ; (c) déplacement</p>
+<p>mensuel vers les demeures profondes (§3.4) ; (d) enquête S0/S10 : la réponse initiale</p>
+<p>relue à haute voix — le client juge. Pas d&#x27;échelle chiffrée de sanctification : ce serait</p>
+<p>une fraude méthodologique (on ne chiffre pas l&#x27;intérieur d&#x27;un cœur).</p>
+<p>5.3 STATUT HONNÊTE (v1.2) : conçue puis éprouvée SUR SIMULATION DE 8 FOYERS FICTIFS</p>
+<p>(document dédié, toutes mesures taguées SIMULÉES) ; OCR INTÉGRAL des deux sources</p>
+<p>accompli le 01/12/2026 (Trois Traités 1287/1287 p., 4 pages sans texte : 2, 3, 92, 227 ;</p>
+<p>Bibliothèque Soufie V2 1475/1475 p. intacte) — toutes les citations de cette version</p>
+<p>sont vérifiées À LA PAGE RÉELLE des volumes ; NON éprouvée sur un client réel ; à relire</p>
+<p>par le référent savant avant tout client (codes R3/A2 sensibles, protocole waswas §6.3)</p>
+<p>; protocoles P-COLÈRE et P-ANXIÉTÉ partiellement repris de Qalb Salim (signalés,</p>
+<p>autorisés en interne Sounawa).</p>
+<p>═══════════════════════════════════════</p>
+<p>PARTIE 6 — RÈGLES DU FOYER (v1.1, nées de la simulation de 8 foyers — inchangées v1.2)</p>
+<p>═══════════════════════════════════════</p>
+<p>La v1 pensait un pratiquant ; la méthode reçoit des foyers. Ces huit protocoles</p>
+<p>traitent le couple, les enfants, le temps rare, le waswas, la mort proche, le converti</p>
+<p>et le retour après rechute.</p>
+<p>6.1 LE COUPLE : les deux conjoints peuvent être admis ensemble (S0 individuelle et séparée,</p>
+<p>les séances communes sauf exception). Règle R6 appliquée. L&#x27;inspection hebdo peut se</p>
+<p>faire dans la même pièce, au même moment, jamais dans le même carnet (présence sans</p>
+<p>lecture — validé chez le couple de retraités).</p>
+<p>6.2 LES ENFANTS :</p>
+<p>— Règle du tiroir : le registre a une place fixe, visible sans être exhibé ; une lecture</p>
+<p>accidentelle par un enfant est un événement à localiser (poitrine), pas une catastrophe.</p>
+<p>— Mini-carnet enfant 9-14 ans : sur demande de l&#x27;enfant SEULEMENT ; 3 cases (matin :</p>
+<p>une qualité à faire naître — JAMAIS de « mourir » ; soir : une gratitude, une bêtise</p>
+<p>assumée) ; partage au parent si l&#x27;enfant veut ; AUCUN code d&#x27;alerte, AUCUNE question</p>
+<p>mort ; accompagnement enfant ne relève pas du triage adulte.</p>
+<p>6.3 PROTOCOLE WASWAS COMPLET (triage §1.2) :</p>
+<p>— Admission SANS registre 3, d&#x27;office.</p>
+<p>— Verrouillage thématique : les sujets obsessionnels (purification, répétition de</p>
+<p>prière, etc., listés avec le praticien à la SÉANCE 1) sont INTERDITS d&#x27;écriture au</p>
+<p>registre. Toute ligne sur un sujet verrouillé est raturée, jamais relue.</p>
+<p>— Prescription réduite au strict minimum liturgique (1 fois), confirmé par le référent.</p>
+<p>— Checkpoints toutes les 2 semaines (au lieu de 3) ; référent clinique informé (avec</p>
+<p>consentement écrit) si la dérive dépasse une semaine.</p>
+<p>— Interdiction formelle d&#x27;utiliser les codes R/E/N sur soi-même pendant la restriction.</p>
+<p>6.4 MODE MINIMUM ET ALLÉGÉ PROGRAMMÉ (règle R8) : activation déclarée au registre</p>
+<p>(matière première : la page « MODE MINIMUM, jours 1 à 21 » est pré-imprimée au carnet).</p>
+<p>Le retour se fait SANS rattrapage : la dette de régime est une fraude A1 inversée,</p>
+<p>elle se remet, elle ne se paie pas.</p>
+<p>6.5 LE TEMPS RARE (foyers nombreux, métiers lourds) : R1 ancré à un geste du trajet</p>
+<p>(premier feu rouge, pas le carnet) ; R2 à 3 questions les soirs de semaine ; R3 au jour</p>
+<p>fixe protégé comme un rendez-vous médical. Tenue visée : loyale, pas parfaite.</p>
+<p>6.6 DOSAGE DE LA QUESTION MORT (R2, question 5) : quotidienne avant 60 ans ;</p>
+<p>hebdomadaire au-delà, ou dès qu&#x27;une angoisse durable est observée (elle-même fiche-code</p>
+<p>A1, pas un échec). Jamais supprimée — dosée.</p>
+<p>6.7 PACK CONVERTI : glossaire mot-à-mot en annexe obligatoire (fourni) ; témoin requis</p>
+<p>HORS conjoint non pratiquant ; vocabulaire technique proscrit au foyer mixte (une langue</p>
+<p>commune, règle R7 appliquée aux mots) ; les translittérations remplacent l&#x27;arabe dans</p>
+<p>tout le carnet du converti pendant 6 mois.</p>
+<p>6.8 RÉ-ADMISSION APRÈS S10 : rechute de régime &gt; 30 jours = re-entrée directe à la</p>
+<p>SÉANCE 7 (istiqāma) sans repasser l&#x27;admission ; le serment se refait, il ne se répare</p>
+<p>pas. Fiche de retour pré-imprimée au carnet, banalisée : « Le registre qui recommence</p>
+<p>est plus précieux que le registre qui n&#x27;a jamais cessé. »</p>
+<p>6.9 CHECKPOINTS OFFICIELS : semaines 3, 6, 9, 12 (15&#x27; téléphoniques) — auxquels s&#x27;ajoutent</p>
+<p>semaine 7 d&#x27;office (zone de crise), et le jour de fin du mode minimum.</p>
+<p>═══════════════════════════════════════</p>
+<p>PARTIE 7 (v1.2) — ANNEXE DE PAGINATION VÉRIFIÉE (citations-clés, page réelle du volume)</p>
+<p>═══════════════════════════════════════</p>
+<p>Trois Traités d&#x27;al-Muhāsibī (édition 1287 p.) :</p>
+<p>TT p.19      substitution matinale (LIVRE I Ādāb)</p>
+<p>TT p.93-94   préliminaires de la Mu&#x27;ātabat ; « la transaction avec Dieu »</p>
+<p>TT p.95      crainte fondatrice ; note niyya ; « la droiture et la bonne direction »</p>
+<p>TT p.107     « le gouvernement du cœur » ; « veille sur ton cœur... »</p>
+<p>TT p.108     « tiens pour beaucoup ce que tu as » ; avidité mondaine vs céleste</p>
+<p>TT p.109     convoitise qui « éteint la lumière du cœur » ; gratitude faible</p>
+<p>TT p.231     degré qui « diminue la récompense » (survenue pendant l&#x27;œuvre)</p>
+<p>TT p.232     ARBRE-RACINE : la renommée, tête de tout fléau ; quatre branches</p>
+<p>TT p.250     TROIS DEGRÉS : sort de la foi / annule l&#x27;œuvre / diminue la récompense</p>
+<p>TT p.252     « diminue la récompense sans annuler » (survenue après l&#x27;acquittement)</p>
+<p>TT p.5-6     table intégrale : « ce qui aide à la sincérité » et « ce qui aide à</p>
+<p>délaisser l&#x27;ostentation » (12 voies)</p>
+<p>TT p.386     « Ce qui aide à la sincérité » — les trois choses (remède 2)</p>
+<p>TT p.387     ostentation cachée à l&#x27;œuvrant ; REGARD IMAGINÉ DANS LE SECRET ;</p>
+<p>double remède (cacher + surveiller l&#x27;intention)</p>
+<p>TT p.388     « le plus grand illusionné des gens » ; nier l&#x27;ostentation du cœur (3 choses)</p>
+<p>TT p.389     « Ce qui aide à la sincérité dans l&#x27;œuvre »</p>
+<p>TT p.392     « Ce qui aide à la sincérité dans l&#x27;intention »</p>
+<p>Bibliothèque Soufie V2 (édition 1475 p.) :</p>
+<p>BS p.6-9     Seuil : thèse des six maisons (route ordonnée)</p>
+<p>BS p.8       at-Tanwīr : « pas de vizir dans le royaume »</p>
+<p>BS p.19-20   Qût al-Qulûb — ouverture de l&#x27;auteur (Table servie)</p>
+<p>BS p.952     al-Awārif al-Ma&#x27;ārif — frontispice (bienséance)</p>
+<p>BS p.1288    at-Tanwīr fī Isqāt at-Tadbīr — frontispice (Porte ouverte)</p>
+<p>BS p.1398    Bayân al-Farq — frontispice (les quatre demeures ; « nom collectif »)</p>
+<p>BS p.1429-30 Riyâdat an-Nafs — frontispice + ouverture (la Forge ; « le cœur reprend</p>
+<p>l&#x27;âme »)</p>
+<p>BS p.1457-58 Uyûb an-Nafs — frontispice + introduction (le Miroir ; défauts et remèdes)</p>
+<h2 id="d1">Audit v1.2 — la mesure, portes du 10</h2>
+<p>AUDIT — LA COMPTABILITÉ DU CŒUR, ACCOMPAGNEMENT V1.2</p>
+<p>Est-ce un 10 ? Non. Voici la mesure, critère par critère.</p>
+<p>Changement v1.2 : SEUL le critère 2 (fidélité aux sources) est revu — OCR intégral</p>
+<p>terminé le 01/12/2026 (Trois Traités 1287/1287 p. ; Bibliothèque Soufie V2 1475/1475 p.)</p>
+<p>et toute prescription paginée. Les 9 autres critères sont INCHANGÉS : aucun fait nouveau</p>
+<p>ne les fait bouger (pas de pilote réel, pas de relecture externe depuis la v1.1).</p>
+<p>GRILLE (10 critères, /10 chacun)</p>
+<ol>
+<li>Structure et progression : 10 — inchangé (v1).</li>
+<li>Fidélité aux sources : 10 — REMONTÉ de 9 à 10. Motivation : la réserve de la v1 était</li>
+</ol>
+<p>textuelle et bornée — « l&#x27;OCR ne couvre que ~45 pages des Traités sur 1287 — les</p>
+<p>chapitres cités sont vus en table, pas tous paginés intégralement ». Cette réserve est</p>
+<p>levée : les 1287 pages des Traités et les 1475 pages de la Bibliothèque sont lues</p>
+<p>intégralement (compteurs 1287/1287 et 1475/1475 au 01/12/2026, statut=complete) ; et</p>
+<p>surtout les citations-clés de la v1.2 sont REVÉRIFIÉES UNE À UNE à la page réelle :</p>
+<p>l&#x27;arbre-racine de la renommée (TT p.232), les trois degrés de la riyā&#x27; (TT p.250),</p>
+<p>la distinction « annule l&#x27;œuvre » / « diminue la récompense » (TT p.231 et p.252),</p>
+<p>le regard imaginé dans le secret et le double remède (TT p.386-389), le gouvernement</p>
+<p>du cœur (TT p.107-109), la transaction avec Dieu (TT p.94), et les frontispices des</p>
+<p>six livres de la Bibliothèque (BS p.19, 952, 1288, 1398, 1429, 1457). La méthode est</p>
+<p>folle de la même façon que le maître ; la pagination porte désormais la preuve.</p>
+<p>(Réserve objective conservée hors note : 4 pages sans texte OCR aux TT — 2, 3, 92, 227,</p>
+<p>pages de garde/charnières hors citations utilisées.)</p>
+<ol>
+<li>Sécurité clinique : 9 — inchangé (point retenu : pas encore validée par un clinicien</li>
+</ol>
+<p>extérieur).</p>
+<ol>
+<li>Éthique spirituelle : 10 — inchangé.</li>
+<li>Anti-dérive (i&#x27;jāb méthodologique) : 10 — inchangé.</li>
+<li>Faisabilité mesurée : 8 — inchangé (rien ne prouve encore la tenue réelle à 16</li>
+</ol>
+<p>semaines : le pilote tranchera ; risque connu semaines 7-9, prévu).</p>
+<ol>
+<li>Complétude des exercices : 9 — inchangé. Point retenu maintenu : le carnet imprimable</li>
+</ol>
+<p>final (PDF mis en page) n&#x27;existe toujours pas — la matière première (carnet/ du zip</p>
+<p>v1.2) existe, la mise en page reste le prochain geste.</p>
+<ol>
+<li>Autonomie de sortie : 9 — inchangé (protocole de ré-admission écrit en v1.1).</li>
+<li>Originalité contrôlée : 8 — inchangé (relecture du référent et vérification</li>
+</ol>
+<p>d&#x27;antériorité toujours à faire).</p>
+<ol>
+<li>Faisabilité de validation externe : 6 — inchangé (pas de client réel, pas de</li>
+</ol>
+<p>clinicien, pas de relecture savante dans cette sandbox ; plafond mécanique).</p>
+<p>MÉDIANE : 9,0/10 (somme 90/100). Progression v1 → v1.2 : +0,3, entièrement imputable à</p>
+<p>l&#x27;aboutissement de l&#x27;OCR intégral et à la pagination réelle. La v1.2 tient debout,</p>
+<p>complète, sourcée À LA PAGE, sécurisée en conception.</p>
+<p>LES 5 PORTES DU 10 (externes à ce document) — RAPPEL, pour mémoire à chaque version :</p>
+<ol>
+<li>Relecture du référent savant (codes R3/A2, traductions sensibles).</li>
+<li>Lecture clinicienne externe du triage et du protocole waswas.</li>
+<li>OCR/Pagination intégrale des chapitres Ri&#x27;āya cités — FAITE le 01/12/2026</li>
+</ol>
+<p>(1287 p. + 1475 p. ; citations revérifiées à la page). Porte franchie, sans appel.</p>
+<ol>
+<li>Pilote réel : 3 à 5 clients, 16 semaines, données de tenue (le critère 6).</li>
+<li>Carnet imprimable final (mise en page PDF de carnet/) — matière première livrée en</li>
+</ol>
+<p>v1.2, forme finale à produire.</p>
+<p>Restent à franchir : 1, 2, 4 et la moitié de 5. Aucune ne se ferme dans une sandbox.</p>
+<p>CONCLUSION : conçue pour le 10, mesurée à 9,0, prouvée à venir — jamais l&#x27;inverse.</p>
+<h2 id="d2">Carnet — 01-page-matin</h2>
+<p>PAGE MATIN — REGISTRE 1 (31 lignes par mois · source : Ādāb, Trois Traités p.19)</p>
+<p>[date] · mourir : ______________ · naître : ______________ · intention : ______________ · verdict soir : tenue / glissée / oubliée</p>
+<p>(règle R1 : UNE seule qualité à la fois — jamais deux corrections le même matin)</p>
+<h2 id="d3">Carnet — 02-page-soir</h2>
+<p>PAGE SOIR — REGISTRE 2 · l&#x27;Audience (7-10 min · sources : Trois Traités p.94, p.107-109)</p>
+<ol>
+<li>Transaction du jour : bénéfice pour l&#x27;au-delà ? perte ? (TT p.94)</li>
+<li>Gouvernement de l&#x27;âme : quelle rébellion ? ai-je repris la main ? (TT p.107+)</li>
+<li>Gouvernement du cœur : dureté sentie ? à quelle heure, devant quoi ? (TT p.107)</li>
+<li>Éloge et blâme reçus : qu&#x27;ont-ils fait en moi ? (localiser : poitrine/cœur/intime/moelle — BS p.1398)</li>
+<li>Mort rappelée : si cette nuit était la dernière, quelle ligne rougirait ? (dosage §6.6)</li>
+<li>Sécurité trompeuse : où ai-je cru que « tout allait bien » ?</li>
+<li>Grâce reçue : ai-je remercié, ou seulement consommé ? (TT p.108-109)</li>
+</ol>
+<p>CLÔTURE OBLIGATOIRE, écrite de ma main : « Dieu pardonne tous les péchés ; je ne</p>
+<p>désespère pas de Sa miséricorde. » — Une Audience sans cette ligne est invalide (règle R2).</p>
+<h2 id="d4">Carnet — 03-fiche-code</h2>
+<p>FICHE-CODE v1.2 (2 pages vierges par semaine max)</p>
+<p>Code : ____ · Branche de l&#x27;arbre (renommée p.232 — ostentation / i&#x27;jāb / orgueil / jalousie) : ____</p>
+<p>Degré de gravité (TT p.250) : sort de la foi / annule l&#x27;œuvre / diminue la récompense : ____</p>
+<p>Signe observé (fait, pas interprétation) : ________________________________</p>
+<p>Chapitre PAGINÉ du traité (Ri&#x27;āya — ex. TT p.231, 250, 252, 386-389) : ____</p>
+<p>Remède prescrit pour 7 jours : ________________________________</p>
+<p>Bilan J+7 : ____</p>
+<p>Rappel : maximum DEUX fiches par semaine ; le reste attend — la précipitation est ruse</p>
+<p>de l&#x27;âme. Vérifier A1 (sécurité trompeuse) à chaque fiche, même sans fiche A1.</p>
+<h2 id="d5">Carnet — 04-dashboard-hebdo</h2>
+<p>DASHBOARD HEBDO (une ligne par semaine)</p>
+<p>R1 tenue _/7 · R2 tenue _/7 · R3 inspection faite oui/non · codes déclenchés : ____</p>
+<p>· porte gardée _/7 · humeur du cœur (1-5) : _</p>
+<p>Alertes : zéro code pendant 3 semaines = inspection refaite avec l&#x27;accompagnateur</p>
+<p>(S6 ; « le plus grand illusionné des gens », TT p.388).</p>
+<h2 id="d6">Carnet — 05-mode-minimum-et-retour</h2>
+<p>PAGE MODE MINIMUM — jours 1 à 21 (règle R8)</p>
+<p>R1 seul, sans dette, activable une fois par trimestre, déclaré ici :</p>
+<p>Date de début : ____ · Date de fin : ____ · Reprise SANS rattrapage : la dette de régime</p>
+<p>est une fraude A1 inversée — elle se remet, elle ne se paie pas.</p>
+<p>FICHE DE RETOUR APRÈS RECHUTE (règle §6.8)</p>
+<p>Rechute &gt; 30 jours = re-entrée directe à la SÉANCE 7 (istiqāma), sans repasser</p>
+<p>l&#x27;admission. Le serment se refait, il ne se répare pas.</p>
+<p>« Le registre qui recommence est plus précieux que le registre qui n&#x27;a jamais cessé. »</p>
+
+<footer><b>Sounawa · Bibliothèque Thérapeutique</b> — v1 · MMXXVI · contenu thérapeutique à contrôle sourcière obligatoire avant publication hors cadre.<br>Statuts par document : <span class="statut">livré</span> contenu intégral présent · <span class="statut sommaire">sommaire réel</span> titres attestés dans la source officielle.</footer>
+</div></body></html>
