@@ -242,9 +242,7 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
             </button>
           </div>
           <p className="text-[11px] text-muted-foreground mt-3 leading-relaxed">
-            Session animée par vous-même, en direct — pour un <b className="text-[#cbb98a]">participant privé</b> ou un{" "}
-            <b className="text-[#cbb98a]">groupe</b>. Kit animateur complet inclus : deck de projection, script d&apos;animation,
-            livret, logistique.
+            Deux manières de vivre cette masterclass : <b className="text-[#cbb98a]">la réserver en direct</b> — session privée ou groupe, animée par Sounawa — ou <b className="text-[#cbb98a]">l&apos;animer vous-même</b> grâce au kit animateur complet inclus ci-dessous : deck de projection, script d&apos;animation, livret, logistique.
           </p>
         </div>
       </header>
@@ -542,6 +540,21 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
         </button>
       </section>
 
+      {/* ─── Suite du parcours — pont vers la formation ───── */}
+      {data.upsellFormation && (
+        <section className="mt-10 rounded-xl border border-[#b78ce0]/40 bg-[#b78ce0]/5 p-5" aria-label="Pour aller plus loin">
+          <p className="text-xs uppercase tracking-[0.2em] text-[#cfaeec] mb-2">Après la masterclass — le parcours long</p>
+          <h2 className="font-titre text-lg font-semibold">Continuer avec {data.upsellFormationName ?? "la formation associée"}</h2>
+          <p className="text-sm text-[#cfc7b4] mt-2 leading-relaxed">{data.upsellNote}</p>
+          <button
+            onClick={() => navigate({ name: "formation", code: data.upsellFormation! })}
+            className="mt-3 inline-flex items-center justify-center gap-2 rounded-full border border-[#b78ce0]/60 px-5 py-2.5 text-sm font-semibold text-[#cfaeec] hover:bg-[#b78ce0]/15 transition-colors"
+          >
+            Ouvrir la formation <ChevronLeft className="h-3.5 w-3.5 rotate-180" aria-hidden />
+          </button>
+        </section>
+      )}
+
       {/* ─── Mode projection plein écran ──────────────────── */}
       {projAt !== null && <ProjectionOverlay mc={mcDeck} startIndex={projAt} onClose={() => setProjAt(null)} />}
 
@@ -551,8 +564,8 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
           <DialogHeader>
             <DialogTitle className="font-titre text-[#efe0b0]">Réserver « {data.title} »</DialogTitle>
             <DialogDescription className="text-muted-foreground">
-              Session en direct de {data.duration} heures, animée par Sounawa. Choisissez votre formule —
-              nous confirmons la date par e-mail sous 48 h.
+              Session en direct de {data.duration} heures, animée par Sounawa — ou animée par vous-même grâce au kit
+              animateur téléchargeable plus bas. Choisissez votre formule ; nous confirmons la date par e-mail sous 48 h.
             </DialogDescription>
           </DialogHeader>
 

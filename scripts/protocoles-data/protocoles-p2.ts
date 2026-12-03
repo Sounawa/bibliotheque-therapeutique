@@ -284,7 +284,7 @@ export const PROTOCOLES_P2: ProtocoleDef[] = [
       "UNE faute par séance, la plus ordinaire d'abord — jamais l'inventaire général de sa vie, qui bascule en rumination. Si la faute a blessé un tiers : la réparation ne doit pas l'exposer — pas d'aveu qui nuit à la personne blessée ; on répare le préjudice, on ne décharge pas sa conscience sur elle. Rumination qui dépasse la séance, honte écrasante ou idées noires = stop et orientation clinique (renvoi au protocole K) : la tawba n'est pas un traitement d'une dépression de la culpabilité. Ne remplace ni une obligation légale ni une réparation exigée par un tiers ou un tribunal.",
     publicCible: "musulman",
     trancheAge: "Adultes",
-    paire: null,
+    paire: "AL",
     deroule: [
       {
         nom: "Cadre et choix de LA faute",
@@ -328,7 +328,7 @@ export const PROTOCOLES_P2: ProtocoleDef[] = [
       "L'istighfār n'est pas une comptabilité de la faute : si le relevé du soir devient une chasse aux péchés qui nourrit l'obsession, réduire à une seule porte et une seule ligne. Aucune promesse d'effets : le verset 71:10-11 est invoqué comme promesse de Dieu, pas comme mécanisme garanti au comptant — ce qui ne vient pas à J+40 ne se force pas. Dépression, honte écrasante, scrupule (waswasa) installé : accompagnement clinique d'abord ; l'istighfār mené en comptable angoissé peut entretenir le scrupule au lieu de le dissoudre.",
     publicCible: "musulman",
     trancheAge: "Adultes",
-    paire: null,
+    paire: "AM",
     deroule: [
       {
         nom: "Préparation commune — la carte du poids",
@@ -410,7 +410,7 @@ export const PROTOCOLES_P2: ProtocoleDef[] = [
       "La remise à Dieu ne remplace pas l'action : tawakkul sans plan ni acte devient fatalisme déguisé — l'exercice se termine TOUJOURS par une action datée du cercle d'influence. À l'inverse, aucun cercle ne s'appelle contrôle absolu : ce que l'on croit contrôler est précisément ce qu'on remet. Si l'anxiété de la liste dépasse la séance (insomnie, crises répétées), orientation clinique : ce tri est un outil d'hygiène, pas un traitement d'un trouble anxieux installé. Ne remplace aucune prière prescrite.",
     publicCible: "musulman",
     trancheAge: "Adultes",
-    paire: null,
+    paire: "AN",
     deroule: [
       {
         nom: "Installation et liste brute",

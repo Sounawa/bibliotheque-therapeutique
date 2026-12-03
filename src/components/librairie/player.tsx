@@ -87,7 +87,7 @@ export function Player() {
   if (!p.episodeId) return null;
 
   const total = p.chunks.length;
-  const pct = total > 0 ? Math.round(((p.current + (p.playing ? 0 : 0)) / total) * 100) : 0;
+  const pct = total > 0 ? Math.round((p.current / total) * 100) : 0;
 
   return (
     <div

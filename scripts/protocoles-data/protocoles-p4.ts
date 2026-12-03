@@ -12,7 +12,7 @@ export const PROTOCOLES_P4: ProtocoleDef[] = [
     nom: "Cohérence Cardiaque — Le Rythme Stable",
     famille: "pratique",
     verset: "",
-    duree: "10 min",
+    duree: "14 min",
     consigne:
       "Cinq minutes, deux fois par jour, à heures repères : la régularité fait tout l'effet — en séance on installe la posture, on guide le rythme 4-6 (ou 5-5 au début), puis on ancre l'habitude quotidienne.",
     objectif:

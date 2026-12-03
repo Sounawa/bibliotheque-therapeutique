@@ -13,6 +13,7 @@ import { PROTOCOLES_P2 } from "./protocoles-data/protocoles-p2";
 import { PROTOCOLES_P3 } from "./protocoles-data/protocoles-p3";
 import { PROTOCOLES_P4 } from "./protocoles-data/protocoles-p4";
 import { PROTOCOLES_P5 } from "./protocoles-data/protocoles-p5";
+import { PROTOCOLES_P6 } from "./protocoles-data/protocoles-p6";
 
 /* Déroulés v2 (réécriture « script praticien ») — source de vérité pour le corps des phases */
 import { DEROULES as DEROULES_AU } from "../data-source-v2/protocoles-a-u";
@@ -25,6 +26,7 @@ export const ALL_PROTOCOLES: ProtocoleDef[] = [
   ...PROTOCOLES_P3,
   ...PROTOCOLES_P4,
   ...PROTOCOLES_P5,
+  ...PROTOCOLES_P6,
 ];
 
 /* Overlay : les déroulés v2 remplacent le corps des phases (noms/durées v2 conservés) */

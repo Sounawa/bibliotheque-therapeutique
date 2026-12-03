@@ -13,6 +13,16 @@ export function VersetsView() {
   const [theme, setTheme] = useState<string>("all");
   const [q, setQ] = useState("");
   const { data, isLoading } = useQuery({ queryKey: ["versets"], queryFn: fetchJson.versets });
+  const { data: protos } = useQuery({ queryKey: ["protocoles"], queryFn: fetchJson.protocoles });
+
+  /** Nombre de protocoles qui s'appuient sur chaque verset (lien inversé) */
+  const usage = useMemo(() => {
+    const map = new Map<string, number>();
+    (protos ?? []).forEach((p) =>
+      p.versetRefs.forEach((r) => map.set(r, (map.get(r) ?? 0) + 1))
+    );
+    return map;
+  }, [protos]);
 
   const normAr = (s: string) => s.replace(/[\u064B-\u065F\u0670\u0640]/g, "");
 
@@ -33,13 +43,13 @@ export function VersetsView() {
         <div>
           <p className="text-[#d9b356] tracking-[0.26em] uppercase text-xs">Le corpus des versets</p>
           <h1 className="font-titre text-2xl sm:text-3xl font-semibold mt-1">
-            57 versets d&apos;ancrage, référencés
+            {data?.versets.length ?? 84} versets d&apos;ancrage, référencés
           </h1>
         </div>
       </div>
       <p className="text-sm text-muted-foreground mt-4 max-w-2xl leading-relaxed">
-        Corpus reconstruit ; texte arabe saisi avec soin en vocalisation courante — contrôle sourcière
-        obligatoire avant publication (comparaison au muṣḥaf).
+        Corpus reconstruit ; texte arabe saisi avec soin en vocalisation courante. Chaque verset est
+        relié aux protocoles de séance qui s&apos;appuient sur lui — deux îlots désormais joints.
       </p>
 
       <div className="mt-6 relative">
@@ -83,20 +93,30 @@ export function VersetsView() {
         </div>
       ) : (
         <div className="mt-6 space-y-4">
-          {filtered.map((v) => (
-            <article key={v.id} className="rounded-xl border border-[#907521]/40 bg-card/50 p-5 sm:p-6">
-              <div className="flex items-center justify-between gap-2 flex-wrap">
-                <Badge variant="outline" className="border-[#c9a227]/50 text-[#d9b356]">{v.ref}</Badge>
-                <Badge variant="outline" className="border-border text-muted-foreground">{v.theme}</Badge>
-              </div>
-              <p dir="rtl" lang="ar" className="font-arabic text-xl sm:text-2xl leading-loose text-[#efe0b0] mt-4 text-right">
-                {v.arabic}
-              </p>
-              <p className="text-sm text-muted-foreground mt-3 leading-relaxed border-t border-border/50 pt-3">
-                {v.french}
-              </p>
-            </article>
-          ))}
+          {filtered.map((v) => {
+            const used = usage.get(v.ref) ?? 0;
+            return (
+              <article key={v.id} className="rounded-xl border border-[#907521]/40 bg-card/50 p-5 sm:p-6">
+                <div className="flex items-center justify-between gap-2 flex-wrap">
+                  <div className="flex items-center gap-2">
+                    <Badge variant="outline" className="border-[#c9a227]/50 text-[#d9b356]">{v.ref}</Badge>
+                    <Badge variant="outline" className="border-border text-muted-foreground">{v.theme}</Badge>
+                  </div>
+                  {used > 0 && (
+                    <Badge variant="outline" className="border-[#b78ce0]/50 text-[#cfaeec]">
+                      {used} protocole{used > 1 ? "s" : ""}
+                    </Badge>
+                  )}
+                </div>
+                <p dir="rtl" lang="ar" className="font-arabic text-xl sm:text-2xl leading-loose text-[#efe0b0] mt-4 text-right">
+                  {v.arabic}
+                </p>
+                <p className="text-sm text-muted-foreground mt-3 leading-relaxed border-t border-border/50 pt-3">
+                  {v.french}
+                </p>
+              </article>
+            );
+          })}
           {filtered.length === 0 && (
             <p className="text-sm text-muted-foreground py-10 text-center">Aucun verset ne correspond.</p>
           )}

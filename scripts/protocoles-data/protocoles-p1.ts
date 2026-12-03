@@ -69,7 +69,7 @@ export const PROTOCOLES_P1: ProtocoleDef[] = [
     id: "C",
     nom: "Dépression — L'Aube après la Nuit",
     famille: "clinique",
-    verset: "93:1-11, 12:86",
+    verset: "93:3-5, 12:86",
     duree: "40' (jamais < 30')",
     consigne:
       "La perspective temporelle coranique : la nuit n'est pas l'état naturel. L'anhédonie totale (3 semaines+) = orientation systématique.",
@@ -219,7 +219,7 @@ export const PROTOCOLES_P1: ProtocoleDef[] = [
     id: "F",
     nom: "Deuil — La Mer de l'Âme",
     famille: "clinique",
-    verset: "12:86, 93:4-5",
+    verset: "12:86, 93:3-5",
     duree: "40'",
     consigne:
       "La maintenir par l'invocation en faveur du défunt — pas par l'acharnement de son portrait.",

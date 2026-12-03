@@ -59,6 +59,29 @@ function Aiguillage() {
               </div>
             )}
           </div>
+
+          {node.verdict!.links && node.verdict!.links.length > 0 && (
+            <div className="rounded-xl border border-[#b78ce0]/30 bg-[#0a0f1c] p-4">
+              <p className="text-xs uppercase tracking-[0.18em] text-[#cfaeec] mb-3">
+                Ouvrir les ressources recommandées — voie musulmane ou laïque
+              </p>
+              <div className="grid gap-2">
+                {node.verdict!.links.map((l, i) => (
+                  <Button
+                    key={i}
+                    variant="outline"
+                    size="sm"
+                    onClick={() => navigate(l.view)}
+                    className="justify-start text-left h-auto py-2.5 border-[#b78ce0]/40 text-[#e8e2d4] hover:border-[#b78ce0]/80 hover:bg-[#b78ce0]/10"
+                  >
+                    <ArrowRight className="h-3.5 w-3.5 mr-2 shrink-0 text-[#cfaeec]" aria-hidden />
+                    <span className="text-xs sm:text-sm leading-snug">{l.label}</span>
+                  </Button>
+                ))}
+              </div>
+            </div>
+          )}
+
           <Button
             variant="outline"
             onClick={() => setPath(["start"])}

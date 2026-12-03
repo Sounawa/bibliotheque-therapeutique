@@ -91,7 +91,7 @@ export function EpisodeView({ id }: { id: string }) {
             aria-label={isFav ? "Retirer des favoris" : "Ajouter aux favoris"}
           >
             <Heart className={cn("h-4 w-4 mr-1.5", isFav && "fill-current")} aria-hidden />
-            {isFav ? "Favori" : "Favori"}
+            {isFav ? "Retirer" : "Favori"}
           </Button>
         </div>
         <p className="text-[11px] text-muted-foreground mt-4 leading-relaxed">

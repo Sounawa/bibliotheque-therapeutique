@@ -102,7 +102,7 @@ export function HomeView() {
             transition={{ delay: 0.3 }}
             className="text-muted-foreground max-w-2xl mx-auto mt-6 text-sm sm:text-base leading-relaxed"
           >
-            Quatre formations, leurs accompagnements, leurs exercices — réunies. Un seul chemin :
+            Quatre programmes, leurs accompagnements, leurs exercices — réunis. Un seul chemin :
             s&apos;orienter, entrer, assainir, maintenir, approfondir.
           </motion.p>
           <motion.div
@@ -252,7 +252,7 @@ export function HomeView() {
       {/* ─── Les 4 produits ───────────────────────────────────── */}
       <div className="mx-auto max-w-6xl px-5 pt-14">
         <h2 className="font-titre text-2xl sm:text-3xl font-semibold text-[#d9b356]">
-          Les quatre formations
+          Les quatre programmes
         </h2>
         <p className="text-muted-foreground text-sm mt-2">
           Chacune avec son statut : contenu intégral livré, ou sommaire réel attesté.

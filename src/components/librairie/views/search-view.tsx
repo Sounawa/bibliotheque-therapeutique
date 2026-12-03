@@ -124,7 +124,7 @@ export function SearchView({ initialQuery }: { initialQuery?: string }) {
         <div className="mt-10">
           <p className="text-xs uppercase tracking-[0.18em] text-muted-foreground mb-3">Suggestions</p>
           <div className="flex flex-wrap gap-2">
-            {["tawakkul", "waswas", "colère", "deuil", "gratitude", "Fatiha", "الصبر", "protocole trauma", "adhos"].map((s) => (
+            {["tawakkul", "waswas", "colère", "deuil", "gratitude", "Fatiha", "الصبر", "protocole trauma", "adhkar"].map((s) => (
               <button
                 key={s}
                 onClick={() => {

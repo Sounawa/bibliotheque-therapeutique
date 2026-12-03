@@ -19,6 +19,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Prose } from "@/components/librairie/prose";
 import { fetchJson } from "@/lib/api";
 import type { Protocole } from "@/lib/api";
+import { useNav } from "@/lib/store";
 import { cn } from "@/lib/utils";
 
 const FAMILLE_LABEL: Record<string, string> = {
@@ -63,11 +64,19 @@ function voieOf(p: Protocole): "musulman" | "universel" {
 }
 
 export function ProtocolesView() {
+  const viewOpenId = useNav((s) => (s.view.name === "protocoles" ? s.view.openId ?? null : null));
   const [q, setQ] = useState("");
   const [cible, setCible] = useState<Cible>("all");
   const [famille, setFamille] = useState<Famille>("all");
   const [openId, setOpenId] = useState<string | null>(null);
+  const [lastNavId, setLastNavId] = useState<string | null>(null);
   const { data, isLoading } = useQuery({ queryKey: ["protocoles"], queryFn: fetchJson.protocoles });
+
+  // Ouverture directe depuis l'aiguillage (view.openId) — dérivation pendant le rendu
+  if (viewOpenId && viewOpenId !== lastNavId && data?.some((p) => p.id === viewOpenId)) {
+    setLastNavId(viewOpenId);
+    setOpenId(viewOpenId);
+  }
 
   const filtered = useMemo(() => {
     if (!data) return [];
@@ -257,10 +266,28 @@ export function ProtocolesView() {
                 </div>
               )}
 
-              {open.verset && (
+              {open.versetItems && open.versetItems.length > 0 && (
                 <div className="mt-4">
-                  <p className="text-xs uppercase tracking-[0.18em] text-[#907521] mb-1.5">Versets d&apos;appui</p>
-                  <p className="text-sm text-[#d9b356] font-titre">{open.verset}</p>
+                  <p className="text-xs uppercase tracking-[0.18em] text-[#907521] mb-2">Versets d&apos;appui</p>
+                  <div className="space-y-2.5">
+                    {open.versetItems.map((v) => (
+                      <div
+                        key={v.ref}
+                        className="rounded-xl border border-[#907521]/40 bg-[#0a0f1c] p-3.5"
+                      >
+                        <div className="flex items-center justify-between gap-2 mb-2">
+                          <Badge variant="outline" className="border-[#907521]/60 text-[#d9b356] text-[10px]">
+                            {v.theme}
+                          </Badge>
+                          <span className="text-[11px] text-[#d9b356] font-titre">{v.ref}</span>
+                        </div>
+                        <p dir="rtl" className="font-arabic text-base leading-loose text-[#efe0b0] text-right">
+                          {v.arabic}
+                        </p>
+                        <p className="text-sm text-muted-foreground mt-2 leading-relaxed">{v.french}</p>
+                      </div>
+                    ))}
+                  </div>
                 </div>
               )}
 

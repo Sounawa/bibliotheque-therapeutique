@@ -154,11 +154,23 @@ export interface ProtocolePhase {
   corps: string;
 }
 
+/** Verset résolu contre la table canonique (jointure protocole↔verset) */
+export interface ProtocoleVersetRef {
+  ref: string;
+  theme: string;
+  arabic: string;
+  french: string;
+}
+
 export interface Protocole {
   id: string;
   nom: string;
   famille: string;
   verset: string;
+  /** refs parsées du champ verset (ex : ["13:28", "9:40"]) */
+  versetRefs: string[];
+  /** versets résolus contre la table Verset */
+  versetItems: ProtocoleVersetRef[];
   duree: string;
   consigne: string;
   objectif: string;

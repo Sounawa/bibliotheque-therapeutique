@@ -1,6 +1,6 @@
 {
   "provenance": "Corpus reconstruit (30/11) ; texte arabe saisi avec soin en vocalisation courante — contrôle sourcière OBLIGATOIRE avant publication (comparaison au mus'haf).",
-  "total": 57,
+  "total": 84,
   "versets": [
     {
       "id": 1,
@@ -285,7 +285,7 @@
     {
       "id": 41,
       "theme": "mesure",
-      "ref": "99:6-8",
+      "ref": "99:7-8",
       "ar": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ۝ وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ",
       "fr": "Quiconque fait un atome de bien le verra ; quiconque fait un atome de mal le verra."
     },
@@ -400,6 +400,195 @@
       "ref": "76:8-9",
       "ar": "وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا ۝ إِنَّمَا نُطْعِمُكُمْ لِوَجْهِ اللَّهِ لَا نُرِيدُ مِنكُمْ جَزَاءً وَلَا شُكُورًا",
       "fr": "Ils nourrissent le pauvre, l'orphelin et le captif malgré leur faim : nous ne vous nourrissons que pour la Face d'Allah."
+    },
+    {
+      "id": 58,
+      "theme": "demande",
+      "ref": "40:60",
+      "ar": "وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ ۚ إِنَّ الَّذِينَ يَسْتَكْبِرُونَ عَنْ عِبَادَتِي سَيَدْخُلُونَ جَهَنَّمَ دَاخِرِينَ",
+      "fr": "Et votre Seigneur dit : « Invoquez-Moi, Je vous répondrai. » Ceux qui, par orgueil, se refusent à Mon adoration entreront humiliés dans l'Enfer."
+    },
+    {
+      "id": 59,
+      "theme": "tawakkul",
+      "ref": "65:3",
+      "ar": "وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ۝ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ ۚ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ۚ إِنَّ اللَّهَ بَالِغُ أَمْرِهِ",
+      "fr": "Quiconque craint Allah, Il lui donne une issue, et Il pourvoit à sa subsistance de là où il ne compte pas. Quiconque se remet à Allah, Allah lui suffit : Allah atteint Son dessein."
+    },
+    {
+      "id": 60,
+      "theme": "patience",
+      "ref": "2:153",
+      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+      "fr": "Ô vous qui croyez, cherchez secours dans l'endurance et la prière : Allah est avec les endurants."
+    },
+    {
+      "id": 61,
+      "theme": "vertus",
+      "ref": "25:63",
+      "ar": "وَعِبَادُ الرَّحْمَٰنِ الَّذِينَ يَمْشُونَ عَلَى الْأَرْضِ هَوْنًا وَإِذَا خَاطَبَهُمُ الْجَاهِلُونَ قَالُوا سَلَامًا",
+      "fr": "Les serviteurs du Miséricordieux sont ceux qui marchent sur terre avec humilité, et qui, quand les ignorants les apostrophent, disent : « Paix »."
+    },
+    {
+      "id": 62,
+      "theme": "assise",
+      "ref": "98:5",
+      "ar": "وَمَا أَمَرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ حُنَفَاءَ وَيُقِيمُوا الصَّلَاةَ وَيُؤْتُوا الزَّكَاةَ ۚ وَذَٰلِكَ دِينُ الْقَيِّمَةِ",
+      "fr": "Il ne leur fut ordonné que d'adorer Allah en Lui vouant un culte pur, d'observer la prière et de donner la zakāt : c'est la religion droite."
+    },
+    {
+      "id": 63,
+      "theme": "contemplation",
+      "ref": "3:190-191",
+      "ar": "إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِّأُولِي الْأَلْبَابِ ۝ الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
+      "fr": "Dans la création des cieux et de la terre, dans l'alternance de la nuit et du jour, sont des signes pour les doués d'intelligence : ceux qui invoquent Allah debout, assis et couchés, et méditent sur la création : « Notre Seigneur, Tu n'as pas créé cela en vain, gloire à Toi. Protège-nous du châtiment du Feu. »"
+    },
+    {
+      "id": 64,
+      "theme": "retour",
+      "ref": "59:18",
+      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنظُرْ نَفْسٌ مَّا قَدَّمَتْ لِغَدٍ ۚ وَاتَّقُوا اللَّهَ ۚ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ",
+      "fr": "Ô vous qui croyez, craignez Allah, et que chaque âme voie ce qu'elle avance pour demain. Craignez Allah : Allah est informé de ce que vous faites."
+    },
+    {
+      "id": 65,
+      "theme": "danger",
+      "ref": "59:19",
+      "ar": "وَلَا تَكُونُوا كَالَّذِينَ نَسُوا اللَّهَ فَأَنسَاهُمْ أَنفُسَهُمْ ۚ أُولَٰئِكَ هُمُ الْفَاسِقُونَ",
+      "fr": "Ne soyez pas comme ceux qui ont oublié Allah, et qu'Il a, du coup, fait oublier leurs propres âmes : ce sont eux les pervers."
+    },
+    {
+      "id": 66,
+      "theme": "attachement",
+      "ref": "3:14",
+      "ar": "زُيِّنَ لِلنَّاسِ حُبُّ الشَّهَوَاتِ مِنَ النِّسَاءِ وَالْبَنِينَ وَالْقَنَاطِيرِ الْمُقَنْطَرَةِ مِنَ الذَّهَبِ وَالْفِضَّةِ",
+      "fr": "On a enjolivé aux gens l'amour des désirs : femmes, enfants, thésaurisations d'or et d'argent…"
+    },
+    {
+      "id": 67,
+      "theme": "miséricorde",
+      "ref": "24:22",
+      "ar": "وَلْيَعْفُوا وَلْيَصْفَحُوا ۖ أَلَا تُحِبُّونَ أَن يَغْفِرَ اللَّهُ لَكُمْ ۖ وَاللَّهُ غَفُورٌ رَّحِيمٌ",
+      "fr": "Qu'ils pardonnent et qu'ils absout : n'aimez-vous pas qu'Allah vous pardonne ? Allah est Pardonneur, Miséricordieux."
+    },
+    {
+      "id": 68,
+      "theme": "finalité",
+      "ref": "26:88-89",
+      "ar": "يَوْمَ لَا يَنفَعُ مَالٌ وَلَا بَنُونَ ۝ إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ",
+      "fr": "Le jour où ni biens ni enfants ne profitent — sauf celui qui vient à Allah avec un cœur sain."
+    },
+    {
+      "id": 69,
+      "theme": "vérité",
+      "ref": "10:36",
+      "ar": "إِن يَتَّبِعُونَ إِلَّا الظَّنَّ وَإِنَّ الظَّنَّ لَا يُغْنِي مِنَ الْحَقِّ شَيْئًا ۚ إِنَّ اللَّهَ عَلِيمٌ بِمَا يَفْعَلُونَ",
+      "fr": "Ils ne suivent que la conjecture ; or la conjecture ne vaut rien contre la vérité. Allah sait ce qu'ils font."
+    },
+    {
+      "id": 70,
+      "theme": "demande",
+      "ref": "20:114",
+      "ar": "وَقُل رَّبِّ زِدْنِي عِلْمًا",
+      "fr": "Et dis : « Mon Seigneur, accrois mon savoir »."
+    },
+    {
+      "id": 71,
+      "theme": "guide",
+      "ref": "35:28",
+      "ar": "إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ ۗ إِنَّ اللَّهَ عَزِيزٌ غَفُورٌ",
+      "fr": "Seuls, parmi les serviteurs d'Allah, les savants Le craignent. Allah est Puissant, Pardonneur."
+    },
+    {
+      "id": 72,
+      "theme": "assise",
+      "ref": "18:110",
+      "ar": "قُلْ إِنَّمَا أَنَا بَشَرٌ مِّثْلُكُمْ يُوحَىٰ إِلَيَّ أَنَّمَا إِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ ۖ فَمَن كَانَ يَرْجُو لِقَاءَ رَبِّهِ فَلْيَعْمَلْ عَمَلًا صَالِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا",
+      "fr": "Dis : « Je suis un être humain comme vous : il m'est révélé que votre Dieu est un Dieu unique. Quiconque espère rencontrer son Seigneur fasse une œuvre droite et n'associe personne à l'adoration de son Seigneur »."
+    },
+    {
+      "id": 73,
+      "theme": "caractère",
+      "ref": "31:18",
+      "ar": "وَلَا تُصَعَّرْ خَدَّكَ لِلنَّاسِ وَلَا تَمْشِ فِي الْأَرْضِ مَرَحًا ۖ إِنَّ اللَّهَ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ",
+      "fr": "Ne détourne pas ta joue des gens, ne marche pas sur terre avec fierté : Allah n'aime pas tout orgueilleux qui se pavanerait."
+    },
+    {
+      "id": 74,
+      "theme": "danger",
+      "ref": "3:188",
+      "ar": "لَا تَحْسَبَنَّ الَّذِينَ يَفْرَحُونَ بِمَا أَتَوْا وَيُحِبُّونَ أَن يُحْمَدُوا بِمَا لَمْ يَفْعَلُوا فَلَا تَحْسَبَنَّهُم بِمَفَازَةٍ مِّنَ الْعَذَابِ ۖ وَلَهُمْ عَذَابٌ أَلِيمٌ",
+      "fr": "Ne compte pas comme sauvés ceux qui se réjouissent de ce qu'ils ont fait et aiment être loués pour ce qu'ils n'ont pas fait : ils auront un châtiment douloureux."
+    },
+    {
+      "id": 75,
+      "theme": "sûreté",
+      "ref": "3:154",
+      "ar": "قُل لَّن يُصِيبَنَا إِلَّا مَا كَتَبَ اللَّهُ لَنَا ۚ هُوَ مَوْلَانَا ۚ وَبِاللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ",
+      "fr": "Dis : « Rien ne nous atteindra, sinon ce qu'Allah a écrit pour nous. Il est notre Maître : c'est en Allah que se remettent les croyants »."
+    },
+    {
+      "id": 76,
+      "theme": "danger",
+      "ref": "49:12",
+      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا اجْتَنِبُوا كَثِيرًا مِّنَ الظَّنِّ ۖ إِنَّ بَعْضَ الظَّنِّ إِثْمٌ",
+      "fr": "Ô vous qui croyez, évitez beaucoup de conjectures : une partie des conjectures est péché."
+    },
+    {
+      "id": 77,
+      "theme": "effort",
+      "ref": "61:3",
+      "ar": "كَبُرَ مَقْتًا عِندَ اللَّهِ أَن تَقُولُوا مَا لَا تَفْعَلُونَ",
+      "fr": "Une grande abomination auprès d'Allah : dire ce que vous ne faites pas."
+    },
+    {
+      "id": 78,
+      "theme": "mesure",
+      "ref": "57:27",
+      "ar": "وَرَهْبَانِيَّةً ابْتَدَعُوهَا مَا كَتَبْنَاهَا عَلَيْهِمْ إِلَّا ابْتِغَاءَ رِضْوَانِ اللَّهِ فَمَا رَعَوْهَا حَقَّ رِعَايَتِهَا",
+      "fr": "Quant au monachisme, ils l'ont inventé — Nous ne le leur avons pas prescrit — par quête de l'agrément d'Allah ; mais ils ne l'ont pas observé comme il fallait l'observer."
+    },
+    {
+      "id": 79,
+      "theme": "finalité",
+      "ref": "57:20",
+      "ar": "اعْلَمُوا أَنَّمَا الْحَيَاةُ الدُّنْيَا لَعِبٌ وَلَهْوٌ وَزِينَةٌ وَتَفَاخُرٌ بَيْنَكُمْ وَتَكَاثُرٌ فِي الْأَمْوَالِ وَالْأَوْلَادِ",
+      "fr": "Sachez que la vie d'ici-bas n'est que jeu, divertissement, parure, vantardise entre vous, rivalité dans les richesses et les enfants…"
+    },
+    {
+      "id": 80,
+      "theme": "subsistance",
+      "ref": "2:268",
+      "ar": "الشَّيْطَانُ يَعِدُكُمُ الْفَقْرَ وَيَأْمُرُكُم بِالْفَحْشَاءِ ۖ وَاللَّهُ يَعِدُكُم مَّغْفِرَةً مِّنْهُ وَفَضْلًا ۗ وَاللَّهُ وَاسِعٌ عَلِيمٌ",
+      "fr": "Le démon vous fait craindre la pauvreté et vous ordonne l'indécence ; Allah vous promet pardon de Sa part et faveur. Allah est Immense, Omniscient."
+    },
+    {
+      "id": 81,
+      "theme": "effort",
+      "ref": "79:40-41",
+      "ar": "وَأَمَّا مَنْ خَافَ مَقَامَ رَبِّهِ وَنَهَى النَّفْسَ عَنِ الْهَوَىٰ ۝ فَإِنَّ الْجَنَّةَ هِيَ الْمَأْوَىٰ",
+      "fr": "Quant à celui qui craint de comparaître devant son Seigneur et qui retient son âme de la passion, le Paradis est son refuge."
+    },
+    {
+      "id": 82,
+      "theme": "justice",
+      "ref": "4:32",
+      "ar": "وَلَا تَتَمَنَّوْا مَا فَضَّلَ اللَّهُ بِهِ بَعْضَكُمْ عَلَىٰ بَعْضٍ ۚ لِّلرِّجَالِ نَصِيبٌ مِّمَّا اكْتَسَبُوا وَلِلنِّسَاءِ نَصِيبٌ مِّمَّا اكْتَسَبْنَ ۚ وَاسْأَلُوا اللَّهَ مِن فَضْلِهِ ۗ إِنَّ اللَّهَ كَانَ بِكُلِّ شَيْءٍ عَلِيمًا",
+      "fr": "Ne convoitez pas ce par quoi Allah a fait prévaloir les uns sur les autres : aux hommes une part de ce qu'ils acquièrent, aux femmes une part de ce qu'elles acquièrent. Demandez à Allah de Sa faveur : Allah est, de toute chose, Omniscient."
+    },
+    {
+      "id": 83,
+      "theme": "bienfaisance",
+      "ref": "41:34",
+      "ar": "لَّيْسَ بِالسَّوَاءِ الْحَسَنَةُ وَلَيْسَ السَّيِّئَةُ ۚ ادْفَعْ بِالَّتِي هِيَ أَحْسَنُ فَإِذَا الَّذِي بَيْنَكَ وَبَيْنَهُ عَدَاوَةٌ كَأَنَّهُ وَلِيٌّ حَمِيمٌ",
+      "fr": "La bonne action et la mauvaise ne sont pas égales. Réponds par ce qui est meilleur : celui avec qui tu as une inimitié devient comme un ami proche."
+    },
+    {
+      "id": 84,
+      "theme": "vie bonne",
+      "ref": "28:77",
+      "ar": "وَابْتَغِ فِيمَا آتَاكَ اللَّهُ الدَّارَ الْآخِرَةَ ۖ وَلَا تَنسَ نَصِيبَكَ مِنَ الدُّنْيَا ۖ وَأَحْسِن كَمَا أَحْسَنَ اللَّهُ إِلَيْكَ",
+      "fr": "Cherche, avec ce qu'Allah t'a donné, la Demeure dernière ; n'oublie pas ta part en ce monde ; fais le bien comme Allah a fait le bien envers toi."
     }
   ]
 }
