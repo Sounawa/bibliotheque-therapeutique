@@ -14,6 +14,10 @@ import { PROTOCOLES_P3 } from "./protocoles-data/protocoles-p3";
 import { PROTOCOLES_P4 } from "./protocoles-data/protocoles-p4";
 import { PROTOCOLES_P5 } from "./protocoles-data/protocoles-p5";
 
+/* Déroulés v2 (réécriture « script praticien ») — source de vérité pour le corps des phases */
+import { DEROULES as DEROULES_AU } from "../data-source-v2/protocoles-a-u";
+import { DEROULES as DEROULES_VEN } from "../data-source-v2/protocoles-v-en";
+
 export const ALL_PROTOCOLES: ProtocoleDef[] = [
   PROTOCOLE_A,
   ...PROTOCOLES_P1,
@@ -22,6 +26,18 @@ export const ALL_PROTOCOLES: ProtocoleDef[] = [
   ...PROTOCOLES_P4,
   ...PROTOCOLES_P5,
 ];
+
+/* Overlay : les déroulés v2 remplacent le corps des phases (noms/durées v2 conservés) */
+const DEROULES_V2: Record<string, { nom: string; duree: string; corps: string }[]> = {
+  ...DEROULES_AU,
+  ...DEROULES_VEN,
+};
+for (const p of ALL_PROTOCOLES) {
+  const v = DEROULES_V2[p.id];
+  if (v && Array.isArray(v) && v.length > 0) {
+    p.deroule = v;
+  }
+}
 
 const ORDER: Record<string, number> = Object.fromEntries(ALL_PROTOCOLES.map((p, i) => [p.id, i]));
 

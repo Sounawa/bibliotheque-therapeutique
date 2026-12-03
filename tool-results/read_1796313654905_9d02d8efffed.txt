@@ -1,0 +1,563 @@
+     1→
+     2→===== A — Trauma — Le Refuge Sécurisant =====
+     3→famille:clinique | verset:13:28, 9:40 | duree:40' (+ 20' ouverture) | public:musulman | age:Adultes | paire:V
+     4→consigne: Le verset-refuge administré à doses croissantes ; mémoire évoquée à la limite du supportable, jamais au-delà. Contre-indication : flashback quotidien — orientation psychiatre avant toute séance.
+     5→objectif: Installer un refuge intérieur fiable (le verset 13:28 associé à la respiration) et approcher la mémoire traumatique par petites doses, toujours depuis la sécurité — jamais en force.
+     6→materiel: Pièce calme à porte fermable · deux chaises en angle · carnet et stylo du participant · verre d'eau · liste écrite des 3 signaux d'arrêt (mains moites, souffle court, bruit blanc dans la tête)
+     7→securite: NE PAS conduire cette séance si flashbacks quotidiens, dissociation sévère ou usage actif de substances : orientation psychiatrie/thérapie spécialisée d'abord. Ne jamais faire revivre la scène complète ; l'exposition reste fractionnée et le participant garde la main (« stop » vaut arrêt immédiat, sans justification). Séance en binôme ou supervision recommandée pour tout praticien non formé au trauma.
+     8→  [P1] Ouverture longue — recentrage du cadre | 20 min | (750c)
+     9→  [P2] Accueil et contractualisation | 5 min | (531c)
+    10→  [P3] Établissement du refuge (verset + souffle) | 8 min | (680c)
+    11→  [P4] Exposition fractionnée — la porte seulement | 12 min | (639c)
+    12→  [P5] Intégration — nommer sans rouvrir | 10 min | (600c)
+    13→  [P6] Clôture et pont vers la semaine | 5 min | (622c)
+    14→
+    15→===== B — Anxiété — La Présence Apaisante =====
+    16→famille:clinique | verset:13:28, 65:2-3 | duree:40' | public:musulman | age:Adultes | paire:W
+    17→consigne: Le rythme du dhikr comme régulateur du système nerveux ; l'horizon du long terme remet chaque angoisse à sa taille.
+    18→objectif: Installer le dhikr rythmé et compté comme régulateur du système nerveux, puis replacer l'angoisse à sa taille réelle par une exposition légère au pire scénario et par l'horizon du long terme.
+    19→materiel: Pièce calme à porte fermable · deux chaises en angle · carnet et stylo du participant · verre d'eau · minuteur discret
+    20→securite: Si l'anxiété s'accompagne de crises de panique quotidiennes, d'agoraphobie installée, de troubles du sommeil majeurs ou d'une consommation d'anxiolytiques en augmentation, un suivi médical ou psychothérapeutique est requis : cette séance s'ajoute au suivi, elle ne le remplace jamais. Aucune promesse d'apaisement garanti : l'objectif est un entraînement, pas une suppression de l'angoisse.
+    21→  [P1] Accueil et mesure de l'agitation | 5 min | (730c)
+    22→  [P2] Dhikr rythmé — le régulateur | 10 min | (931c)
+    23→  [P3] La carte de l'angoisse | 5 min | (796c)
+    24→  [P4] Exposition légère — le pire scénario replacé | 10 min | (905c)
+    25→  [P5] L'horizon du long terme (65:2-3) | 5 min | (790c)
+    26→  [P6] Clôture et prescription de la semaine | 5 min | (743c)
+    27→
+    28→===== C — Dépression — L'Aube après la Nuit =====
+    29→famille:clinique | verset:93:1-11, 12:86 | duree:40' (jamais < 30') | public:musulman | age:Adultes | paire:X
+    30→consigne: La perspective temporelle coranique : la nuit n'est pas l'état naturel. L'anhédonie totale (3 semaines+) = orientation systématique.
+    31→objectif: Réinstaller la perspective temporelle de la sourate 93 — la nuit n'est pas l'état naturel —, déverser la plainte par écrit vers Dieu, puis choisir UNE micro-action d'activation réellement faisable cette semaine.
+    32→materiel: Pièce calme, lumière douce · deux chaises en angle · carnet et stylo · feuille de travail vierge · verre d'eau
+    33→securite: Anhédonie totale depuis trois semaines ou plus, idées noires, idéation suicidaire, deuil récent compliqué : orientation systématique vers un médecin ou psychothérapeute AVANT toute poursuite de ce protocole. La séance s'ajoute au suivi, elle ne le remplace jamais. Ne jamais promettre la sortie de la dépression ; ne jamais suggérer d'arrêter un traitement en cours.
+    34→  [P1] Accueil et dépistage de sécurité | 7 min | (857c)
+    35→  [P2] Sourate 93 — la nuit n'est pas l'état naturel | 10 min | (926c)
+    36→  [P3] Écriture — la plainte adressée (12:86) | 8 min | (797c)
+    37→  [P4] Activation douce — UNE micro-action | 8 min | (877c)
+    38→  [P5] Clôture et pont vers la semaine | 7 min | (858c)
+    39→
+    40→===== D — Colère — Le Miroir Relationnel =====
+    41→famille:clinique | verset:3:134 | duree:40' | public:musulman | age:Adultes | paire:Y
+    42→consigne: La colère reconvertie en munajat écrite de 5 lignes, jamais actionnée vers l'autre.
+    43→objectif: Entraîner la pause physique qui interrompt la montée de colère, puis reconvertir l'énergie en munajat écrite de 5 lignes adressée à Dieu — jamais actionnée vers l'autre.
+    44→materiel: Pièce calme avec accès possible à un point d'eau ou à l'extérieur · deux chaises en angle · carnet et stylo · verre d'eau · mouchoirs
+    45→securite: Si la colère s'est déjà traduite par des violences physiques envers autrui, une orientation vers un accompagnement spécialisé (thérapeute, programme de gestion de la violence) précède ce protocole. La munajat n'est jamais un substitut à un recours nécessaire (abus, injustice avérée) : les voies légitimes de plainte restent ouvertes et se traitent en séance dédiée.
+    46→  [P1] Accueil et cadre | 5 min | (893c)
+    47→  [P2] La pause physique — quitter la scène | 10 min | (925c)
+    48→  [P3] Nommer la source, pas la cible | 8 min | (913c)
+    49→  [P4] La munajat écrite de 5 lignes | 12 min | (867c)
+    50→  [P5] Clôture et règle des 24 heures | 5 min | (808c)
+    51→
+    52→===== E — Estime de soi — Le Miroir Intérieur =====
+    53→famille:clinique | verset:16:97, 2:286 | duree:40' | public:musulman | age:Adultes | paire:Z
+    54→consigne: La valeur est donnée, pas fabriquée ; discerner ce que Dieu dit de vous de ce que la spirale arme contre vous.
+    55→objectif: Installer le socle « la valeur est donnée, pas fabriquée », puis trier par écrit ce que Dieu dit de vous de ce que la spirale intérieure arme contre vous — jusqu'à ce que la voix sans source ne décide plus à votre place.
+    56→materiel: Pièce calme · deux chaises en angle · carnet et stylo · feuille A4 préparée en deux colonnes · traduction fiable du Coran à posséder chez soi
+    57→securite: Honte globalisante (« je suis pourri en tout »), sentiment d'être nul depuis l'enfance, humiliations graves ou abus passés : le noyau relève de la psychothérapie — ce protocole s'ajoute plus tard, jamais à la place. Si une auto-dévaluation extrême apparaît en séance, stoppez l'exercice et orientez. Aucun compliment thérapeutique : le travail est un tri, pas un leurre.
+    58→  [P1] Accueil et la spirale intérieure | 5 min | (840c)
+    59→  [P2] La valeur donnée, pas fabriquée (2:286, 16:97) | 8 min | (841c)
+    60→  [P3] Écriture en deux colonnes | 12 min | (901c)
+    61→  [P4] Trier les voix | 8 min | (873c)
+    62→  [P5] Clôture et exercice de la semaine | 7 min | (815c)
+    63→
+    64→===== F — Deuil — La Mer de l'Âme =====
+    65→famille:clinique | verset:12:86, 93:4-5 | duree:40' | public:musulman | age:Adultes | paire:AA
+    66→consigne: La maintenir par l'invocation en faveur du défunt — pas par l'acharnement de son portrait.
+    67→objectif: Maintenir le lien avec le défunt par l'invocation EN SA FAVEUR et le dhikr offert — plutôt que par l'acharnement du portrait — en dosant les souvenirs et en réinstallant la vie qui continue.
+    68→materiel: Pièce calme · deux chaises en angle · carnet et stylo · mouchoirs à portée de main · verre d'eau · accès à l'extérieur ou à un point d'eau si possible
+    69→securite: Deuil compliqué : idées noires, consommation d'alcool, incapacité à fonctionner au-delà de quelques semaines, culpabilité persécutrice liée au décès — orientation vers un professionnel du deuil ou psychothérapeute avant de poursuivre. Ne jamais forcer l'évocation de la scène du décès ; le souvenir reste choisi et dosé. Aucune promesse sur l'au-delà : le geste est un acte d'amour adressé, pas une garantie.
+    70→  [P1] Accueil et cadre du deuil | 6 min | (810c)
+    71→  [P2] Doser les souvenirs — un seul | 8 min | (821c)
+    72→  [P3] L'invocation en faveur du défunt | 10 min | (918c)
+    73→  [P4] Le dhikr offert | 8 min | (875c)
+    74→  [P5] La vie continue (93:4-5) | 5 min | (684c)
+    75→  [P6] Clôture | 3 min | (545c)
+    76→
+    77→===== G — Peur — Le Spectre =====
+    78→famille:clinique | verset:9:40, 65:2-3 | duree:40' | public:musulman | age:Adultes | paire:AB
+    79→consigne: Réduire le spectre à une donnée nommable, dans la lumière du dhikr régularisé, sans le nier.
+    80→objectif: Réduire la peur de spectre indéfini à une donnée nommable et mesurable, l'accompagner d'un dhikr régularisé à créneau fixe, puis entamer une mini-exposition graduelle à partir de la marche la plus légère.
+    81→materiel: Pièce calme · deux chaises en angle · carnet et stylo · fiche « identification du spectre » en 5 questions · minuteur discret
+    82→securite: Peur ancrée dans un danger réel non exploré (symptômes physiques, menace avérée) : le professionnel compétent passe avant toute exposition. Crises de panique fréquentes, phobie sévère avec évitement massif : orientation psychothérapeutique d'abord — l'exposition graduelle se fait alors encadrée. Jamais d'exposition forcée ni de marche sautée ; le refus du participant arrête l'exercice sans justification.
+    83→  [P1] Accueil et cadre | 5 min | (804c)
+    84→  [P2] La fiche d'identification du spectre | 10 min | (836c)
+    85→  [P3] Le dhikr régularisé — créneau fixe | 7 min | (821c)
+    86→  [P4] Mini-exposition graduelle | 10 min | (827c)
+    87→  [P5] Plan de la semaine et clôture | 8 min | (842c)
+    88→
+    89→===== H — Solitude — Le Retour à Soi =====
+    90→famille:clinique | verset:57:4 | duree:40' | public:musulman | age:Adultes | paire:AC
+    91→consigne: Compagnie verticale, puis horizontale : la solitude reconvertie en cercle de murāqaba partagée.
+    92→objectif: Installer d'abord la compagnie verticale par la murāqaba guidée (57:4), puis construire un plan horizontal minimal et concret : une personne, un créneau, un geste — la solitude reconvertie en lien orienté.
+    93→materiel: Pièce calme à porte fermable · deux chaises en angle · chaise stable pour la murāqaba (pieds au sol) · carnet et stylo · verre d'eau
+    94→securite: Isolement total depuis plusieurs semaines, perte des fonctions (travail, hygiène, repas), idées noires : orientation médicale ou psychothérapeutique systématique avant de poursuivre — le plan horizontal de cette séance ne remplace jamais un encadrement. Si la solitude révèle un deuil ou une rupture récente, évaluer la pertinence du protocole de deuil avant de poursuivre ici.
+    95→  [P1] Accueil et carte de la solitude | 6 min | (836c)
+    96→  [P2] Murāqaba guidée — la compagnie verticale | 12 min | (925c)
+    97→  [P3] Écriture — ce que la solitude dit | 7 min | (857c)
+    98→  [P4] Le plan horizontal — une personne, un créneau, un geste | 8 min | (861c)
+    99→  [P5] Clôture et cercle partagé | 7 min | (907c)
+   100→
+   101→===== I — Addictions — La Soif de l'Âme =====
+   102→famille:clinique | verset:13:28, 71:10-11 | duree:40' + 40 jours | public:musulman | age:Adultes | paire:AE
+   103→consigne: La fausse source et la Source réelle ; un dhikr de substitution à l'heure des rituels perdus. Accompagnement médical toujours requis.
+   104→objectif: Discerner la fausse source (substance, geste) de la Source réelle, entraîner un dhikr de substitution aux heures des rituels perdus, puis poser le plan d'entraînement des 40 jours — sous couvert médical permanent.
+   105→materiel: Pièce calme · deux chaises en angle · carnet et stylo · feuille de cartographie horaire · chapelet ou main · verre d'eau · coordonnées écrites du médecin ou du service d'addictologie du participant
+   106→securite: Accompagnement médical TOUJOURS requis : le sevrage non supervisé (alcool, benzodiazépines, opioïdes notamment) peut être dangereux et parfois mortel. Ce protocole s'ajoute au suivi médical et addictologique, jamais à sa place ; tout symptôme de sevrage physique = contact médical immédiat. Si aucun suivi n'existe, l'orientation médicale est la première prescription, avant toute étape spirituelle.
+   107→  [P1] Accueil et vérification du cadre médical | 6 min | (876c)
+   108→  [P2] La fausse source et la Source | 9 min | (860c)
+   109→  [P3] Cartographie des heures des rituels perdus | 8 min | (913c)
+   110→  [P4] Entraînement du dhikr de substitution | 9 min | (875c)
+   111→  [P5] Prescription — le plan des 40 jours | 6 min | (899c)
+   112→  [P6] Clôture et filet de sécurité | 2 min | (614c)
+   113→
+   114→===== J — Burnout — Rallumer la Flamme =====
+   115→famille:clinique | verset:2:286, 16:97 | duree:40' | public:musulman | age:Adultes | paire:AF
+   116→consigne: Le repos comme ʿibāda, non comme échec ; l'arrêt de travail prescrit est une prescription spirituelle.
+   117→objectif: Reclasser le repos en ʿibāda et faire respecter l'arrêt prescrit comme une prescription spirituelle, via un inventaire d'énergie écrit et la pose d'UNE limite concrète — pour que la flamme se rallume sur un combustible respecté.
+   118→materiel: Pièce calme · deux chaises en angle · carnet et stylo · feuille en deux colonnes (vide/remplit) · copie de l'arrêt de travail si existant · verre d'eau
+   119→securite: Burnout sévère : troubles du sommeil majeurs, idées noires, incapacité fonctionnelle, comorbidité dépressive — suivi médical et psychothérapeutique requis ; ce protocole accompagne l'arrêt de travail prescrit, il ne le remplace jamais. Ne jamais conseiller de reprendre le travail « pour se tester » ni de modifier un traitement. Si aucune prescription d'arrêt n'existe alors que l'état le justifie, l'avis médical est la première étape.
+   120→  [P1] Accueil et inventaire d'énergie | 8 min | (812c)
+   121→  [P2] Le repos comme ʿibāda | 9 min | (852c)
+   122→  [P3] L'arrêt prescrit est une prescription | 7 min | (894c)
+   123→  [P4] Poser UNE limite concrète | 10 min | (895c)
+   124→  [P5] Clôture et rallumage graduel | 6 min | (865c)
+   125→
+   126→===== K — Culpabilité — Le Poids du Passé =====
+   127→famille:clinique | verset:39:53, 66:8 | duree:40' | public:musulman | age:Adultes | paire:AG
+   128→consigne: Tawba en 3 actes : regret, arrêt, réparation — puis poser le poids sur LA Table, elle est assez large.
+   129→objectif: Conduire une tawba complète en trois actes (regret exact, arrêt réel, réparation concrète) sur UNE faute choisie, puis remettre le poids par référence à 39:53 — en distinguant responsabilité utile et rumination.
+   130→materiel: Pièce calme à porte fermable · deux chaises en angle · carnet et stylo · mouchoirs · feuille en deux colonnes (responsabilité/rumination) · verre d'eau
+   131→securite: Honte toxique globalisante (« je suis mauvais en bloc ») ou antécédents d'abus — subis en tant que victime — : le travail relève de la psychothérapie, ce protocole s'ajoute plus tard, jamais à la place. Fautes dont la réparation implique des procédures légales ou une tierce personne vulnérable : cadrer avec un professionnel avant toute action. La séance ne garantit ni la disparition de la culpabilité ni un « pardon ressenti » : elle produit des actes datés.
+   132→  [P1] Accueil et dépistage — culpabilité ou honte | 7 min | (873c)
+   133→  [P2] Choisir UNE faute | 5 min | (821c)
+   134→  [P3] Acte 1 — le regret exact | 8 min | (865c)
+   135→  [P4] Actes 2 et 3 — arrêt réel, réparation concrète | 10 min | (904c)
+   136→  [P5] La remise du poids (39:53) | 6 min | (858c)
+   137→  [P6] Responsabilité utile vs rumination | 4 min | (811c)
+   138→
+   139→===== L — Fana standard — l'assise centrale =====
+   140→famille:spirituel | verset:55:26-27 | duree:10-20' | public:musulman | age:Adultes | paire:AI
+   141→consigne: Le Point Noir : éteindre le bruit, pas se forger des états.
+   142→objectif: Éteindre le bruit des canaux sensoriels et mentaux un à un, puis poser l'attention en un point unique derrière le sternum — le Point Noir — sans fabriquer ni forcer aucun état ; la reprise par paliers protège le corps.
+   143→materiel: Pièce calme, lumière tamisée · tapis ou chaise ferme, orientée vers la qibla si possible · minuterie silencieuse hors de vue · carnet et stylo pour l'après-séance · verre d'eau
+   144→securite: Ne jamais se forger des états ni imiter une expérience lue ou entendue : ce qui vient doit venir seul, ou pas du tout. Toute sensation de vertige, d'engourdissement, de sortir du corps ou de perte du fil = ouvrir les yeux immédiatement, presser les pieds au sol, reprendre le contact par cinq sensations. Ne pas confondre fana et dissociation : la séance s'arrête avant l'effacement du sentiment d'exister. Antécédents de dépersonnalisation, trouble dissociatif ou psychose : avis professionnel avant pratique. Ne remplace aucune prière prescrite ni aucun suivi médical.
+   145→  [P1] Installation — le corps posé | 3 min | (904c)
+   146→  [P2] Extinction du bruit — un canal à la fois | 5 min | (993c)
+   147→  [P3] Le Point Noir — l'attention derrière le sternum | 6 min | (1007c)
+   148→  [P4] Reprise par paliers | 3 min | (947c)
+   149→
+   150→===== M — Tajalli guidé — la seule question =====
+   151→famille:spirituel | verset:38:29 | duree:15' | public:musulman | age:Adultes | paire:-
+   152→consigne: Qu'est-ce que le verset me dit, à moi, maintenant ? Trois fois la lecture, puis le silence.
+   153→objectif: Laisser le verset parler au participant dans sa situation d'aujourd'hui : trois lectures lentes, une seule question tenue ouverte, une phrase écrite — sans exégèse ni commentaire de groupe.
+   154→materiel: Mus'haf ouvert au passage choisi ou fiche bilingue · carnet et stylo · table stable, lumière suffisante · minuterie · téléphone hors de la pièce
+   155→securite: Le tajalli n'est pas une devinette ni une lecture de l'invisible : on ne « traduit » jamais le verset en prédiction, en verdict sur soi ou en permission nouvelle. Une seule question, tenue ouverte ; si le silence reste vide, il est admis tel quel — la séance reste réussie. Jamais de commentaire de groupe sur la phrase écrite. Si le passage choisi touche une blessure vive (deuil, faute majeure), reportez le choix sur un passage plus neutre. Cette pratique n'autorise personne à légiférer sur la religion à partir de son ressenti.
+   156→  [P1] Installation et choix du passage | 3 min | (1089c)
+   157→  [P2] Trois lectures lentes | 5 min | (984c)
+   158→  [P3] Le silence et la seule question | 4 min | (962c)
+   159→  [P4] Écriture d'une phrase et clôture | 3 min | (902c)
+   160→
+   161→===== N — Munajat du soir — 5 lignes =====
+   162→famille:spirituel | verset:40:60 | duree:7' | public:musulman | age:Adultes | paire:AK
+   163→consigne: Louange vraie, plainte entière, demande précise — écrites, jamais relues pour être jolies.
+   164→objectif: Écrire chaque soir une munajat honnête de cinq lignes — louange vraie, plainte entière, demande précise — puis la remettre sans la relire pour l'embellir.
+   165→materiel: Feuille brouillon (pas le beau carnet) · stylo qui coule · eau pour wudū léger · récipient non inflammable si brûlage · minuterie silencieuse
+   166→securite: La munajat écrite n'est jamais relue pour être jolie : la forme ne compte pas, l'honnêteté compte. La plainte adressée à Dieu est licite et attendue — le Coran lui-même rapporte la plainte de Yaʿqūb (12:86) ; elle ne vaut pas dissentiment. Ne pas écrire pendant la colère brûlante : attendre que la vague baisse, ou réduire à trois lignes. Aucune promesse d'exaucement : la demande est déposée, pas commandée. Cette écriture ne remplace pas la prière prescrite ni un accompagnement psychologique en cas de détresse lourde.
+   167→  [P1] Préparation — papier et wudū léger | 2 min | (969c)
+   168→  [P2] Écriture des cinq lignes | 4 min | (1020c)
+   169→  [P3] Clôture — plier ou brûler | 1 min | (898c)
+   170→
+   171→===== O — Béance courte — le seuil =====
+   172→famille:spirituel | verset:24:35 | duree:3-5' | public:musulman | age:Adultes | paire:-
+   173→consigne: L'assise orientée sans paroles ; le sablier s'arrête seul.
+   174→objectif: Offrir au cœur une béance de trois à cinq minutes dans la journée : le seuil (pose du corps), l'assise orientée sans paroles, la reprise en un mot — ni technique de relaxation, ni état recherché.
+   175→materiel: Un coin dégagé, si possible face à la qibla · tapis ou chaise · téléphone hors de la pièce · 3 à 5 minutes réellement disponibles
+   176→securite: La béance n'est pas une pause-productivité déguisée : ne pas la caler entre deux tâches comme un café. Si le corps s'endort, c'est un signal de dette de sommeil — dormir plutôt que forcer l'assise. Vertige, engourdissement, perte du fil : ouvrir les yeux, reprendre le sol. Ne pas empiler les béances pour « aller plus loin » : une à deux par jour suffisent, la régularité prime sur la dose. Ne remplace aucune prière prescrite.
+   177→  [P1] Le seuil — pose du corps | 1 min | (955c)
+   178→  [P2] L'assise orientée sans paroles | 2-3 min | (1020c)
+   179→  [P3] La reprise — un mot seulement | 1 min | (1010c)
+   180→
+   181→===== P — Dhikr du cœur débutant =====
+   182→famille:spirituel | verset:2:152 | duree:10-15' | public:musulman | age:Adultes | paire:AH
+   183→consigne: La langue parle, l'attention suit, puis le cœur dit — graduellement, sans forcer le stade 3.
+   184→objectif: Faire descendre le dhikr par étapes — la langue, puis l'attention, puis le cœur — en comptant par cycles de 33 sans machine, et en n'approchant le troisième stade qu'en invité.
+   185→materiel: Assise droite · chapelet simple ou phalanges de la main (aucune application) · lieu où l'on peut murmurer sans se cacher · carnet d'une ligne par séance
+   186→securite: Ne jamais forcer le stade 3 : si la sensation de « cœur qui parle » est imitée, fabriquée ou espérée, on revient au stade 1 sans commentaire. Tout mal de tête, pression dans la poitrine ou tension des yeux = arrêt immédiat et retour au stade 1 (la langue, à voix basse) les séances suivantes. Pas de dhikr en conduisant ni en travaillant sur écran. Le dhikr n'annule ni une prière prescrite ni un traitement ; vertiges répétés = avis médical avant de poursuivre.
+   187→  [P1] Stade 1 — la langue parle | 4 min | (979c)
+   188→  [P2] Stade 2 — l'attention suit | 4 min | (1047c)
+   189→  [P3] Stade 3 — le cœur dit, sans le forcer | 4 min | (1062c)
+   190→  [P4] Reprise, comptage et carnet | 2 min | (990c)
+   191→
+   192→===== Q — Qiyām à trois segments =====
+   193→famille:spirituel | verset:73:8, 20:25-26 | duree:30-45' | public:musulman | age:Adultes | paire:-
+   194→consigne: Réveil doux → tilāwa lente → munajat — clos net par le witr.
+   195→objectif: Vivre une veille nocturne en trois segments — réveil doux, tilāwa lente, munajat libre — close nettement par le witr, avec des bornes de temps qui protègent le sommeil des nuits suivantes.
+   196→materiel: Réveil posé loin du lit · eau à température ambiante · lumière basse et chaude · mus'haf ou support de lecture en mode nuit · tapis préparé la veille · minuterie silencieuse
+   197→securite: Le qiyām ne s'achète pas sur le sommeil des nuits suivantes : insomnie installée, travail posté de nuit, grossesse tardive ou maladie = choisir la portion minimale (réveil bref, witr, retour au lit) plutôt que la structure complète. Ne jamais conduire le qiyām comme une compétence à prouver : une nuit sur trois tenue régulièrement vaut mieux qu'un exploit espacé. Si l'état de veille devient trouble (confusion au réveil prolongée, rêves confus qui s'accumulent), raccourcir et consulter. Le witr clôt : on ne laisse jamais la nuit en suspens.
+   198→  [P1] Réveil doux — eau et lumière basse | 5 min | (1013c)
+   199→  [P2] Ouverture de l'intention et des bornes | 2 min | (948c)
+   200→  [P3] Segment 1 — tilāwa lente | 15 min | (993c)
+   201→  [P4] Segment 2 — munajat libre | 10 min | (1009c)
+   202→  [P5] Clôture nette — le witr | 5 min | (970c)
+   203→
+   204→===== R — Tawba en trois actes =====
+   205→famille:spirituel | verset:66:8, 39:53 | duree:20' | public:musulman | age:Adultes | paire:-
+   206→consigne: Le regret exact, l'arrêt réel, la réparation concrète — au plus une faute.
+   207→objectif: Accomplir la tawba sur UNE faute précise en trois actes : le regret exact écrit une fois, l'arrêt réel par un plan de coupure daté, la réparation dirigée vers la bonne personne — puis refermer.
+   208→materiel: Feuilles brouillon · stylo · récipient non inflammable si brûlage · lieu privé · montre ou minuterie · carnet pour garder le plan et la réparation
+   209→securite: UNE faute par séance, la plus ordinaire d'abord — jamais l'inventaire général de sa vie, qui bascule en rumination. Si la faute a blessé un tiers : la réparation ne doit pas l'exposer — pas d'aveu qui nuit à la personne blessée ; on répare le préjudice, on ne décharge pas sa conscience sur elle. Rumination qui dépasse la séance, honte écrasante ou idées noires = stop et orientation clinique (renvoi au protocole K) : la tawba n'est pas un traitement d'une dépression de la culpabilité. Ne remplace ni une obligation légale ni une réparation exigée par un tiers ou un tribunal.
+   210→  [P1] Cadre et choix de LA faute | 3 min | (994c)
+   211→  [P2] Acte 1 — le regret exact | 5 min | (1031c)
+   212→  [P3] Acte 2 — l'arrêt réel | 6 min | (1076c)
+   213→  [P4] Acte 3 — la réparation, puis la clôture | 6 min | (1033c)
+   214→
+   215→===== S — Istighfār matin/soir =====
+   216→famille:spirituel | verset:71:10-11 | duree:7' ×2 | public:musulman | age:Adultes | paire:-
+   217→consigne: La carte précise du poids, l'invocation des portes.
+   218→objectif: Cartographier les portes précises par lesquelles le poids entre, tenir l'istighfār du matin et du soir au compte fixe, et mesurer à 40 jours ce que la carte a changé.
+   219→materiel: Carnet dédié (carte d'un côté, lignes quotidiennes de l'autre) · stylo · compte fixe par phalanges ou chapelet · deux créneaux protégés (matin et soir)
+   220→securite: L'istighfār n'est pas une comptabilité de la faute : si le relevé du soir devient une chasse aux péchés qui nourrit l'obsession, réduire à une seule porte et une seule ligne. Aucune promesse d'effets : le verset 71:10-11 est invoqué comme promesse de Dieu, pas comme mécanisme garanti au comptant — ce qui ne vient pas à J+40 ne se force pas. Dépression, honte écrasante, scrupule (waswasa) installé : accompagnement clinique d'abord ; l'istighfār mené en comptable angoissé peut entretenir le scrupule au lieu de le dissoudre.
+   221→  [P1] Préparation commune — la carte du poids | 3 min (la première fois, puis révision hebdomadaire) | (999c)
+   222→  [P2] Pratique du matin | 7 min | (1033c)
+   223→  [P3] Pratique du soir | 7 min | (967c)
+   224→  [P4] Ce qui change en 40 jours | hors séance (bilan à J+40) | (1051c)
+   225→
+   226→===== T — Shukr — le carnet de grâces =====
+   227→famille:spirituel | verset:14:7 | duree:5' | public:musulman | age:Adultes | paire:AJ
+   228→consigne: Trois grains d'aujourd'hui, exacts, pas cosmiques — chaque soir.
+   229→objectif: Inscrire chaque soir trois grâces du jour — exactes, datées, petites — avec une phrase pour chacune, jusqu'à ce que l'œil voie les grains avant que la page ne les demande.
+   230→materiel: Carnet dédié au chevet, ouvert à la page du jour · stylo posé dessus · trente secondes de silence avant d'écrire · relecture complète tous les 40 jours
+   231→securite: Écrire sans ressentir est admis : le sentiment suit la plume, pas l'inverse — on ne force jamais l'émotion de gratitude. Si le soir est un soir de deuil ou de crise, la règle s'assouplit : un seul grain, ou la ligne « aujourd'hui je n'ai rien vu, je reviens demain » — le carnet ne devient jamais un devoir culpabilisant. Interdits de la méthode : les grâces cosmiques (« la santé », « la famille ») sans date ni fait, et la comparaison (« d'autres ont moins ») qui corrompt le shukr en soulagement mêlé de fierté. Ne remplace aucune prière prescrite.
+   232→  [P1] Ouvrir le carnet — rappel du cadre | 1 min | (981c)
+   233→  [P2] Les trois grains d'aujourd'hui | 3 min | (1053c)
+   234→  [P3] La clôture — jamais deux soirs sautés | 1 min | (946c)
+   235→
+   236→===== U — Tawakkul — recentralisation =====
+   237→famille:spirituel | verset:9:129, 3:173 | duree:12' | public:musulman | age:Adultes | paire:-
+   238→consigne: Répartir l'énergie en trois cercles (influence/partage/contrôle) puis remettre à Dieu hors des deux premiers.
+   239→objectif: Trier l'énergie dispersée en trois cercles — influence, partage, contrôle illusoire — écrire le tri, remettre à Dieu le troisième cercle, et repartir avec une seule action datée dans le premier.
+   240→materiel: Feuille A4 en paysage · trois stylos de couleur ou un surligneur · carnet · 12 minutes sans interruption · téléphone hors de portée
+   241→securite: La remise à Dieu ne remplace pas l'action : tawakkul sans plan ni acte devient fatalisme déguisé — l'exercice se termine TOUJOURS par une action datée du cercle d'influence. À l'inverse, aucun cercle ne s'appelle contrôle absolu : ce que l'on croit contrôler est précisément ce qu'on remet. Si l'anxiété de la liste dépasse la séance (insomnie, crises répétées), orientation clinique : ce tri est un outil d'hygiène, pas un traitement d'un trouble anxieux installé. Ne remplace aucune prière prescrite.
+   242→  [P1] Installation et liste brute | 3 min | (968c)
+   243→  [P2] Le tri en trois cercles | 4 min | (1127c)
+   244→  [P3] La remise à Dieu du troisième cercle | 3 min | (1076c)
+   245→  [P4] UNE action dans le cercle d'influence | 2 min | (1076c)
+   246→
+   247→===== V — Trauma — Le Port Sécurisant =====
+   248→famille:clinique | verset:- | duree:40' (+ 20' ouverture) | public:universel | age:Adultes | paire:A
+   249→consigne: La phrase-sécurité choisie par le participant, administrée à doses croissantes ; la mémoire n'est approchée que par fragments, depuis un port amarré — jamais au-delà du supportable.
+   250→objectif: Installer un port intérieur fiable (une phrase de sécurité personnelle associée à la respiration) et approcher la mémoire traumatique par fragments, toujours depuis l'amarrage — jamais en force.
+   251→materiel: Pièce calme à porte fermable · deux chaises en angle · carnet et stylo du participant · verre d'eau · liste écrite des 3 signaux d'arrêt propres au participant
+   252→securite: NE PAS conduire cette séance si flashbacks quotidiens, dissociation sévère ou usage actif de substances : orientation psychiatrie/thérapie spécialisée d'abord. Ne jamais faire revivre la scène complète ; l'exposition reste fractionnée et le mot « stop » vaut arrêt immédiat, sans justification à fournir. Séance en binôme ou supervision recommandée pour tout praticien non formé au trauma. Aucune promesse de guérison : ce travail accompagne un suivi, il ne le remplace jamais.
+   253→  [P1] Ouverture longue — recentrage du cadre | 20 min | (800c)
+   254→  [P2] Accueil et contractualisation | 5 min | (683c)
+   255→  [P3] Construire le port — phrase de sécurité et souffle | 8 min | (874c)
+   256→  [P4] Exposition fractionnée — le bord du quai seulement | 12 min | (722c)
+   257→  [P5] Intégration — nommer sans rouvrir | 10 min | (621c)
+   258→  [P6] Clôture et pont vers la semaine | 5 min | (697c)
+   259→
+   260→===== W — Anxiété — La Résilience Par le Souffle =====
+   261→famille:clinique | verset:- | duree:40' | public:universel | age:Adultes | paire:B
+   262→consigne: Le rythme du souffle 4-6 comme régulateur du système nerveux ; chaque crainte remise à sa taille mesurée — pas à sa taille ressentie.
+   263→objectif: Installer le rythme respiratoire 4-6 comme frein physiologique mobilisable partout, et réduire la charge anxieuse en remettant chaque crainte à sa taille mesurée plutôt qu'à sa taille ressentie.
+   264→materiel: Pièce calme · chaise stable · carnet · stylo · petit galet lisse (ou équivalent tactile) · minuteur silencieux
+   265→securite: Attaques de panique récurrentes, symptômes cardiovasculaires inexpliqués ou anxiété généralisée invalidante depuis plusieurs mois : orientation médicale/thérapeutique avant d'approfondir. La cohérence 4-6 ne remplace jamais un avis médical. Ne jamais promettre la disparition de l'anxiété : l'objectif est une anxiété gouvernable, pas une absence d'anxiété — aucune promesse de guérison.
+   266→  [P1] Accueil — mesurer le terrain | 5 min | (703c)
+   267→  [P2] Installation du frein 4-6 et de l'ancre tactile | 10 min | (820c)
+   268→  [P3] Mise à l'échelle des craintes | 12 min | (876c)
+   269→  [P4] Répétition sous charge légère | 8 min | (746c)
+   270→  [P5] Clôture — la prescription du frein | 5 min | (735c)
+   271→
+   272→===== X — Dépression — Reconstruire le Fil =====
+   273→famille:clinique | verset:- | duree:40' | public:universel | age:Adultes | paire:C
+   274→consigne: L'activation d'abord : UNE micro-action, minuscule, réelle. La ligne du temps réécrite : la nuit n'est pas l'état du monde. Le journal démonte les pensées noires une par une.
+   275→objectif: Relancer le moteur par une seule micro-action réalisée ou programmée dans la séance, et réinstaller la perspective temporelle : la nuit traversée est un segment de la ligne, pas l'état du monde.
+   276→materiel: Pièce calme, lumière naturelle si possible · chaise et table · carnet · stylo · liste graduée de micro-actions préparée par le praticien
+   277→securite: Anhédonie totale depuis 3 semaines ou plus, idées noires, pensées de mort ou d'auto-agression : orientation médicale/psychiatrique systématique AVANT de poursuivre — demandez directement, sans détour. Ne jamais formuler de « forcez-vous » : la fatigue dépressive n'est pas de la paresse. Jamais de promesse que « ça passe » ; l'objectif du jour est un premier geste, pas la guérison.
+   278→  [P1] Accueil sans exigence | 5 min | (717c)
+   279→  [P2] La ligne du temps — la nuit n'est pas l'état du monde | 10 min | (791c)
+   280→  [P3] Journal de confrontation — une pensée noire | 10 min | (798c)
+   281→  [P4] Activation — UNE micro-action | 10 min | (845c)
+   282→  [P5] Clôture — le fil, pas la corde | 5 min | (758c)
+   283→
+   284→===== Y — Colère — Le Mécanisme Sous le Volcan =====
+   285→famille:clinique | verset:- | duree:40' | public:universel | age:Adultes | paire:D
+   286→consigne: Cartographier le mécanisme sous le volcan — déclencheur, sensation, impulsion — et interposer une pause physiologique avant toute réponse. La lettre de 5 lignes s'écrit, ne s'envoie jamais.
+   287→objectif: Décoder la chaîne déclencheur→sensation→impulsion qui précède chaque éruption et installer une pause physiologique fiable : la colère est traitée sous le seuil, jamais actionnée vers l'autre.
+   288→materiel: Pièce calme · carnet · stylo · accès à de l'eau froide (robinet, gourde fraîche ou glaçon dans un sac) · feuille séparée pour la lettre
+   289→securite: Violences physiques déjà commises envers soi ou autrui, ou colère comme seule émotion accessible : orientation thérapeutique spécialisée — et en contexte de violence conjugale, priorité à la sécurité et à une prise en charge dédiée : ce protocole n'est pas l'outil. Ne jamais faire lire la lettre à l'autre ni l'envoyer. Jamais de promesse que la colère « disparaît » : l'objectif est qu'elle ne décide plus à la place du participant.
+   290→  [P1] Accueil — reconstruire le dernier épisode | 6 min | (682c)
+   291→  [P2] Cartographie des déclencheurs | 10 min | (801c)
+   292→  [P3] La pause physiologique — 90 secondes | 8 min | (853c)
+   293→  [P4] La lettre de 5 lignes — jamais envoyée | 10 min | (793c)
+   294→  [P5] Clôture — le plan des 90 secondes | 6 min | (731c)
+   295→
+   296→===== Z — Estime de soi — La Valeur Propre =====
+   297→famille:clinique | verset:- | duree:40' | public:universel | age:Adultes | paire:E
+   298→consigne: La voix critique n'a pas le monopole du commentaire : deux colonnes — ce qu'elle affirme, ce que les faits soutiennent. Attributions réalistes, puis une action alignée avec ses valeurs.
+   299→objectif: Désamorcer la voix critique en la confrontant aux faits consignés, et réinstaller une valeur fondée sur des actes alignés avec ses propres valeurs — pas sur l'approbation extérieure.
+   300→materiel: Pièce calme · carnet ouvert sur deux colonnes vierges · stylo · fiche des 5-6 valeurs personnelles préparée en amont
+   301→securite: Estime de soi effondrée associée à une dépression installée, à une auto-dévalorisation obsessive ou à des comportements d'auto-agression : orientation thérapeutique d'abord. Ne jamais contredire frontalement la voix critique (« mais si, vous valez quelque chose ! ») : les démentis mal calibrés la renforcent. Jamais de promesse d'amour-propre reconstruit en une séance : l'objectif est que la voix critique ne parle plus seule, et que des actes comptent.
+   302→  [P1] Accueil — repérer la voix | 7 min | (643c)
+   303→  [P2] Deux colonnes — la critique contre les faits | 10 min | (825c)
+   304→  [P3] Attributions réalistes | 8 min | (741c)
+   305→  [P4] Une action alignée avec vos valeurs | 10 min | (776c)
+   306→  [P5] Clôture — la valeur se prouve | 5 min | (704c)
+   307→
+   308→===== AA — Deuil — Traverser la Marée =====
+   309→famille:clinique | verset:- | duree:40' | public:universel | age:Adultes | paire:F
+   310→consigne: Le lien se maintient par lettre et objet de liaison — pas par l'acharnement du portrait. Aucune chronologie imposée du chagrin : les vagues arrivent, on apprend leur dosage.
+   311→objectif: Installer un rituel laïque de lien continu avec la personne disparue (lettre, objet de liaison) et outiller le participant à doser les vagues de chagrin — sans chronologie imposée, sans déni du lien.
+   312→materiel: Pièce calme · papier à lettre · enveloppe · stylo · mouchoirs accessibles · l'objet de liaison apporté par le participant s'il en a choisi un (photo, montre, écharpe…)
+   313→securite: Deuil compliqué (impossible d'évoquer la personne plus de quelques secondes des mois après, symptômes post-traumatiques, alcoolisation, effondrement du fonctionnement quotidien) : orientation thérapeutique spécialisée — le deuil compliqué se soigne. Idées noires associées au deuil : orientation immédiate. Ne jamais imposer de parler de la personne si le participant refuse aujourd'hui ; ne jamais prescrire de chronologie (« un an et ça ira ») — c'est faux, et c'est cruel. Aucune promesse que « ça passe » : la marée ne se programme pas, elle s'accompagne.
+   314→  [P1] Accueil — l'état de la marée | 6 min | (607c)
+   315→  [P2] Nommer le lien qui reste | 8 min | (753c)
+   316→  [P3] La lettre au défunt | 12 min | (834c)
+   317→  [P4] L'objet de liaison et le rituel | 8 min | (795c)
+   318→  [P5] Clôture — le plan des vagues | 6 min | (859c)
+   319→
+   320→===== AB — Peur — Descendre du Spectre =====
+   321→famille:clinique | verset:- | duree:40' | public:universel | age:Adultes | paire:G
+   322→consigne: Réduire le spectre à une donnée mesurable — nommée, chiffrée, découpée en cinq marches. Sans le nier, sans le fuir : exposition graduelle, souffle 4-6 en appui, première marche franchie en séance.
+   323→objectif: Transformer une peur floue en données mesurables (objet précis, probabilité, intensité) et construire une échelle d'exposition de cinq marches dont la première est franchie dans la séance.
+   324→materiel: Pièce calme · carnet · stylo · minuteur · si possible un support tangible lié à la peur (photo, objet, enregistrement) pour la marche 1
+   325→securite: Antécédents de malaise vagal, trouble cardiaque ou panique sévère : avis médical avant toute exposition. Le « stop » du participant vaut arrêt immédiat, sans justification à fournir ; jamais d'exposition surprise ou non convenue. Exposition ciblée uniquement — si la peur porte sur un danger réel et présent (violence, harcèlement, menace), ce protocole n'est PAS l'outil : priorité sécurité et orientation. Aucune promesse de disparition de la peur : l'outil vise la maîtrise par marches, pas l'insensibilité.
+   326→  [P1] Accueil — dessiner le spectre | 6 min | (673c)
+   327→  [P2] Traduire le spectre en données | 8 min | (829c)
+   328→  [P3] Construire l'échelle — cinq marches | 10 min | (805c)
+   329→  [P4] Première marche — souffle 4-6 | 10 min | (828c)
+   330→  [P5] Clôture — le plan des marches | 6 min | (705c)
+   331→
+   332→===== AC — Solitude — Le Cercle et le Centre =====
+   333→famille:clinique | verset:- | duree:40' | public:universel | age:Adultes | paire:H
+   334→consigne: D'abord une compagnie intérieure réelle — le lieu sûr visualisé — ensuite un plan social concret : une personne, un créneau, un geste. La solitude se travaille des deux côtés.
+   335→objectif: Installer une compagnie intérieure fiable par la visualisation d'un lieu sûr, puis transformer l'isolement en un plan social unique et daté : une personne, un créneau, un geste.
+   336→materiel: Pièce calme · deux chaises confortables · carnet · stylo · liste (même incomplète) des personnes-contact possibles
+   337→securite: Isolement total depuis des mois (aucun contact humain régulier), anhédonie généralisée, repli avec altération marquée du fonctionnement : orientation thérapeutique — l'isolement peut être un symptôme dépressif, pas un trait de caractère. Ne jamais culpabiliser (« sortez, voyez du monde » est interdit). La visualisation est suspendue immédiatement si elle produit un malaise : certains « lieux sûrs » sont contaminés par des souvenirs — vérifier le lieu choisi avant de commencer.
+   338→  [P1] Accueil — cartographier l'isolement | 7 min | (724c)
+   339→  [P2] La compagnie intérieure — construire le lieu sûr | 10 min | (848c)
+   340→  [P3] Sortie et transfert — la visite rapide | 5 min | (789c)
+   341→  [P4] Le plan social — une personne, un créneau, un geste | 12 min | (807c)
+   342→  [P5] Clôture — le centre et le cercle | 6 min | (718c)
+   343→
+   344→===== AE — Addictions — Retrouver sa Source Interne =====
+   345→famille:clinique | verset:- | duree:40' + 40 jours | public:universel | age:Adultes | paire:I
+   346→consigne: La fausse source apaise trois minutes et facture trois semaines. La source interne — valeurs, liens, capacités prouvées — demande de l'entraînement et rend tout. Substitution à l'heure des rituels perdus, plan 40 jours posé en séance. Accompagnement médical toujours requis.
+   347→objectif: Distinguer la fausse source (soulagement immédiat, coût différé) de la source interne (valeurs, liens, capacités déjà prouvées), et poser un plan de substitution concret à l'heure des rituels perdus, cadré sur 40 jours.
+   348→materiel: Pièce calme · carnet · stylo · fiche imprimée du plan 40 jours · l'heure-type de la journée notée en amont (l'heure où la conduite prenait place)
+   349→securite: ACCOMPAGNEMENT MÉDICAL TOUJOURS REQUIS — le sevrage non supervisé est dangereux, potentiellement mortel pour l'alcool et les benzodiazépines (convulsions, delirium). Ce protocole accompagne un suivi addictologique ; il ne le remplace JAMAIS. Aucune négociation de réduction de dose en séance : cela relève du médecin. Rechute = donnée clinique, pas échec moral : on la note, on la reprend en séance suivante, sans honte. Jamais de promesse d'arrêt définitif.
+   350→  [P1] Accueil — l'état du suivi et du corps | 7 min | (717c)
+   351→  [P2] La fausse source — le bilan honnête | 8 min | (804c)
+   352→  [P3] La source interne — inventaire | 10 min | (849c)
+   353→  [P4] La substitution à l'heure des rituels perdus | 8 min | (872c)
+   354→  [P5] Le plan 40 jours | 5 min | (756c)
+   355→  [P6] Clôture | 2 min | (659c)
+   356→
+   357→===== AF — Burnout — Raviver le Feu Juste =====
+   358→famille:clinique | verset:- | duree:40' | public:universel | age:Adultes | paire:J
+   359→consigne: Le repos légitimé : un arrêt prescrit est une prescription, pas une démission. Inventaire d'énergie en quatre zones, puis UNE limite posée cette semaine — pas dix.
+   360→objectif: Légitimer le repos comme acte de reconstruction (pas comme échec), cartographier l'énergie sur quatre zones et poser une seule limite ferme et datée pour la semaine qui vient.
+   361→materiel: Pièce calme · chaise confortable · carnet · stylo · grille d'inventaire des 4 zones (corps / émotions / liens / sens) en fiche
+   362→securite: Symptômes physiques persistants (douleurs thoraciques, perte de poids, troubles du sommeil majeurs) ou idées noires : orientation médicale d'abord — le burnout avéré est un diagnostic médical et l'arrêt de travail relève du médecin. Ne jamais pousser au « retour d'efficacité » rapide : la rechute est la complication la plus fréquente des retours précipités. UNE seule limite par semaine — en poser dix d'un coup garantit leur effondrement. Aucune promesse de récupération complète : la reconstruction se mesure en semaines, pas en séances.
+   363→  [P1] Accueil — l'état du feu | 6 min | (598c)
+   364→  [P2] Le repos légitimé | 8 min | (846c)
+   365→  [P3] Inventaire d'énergie — quatre zones | 12 min | (826c)
+   366→  [P4] UNE limite posée | 9 min | (761c)
+   367→  [P5] Clôture — le feu juste | 5 min | (682c)
+   368→
+   369→===== AG — Culpabilité — Réparer et se Libérer =====
+   370→famille:clinique | verset:- | duree:40' | public:universel | age:Adultes | paire:K
+   371→consigne: La culpabilité utile se convertit en trois actes : le regret exact, l'arrêt réel, la réparation concrète. Le reste est rumination — elle ne répare rien, elle facture tout.
+   372→objectif: Convertir la culpabilité en réparation concrète par trois actes précis (regret exact, arrêt, réparation), et distinguer la responsabilité utile — qui agit et solde — de la rumination, qui refacture sans jamais libérer.
+   373→materiel: Pièce calme · carnet · stylo · papier à lettre ou carte pour la lettre de réparation
+   374→securite: Si la culpabilité porte sur une victimisation subie (abus, violence : le participant se culpabilise d'avoir subi), NE PAS engager de « réparation » — la responsabilité est entièrement celle de l'auteur : orientation thérapeutique spécialisée. Rumination intrusive persistante, auto-punitions ou pensées d'auto-agression : orientation. La personne lésée peut refuser la réparation : le refus n'annule ni l'acte ni la libération ; jamais de confrontation imposée. Aucune promesse que la culpabilité disparaît : elle se convertit en actes, elle ne s'efface pas.
+   375→  [P1] Accueil — nommer la dette | 7 min | (770c)
+   376→  [P2] Acte 1 — le regret exact | 8 min | (785c)
+   377→  [P3] Acte 2 — l'arrêt réel | 7 min | (749c)
+   378→  [P4] Acte 3 — la réparation : lettre ou geste | 12 min | (886c)
+   379→  [P5] Responsabilité utile contre rumination | 6 min | (948c)
+   380→
+   381→===== AH — Cohérence Cardiaque — Le Rythme Stable =====
+   382→famille:pratique | verset:- | duree:10 min | public:universel | age:Adultes | paire:P
+   383→consigne: Cinq minutes, deux fois par jour, à heures repères : la régularité fait tout l'effet — en séance on installe la posture, on guide le rythme 4-6 (ou 5-5 au début), puis on ancre l'habitude quotidienne.
+   384→objectif: Produire un réflexe de régulation simple : deux fois cinq minutes par jour, le participant retrouve un rythme stable et un outil immédiat pour les pics de tension de la journée.
+   385→materiel: Pièce calme · chaise stable sans accoudoir · minuteur discret · téléphone du participant pour créer l'alarme quotidienne
+   386→securite: Pratique à faible risque, mais elle ne remplace aucun traitement : en cas de trouble anxieux installé, de douleur thoracique, de pathologie cardiaque ou respiratoire, avis médical préalable. Si des vertiges ou fourmillements apparaissent, revenir à une respiration naturelle et reprendre plus tard avec un compte plus court. Ne jamais pratiquer en conduisant.
+   387→  [P1] Installation — posture et cadre | 2 min | (849c)
+   388→  [P2] Respiration guidée 4-6 | 6 min | (910c)
+   389→  [P3] Ancrage de l'usage quotidien | 2 min | (875c)
+   390→
+   391→===== AI — Méditation Du Point Unique =====
+   392→famille:pratique | verset:- | duree:15 min | public:universel | age:Adultes | paire:L
+   393→consigne: Quinze minutes : posture stable, fixation douce sur un point unique (flamme, bulle ou point noir), puis retour au quotidien en paliers — la douceur du regard vaut mieux que la concentration forcée.
+   394→objectif: Apprendre à stabiliser l'attention sur un seul support sans forcer, pour retrouver un esprit moins dispersé et une capacité retrouvée à rester posé sur une tâche unique.
+   395→materiel: Pièce calme, lumière tamisée · chaise ou coussin · un support de fixation : bougie, bulle lumineuse ou simple point noir sur une feuille posée à un mètre
+   396→securite: Pratique douce, mais à éviter en cas d'antécédents psychotiques ou dissociatifs sans avis professionnel, ou si la fixation déclenche migraines ou vertiges : passer alors les yeux mi-clos sur un point imaginaire. Ne jamais méditer au volant ni en posture inconfortable prolongée. Ne remplace pas un suivi psychologique en cas de souffrance installée.
+   397→  [P1] Posture et mise en condition | 3 min | (839c)
+   398→  [P2] Fixation douce sur le point unique | 9 min | (888c)
+   399→  [P3] Retour au quotidien en paliers | 3 min | (871c)
+   400→
+   401→===== AJ — Carnet De Gratitude Laïque =====
+   402→famille:pratique | verset:- | duree:5 min | public:universel | age:Adultes | paire:T
+   403→consigne: Cinq minutes le soir : trois choses précises du jour, pourquoi elles comptent, une phrase écrite — et jamais deux soirs sautés de suite.
+   404→objectif: Installer un réflexe d'attention au positif, documenté et spécifique — un carnet qui prouve au participant que sa journée contient des choses qui tiennent, même les jours gris.
+   405→materiel: Un carnet dédié (pas la liste de courses) · un stylo · cinq minutes à heure fixe, idéalement avant l'écran du soir
+   406→securite: Exercice sans risque ; ne remplace pas un suivi en cas de dépression installée. Si l'écriture réveille une tristesse lourde ou intrusive, on arrête la séance du soir et on oriente vers un professionnel — la gratitude ne s'impose pas par la force, et elle ne doit jamais servir à nier une détresse réelle.
+   407→  [P1] Ouverture — la journée devant soi | 1 min | (822c)
+   408→  [P2] Écriture — trois choses et leur pourquoi | 3 min | (843c)
+   409→  [P3] Clôture — une phrase et la règle des deux soirs | 1 min | (813c)
+   410→
+   411→===== AK — Journal Du Soir — Décharger Le Jour =====
+   412→famille:pratique | verset:- | duree:7 min | public:universel | age:Adultes | paire:N
+   413→consigne: Sept minutes avant le coucher : décharge libre de ce qui pèse, tri en une question (qu'est-ce qui est à moi, qu'est-ce qui n'est pas à moi ?), puis une intention pour demain — la page prend le poids, la tête vide.
+   414→objectif: Offrir au participant un rituel de décharge écrit : le jour est posé sur le papier, trié entre ce qui dépend de lui et ce qui n'en dépend pas, et fermé par une intention claire pour le lendemain.
+   415→materiel: Carnet ou feuilles libres · stylo · lumière douce · un endroit sans écran pendant les sept minutes
+   416→securite: Exercice d'écriture à faible risque ; ne remplace pas un accompagnement thérapeutique. Si la décharge fait remonter un contenu traumatique ou des idées noires, on arrête l'écriture et on oriente vers un professionnel — la page n'est pas un substitut à la parole aidée.
+   417→  [P1] Décharge libre — ce qui pèse | 3 min | (852c)
+   418→  [P2] Le tri — à moi, pas à moi | 3 min | (785c)
+   419→  [P3] Une intention pour demain | 1 min | (816c)
+   420→
+   421→===== AD1 — Ados — Anxiété et Réseaux Sociaux =====
+   422→famille:clinique | verset:13:28 | duree:25-30 min | public:ados | age:12-17 ans | paire:AD4
+   423→consigne: Séance de groupe ou individuelle pour 12-17 ans : comprendre la boucle du scroll, mettre à plat la comparaison sociale, installer le dhikr léger comme vraie pause, négocier des limites d'écran — jamais la confiscation.
+   424→objectif: Que l'ado reparte avec une carte honnête de sa boucle scroll-comparaison, un outil de pause réel (souffle + dhikr léger), et des limites d'écran qu'il a lui-même négociées — donc tenables.
+   425→materiel: Salle calme · chaises en cercle · feuilles et stylos · un téléphone éteint posé au centre comme objet de départ · minuteur
+   426→securite: Confidentialité limitée de l'animateur (secret partagé) : tout ce qui est dit en séance reste dans le groupe, SAUF harcèlement (y compris en ligne), violences ou propos suicidaires — signalement obligatoire auprès de l'adulte référent ou d'un professionnel. L'animateur ne pose aucun diagnostic ; si un ado montre des signaux persistants (isolement, chute brutale de l'humeur, automutilation), orientation vers un adulte référent. Implication des parents si nécessaire, avec l'ado quand c'est possible. Pas de promesse de résultat ; jamais de confiscation ni d'inspection du téléphone.
+   427→  [P1] Accueil et cadre — le secret partagé | 4 min | (886c)
+   428→  [P2] Cartographier la boucle du scroll | 6 min | (875c)
+   429→  [P3] Comparaison sociale — le miroir faussé | 6 min | (893c)
+   430→  [P4] La vraie pause — souffle et dhikr léger | 6 min | (904c)
+   431→  [P5] Limites négociées et pont vers la semaine | 5 min | (820c)
+   432→
+   433→===== AD2 — Ados — Stress Scolaire et Examens =====
+   434→famille:clinique | verset:65:2-3 | duree:25-30 min | public:ados | age:12-17 ans | paire:AD5
+   435→consigne: Séance pour 12-17 ans : rituel de révision en plages 25/5, tawakkul expliqué simplement (je fais ma part, je remets le résultat), respiration avant la copie — direct, concret, sans sermon.
+   436→objectif: Que l'ado reparte avec un rituel de révision testable dès ce soir, une lecture apaisée du couple effort-confiance (faire sa part, puis lâcher le résultat), et un réflexe de souffle avant chaque épreuve.
+   437→materiel: Salle calme · feuilles et stylos · minuteur visible (vrai minuteur ou téléphone posé) · tableau pour écrire le plan 25/5
+   438→securite: Confidentialité limitée de l'animateur (secret partagé) : ce qui se dit ici reste ici, SAUF harcèlement, violences ou propos suicidaires — signalement obligatoire auprès de l'adulte référent ou d'un professionnel. Pas de diagnostic par l'animateur : paniques répétées, insomnies installées ou symptômes physiques intenses = orientation professionnelle. Implication des parents si nécessaire, avec l'ado quand c'est possible. Jamais de promesse de notes ou de réussite ; la séance outille, elle ne garantit rien et ne remplace pas le travail ni un suivi.
+   439→  [P1] Accueil et cadre | 4 min | (867c)
+   440→  [P2] Le rituel de révision — plages 25/5 | 6 min | (870c)
+   441→  [P3] Tawakkul léger — ma part, le résultat | 6 min | (825c)
+   442→  [P4] Respiration avant la copie | 6 min | (873c)
+   443→  [P5] Pont vers la semaine | 4 min | (801c)
+   444→
+   445→===== AD3 — Ados — Colère et Impulsivité =====
+   446→famille:clinique | verset:3:134 | duree:25-30 min | public:ados | age:12-17 ans | paire:AD6
+   447→consigne: Séance pour 12-17 ans : identifier ses déclencheurs personnels, s'entraîner à la pause « je retiens, puis je reprends » (concept du verset 3:134, sans citation), et remplacer l'explosion par une munajat écrite de cinq lignes.
+   448→objectif: Que l'ado reparte avec sa carte de déclencheurs, une technique de pause testée en séance, et un canal écrit (munajat de 5 lignes) qui évacue la charge sans faire de dégâts autour de lui.
+   449→materiel: Salle calme · feuilles et stylos · tableau pour la carte des déclencheurs · minuteur
+   450→securite: Confidentialité limitée de l'animateur (secret partagé) : ce qui se dit ici reste ici, SAUF harcèlement, violences ou propos suicidaires — signalement obligatoire auprès de l'adulte référent ou d'un professionnel. Pas de diagnostic par l'animateur ; accès de colère avec passages à l'acte violents répétés, automutilation ou détresse persistante = orientation professionnelle indispensable. Implication des parents si nécessaire, avec l'ado quand c'est possible. Aucune promesse de changement ; l'animateur outille, il ne thérapeute pas.
+   451→  [P1] Accueil et cadre — la colère n'est pas une honte | 4 min | (893c)
+   452→  [P2] Cartographier le point de non-retour | 6 min | (866c)
+   453→  [P3] La pause — je retiens, puis je reprends | 7 min | (908c)
+   454→  [P4] Munajat écrite — 5 lignes au lieu de l'explosion | 6 min | (860c)
+   455→  [P5] Pont vers la semaine | 3 min | (842c)
+   456→
+   457→===== AD4 — Ados — Défaire la Boucle du Scroll =====
+   458→famille:clinique | verset:- | duree:25-30 min | public:ados | age:12-17 ans | paire:AD1
+   459→consigne: Séance pour 12-17 ans : audit d'écran honnête (sans flicage), substitutions concrètes aux temps de scroll, plan de nuit sans téléphone — chargé hors de la chambre. On négocie, on ne confisque pas.
+   460→objectif: Que l'ado reparte avec des chiffres honnêtes sur son usage, deux substitutions réalistes qu'il a lui-même choisies, et un plan de nuit testable dès ce soir.
+   461→materiel: Salle calme · feuilles et stylos · tableau · l'ado garde son téléphone éteint sur lui s'il le souhaite (audit sur papier, pas d'inspection)
+   462→securite: Confidentialité limitée de l'animateur (secret partagé) : ce qui se dit ici reste ici, SAUF harcèlement (y compris en ligne), violences ou propos suicidaires — signalement obligatoire auprès de l'adulte référent ou d'un professionnel. Pas de diagnostic par l'animateur ; pas de confiscation ni d'inspection de téléphone, jamais. Implication des parents si nécessaire, avec l'ado quand c'est possible — l'objectif reste l'autonomie, pas le contrôle. Si l'isolement ou la détresse derrière l'usage des écrans paraissent installés, orientation vers un professionnel.
+   463→  [P1] Accueil et cadre — pas un flicage | 4 min | (834c)
+   464→  [P2] Audit d'écran honnête | 7 min | (907c)
+   465→  [P3] Substitutions concrètes | 6 min | (875c)
+   466→  [P4] Plan de nuit — le téléphone hors chambre | 6 min | (803c)
+   467→  [P5] Clôture — l'essai de 24 heures | 3 min | (796c)
+   468→
+   469→===== AD5 — Ados — Examens Sans Panique =====
+   470→famille:clinique | verset:- | duree:25-30 min | public:ados | age:12-17 ans | paire:AD2
+   471→consigne: Séance pour 12-17 ans : respiration 4-6 avant chaque épreuve, plan de révision réaliste, dé-catastrophisation (le pire scénario mis à l'échelle) — direct, outillé, sans discours moral.
+   472→objectif: Que l'ado reparte avec un outil de souffle automatisé avant les épreuves, un plan de révision qu'il croit tenable, et la capacité de mettre le pire scénario à sa taille réelle.
+   473→materiel: Salle calme · chaises · feuilles et stylos · tableau · minuteur
+   474→securite: Confidentialité limitée de l'animateur (secret partagé) : ce qui se dit ici reste ici, SAUF harcèlement, violences ou propos suicidaires — signalement obligatoire auprès de l'adulte référent ou d'un professionnel. Pas de diagnostic par l'animateur ; crises de panique répétées, vomissements avant chaque contrôle ou refus scolaire = orientation professionnelle. Implication des parents si nécessaire, avec l'ado quand c'est possible. Jamais de promesse de notes ; la séance outille la gestion du stress, elle ne remplace ni le travail ni un suivi si besoin.
+   475→  [P1] Accueil et cadre | 4 min | (870c)
+   476→  [P2] Le pire scénario mis à l'échelle | 6 min | (851c)
+   477→  [P3] Respiration 4-6 — l'outil d'avant-épreuve | 6 min | (911c)
+   478→  [P4] Plan de révision réaliste | 7 min | (831c)
+   479→  [P5] Clôture et pont | 3 min | (821c)
+   480→
+   481→===== AD6 — Ados — Le Volcan et le Frein =====
+   482→famille:clinique | verset:- | duree:25-30 min | public:ados | age:12-17 ans | paire:AD3
+   483→consigne: Séance pour 12-17 ans : cartographier son volcan (déclencheurs et signaux), apprendre deux techniques de frein (compte 10 + pied au sol), tenir un carnet de décharges — ton droit, zéro sermon.
+   484→objectif: Que l'ado reparte avec la carte de son volcan, deux freins testés en séance, et un carnet de décharges qui donne un canal à la charge avant qu'elle ne déborde sur les autres.
+   485→materiel: Salle calme · feuilles et stylos · tableau · un carnet par participant (ou feuilles à relier) · minuteur
+   486→securite: Confidentialité limitée de l'animateur (secret partagé) : ce qui se dit ici reste ici, SAUF harcèlement, violences ou propos suicidaires — signalement obligatoire auprès de l'adulte référent ou d'un professionnel. Pas de diagnostic par l'animateur ; passages à l'acte violents répétés, automutilation ou détresse persistante = orientation professionnelle indispensable. Implication des parents si nécessaire, avec l'ado quand c'est possible. Aucune promesse de changement ; l'animateur outille, il ne thérapeute pas.
+   487→  [P1] Accueil et cadre | 4 min | (870c)
+   488→  [P2] Cartographie du volcan | 7 min | (857c)
+   489→  [P3] Les deux freins | 6 min | (860c)
+   490→  [P4] Le carnet de décharges | 6 min | (854c)
+   491→  [P5] Clôture et pont | 3 min | (847c)
+   492→
+   493→===== EN1 — Enfant — Le Souffle du Petit Cœur =====
+   494→famille:clinique | verset:13:28 | duree:15-20 min | public:enfants | age:6-11 ans (accompagné d'un parent) | paire:EN4
+   495→consigne: Le souffle du ballon posé sur le ventre et la répétition douce de « mon cœur se pose », main sur le cœur, avec le verset 13:28 raconté à hauteur d'enfant — jamais les yeux forcés.
+   496→objectif: Donner à l'enfant un réflexe d'apaisement complet — souffle du ballon, main sur le cœur, phrase « mon cœur se pose » — relié au sens du verset 13:28 : Dieu est proche, le rappel apaise le cœur.
+   497→materiel: Pièce calme, lumière douce · petit ballon souple gonflé à moitié ou peluche léger · tapis ou lit de l'enfant · feuille blanche + crayons pour le dessin du cœur posé · sablier ou minuteur doux
+   498→securite: L'enfant reste accompagné pendant toute la séance ; le parent est co-animateur, jamais thérapeute, et ne pose aucun diagnostic. Ne jamais minimiser ni rire d'une détresse persistante : si des peurs envahissent le quotidien (sommeil très perturbé, refus d'école, alimentation, maux de ventre répétés), consultez le médecin ou un pédopsychologue — ce protocole accompagne, il ne remplace jamais un suivi professionnel. Si l'enfant refuse la séance ou un exercice, on ne force jamais : on propose, on reprendra un autre jour. Les yeux ne sont jamais forcés fermés.
+   499→  [P1] Accueil — le super-pouvoir du calme | 3 min | (755c)
+   500→  [P2] Le ballon sur le ventre — le souffle qui gonfle et se pose | 4 min | (820c)
+   501→  [P3] La main sur le cœur — « mon cœur se pose » | 4 min | (773c)
+   502→  [P4] Le verset du cœur apaisé — 13:28 à hauteur d'enfant | 4 min | (824c)
+   503→  [P5] Fermeture — le super-pouvoir dans la poche | 4 min | (812c)
+   504→
+   505→===== EN2 — Enfant — Le Volcan de la Colère =====
+   506→famille:clinique | verset:3:134 | duree:15-20 min | public:enfants | age:6-11 ans (accompagné d'un parent) | paire:EN5
+   507→consigne: Dessiner son volcan, repérer la lave (les signaux du corps), poser un geste de pause avec une petite du'a dans ses mots, puis afficher un plan de secours dessiné.
+   508→objectif: Aider l'enfant à connaître les signaux de sa colère (la « lave ») et à installer une pause concrète : geste de pause, petite du'a formulée dans ses mots, plan de secours dessiné et affiché.
+   509→materiel: 2-3 grandes feuilles blanches · crayons de couleur · feutres rouge/orange pour la lave · place au mur ou au frigo pour afficher le plan · ruban adhésif ou aimant
+   510→securite: L'enfant reste accompagné pendant toute la séance ; le parent est co-animateur, jamais thérapeute, et ne pose aucun diagnostic. Ne jamais minimiser ni rire d'une détresse persistante : si les colères explosent partout et tout le temps (maison, école, sommeil, alimentation), ou si l'agressivité blesse l'entourage, consultez le médecin ou un pédopsychologue — ce protocole accompagne, il ne remplace jamais un suivi professionnel. Si l'enfant refuse la séance ou un exercice, on ne force jamais : on propose, on reprendra un autre jour. Les yeux ne sont jamais forcés fermés.
+   511→  [P1] Accueil — l'histoire du volcan | 3 min | (936c)
+   512→  [P2] Dessiner son volcan et repérer la lave | 5 min | (843c)
+   513→  [P3] Le geste de pause + la petite du'a | 4 min | (841c)
+   514→  [P4] Le plan de secours dessiné | 4 min | (855c)
+   515→  [P5] Clôture — répéter et emporter | 3 min | (769c)
+   516→
+   517→===== EN3 — Enfant — Trois Graines de Gratitude =====
+   518→famille:pratique | verset:14:7 | duree:10 min | public:enfants | age:6-11 ans (accompagné d'un parent) | paire:EN6
+   519→consigne: Chaque soir, trois graines dessinées dans le carnet, un merci à Dieu pour chacune dans les mots de l'enfant, et le pot qui se remplit.
+   520→objectif: Installer un rituel quotidien de gratitude à hauteur d'enfant : trois graines par soir, un merci à Dieu dans ses mots pour chacune, matérialisé par le pot qui se remplit.
+   521→materiel: Cahier dédié « carnet des graines » · crayons de couleur et gommettes (ou petites graines séchées à coller) · pot en verre décoré par l'enfant · billes ou graines de maïs · table de chevet près du lit
+   522→securite: L'enfant reste accompagné pendant toute la séance ; le parent est co-animateur, jamais thérapeute, et ne pose aucun diagnostic. Ne jamais minimiser ni rire d'une détresse persistante : si l'enfant ne trouve « rien à remercier » plusieurs soirs de suite, si une tristesse ou un repli s'installent (sommeil, école, alimentation, jeux), consultez le médecin ou un pédopsychologue — ce rituel accompagne, il ne remplace jamais un suivi professionnel. Si l'enfant refuse la séance ou un exercice, on ne force jamais : la gratitude forcée n'apprend rien. Les yeux ne sont jamais forcés fermés.
+   523→  [P1] Le rituel du soir s'installe | 2 min | (742c)
+   524→  [P2] Les trois graines du jour | 4 min | (781c)
+   525→  [P3] Le pot qui se remplit | 2 min | (665c)
+   526→  [P4] Clôture douce et rendez-vous du vendredi | 2 min | (854c)
+   527→
+   528→===== EN4 — Enfant — Le Ballon Qui Se Gonfle et Se Dégonfle =====
+   529→famille:clinique | verset:- | duree:15-20 min | public:enfants | age:6-11 ans (accompagné d'un parent) | paire:EN1
+   530→consigne: Respiration du ballon 4-4 avec peluche ou main sur le ventre, lieu sûr imagé (cabane ou nid), et une clé de poche pour le coucher et l'école.
+   531→objectif: Apprendre à l'enfant la respiration du ballon 4-4 et un lieu sûr imagé, transformés en « clé de poche » utilisable au coucher comme à l'école.
+   532→materiel: Petit ballon souple ou peluche léger · tapis ou coussin au sol · feuille + crayons pour le dessin du refuge · boîte à trésors facultative · oreiller pour le coucher
+   533→securite: L'enfant reste accompagné pendant toute la séance ; le parent est co-animateur, jamais thérapeute, et ne pose aucun diagnostic. Ne jamais minimiser ni rire d'une détresse persistante : si des peurs envahissent le quotidien (sommeil très perturbé, refus d'école, maux de ventre répétés, alimentation), consultez le médecin ou un pédopsychologue — ce protocole accompagne, il ne remplace jamais un suivi professionnel. Si l'enfant refuse la séance ou un exercice, on ne force jamais : on propose, on reprendra un autre jour. Les yeux ne sont jamais forcés fermés.
+   534→  [P1] Accueil — on joue au ballon | 3 min | (801c)
+   535→  [P2] Gonfler et dégonfler — le souffle 4-4 | 5 min | (834c)
+   536→  [P3] La cabane ou le nid — le lieu sûr | 4 min | (824c)
+   537→  [P4] La clé de poche — au coucher et à l'école | 4 min | (753c)
+   538→  [P5] Fermeture — carnet et pont | 3 min | (875c)
+   539→
+   540→===== EN5 — Enfant — Le Volcan et le Magma Calme =====
+   541→famille:clinique | verset:- | duree:15-20 min | public:enfants | age:6-11 ans (accompagné d'un parent) | paire:EN2
+   542→consigne: Dessiner le volcan et le thermomètre de la colère de 0 à 10, tester des techniques de refroidissement, puis construire un plan de secours dessiné.
+   543→objectif: Apprendre à l'enfant à graduer sa colère (thermomètre 0-10), repérer ses signaux et refroidir la lave avec des techniques testées en séance, puis afficher un plan de secours.
+   544→materiel: 3 grandes feuilles blanches · crayons de couleur + feutres rouge/orange · un bol d'eau fraîche (pour tester les mains) · ruban adhésif ou aimant pour afficher le plan
+   545→securite: L'enfant reste accompagné pendant toute la séance ; le parent est co-animateur, jamais thérapeute, et ne pose aucun diagnostic. Ne jamais minimiser ni rire d'une détresse persistante : si les colères explosent partout et tout le temps (maison, école, sommeil, alimentation), ou si l'agressivité blesse l'entourage, consultez le médecin ou un pédopsychologue — ce protocole accompagne, il ne remplace jamais un suivi professionnel. Si l'enfant refuse la séance ou un exercice, on ne force jamais : on propose, on reprendra un autre jour. Les yeux ne sont jamais forcés fermés.
+   546→  [P1] Accueil — mon volcan à moi | 3 min | (847c)
+   547→  [P2] Dessiner le volcan et les signaux | 4 min | (726c)
+   548→  [P3] Le thermomètre de la colère, de 0 à 10 | 4 min | (772c)
+   549→  [P4] Techniques de refroidissement | 5 min | (870c)
+   550→  [P5] Plan de secours et clôture | 3 min | (838c)
+   551→
+   552→===== EN6 — Enfant — Le Pot de Graines =====
+   553→famille:pratique | verset:- | duree:10 min | public:enfants | age:6-11 ans (accompagné d'un parent) | paire:EN3
+   554→consigne: Chaque soir, trois graines déposées dans le pot avec un « parce que » dit en une phrase enfant, et une relecture ensemble chaque semaine.
+   555→objectif: Installer un rituel quotidien de reconnaissance : trois graines déposées dans le pot, chacune justifiée en une phrase enfant, relue ensemble une fois par semaine.
+   556→materiel: Pot en verre ou bocal décoré par l'enfant · petits papiers colorés découpés en forme de graines · billes de verre (alternative au papier) · feutres · carnet ou boîte d'archive de la semaine
+   557→securite: L'enfant reste accompagné pendant toute la séance ; le parent est co-animateur, jamais thérapeute, et ne pose aucun diagnostic. Ne jamais minimiser ni rire d'une détresse persistante : si le pot reste vide plusieurs semaines, si le « rien ne compte » s'installe partout (école, jeux, amis) avec sommeil ou alimentation perturbés, ne forcez pas le rituel et consultez le médecin ou un pédopsychologue — c'est un signal à écouter, pas un échec du jeu ; ce rituel accompagne, il ne remplace jamais un suivi professionnel. Si l'enfant refuse la séance ou un exercice, on ne force jamais. Les yeux ne sont jamais forcés fermés.
+   558→  [P1] Le pot et son rituel | 2 min | (639c)
+   559→  [P2] Les trois graines du jour | 4 min | (829c)
+   560→  [P3] Dans le pot | 2 min | (751c)
+   561→  [P4] La relecture du dimanche | 2 min | (827c)
+   562→
+   563→

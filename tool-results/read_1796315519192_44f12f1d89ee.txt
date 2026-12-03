@@ -1,0 +1,288 @@
+   290→        duree: "6 min",
+   291→        corps:
+   292→          "Installez l'image de travail : « Le chagrin arrive en vagues. On ne commande ni la marée, ni son horaire. On peut apprendre son dosage. »<br><br>Relevez l'état des deux dernières semaines : combien de vagues, ce qui les a déclenchées (une date, une chanson, une odeur, un lieu), ce qui a aidé à passer au travers. Notez sans hiérarchiser — aucune vague n'est « trop » ou « pas assez » : il n'y a pas de chagrin bien fait.<br><br>Cadre de la séance : « Aujourd'hui, pas de chronologie imposée, pas d'étape à valider. Deux choses seulement : un lien qu'on entretient autrement, et un dosage pour les vagues. »",
+   293→      },
+   294→      {
+   295→        nom: "Nommer le lien qui reste",
+   296→        duree: "8 min",
+   297→        corps:
+   298→          "Faites l'inventaire de ce qui demeure : gestes hérités (une façon de plier les serviettes, de parler aux animaux, de ranger), phrases qu'on entend encore en interne, goûts transmis, habitudes prises à deux. Le participant liste par écrit, sans commenter — 5 minutes de listing libre.<br><br>Relisez la liste avec lui et nommez le mécanisme : « Tout ceci, c'est le lien. Il n'a pas disparu avec la personne. Le deuil n'est pas un oubli en cours — c'est un changement de forme du lien. »<br><br>Ce point est décisif pour la suite : beaucoup de participants croient que parler du lien, c'est refuser la réalité. Reprenez la distinction une fois, clairement : « La personne est morte. Le lien, lui, vit encore — et il a besoin d'entretien, pas de silence. »",
+   299→      },
+   300→      {
+   301→        nom: "La lettre au défunt",
+   302→        duree: "12 min",
+   303→        corps:
+   304→          "Papier à lettre, stylo. Consigne d'écriture : « Une lettre à la personne. 8 à 10 lignes maximum. Une seule chose vraie à dire : une gratitude, un reproche jamais formulé, une nouvelle, une excuse — ce qui pèse le plus aujourd'hui. » Écriture silencieuse, 8 minutes. Pas de brouillon, pas de relecture pour la forme : « On écrit pour elle, pas pour être bien écrit. »<br><br>Les larmes font partie du protocole : mouchoirs à portée, pauses autorisées, aucun encouragement à « tenir ».<br><br>À la fin, deux options offertes, au choix strict du participant : lire une seule ligne à voix haute, ou garder le silence total. Ne commentez pas le contenu, ne consolez pas par analyse : « C'est dit. Ça compte. » La lettre va dans l'enveloppe — elle n'est ni envoyée ni brûlée obligatoirement : elle appartient au rituel de la phase suivante.",
+   305→      },
+   306→      {
+   307→        nom: "L'objet de liaison et le rituel",
+   308→        duree: "8 min",
+   309→        corps:
+   310→          "Le participant désigne ou choisit un objet de liaison : apporté de la maison (montre, écharpe, photo) ou choisi sur place (une pierre, un carnet). Cet objet n'est pas une relique à enfermer : il a un usage précis.<br><br>Construisez le rituel laïque en trois réglages : <strong>un moment fixe</strong> — le premier dimanche du mois, la date anniversaire, le coucher du dimanche soir ; <strong>une durée courte</strong> — 10 minutes, ni plus ni moins ; <strong>une clôture nette</strong> — l'objet reprend sa place, l'enveloppe se referme, une respiration longue marque la fin. « Le rituel contient le chagrin dans un périmètre : il n'est pas là pour l'inonder, ni pour l'interdire le reste du mois. »<br><br>Faites noter les trois réglages dans le carnet, avec la date du premier rituel à venir.",
+   311→      },
+   312→      {
+   313→        nom: "Clôture — le plan des vagues",
+   314→        duree: "6 min",
+   315→        corps:
+   316→          "Établissez le plan des vagues en deux situations écrites : <strong>la vague en public</strong> — ancrage par les 5 sens, main sur l'objet de liaison s'il est portable, autorisation interne (« une vague passe en 90 secondes, je peux la laisser passer ») ; <strong>la vague à la maison</strong> — la laisser venir, la faire durer le temps qu'elle dure, l'objet et l'enveloppe disponibles mais pas obligatoires.<br><br>Reprenez l'état de la marée d'ouverture : rien à évaluer, tout à accompagner. « La marée ne sera pas plus faible la semaine prochaine — elle sera moins inconnue. »<br><br>Fixez le rendez-vous suivant. Rappelez les signaux d'alerte : si le fonctionnement s'effondre, si l'alcool devient un appui, si des idées noires apparaissent — contact immédiat, orientation. Terminez en silence, l'objet posé entre vous deux, une respiration longue chacun.",
+   317→      },
+   318→    ],
+   319→  },
+   320→  {
+   321→    id: "AB",
+   322→    nom: "Peur — Descendre du Spectre",
+   323→    famille: "clinique",
+   324→    verset: "",
+   325→    duree: "40'",
+   326→    consigne:
+   327→      "Réduire le spectre à une donnée mesurable — nommée, chiffrée, découpée en cinq marches. Sans le nier, sans le fuir : exposition graduelle, souffle 4-6 en appui, première marche franchie en séance.",
+   328→    objectif:
+   329→      "Transformer une peur floue en données mesurables (objet précis, probabilité, intensité) et construire une échelle d'exposition de cinq marches dont la première est franchie dans la séance.",
+   330→    materiel:
+   331→      "Pièce calme · carnet · stylo · minuteur · si possible un support tangible lié à la peur (photo, objet, enregistrement) pour la marche 1",
+   332→    securite:
+   333→      "Antécédents de malaise vagal, trouble cardiaque ou panique sévère : avis médical avant toute exposition. Le « stop » du participant vaut arrêt immédiat, sans justification à fournir ; jamais d'exposition surprise ou non convenue. Exposition ciblée uniquement — si la peur porte sur un danger réel et présent (violence, harcèlement, menace), ce protocole n'est PAS l'outil : priorité sécurité et orientation. Aucune promesse de disparition de la peur : l'outil vise la maîtrise par marches, pas l'insensibilité.",
+   334→    publicCible: "universel",
+   335→    trancheAge: "Adultes",
+   336→    paire: "G",
+   337→    deroule: [
+   338→      {
+   339→        nom: "Accueil — dessiner le spectre",
+   340→        duree: "6 min",
+   341→        corps:
+   342→          "Question d'ouverture : « De quoi avez-vous peur, exactement ? » Les réponses sont presque toujours floues — c'est le matériau de départ, pas un échec. Relevez ensuite ce que la peur interdit : la liste des évitements, notée telle quelle (« je ne prends plus l'ascenseur », « je ne rouvre plus mes courriers »).<br><br>Faites décrire la signature corporelle : où ça se passe dans le corps, à quel moment ça monte, combien de temps ça dure. Le spectre devient déjà moins fantomatique quand il a une anatomie.<br><br>Cadre de la séance : « On ne va pas vous jeter dans la peur. On va la mesurer, la découper en marches, et en franchir une seule aujourd'hui — la plus petite. »",
+   343→      },
+   344→      {
+   345→        nom: "Traduire le spectre en données",
+   346→        duree: "8 min",
+   347→        corps:
+   348→          "Quatre questions écrites, une par ligne : <strong>quoi, précisément ?</strong> (pas « les chiens », mais « les chiens non tenus en laisse dans le parc du quartier ») ; <strong>quelle probabilité réaliste ?</strong> en pourcentage — l'estimation d'avant est notée, la re-estimation après vérification aussi ; <strong>quelle intensité ?</strong> 0-100, à la seule évocation du mot ; <strong>quel coût d'évitement ?</strong> ce que la fuite coûte chaque semaine (temps, liens, santé, argent).<br><br>Synthétisez : « Une peur nommée avec cette précision a déjà perdu la moitié de son flou. Le reste se perd par les marches, pas par les discours. » Ne discutez pas la probabilité à la place du participant : faites-le vérifier lui-même, chiffres en main, même si le résultat reste élevé — l'honnêteté du calcul fait partie de l'outil.",
+   349→      },
+   350→      {
+   351→        nom: "Construire l'échelle — cinq marches",
+   352→        duree: "10 min",
+   353→        corps:
+   354→          "Sur une page, cinq marches de bas en haut. Marche 1 : un contact médiatisé et quasi neutre (regarder la photo de l'objet, tenir un document, passer devant le lieu fermé). Marche 5 : la situation évitée elle-même. Entre les deux, le participant définit 3 marches intermédiaires réelles — chacune avec son intensité prévue 0-100, espacées d'environ 20-30 points.<br><br>Règles écrites au bas de la page : on monte d'une marche seulement quand la précédente redescend sous 30 ; une marche se répète autant de fois que nécessaire — répéter n'est pas reculer ; aucune marche n'est franchie par surprise, jamais, même « pour lui faire plaisir ».<br><br>Validez ensemble la marche 1 : elle doit être franchissable AUJOURD'HUI, en séance. Si elle dépasse 50 d'intensité prévue, redescendez-la d'un cran sur place.",
+   355→      },
+   356→      {
+   357→        nom: "Première marche — souffle 4-6",
+   358→        duree: "10 min",
+   359→        corps:
+   360→          "Préparation : 6 cycles de respiration 4-6, pieds au sol. Puis exposition de la marche 1 convenue : photo tenue dans les mains, enregistrement écouté, lieu traversé avec vous. Minuteur en marche, intensité notée à voix haute à 0, 2 et 5 minutes.<br><br>Règle de maintien : rester en contact jusqu'à ce que l'intensité descende à moins de la moitié du pic — ou 5 minutes maximum. Pendant le contact : pas de distraction, pas de dialogue rassurant permanent — juste la respiration 4-6 et l'observation : « Regarde ce que fait ton corps. Il monte, il culmine, il redescend. »<br><br>Si « stop » est prononcé : arrêt immédiat, retour au présent par les 5 sens, aucun reproche — la marche se refait plus tard, et un stop bien exécuté est une réussite du protocole, pas un échec du participant. Notez l'intensité finale dans le carnet.",
+   361→      },
+   362→      {
+   363→        nom: "Clôture — le plan des marches",
+   364→        duree: "6 min",
+   365→        corps:
+   366→          "Comparez intensité avant séance / pic / fin de marche 1 : la courbe descendante est la donnée clé — faites-la verbaliser : « Vous venez de voir votre corps apprendre. »<br><br>Plan de la semaine : marche 1 répétée trois fois (jours précis, durées courtes), puis marche 2 seulement si la marche 1 redescend sous 30. Écrivez les jours et les créneaux — un plan non daté n'est pas un plan.<br><br>Fixez le rendez-vous suivant et rappelez la règle d'alerte : si une marche déclenche des crises de panique répétées ou si les évitements s'étendent à de nouveaux domaines, contact avant de poursuivre. Terminez sur l'échelle : « Cinq marches. Vous en avez fait une. Le spectre, lui, n'en a jamais monté aucune. »",
+   367→      },
+   368→    ],
+   369→  },
+   370→  {
+   371→    id: "AC",
+   372→    nom: "Solitude — Le Cercle et le Centre",
+   373→    famille: "clinique",
+   374→    verset: "",
+   375→    duree: "40'",
+   376→    consigne:
+   377→      "D'abord une compagnie intérieure réelle — le lieu sûr visualisé — ensuite un plan social concret : une personne, un créneau, un geste. La solitude se travaille des deux côtés.",
+   378→    objectif:
+   379→      "Installer une compagnie intérieure fiable par la visualisation d'un lieu sûr, puis transformer l'isolement en un plan social unique et daté : une personne, un créneau, un geste.",
+   380→    materiel:
+   381→      "Pièce calme · deux chaises confortables · carnet · stylo · liste (même incomplète) des personnes-contact possibles",
+   382→    securite:
+   383→      "Isolement total depuis des mois (aucun contact humain régulier), anhédonie généralisée, repli avec altération marquée du fonctionnement : orientation thérapeutique — l'isolement peut être un symptôme dépressif, pas un trait de caractère. Ne jamais culpabiliser (« sortez, voyez du monde » est interdit). La visualisation est suspendue immédiatement si elle produit un malaise : certains « lieux sûrs » sont contaminés par des souvenirs — vérifier le lieu choisi avant de commencer.",
+   384→    publicCible: "universel",
+   385→    trancheAge: "Adultes",
+   386→    paire: "H",
+   387→    deroule: [
+   388→      {
+   389→        nom: "Accueil — cartographier l'isolement",
+   390→        duree: "7 min",
+   391→        corps:
+   392→          "Inventaire sans jugement : « Qui reste-t-il, aujourd'hui, avec qui un contact est encore possible ? » Une personne compte, même lointaine, même ancienne. Notez la liste telle quelle — une liste à une ligne est un résultat, pas un échec.<br><br>Puis remontez le rétrécissement : quand le cercle s'est resserré, à quelle occasion, ce qu'il a coûté et — point délicat mais nécessaire — ce qu'il a PROTÉGÉ. La solitude a souvent une fonction : éviter un jugement, préserver une image, économiser une énergie épuisée. Nommez la fonction : « On ne va pas casser une protection sans la comprendre. »<br><br>Cadre : « Aujourd'hui, deux chantiers : une compagnie qui ne dépend de personne, et un geste vers une personne qui existe. »",
+   393→      },
+   394→      {
+   395→        nom: "La compagnie intérieure — construire le lieu sûr",
+   396→        duree: "10 min",
+   397→        corps:
+   398→          "Visualisation guidée, voix lente, pauses longues : « Fermez les yeux si c'est confortable. Choisissez un lieu — réel ou composé — où vous vous êtes senti en sécurité. Un bord de mer, une pièce, une forêt claire. » Construisez ensemble les détails sensoriels un à un : la lumière (quelle heure du jour), la température, ce qui se touche, ce qui s'entend de loin, ce qui se sent sous les pieds.<br><br>Installez la règle d'or du lieu : « C'est un lieu où rien n'est demandé à personne. Vous y êtes sans dette et sans audience. » Laissez 4 à 5 minutes de visite silencieuse, puis ramenez par trois respirations lentes.<br><br>Vérification après la visualisation : certains participants réalisent que le lieu choisi est chargé (maison d'enfance, hôpital) — si un malaise s'exprime, on change de lieu sans analyser : la séance ne fait pas d'archéologie.",
+   399→      },
+   400→      {
+   401→        nom: "Sortie et transfert — la visite rapide",
+   402→        duree: "5 min",
+   403→        corps:
+   404→          "Débriefez en une question : « Qu'est-ce qui, dans ce lieu, a le plus compté ? » La réponse donne l'élément d'ancrage — souvent un détail minuscule : la température d'un plaid, un bruit d'eau.<br><br>Entraînez la version courte, utilisable dans la vraie vie : yeux ouverts ou mi-clos, 2 minutes, trois détails sensoriels seulement + une expiration longue. Faites faire une visite rapide maintenant, chronométrée : « Deux minutes suffisent. Le lieu complet, c'est pour la maison ; la visite rapide, c'est pour la salle d'attente, le transport, la nuit. »<br><br>Cette compagnie intérieure n'a pas vocation à remplacer le social — elle le rend supportable à préparer. Posez la phrase : « Le centre n'est pas un substitut du cercle. Il est ce qui rend le cercle moins angoissant à approcher. »",
+   405→      },
+   406→      {
+   407→        nom: "Le plan social — une personne, un créneau, un geste",
+   408→        duree: "12 min",
+   409→        corps:
+   410→          "Choisissez UNE personne de la liste d'ouverture — la plus accessible, pas la plus idéale. Un créneau exact cette semaine : jour, heure, durée courte (30 minutes maximum au début). Un geste unique : un message de trois lignes, un appel de dix minutes, un café sans enjeu.<br><br>Écrivez les trois éléments, puis rédigez la première phrase du message à voix haute avec le participant — simple et sans justification : « Ça fait un moment. Je pensais à toi. Un café la semaine prochaine ? » Anticipez l'obstacle central — la peur du rejet — par le souffle : 4-6 avant l'envoi, pas après la réponse.<br><br>Règle de déception, écrite d'avance : si la réponse tarde ou est tiède, le plan ne s'annule pas — on choisit la personne suivante de la liste. Le rejet d'une personne n'est pas le verdict du cercle entier.",
+   411→      },
+   412→      {
+   413→        nom: "Clôture — le centre et le cercle",
+   414→        duree: "6 min",
+   415→        corps:
+   416→          "Reprenez les deux chantiers d'ouverture : la compagnie intérieure est installée (visite rapide deux fois par jour, matin et soir, 2 minutes) et le plan social est daté (personne, créneau, geste — déjà écrits).<br><br>Prescription de la semaine : les deux visites rapides quotidiennes, l'envoi du geste au créneau fixé, et — détail décisif — aucune analyse du résultat le soir même : « Le soir de l'envoi, on note le fait. On ne note pas la question spiralée. »<br><br>Fixez le rendez-vous suivant et rappelez le signal d'alerte : si le repli s'approfondit, si la liste se vide de toute personne envisageable, si une tristesse constante s'installe — contact avant de poursuivre, orientation thérapeutique si nécessaire.",
+   417→      },
+   418→    ],
+   419→  },
+   420→  {
+   421→    id: "AE",
+   422→    nom: "Addictions — Retrouver sa Source Interne",
+   423→    famille: "clinique",
+   424→    verset: "",
+   425→    duree: "40' + 40 jours",
+   426→    consigne:
+   427→      "La fausse source apaise trois minutes et facture trois semaines. La source interne — valeurs, liens, capacités prouvées — demande de l'entraînement et rend tout. Substitution à l'heure des rituels perdus, plan 40 jours posé en séance. Accompagnement médical toujours requis.",
+   428→    objectif:
+   429→      "Distinguer la fausse source (soulagement immédiat, coût différé) de la source interne (valeurs, liens, capacités déjà prouvées), et poser un plan de substitution concret à l'heure des rituels perdus, cadré sur 40 jours.",
+   430→    materiel:
+   431→      "Pièce calme · carnet · stylo · fiche imprimée du plan 40 jours · l'heure-type de la journée notée en amont (l'heure où la conduite prenait place)",
+   432→    securite:
+   433→      "ACCOMPAGNEMENT MÉDICAL TOUJOURS REQUIS — le sevrage non supervisé est dangereux, potentiellement mortel pour l'alcool et les benzodiazépines (convulsions, delirium). Ce protocole accompagne un suivi addictologique ; il ne le remplace JAMAIS. Aucune négociation de réduction de dose en séance : cela relève du médecin. Rechute = donnée clinique, pas échec moral : on la note, on la reprend en séance suivante, sans honte. Jamais de promesse d'arrêt définitif.",
+   434→    publicCible: "universel",
+   435→    trancheAge: "Adultes",
+   436→    paire: "I",
+   437→    deroule: [
+   438→      {
+   439→        nom: "Accueil — l'état du suivi et du corps",
+   440→        duree: "7 min",
+   441→        corps:
+   442→          "Commencez par le suivi, pas par la conduite : « Qui vous suit médicalement ? Depuis quand ? Dernier contact ? » Si aucun suivi n'existe et que la substance comporte un risque de sevrage physique (alcool, benzodiazépines, opioïdes), la séance s'arrête ici à l'orientation : c'est la décision de la séance, pas une parenthèse.<br><br>Sinon, relevez l'état de la semaine : intensité maximale de l'envie (0-10), nombre d'épisodes, ce qui a tenu quand ça a tenu. Sans moralisation : « Les chiffres de cette page sont des instruments, pas des notes. »<br><br>Cadre : « Aujourd'hui, on regarde ce que la fausse source fournissait — et ce que votre source interne peut fournir à la place. On pose aussi un plan de 40 jours. »",
+   443→      },
+   444→      {
+   445→        nom: "La fausse source — le bilan honnête",
+   446→        duree: "8 min",
+   447→        corps:
+   448→          "Deux colonnes au carnet, sur la conduite elle-même : <strong>ce qu'elle a apporté</strong> — en 3 minutes : détente, oubli, sommeil, courage social, vide moins vide. Laissez tout écrire sans censure : l'honnêteté est la condition du travail. <strong>Ce qu'elle a coûté</strong> — en 3 semaines : sommeil, argent, liens, estime, mémoire, liberté.<br><br>Lisez les deux colonnes à voix haute, l'une après l'autre, et nommez la mécanique : « Ce n'était pas de la faiblesse. C'était un analgésique — efficace trois minutes, qui facture à des taux usuriers. Vous n'êtes pas le problème : le deal l'est. »<br><br>Interdiction de transformer la colonne de droite en tribunal : on inventorie des coûts, on ne juge pas une personne. La colonne reste au carnet — elle servira de repère au moment des envies fortes.",
+   449→      },
+   450→      {
+   451→        nom: "La source interne — inventaire",
+   452→        duree: "10 min",
+   453→        corps:
+   454→          "Trois rubriques, écrites en détail : <strong>valeurs</strong> — ce qui compte assez pour déplacer une journée (être digne de confiance pour ses enfants, être présent, créer, soigner) ; <strong>liens</strong> — les personnes qui comptent encore : une seule suffit, nommée, avec la nature du lien ; <strong>capacités prouvées</strong> — une période où le participant a tenu (un mois propre, une année sans, une épreuve traversée) : la preuve existe, elle est datable.<br><br>Reliez l'inventaire au diagnostic : « La fausse source est externe : il faut l'acheter, la cacher, la renouveler. La source interne est dans cette page — rien à acheter, personne à tromper, impossible à confisquer. Mais elle exige de l'entraînement : c'est l'objet du plan. »<br><br>Faites garder cette page ouverte jusqu'à la fin de la séance : elle est le cœur du protocole.",
+   455→      },
+   456→      {
+   457→        nom: "La substitution à l'heure des rituels perdus",
+   458→        duree: "8 min",
+   459→        corps:
+   460→          "Identifiez l'heure précise du rituel perdu : le verre de 19 h, la cigarette du balcon de 22 h, le scroll de 1 h du matin. L'addiction est aussi une architecture d'horaire : c'est cette architecture qu'on reconstruit.<br><br>Concevez la séquence de substitution pour CETTE heure exacte, corps d'abord puis sens : <strong>corps</strong> — une marche de 10 minutes, une douche, un breuvage chaud dans une tasse dédiée ; <strong>sens</strong> — cinq minutes d'écriture dans le carnet, un message à la personne nommée en rubrique « liens », cinq lignes de musique aimée.<br><br>Répétez la séquence mentalement avec le participant : « 19 h sonne. Le corps demande l'ancien rituel. Vous enchaînez la séquence — pas pour oublier l'envie : pour la traverser occupé. L'envie culmine en 10-15 minutes et redescend seule. » La séquence s'écrit dans le carnet, horaire en tête de page.",
+   461→      },
+   462→      {
+   463→        nom: "Le plan 40 jours",
+   464→        duree: "5 min",
+   465→        corps:
+   466→          "Sortez la fiche imprimée et remplissez-la ensemble : date de départ = demain ; chaque jour, deux cases seulement — <strong>séquence de substitution faite : oui/non</strong> et <strong>envie maximale du jour : /10</strong> ; un mot d'honnêteté en marge si besoin.<br><br>Trois règles écrites en tête de fiche : la fiche se remplit même les mauvais jours — surtout les mauvais jours ; une rechute se NOTE, ne se cache pas, et n'annule pas le comptage de la séquence ; le rendez-vous hebdomadaire de contrôle est fixé maintenant, jour et heure, avec le praticien et/ou le médecin.<br><br>« Quarante jours, c'est assez long pour que la source interne commence à couler, assez court pour être tenu. On ne demande pas la perfection : on demande les deux cases. »",
+   467→      },
+   468→      {
+   469→        nom: "Clôture",
+   470→        duree: "2 min",
+   471→        corps:
+   472→          "Reprenez l'échelle d'envie de la semaine : le chiffre reste le chiffre — ce qui a changé, c'est le plan qui existe. Faites noter une ligne d'engagement au carnet, écrite par le participant : « Pendant 40 jours, à 19 h, je fais la séquence. »<br><br>Rappelez les deux vigilances en une phrase chacune : suivi médical incontournable — tout symptôme physique entre deux rendez-vous (tremblements, sueurs, confusion) = appel médical immédiat ; rechute notée = reprise sans honte.<br><br>Fixez le prochain rendez-vous et terminez sur la page de la source interne, encore ouverte : « Tout ce qui est sur cette page est à vous. Personne ne peut vous le confisquer. »",
+   473→      },
+   474→    ],
+   475→  },
+   476→  {
+   477→    id: "AF",
+   478→    nom: "Burnout — Raviver le Feu Juste",
+   479→    famille: "clinique",
+   480→    verset: "",
+   481→    duree: "40'",
+   482→    consigne:
+   483→      "Le repos légitimé : un arrêt prescrit est une prescription, pas une démission. Inventaire d'énergie en quatre zones, puis UNE limite posée cette semaine — pas dix.",
+   484→    objectif:
+   485→      "Légitimer le repos comme acte de reconstruction (pas comme échec), cartographier l'énergie sur quatre zones et poser une seule limite ferme et datée pour la semaine qui vient.",
+   486→    materiel:
+   487→      "Pièce calme · chaise confortable · carnet · stylo · grille d'inventaire des 4 zones (corps / émotions / liens / sens) en fiche",
+   488→    securite:
+   489→      "Symptômes physiques persistants (douleurs thoraciques, perte de poids, troubles du sommeil majeurs) ou idées noires : orientation médicale d'abord — le burnout avéré est un diagnostic médical et l'arrêt de travail relève du médecin. Ne jamais pousser au « retour d'efficacité » rapide : la rechute est la complication la plus fréquente des retours précipités. UNE seule limite par semaine — en poser dix d'un coup garantit leur effondrement. Aucune promesse de récupération complète : la reconstruction se mesure en semaines, pas en séances.",
+   490→    publicCible: "universel",
+   491→    trancheAge: "Adultes",
+   492→    paire: "J",
+   493→    deroule: [
+   494→      {
+   495→        nom: "Accueil — l'état du feu",
+   496→        duree: "6 min",
+   497→        corps:
+   498→          "Reconstituez l'arrivée à l'épuisement sans chercher de coupable : « Racontez les trois derniers mois en faits — charge, horaires, sommeil, ce que le corps a dit et quand il l'a dit. » Le corps est témoin, pas accusé.<br><br>Mesurez l'énergie sur 0-10 (énergie physique et psychique, pas humeur) et notez-le — repère de fin de séance. Demandez la première sensation du matin au réveil : c'est souvent là que l'épuisement se déclare le plus honnêtement.<br><br>Cadre de la séance : « Aujourd'hui, trois choses : légitimer le repos, mesurer ce qui s'est éteint et où, et poser UNE limite. Une seule. »",
+   499→      },
+   500→      {
+   501→        nom: "Le repos légitimé",
+   502→        duree: "8 min",
+   503→        corps:
+   504→          "Travaillez frontalement la culpabilité du repos — c'est le verrou principal du burnout. Démontez la croyance en trois temps : « Le muscle ne grossit pas à l'entraînement : il grossit entre les séances. Le repos n'interrompt pas la reconstruction — il EST la reconstruction. » ; « Un arrêt prescrit est une prescription. La prendre au sérieux, c'est suivre un traitement — la contourner, c'est le saboter. » ; « Vous ne devez pas votre valeur à votre débit. »<br><br>Faites écrire la phrase qui résonne le plus, en grosses lettres, première page du carnet. Demandez où cette légitimation se heurte encore : l'entourage, un supérieur, une voix interne — nommez-le sans le résoudre tout de suite.<br><br>Si un arrêt de travail est en cours : vérifiez qu'il est respecté à la lettre. Si non, c'est la première limite à poser — voir la phase suivante.",
+   505→      },
+   506→      {
+   507→        nom: "Inventaire d'énergie — quatre zones",
+   508→        duree: "12 min",
+   509→        corps:
+   510→          "Grille en quatre zones, chacune notée 0-10 puis commentée d'une phrase : <strong>corps</strong> — sommeil réel, douleurs, énergie au lever ; <strong>émotions</strong> — irritabilité, aplatissement, décharges ; <strong>liens</strong> — quelles relations nourrissent, quelles relations prélèvent (nommez-les) ; <strong>sens</strong> — ce qui avait du sens dans le travail avant, ce qui en reste, ce qui a été dénaturé.<br><br>Lisez la grille traversée : chez la plupart des burnouts, le corps est à sec et le sens s'est éteint AVANT les liens — faites repérer la chronologie de l'extinction. « On ne rallume pas un feu en jetant du bois sur toutes les zones d'un coup : on identifie d'abord ce qui s'est éteint en premier. »<br><br>Cette grille est répétée chaque semaine : c'est le tableau de bord du réveil, pas un diagnostic.",
+   511→      },
+   512→      {
+   513→        nom: "UNE limite posée",
+   514→        duree: "9 min",
+   515→        corps:
+   516→          "Choisissez UNE limite pour la semaine — la plus petite qui change une équation : notifications professionnelles coupées après 19 h ; un soir sans écran ; une tâche déléguée nommément ; un créneau de repos inscrit et non négociable. Si un arrêt de travail est en cours, la limite est souvent : ne plus consulter la messagerie du tout.<br><br>Rédigez la phrase exacte à dire et à qui : « À partir de lundi, je consulte la messagerie jusqu'à 18 h. Après, ça attend le lendemain. » Anticipez la résistance prévisible (insistance, urgence fabriquée) et la réponse en une phrase — répétée, calme, sans justification longue.<br><br>Faites répéter la phrase à voix haute deux fois, debout si possible. Écrivez : limite, destinataire, jour de mise en œuvre, phrase dite.",
+   517→      },
+   518→      {
+   519→        nom: "Clôture — le feu juste",
+   520→        duree: "5 min",
+   521→        corps:
+   522→          "Reprenez l'échelle d'énergie d'ouverture : comparez sans exiger de hausse — la séance ne recharge pas, elle réoriente. « Le feu juste n'est pas l'ancien brasier : il chauffe sans consumer. Il se règle semaine après semaine. »<br><br>Prescription de la semaine : la limite posée (phrase dite, jour tenu) et la grille des 4 zones remplie chaque dimanche soir, 5 minutes. Rien d'autre — la surcharge de résolutions est le réflexe même du burnout : refusez-la explicitement.<br><br>Fixez le rendez-vous suivant et rappelez le signal d'alerte : idées noires, symptômes physiques persistants, envie de reprendre « pour en finir » — contact avant de poursuivre, avis médical si nécessaire.",
+   523→      },
+   524→    ],
+   525→  },
+   526→  {
+   527→    id: "AG",
+   528→    nom: "Culpabilité — Réparer et se Libérer",
+   529→    famille: "clinique",
+   530→    verset: "",
+   531→    duree: "40'",
+   532→    consigne:
+   533→      "La culpabilité utile se convertit en trois actes : le regret exact, l'arrêt réel, la réparation concrète. Le reste est rumination — elle ne répare rien, elle facture tout.",
+   534→    objectif:
+   535→      "Convertir la culpabilité en réparation concrète par trois actes précis (regret exact, arrêt, réparation), et distinguer la responsabilité utile — qui agit et solde — de la rumination, qui refacture sans jamais libérer.",
+   536→    materiel:
+   537→      "Pièce calme · carnet · stylo · papier à lettre ou carte pour la lettre de réparation",
+   538→    securite:
+   539→      "Si la culpabilité porte sur une victimisation subie (abus, violence : le participant se culpabilise d'avoir subi), NE PAS engager de « réparation » — la responsabilité est entièrement celle de l'auteur : orientation thérapeutique spécialisée. Rumination intrusive persistante, auto-punitions ou pensées d'auto-agression : orientation. La personne lésée peut refuser la réparation : le refus n'annule ni l'acte ni la libération ; jamais de confrontation imposée. Aucune promesse que la culpabilité disparaît : elle se convertit en actes, elle ne s'efface pas.",
+   540→    publicCible: "universel",
+   541→    trancheAge: "Adultes",
+   542→    paire: "K",
+   543→    deroule: [
+   544→      {
+   545→        nom: "Accueil — nommer la dette",
+   546→        duree: "7 min",
+   547→        corps:
+   548→          "Choisissez UNE situation — la plus lourde ou la plus récente, au choix du participant, mais une seule : la pile entière ne se traite pas en une séance. Reconstituez en faits bruts, sans adjectifs : qui a été lésé, quoi exactement s'est passé, quand.<br><br>Relevez le niveau de culpabilité 0-10 et sa fréquence : combien de fois par semaine le film se rejoue. Ces chiffres sont le repère de fin de séance.<br><br>Vérification indispensable avant d'avancer : « Dans cette histoire, êtes-vous l'auteur du tort — ou celui qui l'a subi et qui se l'impute ? » Beaucoup de participants se culpabilisent de ce qu'ils ont SUBI. Si c'est le cas, stop : le protocole s'arrête, la responsabilité se réattribue intégralement à l'auteur — et l'orientation thérapeutique est la suite.",
+   549→      },
+   550→      {
+   551→        nom: "Acte 1 — le regret exact",
+   552→        duree: "8 min",
+   553→        corps:
+   554→          "La rumination parle en essence : « je suis nul », « je suis quelqu'un de mauvais ». Le regret exact parle en faits : « j'ai fait ceci, cela a eu cet effet. »<br><br>Faites écrire la phrase en deux étapes : <strong>le geste précis</strong> — pas « j'ai été mauvais », mais « ce soir-là, j'ai dit devant tous que son travail était médiocre » ; <strong>l'effet réel</strong> — sur la personne nommée, tel qu'il peut être raisonnablement établi (pas inventé au pire). « Je regrette précisément d'avoir…, et cela a eu pour effet… »<br><br>Relisez la phrase à voix haute une fois. Souvent, la douleur descend d'un cran : le flou fait payer plus cher que le fait. « La culpabilité en essence est une prison sans porte. Le regret exact a une porte : il décrit un acte — et un acte se répare. »",
+   555→      },
+   556→      {
+   557→        nom: "Acte 2 — l'arrêt réel",
+   558→        duree: "7 min",
+   559→        corps:
+   560→          "Question frontale, sans détour : « Ce comportement, aujourd'hui : arrêté ou pas encore ? » Si le tort peut encore se produire, l'arrêt précède toute réparation — réparer en cours de dommages n'est pas réparer.<br><br>Si l'arrêt est fait : datez-le par écrit — « arrêté depuis… » — et nommez ce qui a permis l'arrêt. La date compte : elle transforme « je suis » en « j'ai fait, puis j'ai cessé ».<br><br>Si l'arrêt n'est pas fait : c'est l'acte de la semaine, avant toute lettre. Définissez concrètement ce que « arrêté » veut dire, observable : « je ne relaie plus les moqueries, même en plaisantant », avec la situation à risque prévue et la parade écrite. « Un arrêt daté vaut mille remords. Un remords sans arrêt est la rumination qui s'ignore. »",
+   561→      },
+   562→      {
+   563→        nom: "Acte 3 — la réparation : lettre ou geste",
+   564→        duree: "12 min",
+   565→        corps:
+   566→          "Choisissez le format de réparation : une <strong>lettre</strong> (5 à 10 lignes) ou un <strong>geste</strong> concret, proportionné au tort et acceptable par la personne lésée — pas par la culpabilité du participant.<br><br>Structure imposée de la lettre, trois paragraphes : le regret exact (repris de l'acte 1) ; l'arrêt daté (repris de l'acte 2) ; la proposition de réparation — précise, offrable, refusable. <strong>Interdits écrits en marge :</strong> aucun paragraphe d'auto-flagellation (« je suis un monstre »), aucune demande de pardon — « La lettre ne demande rien. Elle n'achète pas d'absolution : elle paie ce qui peut se payer. »<br><br>Rédaction en séance, 8 minutes ; lecture silencieuse ou d'une ligne à voix haute, au choix du participant. La lettre part ou non cette semaine — le participant décide du moment ; le geste, lui, se programme avec jour et heure si choisi.",
+   567→      },
+   568→      {
+   569→        nom: "Responsabilité utile contre rumination",
+   570→        duree: "6 min",
+   571→        corps:
+   572→          "Tracez la frontière en deux colonnes orales : <strong>rumination</strong> — le film se rejoue sans conclusion nouvelle, l'auto-punition remplace l'action, la culpabilité monte au lieu de descendre ; <strong>responsabilité utile</strong> — elle a produit trois actes datés (regret écrit, arrêt daté, réparation programmée) et elle s'arrête là où son travail s'arrête.<br><br>Comparez les chiffres d'ouverture et de fin : la culpabilité descend rarement à zéro — et elle n'a pas à : « Une culpabilité à zéro pour un tort réel serait un mensonge. La différence, c'est qu'elle ne gouverne plus : elle informe. Elle reviendra comme un signal — il sera entendu, il ne prescrira plus rien. »<br><br>Prescription : relire la lettre ou faire le geste au jour choisi ; si le film se rejoue sans conclusion, une seule réponse écrite — « les trois actes sont faits ; le dossier se rouvrira seulement si un nouveau fait apparaît. » Fixez le rendez-vous suivant.",
+   573→      },
+   574→    ],
+   575→  },
+   576→];
+   577→
