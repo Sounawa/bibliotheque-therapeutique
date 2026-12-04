@@ -161,7 +161,9 @@ export const usePlayer = create<PlayerState>((set, get) => ({
   truncated: false,
   open: (episodeId, title, scriptHtml) => {
     const all = scriptToChunks(scriptHtml);
-    set({ episodeId, title, chunks: all.slice(0, 40), truncated: all.length > 40, current: 0, playing: true, loading: true, error: null });
+    // Cap de sécurité très haut (200 chunks ≈ 3h de lecture) : aucun épisode
+    // réel ne l'atteint, et le lecteur affiche un avertissement si atteint.
+    set({ episodeId, title, chunks: all.slice(0, 200), truncated: all.length > 200, current: 0, playing: true, loading: true, error: null });
   },
   close: () => set({ episodeId: null, title: "", chunks: [], current: 0, playing: false, loading: false, error: null, truncated: false }),
   play: () => set({ playing: true, error: null }),

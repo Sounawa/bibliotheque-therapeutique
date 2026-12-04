@@ -9,6 +9,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { fetchJson, type Chapitre, type Livre as LivreT } from "@/lib/api";
 import { useNav, useVoie } from "@/lib/store";
 import { Prose, InlineHtml, stripInline } from "@/components/librairie/prose";
+import { QueryError } from "@/components/librairie/query-retry";
 import { cn } from "@/lib/utils";
 
 /** Abonnement vide — utilisé avec useSyncExternalStore pour détecter le montage (garde d'hydratation). */
@@ -153,7 +154,7 @@ function BookOpenIcon() {
 type VoieL = "musulman" | "universel";
 
 function LivresTab() {
-  const { data, isLoading } = useQuery({ queryKey: ["livres"], queryFn: fetchJson.livres });
+  const { data, isLoading, isError, refetch } = useQuery({ queryKey: ["livres"], queryFn: fetchJson.livres });
   const [openId, setOpenId] = useState<number | null>(null);
   // Voie globale persistée — garde d'hydratation : useSyncExternalStore rend la voie par défaut
   // côté serveur ET pendant l'hydratation, puis bascule sur la valeur réelle du store après montage.
@@ -183,6 +184,7 @@ function LivresTab() {
     return () => cancelAnimationFrame(raf);
   }, [viewOpenId, data, setVoie]);
 
+  if (isError && !data) return <div className="pt-6"><QueryError onRetry={() => refetch()} label="la bibliothèque" /></div>;
   if (isLoading) return <div className="space-y-3 pt-6">{Array.from({ length: 5 }).map((_, i) => <Skeleton key={i} className="h-20 rounded-xl" />)}</div>;
   if (open) return <LivreReader livre={open} onClose={() => setOpenId(null)} />;
 
@@ -281,7 +283,7 @@ function LivresTab() {
 /* ─── Les 27 maladies ────────────────────────────────────────── */
 
 function MaladiesTab() {
-  const { data, isLoading } = useQuery({ queryKey: ["maladies"], queryFn: fetchJson.maladies });
+  const { data, isLoading, isError, refetch } = useQuery({ queryKey: ["maladies"], queryFn: fetchJson.maladies });
   // Ouverture depuis la recherche : view.openId = "m-<id>" → repère la fiche et l'amène à l'écran
   const viewOpenId = useNav((s) => (s.view.name === "bibliotheque" ? s.view.openId ?? null : null));
   const [highlightId, setHighlightId] = useState<number | null>(null);
@@ -306,6 +308,7 @@ function MaladiesTab() {
     };
   }, [viewOpenId, data]);
 
+  if (isError && !data) return <div className="pt-6"><QueryError onRetry={() => refetch()} label="les maladies du cœur" /></div>;
   if (isLoading) return <div className="space-y-3 pt-6">{Array.from({ length: 6 }).map((_, i) => <Skeleton key={i} className="h-24 rounded-xl" />)}</div>;
   const cats = [...new Set((data ?? []).map((m) => m.categorie))];
   return (
@@ -367,7 +370,7 @@ function SeancesTab() {
   const mounted = useSyncExternalStore(emptySubscribe, () => true, () => false);
   const voie = mounted ? voieStore : "musulman";
   const navigate = useNav((s) => s.navigate);
-  const { data, isLoading } = useQuery({ queryKey: ["seances"], queryFn: fetchJson.seances });
+  const { data, isLoading, isError, refetch } = useQuery({ queryKey: ["seances"], queryFn: fetchJson.seances });
 
   // Au montage depuis la recherche : view.openId = "s-<id de séance>" → ouvre l'accordéon
   // correspondant (l'accordéon est indexé par num et par voie, on aligne donc les deux).
@@ -386,6 +389,7 @@ function SeancesTab() {
     return () => cancelAnimationFrame(raf);
   }, [viewOpenId, data, setVoie]);
 
+  if (isError && !data) return <div className="pt-6"><QueryError onRetry={() => refetch()} label="les séances" /></div>;
   if (isLoading) return <div className="space-y-3 pt-6">{Array.from({ length: 4 }).map((_, i) => <Skeleton key={i} className="h-16 rounded-xl" />)}</div>;
 
   const seances = (data ?? []).filter((s) => s.voie === voie);

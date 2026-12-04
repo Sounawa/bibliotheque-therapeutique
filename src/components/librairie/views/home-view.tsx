@@ -9,6 +9,7 @@ import { useNav } from "@/lib/store";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
+import { QueryError } from "@/components/librairie/query-retry";
 import { PRODUCTS, formatNumber } from "@/components/librairie/meta";
 
 const PARCOURS = [
@@ -55,10 +56,15 @@ const PARCOURS = [
 
 export function HomeView() {
   const navigate = useNav((s) => s.navigate);
-  const { data, isLoading } = useQuery({ queryKey: ["bootstrap"], queryFn: fetchJson.bootstrap });
+  const { data, isLoading, isError, refetch } = useQuery({ queryKey: ["bootstrap"], queryFn: fetchJson.bootstrap });
 
   return (
     <div className="fade-up">
+      {isError && !data && (
+        <div className="mx-auto max-w-3xl px-5 pt-8">
+          <QueryError onRetry={() => refetch()} label="les données de la bibliothèque" />
+        </div>
+      )}
       {/* ─── Hero ─────────────────────────────────────────────── */}
       <section className="relative overflow-hidden border-b border-border">
         <div className="absolute inset-0">
