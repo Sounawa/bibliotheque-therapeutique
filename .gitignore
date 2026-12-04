@@ -52,3 +52,9 @@ prompt
 server.log
 # Skills directory
 /skills/
+
+# artefacts de travail (hors projet)
+/tool-results/
+/upload/
+/download/
+/public/tts-cache/
