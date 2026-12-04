@@ -18,6 +18,7 @@ import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Prose } from "@/components/librairie/prose";
 import { fetchJson } from "@/lib/api";
+import { QueryError } from "@/components/librairie/query-retry";
 import type { Protocole } from "@/lib/api";
 import { useNav } from "@/lib/store";
 import { cn } from "@/lib/utils";
@@ -70,7 +71,7 @@ export function ProtocolesView() {
   const [famille, setFamille] = useState<Famille>("all");
   const [openId, setOpenId] = useState<string | null>(null);
   const [lastNavId, setLastNavId] = useState<string | null>(null);
-  const { data, isLoading } = useQuery({ queryKey: ["protocoles"], queryFn: fetchJson.protocoles });
+  const { data, isLoading, isError, refetch } = useQuery({ queryKey: ["protocoles"], queryFn: fetchJson.protocoles });
 
   // Ouverture directe depuis l'aiguillage (view.openId) — dérivation pendant le rendu
   if (viewOpenId && viewOpenId !== lastNavId && data?.some((p) => p.id === viewOpenId)) {
@@ -159,13 +160,14 @@ export function ProtocolesView() {
         ))}
       </div>
 
-      {isLoading ? (
+      {isError && <QueryError onRetry={() => refetch()} label="les protocoles" />}
+      {!isError && isLoading ? (
         <div className="mt-6 space-y-3">
           {Array.from({ length: 6 }).map((_, i) => (
             <Skeleton key={i} className="h-32 rounded-xl" />
           ))}
         </div>
-      ) : (
+      ) : !isError && (
         <div className="mt-6 space-y-3">
           {filtered.map((p) => {
             const voie = voieOf(p);

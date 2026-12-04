@@ -165,6 +165,8 @@ model Livre {
   titre  String
   resume String
   statut String
+  /** JSON: Chapitre[] { titre, html } — contenu intégral lisible en ligne */
+  chapitres String @default("[]")
   search String
 }
 
@@ -198,5 +200,9 @@ model Seance {
   titre String
   arabe String
   html  String
+  /** musulman | universel — la voie pédagogique de la séance */
+  voie  String @default("musulman")
+  /** id de la séance jumelle dans l'autre voie */
+  paire Int?
   search String
 }

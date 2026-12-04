@@ -20,6 +20,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
 import { Prose } from "@/components/librairie/prose";
+import { MdView } from "@/components/librairie/md-view";
 import { ProjectionOverlay } from "@/components/librairie/projection-overlay";
 import { PILLAR_META, VOIE_META } from "@/components/librairie/views/masterclasses-view";
 import { MCDeckData, buildDeck, renderSlideSvg, slideFilename, deckTotalLabel } from "@/lib/mc-slides";
@@ -62,6 +63,7 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
   const [openIdx, setOpenIdx] = useState<number | null>(0);
   const [projAt, setProjAt] = useState<number | null>(null);
   const [zipping, setZipping] = useState(false);
+  const [kitTab, setKitTab] = useState<"guide" | "livret" | "logistique">("guide");
 
   const meta = PILLAR_META[data.pillar] ?? { label: data.pillar, cls: "border-border text-muted-foreground" };
   const vMeta = VOIE_META[data.voie] ?? VOIE_META.musulman;
@@ -491,44 +493,69 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
       {/* ─── Kit animateur ────────────────────────────────── */}
       <section className="mt-10" aria-label="Kit animateur">
         <h2 className="font-titre text-xl sm:text-2xl font-semibold text-[#d9b356] flex items-center gap-2">
-          <Package className="h-5 w-5" aria-hidden /> Kit animateur — tout est prêt
+          <Package className="h-5 w-5" aria-hidden /> Kit animateur — tout est prêt, lisible ici même
         </h2>
         <p className="text-sm text-muted-foreground mt-1.5">
-          Quatre documents générés depuis le programme : vous arrivez préparé, sans rien concevoir vous-même.
+          Rien n&apos;est caché dans un fichier : le guide complet, le livret et la logistique se lisent ci-dessous, en ligne.
+          Le zip sert uniquement à emporter la version imprimable.
         </p>
-        <div className="mt-5 grid gap-3 sm:grid-cols-2">
+
+        <div className="mt-5 rounded-xl border border-border bg-card/50 overflow-hidden">
+          <div className="flex gap-1 px-3 pt-3 border-b border-border/60 flex-wrap" role="tablist" aria-label="Lire le kit animateur">
+            {([
+              { key: "guide", label: "Guide de l'animateur", icon: ListChecks },
+              { key: "livret", label: "Livret du participant", icon: FileText },
+              { key: "logistique", label: "Fiche logistique", icon: MapPin },
+            ] as const).map((t) => (
+              <button
+                key={t.key}
+                role="tab"
+                aria-selected={kitTab === t.key}
+                onClick={() => setKitTab(t.key)}
+                className={cn(
+                  "inline-flex items-center gap-1.5 rounded-t-lg px-3.5 py-2 text-xs font-semibold transition-colors border-b-2",
+                  kitTab === t.key
+                    ? "border-[#c9a227] text-[#d9b356] bg-[#c9a227]/8"
+                    : "border-transparent text-muted-foreground hover:text-foreground"
+                )}
+              >
+                <t.icon className="h-3.5 w-3.5" aria-hidden /> {t.label}
+              </button>
+            ))}
+          </div>
+          <div className="max-h-[520px] overflow-y-auto px-5 sm:px-7 py-5 kit-scroll">
+            {kitTab === "guide" && <MdView md={guideAnimateur(mcDeck)} />}
+            {kitTab === "livret" && <MdView md={livretParticipant(mcDeck)} />}
+            {kitTab === "logistique" && <MdView md={ficheLogistique(mcDeck)} />}
+          </div>
+        </div>
+
+        <div className="mt-4 grid gap-3 sm:grid-cols-2">
           {[
             {
-              icon: ListChecks,
-              name: "Guide de l'animateur",
-              desc: "Script complet bloc par bloc : objectifs, ce que vous dites, transitions, gestion des pratiques et des pauses.",
-            },
-            {
-              icon: FileText,
-              name: "Livret du participant",
-              desc: "À imprimer pour chaque inscrit : programme, objectifs par bloc, pages de notes, engagements de fin de session.",
-            },
-            {
-              icon: MapPin,
-              name: "Fiche logistique",
-              desc: "Matériel de projection, disposition de la salle, timing des pauses, checklist J-7 → H-0, variante visio.",
+              icon: Download,
+              name: "Tout emporter (.zip)",
+              desc: `${deck.length} slides SVG + les 3 documents ci-dessus en fichiers séparés — prêts à imprimer ou projeter hors ligne.`,
             },
             {
               icon: MonitorPlay,
-              name: "Deck de projection",
-              desc: `${deck.length} slides HD + notes de l'animateur intégrées au mode projection (touche N).`,
+              name: "Mode projection",
+              desc: `${deck.length} slides HD avec notes de l'animateur intégrées (touche N), plein écran, flèches pour avancer.`,
             },
-          ].map((k) => (
-            <div key={k.name} className="flex gap-3 rounded-xl border border-border bg-card/50 p-4">
-              <span className="mt-0.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[#c9a227]/50 bg-[#c9a227]/10">
-                <k.icon className="h-4 w-4 text-[#d9b356]" aria-hidden />
-              </span>
-              <div className="min-w-0">
-                <p className="text-sm font-semibold">{k.name}</p>
-                <p className="text-xs text-muted-foreground leading-relaxed mt-1">{k.desc}</p>
+          ].map((k) => {
+            const Icon = k.icon;
+            return (
+              <div key={k.name} className="flex gap-3 rounded-xl border border-border bg-card/50 p-4">
+                <span className="mt-0.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[#c9a227]/50 bg-[#c9a227]/10">
+                  <Icon className="h-4 w-4 text-[#d9b356]" aria-hidden />
+                </span>
+                <div className="min-w-0">
+                  <p className="text-sm font-semibold">{k.name}</p>
+                  <p className="text-xs text-muted-foreground leading-relaxed mt-1">{k.desc}</p>
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
         <button
           onClick={downloadZip}

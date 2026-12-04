@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
 import { fetchJson, type Carte } from "@/lib/api";
+import { QueryError } from "@/components/librairie/query-retry";
 import { useQuery } from "@tanstack/react-query";
 import { useNav } from "@/lib/store";
 import { TREE } from "@/lib/cartographie-tree";
@@ -211,7 +212,7 @@ export function CartographieView() {
   const [cat, setCat] = useState<string>("all");
   const [q, setQ] = useState("");
   const [selected, setSelected] = useState<Carte | null>(null);
-  const { data, isLoading } = useQuery({ queryKey: ["cartes"], queryFn: fetchJson.cartes });
+  const { data, isLoading, isError, refetch } = useQuery({ queryKey: ["cartes"], queryFn: fetchJson.cartes });
 
   /** strip arabic diacritics for search */
   const normAr = (s: string) => s.replace(/[\u064B-\u065F\u0670\u0640]/g, "");
@@ -296,18 +297,19 @@ export function CartographieView() {
           ))}
         </div>
 
-        {isLoading ? (
+        {isError && <QueryError onRetry={() => refetch()} label="la cartographie" />}
+        {!isError && isLoading ? (
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 mt-5">
             {Array.from({ length: 9 }).map((_, i) => <Skeleton key={i} className="h-36 rounded-xl" />)}
           </div>
-        ) : (
+        ) : !isError && (
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 mt-5">
             {filtered.map((c) => (
               <CarteCard key={c.id} c={c} onOpen={setSelected} />
             ))}
           </div>
         )}
-        {!isLoading && filtered.length === 0 && (
+        {!isError && !isLoading && filtered.length === 0 && (
           <p className="text-sm text-muted-foreground py-10 text-center">Aucune carte ne correspond.</p>
         )}
       </div>

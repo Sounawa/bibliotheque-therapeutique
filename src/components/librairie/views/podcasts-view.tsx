@@ -5,6 +5,7 @@ import { useQuery } from "@tanstack/react-query";
 import { motion } from "framer-motion";
 import { ArrowRight, Mic2 } from "lucide-react";
 import { fetchJson } from "@/lib/api";
+import { QueryError } from "@/components/librairie/query-retry";
 import { useNav } from "@/lib/store";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
@@ -13,7 +14,7 @@ import { PRODUCTS } from "@/components/librairie/meta";
 
 export function PodcastsView() {
   const navigate = useNav((s) => s.navigate);
-  const { data, isLoading } = useQuery({ queryKey: ["bootstrap"], queryFn: fetchJson.bootstrap });
+  const { data, isLoading, isError, refetch } = useQuery({ queryKey: ["bootstrap"], queryFn: fetchJson.bootstrap });
 
   return (
     <div className="fade-up mx-auto max-w-6xl px-5 py-12">
@@ -27,8 +28,9 @@ export function PodcastsView() {
         doit être dit.
       </p>
 
+      {isError && <QueryError onRetry={() => refetch()} label="les podcasts" />}
       <div className="mt-8 grid gap-5 sm:grid-cols-2">
-        {isLoading
+        {!isError && isLoading
           ? Array.from({ length: 4 }).map((_, i) => <Skeleton key={i} className="h-44 rounded-2xl" />)
           : data?.shows.map((s, i) => {
               const prod = PRODUCTS[s.product];

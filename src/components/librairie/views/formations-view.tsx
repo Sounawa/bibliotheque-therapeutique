@@ -4,6 +4,7 @@ import { useQuery } from "@tanstack/react-query";
 import { motion } from "framer-motion";
 import { ArrowRight, GraduationCap } from "lucide-react";
 import { fetchJson } from "@/lib/api";
+import { QueryError } from "@/components/librairie/query-retry";
 import { useNav } from "@/lib/store";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
@@ -11,7 +12,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 
 export function FormationsView() {
   const navigate = useNav((s) => s.navigate);
-  const { data, isLoading } = useQuery({ queryKey: ["bootstrap"], queryFn: fetchJson.bootstrap });
+  const { data, isLoading, isError, refetch } = useQuery({ queryKey: ["bootstrap"], queryFn: fetchJson.bootstrap });
 
   return (
     <div className="fade-up mx-auto max-w-6xl px-5 py-12">
@@ -24,8 +25,9 @@ export function FormationsView() {
         enfants — chaque formation en trois niveaux avec jalons mesurés.
       </p>
 
+      {isError && <QueryError onRetry={() => refetch()} label="les formations" />}
       <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {isLoading
+        {!isError && isLoading
           ? Array.from({ length: 9 }).map((_, i) => <Skeleton key={i} className="h-40 rounded-xl" />)
           : data?.formations.map((f, i) => (
               <motion.div key={f.code} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: Math.min(i * 0.04, 0.3) }}>

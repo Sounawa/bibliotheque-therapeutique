@@ -6,6 +6,7 @@ import { useQuery } from "@tanstack/react-query";
 import { motion } from "framer-motion";
 import { ArrowRight, Clock, Repeat, Sparkles, Ticket } from "lucide-react";
 import { fetchJson } from "@/lib/api";
+import { QueryError } from "@/components/librairie/query-retry";
 import { useNav } from "@/lib/store";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
@@ -68,7 +69,7 @@ export function MasterclassesView() {
   const navigate = useNav((s) => s.navigate);
   const [voie, setVoie] = useState<"musulman" | "universel">("musulman");
   const [pillar, setPillar] = useState<string>("all");
-  const { data, isLoading } = useQuery({ queryKey: ["masterclasses"], queryFn: fetchJson.masterclasses });
+  const { data, isLoading, isError, refetch } = useQuery({ queryKey: ["masterclasses"], queryFn: fetchJson.masterclasses });
   const { data: boot } = useQuery({ queryKey: ["bootstrap"], queryFn: fetchJson.bootstrap });
 
   const list = data ?? [];
@@ -122,7 +123,7 @@ export function MasterclassesView() {
       <div className="mt-10 grid gap-4 md:grid-cols-2" role="tablist" aria-label="Choisir une voie">
         {(["musulman", "universel"] as const).map((v) => {
           const meta = VOIE_META[v];
-          const n = list.filter((m) => m.voie === v).length;
+          const n = isLoading && !list.length ? null : list.filter((m) => m.voie === v).length;
           const active = voie === v;
           return (
             <button
@@ -139,7 +140,7 @@ export function MasterclassesView() {
               <div className={cn("absolute inset-0 bg-gradient-to-r", meta.grad)} aria-hidden />
               <div className="relative p-6">
                 <p className="text-[10px] uppercase tracking-[0.24em] text-[#cbb98a]">
-                  {n} masterclass · parité complète
+                  {n === null ? "52 masterclass · parité complète" : `${n} masterclass · parité complète`}
                 </p>
                 <h2 className="font-titre text-xl sm:text-2xl font-semibold mt-1.5 text-[#f3ead3]">{meta.label}</h2>
                 <p className="text-xs sm:text-[13px] text-[#cfc7b4] mt-2 leading-relaxed max-w-md">{meta.desc}</p>
@@ -158,7 +159,7 @@ export function MasterclassesView() {
             pillar === "all" ? vMeta.cls : "border-border text-muted-foreground hover:text-foreground"
           )}
         >
-          Tout ({voieList.length})
+          Tout{!isLoading && voieList.length > 0 ? ` (${voieList.length})` : ""}
         </button>
         {pillars.map((p) => {
           const meta = PILLAR_META[p] ?? { label: p, cls: "border-border text-muted-foreground" };
@@ -239,7 +240,8 @@ export function MasterclassesView() {
             })}
       </div>
 
-      {!isLoading && filtered.length === 0 && (
+      {isError && <QueryError onRetry={() => refetch()} label="les masterclass" />}
+      {!isLoading && !isError && filtered.length === 0 && (
         <p className="text-sm text-muted-foreground mt-10 text-center">Aucune masterclass dans ce pilier.</p>
       )}
 

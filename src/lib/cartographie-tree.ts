@@ -106,7 +106,7 @@ export const TREE: Record<string, TreeNode> = {
   vague: {
     verdict: {
       titre: "Protocole ciblé — puis Qalb Salim",
-      text: "Pour les vagues (colère, anxiété, culpabilité, tristesse…), un protocole de séance ciblé existe dans la Bibliothèque — 7 jours de R1 ciblée, audit R2 le soir, puis Qalb Salim pour la racine à moyen terme. Pour envie, orgueil et honte : partez des cartes de la Cartographie ci-dessous, elles donnent le remède page par page.",
+      text: "Pour les vagues (colère, anxiété, culpabilité, tristesse…), un protocole de séance ciblé existe dans la Bibliothèque — 7 jours de R1 ciblée, audit R2 le soir, puis Qalb Salim pour la racine à moyen terme. Pour envie, orgueil et honte : les cartes de l'état de la Cartographie donnent le remède page par page.",
       comb: "Protocole ciblé (colère / anxiété / culpabilité / tristesse) + Qalb Salim (la séance correspondante)",
       garde:
         "Crise déclenchée plus de 3 fois dans la semaine : écrire la fiche-code, ne pas empiler les protocoles.",
@@ -115,6 +115,16 @@ export const TREE: Record<string, TreeNode> = {
         { label: "Colère — voie laïque : Le Mécanisme Sous le Volcan", view: { name: "protocoles", openId: "Y" } },
         { label: "Anxiété — voie musulmane : La Présence Apaisante", view: { name: "protocoles", openId: "B" } },
         { label: "Anxiété — voie laïque : La Résilience Par le Souffle", view: { name: "protocoles", openId: "W" } },
+        { label: "Peur — voie musulmane : Le Spectre", view: { name: "protocoles", openId: "G" } },
+        { label: "Peur — voie laïque : Descendre du Spectre", view: { name: "protocoles", openId: "AB" } },
+        { label: "Dépression — voie musulmane : L'Aube après la Nuit", view: { name: "protocoles", openId: "C" } },
+        { label: "Dépression — voie laïque : Reconstruire le Fil", view: { name: "protocoles", openId: "X" } },
+        { label: "Culpabilité — voie musulmane : Le Poids du Passé", view: { name: "protocoles", openId: "K" } },
+        { label: "Culpabilité — voie laïque : Réparer et se Libérer", view: { name: "protocoles", openId: "AG" } },
+        { label: "Estime — voie musulmane : La Juste Valeur", view: { name: "protocoles", openId: "E" } },
+        { label: "Estime — voie laïque : La Valeur Propre", view: { name: "protocoles", openId: "Z" } },
+        { label: "Solitude — voie musulmane : Le Retour à Soi", view: { name: "protocoles", openId: "H" } },
+        { label: "Solitude — voie laïque : Le Cercle et le Centre", view: { name: "protocoles", openId: "AC" } },
         {
           label: "Podcast Comptabilité du Cœur — R1 ciblée",
           view: { name: "podcast-show", slug: "comptabilite-podcast" },
@@ -133,7 +143,7 @@ export const TREE: Record<string, TreeNode> = {
   ecran: {
     verdict: {
       titre: "Madārij al-Qalb en porte — la Comptabilité en régime",
-      text: "La dérive d'écran est une histoire de porte : Madārij fait réhabiter les seuils (porte du foyer, porte du regard) — la Comptabilité tient le régime quotidien (R1 sur la première minute allumée, fenêtre fixe, mini-rituel de passage). Le podcast Madārij (22 épisodes, famille : parents, ados, initiation) est la porte douce si c'est la jeunesse.",
+      text: "La dérive d'écran est une histoire de porte : Madārij fait réhabiter les seuils (porte du foyer, porte du regard) — la Comptabilité tient le régime quotidien (R1 sur la première minute allumée, fenêtre fixe, mini-rituel de passage). Le podcast Madārij (22 épisodes, trois niveaux : l'Assise, la Contemplation, la Transmission) accompagne l'adulte ; pour les 7-17 ans, le podcast Qalb Salim (série enfants) et la Comptabilité (ados, enfants) prennent le relais.",
       comb: "Madārij al-Qalb + Comptabilité (R1+R2) ; podcast famille si 7-17 ans",
       garde:
         "Si le contenu est compulsif au point de manger les nuits et les actes — clinicien ; la formation reste compagnon, pas combat.",
@@ -166,7 +176,7 @@ export const TREE: Record<string, TreeNode> = {
   foyer: {
     verdict: {
       titre: "PARTIE 6 de la Comptabilité — puis Madārij en rituel familial",
-      text: "Les tensions de foyer trouvent leur grammaire dans les 8 règles et la partie 6 : règle du couple (zéro trophée), une phrase au foyer, le tiroir sacré, le mini-carnet de l'enfant. Madārij en fait le rituel familial (podcast 22 épisodes : parents, ados, initiation). Pour la rancune : la séance 11 — ʿafw (le pardon et la libération) de Qalb Salim.",
+      text: "Les tensions de foyer trouvent leur grammaire dans les 8 règles et la partie 6 : règle du couple (zéro trophée), une phrase au foyer, le tiroir sacré, le mini-carnet de l'enfant. Madārij en fait le rituel (podcast 22 épisodes en trois niveaux). Pour la rancune : la séance 11 — ʿafw (le pardon et la libération) de Qalb Salim.",
       comb: "Comptabilité (Partie 6 + R6-R8) + Madārij (rituels de la porte et du seuil)",
       garde:
         "Violence, y compris verbale habituelle ou contrôle : protection et conseil tiers — le foyer n'est pas un théâtre de démonstration spirituelle.",

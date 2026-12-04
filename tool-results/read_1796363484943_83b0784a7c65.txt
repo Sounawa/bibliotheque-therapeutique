@@ -1,0 +1,2002 @@
+     1→[
+     2→ {
+     3→  "id": "A",
+     4→  "nom": "Trauma — Le Refuge Sécurisant",
+     5→  "famille": "clinique",
+     6→  "public": "musulman",
+     7→  "hits": [
+     8→   {
+     9→    "phase": 1,
+    10→    "nom": "Ouverture longue — recentrage du cadre",
+    11→    "phrase": "Verre d'eau à portée, liste écrite des trois signaux d'arrêt sur la table."
+    12→   },
+    13→   {
+    14→    "phase": 1,
+    15→    "nom": "Ouverture longue — recentrage du cadre",
+    16→    "phrase": "»<br><br><strong>Le client.</strong> Il lit la liste, marque d'une croix les signaux qui le décrivent, s'installe.<br><br><strong>Observez.</strong> Épaules qui descendent à « commandes » : la sécurité prend."
+    17→   },
+    18→   {
+    19→    "phase": 2,
+    20→    "nom": "Accueil et contractualisation",
+    21→    "phrase": "<strong>Fait.</strong> Restez à l'angle, carnet ouvert, stylo prêt."
+    22→   },
+    23→   {
+    24→    "phase": 2,
+    25→    "nom": "Accueil et contractualisation",
+    26→    "phrase": "Gardez un ton égal, même si le chiffre est bas.<br><br><strong>Dites.</strong> « Où en êtes-vous depuis la dernière fois, sur une échelle de 1 à 10 ?"
+    27→   },
+    28→   {
+    29→    "phase": 5,
+    30→    "nom": "Intégration — nommer sans rouvrir",
+    31→    "phrase": "<strong>Fait.</strong> Changez de registre : voix plus douce, carnet de travail fermé."
+    32→   },
+    33→   {
+    34→    "phase": 5,
+    35→    "nom": "Intégration — nommer sans rouvrir",
+    36→    "phrase": "Le carnet reste sien."
+    37→   },
+    38→   {
+    39→    "phase": 5,
+    40→    "nom": "Intégration — nommer sans rouvrir",
+    41→    "phrase": "»<br><br><strong>Le client.</strong> Il écrit trois phrases, referme le carnet, respire.<br><br><strong>Observez.</strong> Main qui avance par à-coups réguliers : intégration en cours."
+    42→   },
+    43→   {
+    44→    "phase": 6,
+    45→    "nom": "Clôture et pont vers la semaine",
+    46→    "phrase": "<strong>Fait.</strong> Reprenez l'échelle notée à l'accueil et comparez à voix haute."
+    47→   }
+    48→  ]
+    49→ },
+    50→ {
+    51→  "id": "AA",
+    52→  "nom": "Deuil — Traverser la Marée",
+    53→  "famille": "clinique",
+    54→  "public": "universel",
+    55→  "hits": [
+    56→   {
+    57→    "phase": 2,
+    58→    "nom": "Nommer le lien qui reste",
+    59→    "phrase": "Relisez la liste avec lui et nommez le mécanisme."
+    60→   },
+    61→   {
+    62→    "phase": 2,
+    63→    "nom": "Nommer le lien qui reste",
+    64→    "phrase": "Ce point est décisif : beaucoup croient que parler du lien, c'est refuser la réalité.<br><br><strong>Dites.</strong> « Listez tout ce qui demeure : une façon de plier les serviettes, une expression entendue encore, un goût transmis."
+    65→   },
+    66→   {
+    67→    "phase": 2,
+    68→    "nom": "Nommer le lien qui reste",
+    69→    "phrase": "»<br><br><strong>Le client.</strong> Il écrit sa liste, la relit, en reconnaît un élément pour sien.<br><br><strong>Observez.</strong> Soupir au relire, voix qui se pose : le lien devient nommable."
+    70→   },
+    71→   {
+    72→    "phase": 2,
+    73→    "nom": "Nommer le lien qui reste",
+    74→    "phrase": "Peur que parler d'elle la fasse disparaître : reprenez la distinction une fois, clairement, puis laissez la liste répondre.<br><br><strong>Transition.</strong> « Le lien est nommé — il peut maintenant être adressé."
+    75→   },
+    76→   {
+    77→    "phase": 3,
+    78→    "nom": "La lettre au défunt",
+    79→    "phrase": "<strong>Fait.</strong> Papier à lettre posé, mouchoirs accessibles."
+    80→   },
+    81→   {
+    82→    "phase": 4,
+    83→    "nom": "L'objet de liaison et le rituel",
+    84→    "phrase": "Construisez le rituel en trois réglages écrits dans le carnet : un moment fixe, une durée courte de dix minutes, une clôture nette."
+    85→   }
+    86→  ]
+    87→ },
+    88→ {
+    89→  "id": "AB",
+    90→  "nom": "Peur — Descendre du Spectre",
+    91→  "famille": "clinique",
+    92→  "public": "universel",
+    93→  "hits": [
+    94→   {
+    95→    "phase": 1,
+    96→    "nom": "Accueil — dessiner le spectre",
+    97→    "phrase": "<strong>Fait.</strong> Carnet ouvert, minuteur hors de vue."
+    98→   },
+    99→   {
+   100→    "phase": 1,
+   101→    "nom": "Accueil — dessiner le spectre",
+   102→    "phrase": "Question d'ouverture, puis relevé des évitements notés tels quels — la liste du flou est le matériau de départ, pas un échec."
+   103→   },
+   104→   {
+   105→    "phase": 1,
+   106→    "nom": "Accueil — dessiner le spectre",
+   107→    "phrase": "» « Listez ce que la peur interdit : je ne prends plus l'ascenseur, je ne rouvre plus mes courriers."
+   108→   },
+   109→   {
+   110→    "phase": 1,
+   111→    "nom": "Accueil — dessiner le spectre",
+   112→    "phrase": "»<br><br><strong>Le client.</strong> Il nomme la peur, écrit sa liste d'évitements, décrit sa signature corporelle.<br><br><strong>Observez.</strong> Peur d'un danger réel et présent — violence, harcèlement, menace : ce protocole n'est pas l'outil, priorité sécurité et orientation."
+   113→   },
+   114→   {
+   115→    "phase": 1,
+   116→    "nom": "Accueil — dessiner le spectre",
+   117→    "phrase": "Évitements nombreux : c'est un bon signe pour l'échelle, pas une gravité.<br><br><strong>Transition.</strong> « Le spectre est dessiné — rendons-le mesurable."
+   118→   },
+   119→   {
+   120→    "phase": 2,
+   121→    "nom": "Traduire le spectre en données",
+   122→    "phrase": "<strong>Fait.</strong> Quatre questions écrites, une par ligne : quoi, précisément ; quelle probabilité réaliste en pourcentage ; quelle intensité 0-100 à la seule évocation du mot ; quel coût d'évitement hebdomadaire."
+   123→   },
+   124→   {
+   125→    "phase": 3,
+   126→    "nom": "Construire l'échelle — cinq marches",
+   127→    "phrase": "»<br><br><strong>Le client.</strong> Il écrit l'échelle, prévoit les intensités, valide la marche 1 pour aujourd'hui.<br><br><strong>Observez.</strong> Échelle héroïque, marches collées : espacez, sans le juger."
+   128→   },
+   129→   {
+   130→    "phase": 3,
+   131→    "nom": "Construire l'échelle — cinq marches",
+   132→    "phrase": "Refus de la marche 1 du jour : réduisez jusqu'au contact le plus léger — le protocole tient à la réussite, pas à l'ambition.<br><br><strong>Transition.</strong> « L'échelle tient — montons la première marche."
+   133→   },
+   134→   {
+   135→    "phase": 5,
+   136→    "nom": "Clôture — le plan des marches",
+   137→    "phrase": "»<br><br><strong>Le client.</strong> Il date ses trois répétitions, garde l'échelle visible, prend son carnet.<br><br><strong>Observez.</strong> Envie de sauter à la marche 3 : rappelez la règle des 30 — la gradation est l'outil."
+   138→   },
+   139→   {
+   140→    "phase": 5,
+   141→    "nom": "Clôture — le plan des marches",
+   142→    "phrase": "Départ soulagé : soulignez le fait mesuré, pas le courage.<br><br><strong>Transition.</strong> Séance close — rendez-vous fixé, échelle en poche."
+   143→   }
+   144→  ]
+   145→ },
+   146→ {
+   147→  "id": "AC",
+   148→  "nom": "Solitude — Le Cercle et le Centre",
+   149→  "famille": "clinique",
+   150→  "public": "universel",
+   151→  "hits": [
+   152→   {
+   153→    "phase": 1,
+   154→    "nom": "Accueil — cartographier l'isolement",
+   155→    "phrase": "<strong>Fait.</strong> Lumière normale, deux chaises proches, liste des contacts possible sous les yeux."
+   156→   },
+   157→   {
+   158→    "phase": 1,
+   159→    "nom": "Accueil — cartographier l'isolement",
+   160→    "phrase": "»<br><br><strong>Le client.</strong> Il dresse sa liste, même à une ligne, nomme la fonction de son repli.<br><br><strong>Observez.</strong> Isolement total depuis des mois, anhédonie généralisée : orientation thérapeutique — l'isolement peut être un symptôme dépressif, pas un trait de caractère."
+   161→   },
+   162→   {
+   163→    "phase": 1,
+   164→    "nom": "Accueil — cartographier l'isolement",
+   165→    "phrase": "Honte à la liste courte : normalisez, une ligne est un résultat.<br><br><strong>Transition.</strong> « La carte est honnête — construisons le centre."
+   166→   },
+   167→   {
+   168→    "phase": 4,
+   169→    "nom": "Le plan social — une personne, un créneau, un geste",
+   170→    "phrase": "<strong>Fait.</strong> Choisissez UNE personne de la liste — la plus accessible, pas la plus idéale."
+   171→   },
+   172→   {
+   173→    "phase": 5,
+   174→    "nom": "Clôture — le centre et le cercle",
+   175→    "phrase": "» « Si le repli s'approfondit, si la liste se vide de toute personne envisageable, si une tristesse constante s'installe : contact avant de poursuivre, orientation thérapeutique si nécessaire."
+   176→   },
+   177→   {
+   178→    "phase": 5,
+   179→    "nom": "Clôture — le centre et le cercle",
+   180→    "phrase": "»<br><br><strong>Le client.</strong> Il note les doses, garde sa phrase d'ouverture, prend son carnet.<br><br><strong>Observez.</strong> Départ avec le plan visible en haut de page : le geste est armé."
+   181→   }
+   182→  ]
+   183→ },
+   184→ {
+   185→  "id": "AD1",
+   186→  "nom": "Ados — Anxiété et Réseaux Sociaux",
+   187→  "famille": "clinique",
+   188→  "public": "ados",
+   189→  "hits": [
+   190→   {
+   191→    "phase": 2,
+   192→    "nom": "Cartographier la boucle du scroll",
+   193→    "phrase": "<strong>Fait.</strong> Partez d'une question ouverte, laissez trois minutes d'échange libre, notez les réponses sur une feuille visible : notification, ouverture, vidéo suivante, encore une, honte du temps perdu, fatigue."
+   194→   },
+   195→   {
+   196→    "phase": 3,
+   197→    "nom": "Comparaison sociale — le miroir faussé",
+   198→    "phrase": "Structurez le constat du match truqué, puis exercice par deux, quatre minutes : deux colonnes écrites — ce que je vois des autres, ce que je ne vois pas."
+   199→   },
+   200→   {
+   201→    "phase": 3,
+   202→    "nom": "Comparaison sociale — le miroir faussé",
+   203→    "phrase": "»<br><br><strong>L'ado.</strong> Il lève la main ou pas, remplit ses deux colonnes, écoute les mises en commun.<br><br><strong>Observez.</strong> Rire collectif qui soulage : laissez, il dégonfle la pression."
+   204→   },
+   205→   {
+   206→    "phase": 4,
+   207→    "nom": "La vraie pause — souffle et dhikr léger",
+   208→    "phrase": "Puis le dhikr léger, sans jargon : une formule courte répétée intérieurement sur l'expiration, trois minutes, à son rythme — sans obligation d'afficher quoi que ce soit ni de lever la main."
+   209→   }
+   210→  ]
+   211→ },
+   212→ {
+   213→  "id": "AD2",
+   214→  "nom": "Ados — Stress Scolaire et Examens",
+   215→  "famille": "clinique",
+   216→  "public": "ados",
+   217→  "hits": [
+   218→   {
+   219→    "phase": 1,
+   220→    "nom": "Accueil et cadre",
+   221→    "phrase": "<strong>Fait.</strong> Minuteur visible posé, feuilles et stylos prêts, tableau pour le plan 25/5."
+   222→   },
+   223→   {
+   224→    "phase": 1,
+   225→    "nom": "Accueil et cadre",
+   226→    "phrase": "Question d'ouverture unique sur le corps, réponses notées au tableau : des mécanismes normaux, pas des défaillances.<br><br><strong>Dites.</strong> « Le stress d'examens, on ne va pas essayer de le supprimer — il sert à quelque chose."
+   227→   },
+   228→   {
+   229→    "phase": 1,
+   230→    "nom": "Accueil et cadre",
+   231→    "phrase": "Railleries sur une réponse : coupez net, le tableau recueille tout sans juger.<br><br><strong>Transition.</strong> « Le cadre tient — installons le rituel 25/5."
+   232→   },
+   233→   {
+   234→    "phase": 2,
+   235→    "nom": "Le rituel de révision — plages 25/5",
+   236→    "phrase": "<strong>Fait.</strong> Écrivez au tableau le principe : 25 minutes concentrées, 5 minutes de vraie pause, trois ou quatre plages puis pause longue."
+   237→   },
+   238→   {
+   239→    "phase": 3,
+   240→    "nom": "Tawakkul léger — ma part, le résultat",
+   241→    "phrase": "Exercice écrit, quatre minutes, deux colonnes."
+   242→   },
+   243→   {
+   244→    "phase": 3,
+   245→    "nom": "Tawakkul léger — ma part, le résultat",
+   246→    "phrase": "» « Deux colonnes : ma part — réviser, dormir, poser une question au prof."
+   247→   },
+   248→   {
+   249→    "phase": 3,
+   250→    "nom": "Tawakkul léger — ma part, le résultat",
+   251→    "phrase": "»<br><br><strong>L'ado.</strong> Il remplit ses deux colonnes, répète la phrase intérieure une fois.<br><br><strong>Observez.</strong> La colonne pas ma part qui déborde : c'est le signe du travail — dites-le."
+   252→   }
+   253→  ]
+   254→ },
+   255→ {
+   256→  "id": "AD3",
+   257→  "nom": "Ados — Colère et Impulsivité",
+   258→  "famille": "clinique",
+   259→  "public": "ados",
+   260→  "hits": [
+   261→   {
+   262→    "phase": 1,
+   263→    "nom": "Accueil et cadre — la colère n'est pas une honte",
+   264→    "phrase": "<strong>Fait.</strong> Tableau prêt pour la carte des déclencheurs, feuilles et stylos à portée."
+   265→   },
+   266→   {
+   267→    "phase": 1,
+   268→    "nom": "Accueil et cadre — la colère n'est pas une honte",
+   269→    "phrase": "Moquerie d'une réponse : stoppez net — la séance perd tout sinon.<br><br><strong>Transition.</strong> « Cadre posé — montons la carte en trois étages."
+   270→   },
+   271→   {
+   272→    "phase": 2,
+   273→    "nom": "Cartographier le point de non-retour",
+   274→    "phrase": "<strong>Fait.</strong> Dessinez au tableau la montée en trois étages : signaux discrets du corps, pensées qui caricaturent, explosion ou implosion."
+   275→   },
+   276→   {
+   277→    "phase": 2,
+   278→    "nom": "Cartographier le point de non-retour",
+   279→    "phrase": "Travail individuel, quatre minutes : chacun remplit SA carte."
+   280→   },
+   281→   {
+   282→    "phase": 2,
+   283→    "nom": "Cartographier le point de non-retour",
+   284→    "phrase": "Personne ne lit à voix haute, sauf volontaire ; nourrissez les feuilles vides d'exemples génériques."
+   285→   },
+   286→   {
+   287→    "phase": 2,
+   288→    "nom": "Cartographier le point de non-retour",
+   289→    "phrase": "» « Remplis TA carte : tes signaux d'étage 1, tes phrases d'étage 2."
+   290→   },
+   291→   {
+   292→    "phase": 2,
+   293→    "nom": "Cartographier le point de non-retour",
+   294→    "phrase": "»<br><br><strong>L'ado.</strong> Il remplit sa carte, écrit sa fenêtre en gros.<br><br><strong>Observez.</strong> Carte laissée blanche : donnez l'exemple générique — la moquerie devant les autres, l'injustice vue de près."
+   295→   },
+   296→   {
+   297→    "phase": 2,
+   298→    "nom": "Cartographier le point de non-retour",
+   299→    "phrase": "Étage 3 raconté avec fierté : restez droit — la carte n'est pas un palmarès.<br><br><strong>Transition.</strong> « La carte est faite — armons la fenêtre."
+   300→   },
+   301→   {
+   302→    "phase": 4,
+   303→    "nom": "Munajat écrite — 5 lignes au lieu de l'explosion",
+   304→    "phrase": "Exercice quatre minutes, règle posée, clôture par un geste — replier, dater, garder ou jeter, au choix de chacun.<br><br><strong>Dites.</strong> « Quand la pause est faite et que la charge est encore là, on ne la déverse pas sur quelqu'un : on la déverse sur le papier."
+   305→   },
+   306→   {
+   307→    "phase": 4,
+   308→    "nom": "Munajat écrite — 5 lignes au lieu de l'explosion",
+   309→    "phrase": "»<br><br><strong>L'ado.</strong> Il écrit ses cinq lignes sur un incident récent, replie la feuille, choisit : garder ou jeter.<br><br><strong>Observez.</strong> Main rapide puis bloquée : laissez — la ligne de demande arrive après."
+   310→   },
+   311→   {
+   312→    "phase": 4,
+   313→    "nom": "Munajat écrite — 5 lignes au lieu de l'explosion",
+   314→    "phrase": "Feuille déchirée d'un coup : c'est une clôture valide, notez-la sans commentaire moral.<br><br><strong>Transition.</strong> « Le canal existe — deux objets pour la semaine."
+   315→   },
+   316→   {
+   317→    "phase": 5,
+   318→    "nom": "Pont vers la semaine",
+   319→    "phrase": "<strong>Fait.</strong> Chacun reparte avec deux choses : sa carte de déclencheurs, gardée sur soi ou photographiée, et la technique de pause récitée une dernière fois — mot de frein, souffle long, point d'appui."
+   320→   },
+   321→   {
+   322→    "phase": 5,
+   323→    "nom": "Pont vers la semaine",
+   324→    "phrase": "»<br><br><strong>L'ado.</strong> Il répète l'enchaînement une dernière fois, photographie ou plie sa carte, repart.<br><br><strong>Observez.</strong> Carte pliée dans la poche du jean : le travail voyage."
+   325→   },
+   326→   {
+   327→    "phase": 5,
+   328→    "nom": "Pont vers la semaine",
+   329→    "phrase": "Rien remporté du tout : redonnez la carte — elle vaut plus que le souvenir de la séance.<br><br><strong>Transition.</strong> Séance close — un essai, cinq lignes si ça monte, l'adulte référent derrière tout ça."
+   330→   }
+   331→  ]
+   332→ },
+   333→ {
+   334→  "id": "AD4",
+   335→  "nom": "Ados — Défaire la Boucle du Scroll",
+   336→  "famille": "clinique",
+   337→  "public": "ados",
+   338→  "hits": [
+   339→   {
+   340→    "phase": 1,
+   341→    "nom": "Accueil et cadre — pas un flicage",
+   342→    "phrase": "<strong>Fait.</strong> Feuilles et stylos prêts, tableau pour les habitudes du groupe."
+   343→   },
+   344→   {
+   345→    "phase": 1,
+   346→    "nom": "Accueil et cadre — pas un flicage",
+   347→    "phrase": "Posez le cadre de confidentialité, puis la question d'ouverture, réponses brèves notées au tableau pour montrer la variété des habitudes.<br><br><strong>Dites.</strong> « On ne va pas vous faire la morale sur les écrans."
+   348→   },
+   349→   {
+   350→    "phase": 1,
+   351→    "nom": "Accueil et cadre — pas un flicage",
+   352→    "phrase": "On travaille sur du papier."
+   353→   },
+   354→   {
+   355→    "phase": 1,
+   356→    "nom": "Accueil et cadre — pas un flicage",
+   357→    "phrase": "»<br><br><strong>L'ado.</strong> Il écoute les interdits, donne son premier moment, observe la variété au tableau.<br><br><strong>Observez.</strong> Soupçon de flicage persistant : rappelez le papier, jamais l'inspection."
+   358→   },
+   359→   {
+   360→    "phase": 2,
+   361→    "nom": "Audit d'écran honnête",
+   362→    "phrase": "Ensuite la carte des usages, quatre minutes, trois colonnes ; faites encadrer en couleur la colonne pilote automatique."
+   363→   },
+   364→   {
+   365→    "phase": 2,
+   366→    "nom": "Audit d'écran honnête",
+   367→    "phrase": "» « Trois colonnes : utile — devoirs, messages aux potes, musique."
+   368→   },
+   369→   {
+   370→    "phase": 2,
+   371→    "nom": "Audit d'écran honnête",
+   372→    "phrase": "»<br><br><strong>L'ado.</strong> Il estime, vérifie s'il le veut, remplit ses trois colonnes, encadre la sienne.<br><br><strong>Observez.</strong> Écart estimation-réalité qui fait honte : normalisez — il vaut dix confessions."
+   373→   },
+   374→   {
+   375→    "phase": 2,
+   376→    "nom": "Audit d'écran honnête",
+   377→    "phrase": "Vérification refusée : passez à la carte, l'estimation suffit à l'audit.<br><br><strong>Transition.</strong> « La colonne est repérée — deux substitutions maximum."
+   378→   },
+   379→   {
+   380→    "phase": 3,
+   381→    "nom": "Substitutions concrètes",
+   382→    "phrase": "<strong>Fait.</strong> Retournez la carte : chaque plage pilote automatique devient une plage à remplacer."
+   383→   },
+   384→   {
+   385→    "phase": 3,
+   386→    "nom": "Substitutions concrètes",
+   387→    "phrase": "Corrigez les substitutions irréalistes sans ironie.<br><br><strong>Dites.</strong> « La règle d'or : on ne remplace jamais un réflexe par du vide — un truc précis, déjà à portée de main, qui dure à peu près le même temps."
+   388→   },
+   389→   {
+   390→    "phase": 3,
+   391→    "nom": "Substitutions concrètes",
+   392→    "phrase": "»<br><br><strong>L'ado.</strong> Il choisit deux substitutions réalistes, les écrit avec lieu et moment.<br><br><strong>Observez.</strong> Méditer une heure : ramenez au petit et quotidien — deux trucs qu'on fera vraiment, même pas motivé."
+   393→   },
+   394→   {
+   395→    "phase": 3,
+   396→    "nom": "Substitutions concrètes",
+   397→    "phrase": "Rien ne vient : partez d'une plage précise de sa carte — l'idée suit le créneau.<br><br><strong>Transition.</strong> « Les substitutions sont choisies — le morceau de la nuit."
+   398→   },
+   399→   {
+   400→    "phase": 5,
+   401→    "nom": "Clôture — l'essai de 24 heures",
+   402→    "phrase": "<strong>Fait.</strong> Faites vérifier la feuille complète : chiffre réel, colonnes encadrées, deux substitutions, phrase d'accord, station choisie."
+   403→   },
+   404→   {
+   405→    "phase": 5,
+   406→    "nom": "Clôture — l'essai de 24 heures",
+   407→    "phrase": "»<br><br><strong>L'ado.</strong> Il vérifie sa feuille, repère son premier créneau de demain, repart avec le papier plié.<br><br><strong>Observez.</strong> Feuille pliée dans le cartable dès la fin : l'essai est armé."
+   408→   }
+   409→  ]
+   410→ },
+   411→ {
+   412→  "id": "AD5",
+   413→  "nom": "Ados — Examens Sans Panique",
+   414→  "famille": "clinique",
+   415→  "public": "ados",
+   416→  "hits": [
+   417→   {
+   418→    "phase": 1,
+   419→    "nom": "Accueil et cadre",
+   420→    "phrase": "<strong>Fait.</strong> Tableau pour les repères de stress, feuilles et stylos, minuteur."
+   421→   },
+   422→   {
+   423→    "phase": 1,
+   424→    "nom": "Accueil et cadre",
+   425→    "phrase": "Accueil sans détour, cadre de confidentialité en une phrase franche, question d'ouverture sur le pire moment — réponses notées au tableau : elles serviront à placer les outils de la séance.<br><br><strong>Dites.</strong> « La panique d'examen, ce n'est pas un défaut de caractère."
+   426→   },
+   427→   {
+   428→    "phase": 1,
+   429→    "nom": "Accueil et cadre",
+   430→    "phrase": "Moquerie sur une réponse corporelle : coupez net — le tableau recueille tout sans juger.<br><br><strong>Transition.</strong> « Cadre posé — remettons le pire scénario à sa taille."
+   431→   },
+   432→   {
+   433→    "phase": 2,
+   434→    "nom": "Le pire scénario mis à l'échelle",
+   435→    "phrase": "Puis la mise à l'échelle question par question."
+   436→   },
+   437→   {
+   438→    "phase": 2,
+   439→    "nom": "Le pire scénario mis à l'échelle",
+   440→    "phrase": "»<br><br><strong>L'ado.</strong> Il écrit son scénario, répond à l'échelle, formule sa phrase de recadrage.<br><br><strong>Observez.</strong> Scénario trop vague pour être mis à l'échelle : exigez le précis — la phrase écrit le reste."
+   441→   },
+   442→   {
+   443→    "phase": 3,
+   444→    "nom": "Respiration 4-6 — l'outil d'avant-épreuve",
+   445→    "phrase": "Placez l'outil sur les moments notés au tableau.<br><br><strong>Dites.</strong> « L'expiration plus longue que l'inspiration, c'est le frein du système d'alarme."
+   446→   },
+   447→   {
+   448→    "phase": 4,
+   449→    "nom": "Plan de révision réaliste",
+   450→    "phrase": "Les plans irréalistes finissent toujours en auto-accusation."
+   451→   }
+   452→  ]
+   453→ },
+   454→ {
+   455→  "id": "AD6",
+   456→  "nom": "Ados — Le Volcan et le Frein",
+   457→  "famille": "clinique",
+   458→  "public": "ados",
+   459→  "hits": [
+   460→   {
+   461→    "phase": 1,
+   462→    "nom": "Accueil et cadre",
+   463→    "phrase": "<strong>Fait.</strong> Tableau pour le volcan, feuilles et stylos, un carnet ou des feuilles à relier par participant."
+   464→   },
+   465→   {
+   466→    "phase": 1,
+   467→    "nom": "Accueil et cadre",
+   468→    "phrase": "Accueil direct, cadre de confidentialité posé franchement, question d'ouverture avec le mot volcan laissé à son effet, deux ou trois réponses brèves au tableau sans analyse.<br><br><strong>Dites.</strong> « On ne va pas vous dire que la colère c'est mal."
+   469→   },
+   470→   {
+   471→    "phase": 1,
+   472→    "nom": "Accueil et cadre",
+   473→    "phrase": "»<br><br><strong>L'ado.</strong> Il écoute le cadre, donne un déclencheur ou passe, valide le plan : carte, deux freins, carnet de décharges.<br><br><strong>Observez.</strong> Passages à l'acte violents répétés, automutilation : orientation professionnelle indispensable."
+   474→   },
+   475→   {
+   476→    "phase": 1,
+   477→    "nom": "Accueil et cadre",
+   478→    "phrase": "Rire de groupe sur une réponse : coupez net — la carte n'est pas un classement.<br><br><strong>Transition.</strong> « Cadre posé — cartographions le volcan."
+   479→   },
+   480→   {
+   481→    "phase": 2,
+   482→    "nom": "Cartographie du volcan",
+   483→    "phrase": "<strong>Fait.</strong> Dessinez au tableau le volcan en trois étages : signaux discrets, pensées qui enflamment, éruption — mots, gestes, ou le silence bouillant."
+   484→   },
+   485→   {
+   486→    "phase": 2,
+   487→    "nom": "Cartographie du volcan",
+   488→    "phrase": "Travail individuel, cinq minutes : chacun remplit SA carte — déclencheurs, signaux d'étage 1, phrases d'étage 2."
+   489→   },
+   490→   {
+   491→    "phase": 2,
+   492→    "nom": "Cartographie du volcan",
+   493→    "phrase": "Personne ne la lit, sauf volontaire ; nourrissez les feuilles vides d'exemples génériques.<br><br><strong>Dites.</strong> « Étage 1 : les signaux — mains chaudes, mâchoire serrée, jambe qui tape."
+   494→   },
+   495→   {
+   496→    "phase": 2,
+   497→    "nom": "Cartographie du volcan",
+   498→    "phrase": "Étage 2 : les pensées qui enflamment — il l'a fait exprès, tout le monde se fiche de moi."
+   499→   },
+   500→   {
+   501→    "phase": 2,
+   502→    "nom": "Cartographie du volcan",
+   503→    "phrase": "» « Remplis TA carte : tes déclencheurs, tes signaux, tes phrases."
+   504→   },
+   505→   {
+   506→    "phase": 2,
+   507→    "nom": "Cartographie du volcan",
+   508→    "phrase": "»<br><br><strong>L'ado.</strong> Il remplit sa carte, écrit sa fenêtre en gros, garde la feuille.<br><br><strong>Observez.</strong> Feuille vide : donnez l'exemple générique — la moquerie devant les autres, l'injustice vue de près."
+   509→   },
+   510→   {
+   511→    "phase": 4,
+   512→    "nom": "Le carnet de décharges",
+   513→    "phrase": "Posez la règle d'usage et la limite du contenu dangereux.<br><br><strong>Dites.</strong> « La charge qui monte doit aller quelque part : sur quelqu'un, ou sur le papier."
+   514→   },
+   515→   {
+   516→    "phase": 4,
+   517→    "nom": "Le carnet de décharges",
+   518→    "phrase": "Le carnet, c'est la deuxième option."
+   519→   },
+   520→   {
+   521→    "phase": 4,
+   522→    "nom": "Le carnet de décharges",
+   523→    "phrase": "Et ce carnet est à toi — sauf si son contenu parle d'un danger : là, on en parle à un adulte référent."
+   524→   },
+   525→   {
+   526→    "phase": 4,
+   527→    "nom": "Le carnet de décharges",
+   528→    "phrase": "»<br><br><strong>L'ado.</strong> Il écrit sa première décharge, replie et date la feuille, relie son carnet.<br><br><strong>Observez.</strong> Écriture rapide puis noms de personnes : rappelez la règle sans crier au scandale."
+   529→   },
+   530→   {
+   531→    "phase": 4,
+   532→    "nom": "Le carnet de décharges",
+   533→    "phrase": "Feuille jetée d'emblée : clôture valide — la benne a servi.<br><br><strong>Transition.</strong> « La benne est ouverte — deux objets pour la semaine."
+   534→   },
+   535→   {
+   536→    "phase": 5,
+   537→    "nom": "Clôture et pont",
+   538→    "phrase": "<strong>Fait.</strong> Chacun reparte avec deux objets : sa carte du volcan, gardée sur soi ou photographiée, et son carnet de décharges avec la première page écrite."
+   539→   },
+   540→   {
+   541→    "phase": 5,
+   542→    "nom": "Clôture et pont",
+   543→    "phrase": "»<br><br><strong>L'ado.</strong> Il répète l'enchaînement, photographie sa carte, repart avec son carnet relié.<br><br><strong>Observez.</strong> Carnet fermé sur la première page datée : le réflexe est amorcé."
+   544→   },
+   545→   {
+   546→    "phase": 5,
+   547→    "nom": "Clôture et pont",
+   548→    "phrase": "Départ en ignorant les deux objets : redonnez-les — la carte et la benne valent plus que le souvenir.<br><br><strong>Transition.</strong> Séance close — un essai, deux freins, une benne, l'adulte référent derrière tout ça."
+   549→   }
+   550→  ]
+   551→ },
+   552→ {
+   553→  "id": "AE",
+   554→  "nom": "Addictions — Retrouver sa Source Interne",
+   555→  "famille": "clinique",
+   556→  "public": "universel",
+   557→  "hits": [
+   558→   {
+   559→    "phase": 2,
+   560→    "nom": "La fausse source — le bilan honnête",
+   561→    "phrase": "<strong>Fait.</strong> Deux colonnes au carnet, sur la conduite elle-même."
+   562→   },
+   563→   {
+   564→    "phase": 2,
+   565→    "nom": "La fausse source — le bilan honnête",
+   566→    "phrase": "»<br><br><strong>Le client.</strong> Il remplit les deux colonnes, écoute la lecture croisée, garde la page ouverte.<br><br><strong>Observez.</strong> Colonne des apports maigre par honte : relancez-la — elle rend le bilan crédible."
+   567→   },
+   568→   {
+   569→    "phase": 4,
+   570→    "nom": "La substitution à l'heure des rituels perdus",
+   571→    "phrase": "Concevez la séquence de substitution pour CETTE heure, corps d'abord puis sens, et faites-la écrire dans le carnet, horaire en tête de page.<br><br><strong>Dites.</strong> « Quelle est l'heure exacte où l'ancien rituel prenait place ?"
+   572→   },
+   573→   {
+   574→    "phase": 5,
+   575→    "nom": "Le plan 40 jours",
+   576→    "phrase": "<strong>Fait.</strong> Sortez la fiche imprimée et remplissez-la ensemble : date de départ demain ; chaque jour, deux cases seulement — séquence faite oui/non, envie maximale /10 —, un mot d'honnêteté en marge si besoin."
+   577→   },
+   578→   {
+   579→    "phase": 5,
+   580→    "nom": "Le plan 40 jours",
+   581→    "phrase": "Écrivez les trois règles en tête de fiche et fixez maintenant le rendez-vous hebdomadaire de contrôle, jour et heure.<br><br><strong>Dites.</strong> « Deux cases par jour, pas plus : séquence faite ou non, envie maximale sur dix."
+   582→   },
+   583→   {
+   584→    "phase": 5,
+   585→    "nom": "Le plan 40 jours",
+   586→    "phrase": "» « Trois règles : la fiche se remplit même les mauvais jours — surtout les mauvais jours ; une rechute se note, ne se cache pas, et n'annule pas le comptage de la séquence ; le contrôle hebdomadaire est fixé maintenant."
+   587→   },
+   588→   {
+   589→    "phase": 5,
+   590→    "nom": "Le plan 40 jours",
+   591→    "phrase": "»<br><br><strong>Le client.</strong> Il remplit la fiche, note les trois règles, prend la première case à blanc.<br><br><strong>Observez.</strong> Demande de réduction de dose en séance : refusez, cela relève du médecin."
+   592→   },
+   593→   {
+   594→    "phase": 6,
+   595→    "nom": "Clôture",
+   596→    "phrase": "<strong>Fait.</strong> Reprenez l'échelle d'envie de la semaine : le chiffre reste le chiffre — ce qui a changé, c'est le plan qui existe."
+   597→   },
+   598→   {
+   599→    "phase": 6,
+   600→    "nom": "Clôture",
+   601→    "phrase": "»<br><br><strong>Le client.</strong> Il écrit sa ligne, ferme le carnet sur la page ouverte, garde la fiche visible.<br><br><strong>Observez.</strong> Main qui écrit d'un trait : l'engagement est sien."
+   602→   },
+   603→   {
+   604→    "phase": 6,
+   605→    "nom": "Clôture",
+   606→    "phrase": "Hésitation sur l'horaire : vérifiez que la séquence correspond à l'heure réelle du rituel perdu.<br><br><strong>Transition.</strong> Séance close — rendez-vous hebdomadaire fixé, fiche en poche."
+   607→   }
+   608→  ]
+   609→ },
+   610→ {
+   611→  "id": "AF",
+   612→  "nom": "Burnout — Raviver le Feu Juste",
+   613→  "famille": "clinique",
+   614→  "public": "universel",
+   615→  "hits": [
+   616→   {
+   617→    "phase": 1,
+   618→    "nom": "Accueil — l'état du feu",
+   619→    "phrase": "<strong>Fait.</strong> Chaise confortable, lumière normale, carnet ouvert."
+   620→   },
+   621→   {
+   622→    "phase": 2,
+   623→    "nom": "Le repos légitimé",
+   624→    "phrase": "Démontez la croyance en trois temps, faites écrire la phrase qui résonne le plus en grosses lettres, première page du carnet."
+   625→   },
+   626→   {
+   627→    "phase": 3,
+   628→    "nom": "Inventaire d'énergie — quatre zones",
+   629→    "phrase": "<strong>Fait.</strong> Grille en quatre zones, chacune notée 0-10 puis commentée d'une phrase : corps — sommeil réel, douleurs, énergie au lever ; émotions — irritabilité, aplatissement, décharges ; liens — quelles relations nourrissent, lesquelles prélèvent, nommez-les ; sens — ce qui avait du sens"
+   630→   },
+   631→   {
+   632→    "phase": 3,
+   633→    "nom": "Inventaire d'énergie — quatre zones",
+   634→    "phrase": "Zone liens qui accuse des personnes : recadrez en prélèvement et nourriture, sans dossiers.<br><br><strong>Transition.</strong> « La carte est dressée — UNE limite maintenant."
+   635→   },
+   636→   {
+   637→    "phase": 5,
+   638→    "nom": "Clôture — le feu juste",
+   639→    "phrase": "<strong>Fait.</strong> Reprenez l'échelle d'énergie d'ouverture : comparez sans exiger de hausse — la séance ne recharge pas, elle réoriente."
+   640→   },
+   641→   {
+   642→    "phase": 5,
+   643→    "nom": "Clôture — le feu juste",
+   644→    "phrase": "» « Prescription : la limite posée — phrase dite, jour tenu — et la grille des quatre zones remplie chaque dimanche soir, cinq minutes."
+   645→   },
+   646→   {
+   647→    "phase": 5,
+   648→    "nom": "Clôture — le feu juste",
+   649→    "phrase": "»<br><br><strong>Le client.</strong> Il note les deux items, garde sa phrase de repos en première page, prend son carnet.<br><br><strong>Observez.</strong> Chiffre identique mais phrase écrite en tête : la réorientation a lieu."
+   650→   },
+   651→   {
+   652→    "phase": 5,
+   653→    "nom": "Clôture — le feu juste",
+   654→    "phrase": "Départ avec trois résolutions de plus : coupez — deux items, pas davantage.<br><br><strong>Transition.</strong> Séance close — rendez-vous fixé, grille en poche."
+   655→   }
+   656→  ]
+   657→ },
+   658→ {
+   659→  "id": "AG",
+   660→  "nom": "Culpabilité — Réparer et se Libérer",
+   661→  "famille": "clinique",
+   662→  "public": "universel",
+   663→  "hits": [
+   664→   {
+   665→    "phase": 5,
+   666→    "nom": "Responsabilité utile contre rumination",
+   667→    "phrase": "<strong>Fait.</strong> Tracez la frontière en deux colonnes orales : rumination — le film se rejoue sans conclusion nouvelle, l'auto-punition remplace l'action ; responsabilité utile — trois actes datés, et elle s'arrête là où son travail s'arrête."
+   668→   }
+   669→  ]
+   670→ },
+   671→ {
+   672→  "id": "AH",
+   673→  "nom": "Cohérence Cardiaque — Le Rythme Stable",
+   674→  "famille": "pratique",
+   675→  "public": "universel",
+   676→  "hits": [
+   677→   {
+   678→    "phase": 5,
+   679→    "nom": "Reprise, créneaux et prescription",
+   680→    "phrase": "Fixez deux créneaux réalistes et récurrents, faites créer immédiatement l'alarme dans son téléphone, prescrivez le geste d'appoint, rappelez la limite du cadre médical.<br><br><strong>Dites.</strong> « On revient au souffle naturel."
+   681→   }
+   682→  ]
+   683→ },
+   684→ {
+   685→  "id": "AI",
+   686→  "nom": "Méditation Du Point Unique",
+   687→  "famille": "pratique",
+   688→  "public": "universel",
+   689→  "hits": [
+   690→   {
+   691→    "phase": 1,
+   692→    "nom": "Installation — le corps posé",
+   693→    "phrase": "<strong>Fait.</strong> Installez la pièce : lumière tamisée, support de fixation posé à hauteur des yeux, environ un mètre devant — bougie allumée, bulle lumineuse, ou point noir sur feuille."
+   694→   },
+   695→   {
+   696→    "phase": 4,
+   697→    "nom": "Fixation douce — mi-clos, le point gardé",
+   698→    "phrase": "Terminez par une minute de souffle naturel, sans support du tout, comme on retire l'échelle.<br><br><strong>Dites.</strong> « Quatre minutes mi-clos : gardez le point dans la tête, tamisé, comme à travers un voile."
+   699→   }
+   700→  ]
+   701→ },
+   702→ {
+   703→  "id": "AJ",
+   704→  "nom": "Carnet De Gratitude Laïque",
+   705→  "famille": "pratique",
+   706→  "public": "universel",
+   707→  "hits": [
+   708→   {
+   709→    "phase": 1,
+   710→    "nom": "Ouvrir le carnet — le geste du soir",
+   711→    "phrase": "<strong>Fait.</strong> Le carnet vit au chevet ou sur la table du dîner, ouvert à la page du jour, stylo posé dessus — ce qui est posé se fait, ce qui est rangé se repousse."
+   712→   },
+   713→   {
+   714→    "phase": 1,
+   715→    "nom": "Ouvrir le carnet — le geste du soir",
+   716→    "phrase": "Trente secondes, pas plus : le geste est rituel, pas administratif.<br><br><strong>Dites.</strong> « Le carnet est ouvert, la page est datée."
+   717→   },
+   718→   {
+   719→    "phase": 1,
+   720→    "nom": "Ouvrir le carnet — le geste du soir",
+   721→    "phrase": "»<br><br><strong>Le client.</strong> Il ouvre le carnet, date la page, pose le stylo, respire une fois.<br><br><strong>Observez.</strong> Téléphone à la main : posez-le à côté, sans sermon — le créneau protégé fait partie de la pratique.<br><br><strong>Transition.</strong> « La page attend — rappelo"
+   722→   },
+   723→   {
+   724→    "phase": 4,
+   725→    "nom": "Lignes deux et trois — le pourquoi",
+   726→    "phrase": "Le carnet n'est ni noté ni relu par personne, jamais.<br><br><strong>Dites.</strong> « Deux autres lignes, la même manœuvre : la chose, puis le pourquoi — \"parce que…\" en une demi-phrase."
+   727→   },
+   728→   {
+   729→    "phase": 4,
+   730→    "nom": "Lignes deux et trois — le pourquoi",
+   731→    "phrase": "» « C'est le pourquoi qui transforme la liste en gratitude réelle."
+   732→   },
+   733→   {
+   734→    "phase": 5,
+   735→    "nom": "La clôture — jamais deux soirs sautés",
+   736→    "phrase": "Faites-la relire une fois intérieurement, refermer le carnet, sans analyser davantage."
+   737→   },
+   738→   {
+   739→    "phase": 5,
+   740→    "nom": "La clôture — jamais deux soirs sautés",
+   741→    "phrase": "Et si un soir est raté : on reprend le lendemain, sans justification ni autocritique — le carnet pardonne toujours, c'est ça sa fonction."
+   742→   },
+   743→   {
+   744→    "phase": 5,
+   745→    "nom": "La clôture — jamais deux soirs sautés",
+   746→    "phrase": "»<br><br><strong>Le client.</strong> Il écrit sa phrase, referme le carnet, fixe son heure du soir.<br><br><strong>Observez.</strong> Phrase longue et appliquée : rappelez une ligne — la simplicité est l'outil."
+   747→   },
+   748→   {
+   749→    "phase": 5,
+   750→    "nom": "La clôture — jamais deux soirs sautés",
+   751→    "phrase": "Deux soirs sautés évoqués : reprenez sans reproche, la règle fait le travail.<br><br><strong>Transition.</strong> Séance close — heure fixée, carnet dédié, trois lignes par soir."
+   752→   }
+   753→  ]
+   754→ },
+   755→ {
+   756→  "id": "AK",
+   757→  "nom": "Journal Du Soir — Décharger Le Jour",
+   758→  "famille": "pratique",
+   759→  "public": "universel",
+   760→  "hits": [
+   761→   {
+   762→    "phase": 1,
+   763→    "nom": "Préparation — page, heure, cadre",
+   764→    "phrase": "<strong>Fait.</strong> Lumière douce, lieu sans écran, minuteur réglé, carnet ouvert à la page du jour avec l'heure écrite en haut : la page datée fait partie du rituel."
+   765→   },
+   766→   {
+   767→    "phase": 5,
+   768→    "nom": "La clôture — la phrase fixe",
+   769→    "phrase": "<strong>Fait.</strong> Fermez le rituel par la phrase fixe, toujours la même, dite en refermant le carnet : c'est le signal que la journée est posée — le même sceau que la clôture du jumeau, sans prière, par la répétition qui installe le réflexe."
+   770→   },
+   771→   {
+   772→    "phase": 5,
+   773→    "nom": "La clôture — la phrase fixe",
+   774→    "phrase": "Le reste attend demain.\" Dites-la en fermant le carnet — le geste et la phrase deviennent une seule commande."
+   775→   },
+   776→   {
+   777→    "phase": 5,
+   778→    "nom": "La clôture — la phrase fixe",
+   779→    "phrase": "»<br><br><strong>Le client.</strong> Il dit sa phrase fixe en refermant le carnet, le rituel est complet.<br><br><strong>Observez.</strong> Phrase modifiée chaque soir : fixez-en une — la constance du sceau est ce qui conditionne le cerveau au sommeil."
+   780→   }
+   781→  ]
+   782→ },
+   783→ {
+   784→  "id": "AL",
+   785→  "nom": "Pardon de soi — Les Trois Actes",
+   786→  "famille": "spirituel",
+   787→  "public": "universel",
+   788→  "hits": [
+   789→   {
+   790→    "phase": 1,
+   791→    "nom": "Cadre et choix de LA faute",
+   792→    "phrase": "Les autres attendront d'autres séances : elles ne s'envolent pas.<br><br>On fixe aussi le cadre de fin dès maintenant : à la clôture, la feuille du regret ne sera pas conservée ni affichée — pliée ou détruite."
+   793→   },
+   794→   {
+   795→    "phase": 2,
+   796→    "nom": "Acte 1 — le regret exact",
+   797→    "phrase": "En marge du carnet (pas de la feuille), on peut noter : « regret dit le [date] » — la trace reste au carnet ; la feuille, elle, disparaîtra."
+   798→   },
+   799→   {
+   800→    "phase": 3,
+   801→    "nom": "Acte 2 — la coupure réelle",
+   802→    "phrase": "La coupure est un plan, pas une résolution.<br><br>Écrire en trois composantes, sur une nouvelle feuille : la porte (où, quand, par quoi la faute entre — l'heure, le lieu, l'émotion déclencheuse), la coupure (ce qui change concrètement : le téléphone dans une autre pièce à telle heure, le trajet mod"
+   803→   },
+   804→   {
+   805→    "phase": 3,
+   806→    "nom": "Acte 2 — la coupure réelle",
+   807→    "phrase": "Le plan se garde dans le carnet : lui, on le relit ; c'est le seul papier de la séance qui survit."
+   808→   },
+   809→   {
+   810→    "phase": 4,
+   811→    "nom": "Acte 3 — la réparation, puis la clôture",
+   812→    "phrase": "Puis la clôture verrouille tout : la feuille du regret est pliée sans relecture, ou détruite au-dessus d'un récipient, sans être retournée pour relire.<br><br>Script final : « Tu viens de faire ce que très peu de gens font : nommer exactement, couper réellement, réparer concrètement."
+   813→   }
+   814→  ]
+   815→ },
+   816→ {
+   817→  "id": "AM",
+   818→  "nom": "Le Relevé — rituel matin/soir",
+   819→  "famille": "spirituel",
+   820→  "public": "universel",
+   821→  "hits": [
+   822→   {
+   823→    "phase": 1,
+   824→    "nom": "Préparation commune — la carte du poids",
+   825→    "phrase": "Avant de compter quoi que ce soit, on dresse la carte : le relevé sans carte travaille à l'aveugle.<br><br>Une question, écrite en tête du carnet : « Où est-ce que je me défais ?"
+   826→   },
+   827→   {
+   828→    "phase": 1,
+   829→    "nom": "Préparation commune — la carte du poids",
+   830→    "phrase": "Le compte sans la carte ne ferme rien."
+   831→   },
+   832→   {
+   833→    "phase": 1,
+   834→    "nom": "Préparation commune — la carte du poids",
+   835→    "phrase": "»<br><br>La carte se révise une fois par semaine, jamais chaque soir — le soir ne fait que marquer sur la carte."
+   836→   },
+   837→   {
+   838→    "phase": 1,
+   839→    "nom": "Préparation commune — la carte du poids",
+   840→    "phrase": "Si une quatrième porte apparaît en cours de route, on l'ajoute et l'on en ferme une autre en priorité : la carte reste courte, trois portes, pour rester tenable."
+   841→   },
+   842→   {
+   843→    "phase": 1,
+   844→    "nom": "Préparation commune — la carte du poids",
+   845→    "phrase": "» Cette préparation faite, elle ne se refait pas à chaque séance : le matin et le soir travaillent sur la carte existante — c'est pour cela qu'ils tiennent en sept minutes chacun."
+   846→   },
+   847→   {
+   848→    "phase": 2,
+   849→    "nom": "Pratique du matin",
+   850→    "phrase": "Le matin, avant les écrans — le créneau protégé fait partie de la pratique.<br><br>Minute 1 : ouvrir le carnet à la carte, la lire UNE fois, sans se confesser : « Voici les portes."
+   851→   },
+   852→   {
+   853→    "phase": 2,
+   854→    "nom": "Pratique du matin",
+   855→    "phrase": "La répétition se fait lente, sans accumulation de vitesse : le compte est un cadre, pas une course.<br><br>Minutes 6-7 : une ligne dans le carnet — la porte la plus à risque aujourd'hui, nommée à l'avance : « La porte du soir sera chargée : réunion reportée."
+   856→   },
+   857→   {
+   858→    "phase": 3,
+   859→    "nom": "Pratique du soir",
+   860→    "phrase": "Le soir, avant le coucher — l'autre créneau, pareillement protégé.<br><br>Minute 1 : la journée se relève en une question de carte : « Quelle porte a cédé, laquelle a tenu ?"
+   861→   },
+   862→   {
+   863→    "phase": 3,
+   864→    "nom": "Pratique du soir",
+   865→    "phrase": "La phrase se dit alors en deux temps — l'humain d'abord (« ce qui s'est passé arrive à des millions d'adultes »), puis le geste suivant (« demain, le plan de coupure reprend à la porte »).<br><br>Minutes 6-7 : une ligne dans le carnet — porte cédée ou tenue, et CE qui l'a tenue si elle a tenu (le pl"
+   866→   },
+   867→   {
+   868→    "phase": 3,
+   869→    "nom": "Pratique du soir",
+   870→    "phrase": "Tu vas dormir — la carte travaille pendant que tu dors."
+   871→   },
+   872→   {
+   873→    "phase": 4,
+   874→    "nom": "Ce qui change en 40 jours",
+   875→    "phrase": "Le bilan se prend au jour 40 — pas avant, pas chaque semaine : c'est le délai qui rend la mesure lisible.<br><br>On relit les lignes du soir dans l'ordre, une seule passe, et l'on observe trois choses : quelles portes ont cessé d'être marquées ; quels plans de coupure sont restés debout plus de deux"
+   876→   },
+   877→   {
+   878→    "phase": 4,
+   879→    "nom": "Ce qui change en 40 jours",
+   880→    "phrase": "Ce qui n'a pas tenu, la carte te montre par quelle porte — la séance d'après ajuste le plan, jamais la culpabilité."
+   881→   },
+   882→   {
+   883→    "phase": 4,
+   884→    "nom": "Ce qui change en 40 jours",
+   885→    "phrase": "»<br><br>À J+40, la carte se redresse : les portes fermées sortent, les portes vivantes restent."
+   886→   },
+   887→   {
+   888→    "phase": 4,
+   889→    "nom": "Ce qui change en 40 jours",
+   890→    "phrase": "Et si une carte est restée identique quarante jours durant, c'est un signal pour chercher de l'aide — un accompagnement humain d'abord, la pratique continue avec lui : la constance sans effet se consulte, elle ne se force pas."
+   891→   },
+   892→   {
+   893→    "phase": 4,
+   894→    "nom": "Ce qui change en 40 jours",
+   895→    "phrase": "Puis l'on repart pour 40 jours, carte revue : le rythme est le maître-d'œuvre, pas l'intensité."
+   896→   }
+   897→  ]
+   898→ },
+   899→ {
+   900→  "id": "AN",
+   901→  "nom": "Trois Cercles — recentralisation",
+   902→  "famille": "spirituel",
+   903→  "public": "universel",
+   904→  "hits": [
+   905→   {
+   906→    "phase": 1,
+   907→    "nom": "Installation et liste brute",
+   908→    "phrase": "Feuille en paysage, trois colonnes tracées mais vides — les intitulés n'arrivent qu'à la phase suivante, sinon le tri se fait avant la collecte.<br><br>Écriture brute, 2 minutes, sans tri ni censure : tout ce qui occupe l'énergie en ce moment — soucis, tâches, peurs, promesses, réponses attendues, n"
+   909→   },
+   910→   {
+   911→    "phase": 1,
+   912→    "nom": "Installation et liste brute",
+   913→    "phrase": "»<br><br>Si la liste dépasse vingt items, on la coupe à vingt : le reste attend la prochaine séance — la séance n'est pas un inventaire d'existence."
+   914→   },
+   915→   {
+   916→    "phase": 1,
+   917→    "nom": "Installation et liste brute",
+   918→    "phrase": "Le téléphone reste hors de portée : la moitié de la liste serait sinon écrite par les notifications."
+   919→   },
+   920→   {
+   921→    "phase": 2,
+   922→    "nom": "Le tri en trois cercles",
+   923→    "phrase": "Les trois colonnes reçoivent leurs intitulés, écrits au-dessus : <strong>Influence</strong> — je peux poser un acte seul ; <strong>Partage</strong> — cela demande quelqu'un d'autre d'abord ; <strong>Acceptation</strong> — ce que je m'acharne à piloter sans en avoir les clés : les résultats, les autr"
+   924→   },
+   925→   {
+   926→    "phase": 2,
+   927→    "nom": "Le tri en trois cercles",
+   928→    "phrase": "Et le compte des colonnes n'est pas une note : une liste à 80 % en cercle d'acceptation n'est pas un échec, c'est le constat qui rend le lâcher possible."
+   929→   },
+   930→   {
+   931→    "phase": 4,
+   932→    "nom": "UNE action dans le cercle d'influence",
+   933→    "phrase": "La séance se termine par un seul engagement : UNE action, dans la colonne d'influence, la plus petite qui existe.<br><br>Trois précisions écrites : quoi (un verbe concret — appeler, écrire, réserver, poser la question), quand (un créneau daté : « demain 14 h », jamais « cette semaine »), et le premi"
+   934→   },
+   935→   {
+   936→    "phase": 4,
+   937→    "nom": "UNE action dans le cercle d'influence",
+   938→    "phrase": "»<br><br>L'action s'inscrit aussi dans le carnet, sur une ligne : date de la séance, action, créneau."
+   939→   },
+   940→   {
+   941→    "phase": 4,
+   942→    "nom": "UNE action dans le cercle d'influence",
+   943→    "phrase": "À la séance suivante, cette ligne se relit en premier, faite ou non, sans jugement : non faite, elle se réinscrit — ou rejoint le cercle d'acceptation si la réalité l'a déplacée.<br><br>Les colonnes d'influence et de partage, feuille pliée, se gardent : elles nourrissent les séances suivantes."
+   944→   }
+   945→  ]
+   946→ },
+   947→ {
+   948→  "id": "B",
+   949→  "nom": "Anxiété — La Présence Apaisante",
+   950→  "famille": "clinique",
+   951→  "public": "musulman",
+   952→  "hits": [
+   953→   {
+   954→    "phase": 1,
+   955→    "nom": "Accueil et mesure de l'agitation",
+   956→    "phrase": "Notez le chiffre qu'il donnera — il sert de repère à la clôture.<br><br><strong>Dites.</strong> « Sur une échelle de 0 à 10, à quel point l'anxiété vous traverse cette semaine ?"
+   957→   },
+   958→   {
+   959→    "phase": 1,
+   960→    "nom": "Accueil et mesure de l'agitation",
+   961→    "phrase": "»<br><br><strong>Le client.</strong> Il donne son chiffre, le note en tête de carnet, s'installe les pieds au sol.<br><br><strong>Observez.</strong> Agitation très haute : allongez le silence d'accueil de deux minutes avant de parler."
+   962→   },
+   963→   {
+   964→    "phase": 2,
+   965→    "nom": "Dhikr rythmé — le régulateur",
+   966→    "phrase": "Mâchoire serrée, souffle court : revenez au souffle seul deux cycles, dhikr repris à dose réduite.<br><br><strong>Transition.</strong> « Le régulateur est installé — passons à la carte de l'angoisse."
+   967→   },
+   968→   {
+   969→    "phase": 3,
+   970→    "nom": "La carte de l'angoisse",
+   971→    "phrase": "<strong>Fait.</strong> Carnet ouvert devant lui, votre stylo en retrait."
+   972→   },
+   973→   {
+   974→    "phase": 3,
+   975→    "nom": "La carte de l'angoisse",
+   976→    "phrase": "Faites poser trois questions d'échelle à l'inquiétude écrite."
+   977→   },
+   978→   {
+   979→    "phase": 3,
+   980→    "nom": "La carte de l'angoisse",
+   981→    "phrase": "Ne débatez aucun contenu : la feuille travaille.<br><br><strong>Dites.</strong> « Une seule inquiétude, la plus pesante, en une phrase concrète."
+   982→   },
+   983→   {
+   984→    "phase": 3,
+   985→    "nom": "La carte de l'angoisse",
+   986→    "phrase": "Main qui bloque : reprenez ses propres mots de l'accueil comme point de départ.<br><br><strong>Transition.</strong> « La carte est posée — deux minutes sur le pire scénario, pas plus."
+   987→   },
+   988→   {
+   989→    "phase": 4,
+   990→    "nom": "Exposition légère — le pire scénario replacé",
+   991→    "phrase": "<strong>Fait.</strong> Obtenez d'abord l'accord explicite ; un refus garde la séance complète sur la carte seule."
+   992→   },
+   993→   {
+   994→    "phase": 5,
+   995→    "nom": "L'horizon du long terme (65:2-3)",
+   996→    "phrase": "<strong>Fait.</strong> Gardez la feuille du pire scénario visible."
+   997→   },
+   998→   {
+   999→    "phase": 6,
+  1000→    "nom": "Clôture et prescription de la semaine",
+  1001→    "phrase": "<strong>Fait.</strong> Reprenez l'échelle de départ, comparez sans exagérer."
+  1002→   },
+  1003→   {
+  1004→    "phase": 6,
+  1005→    "nom": "Clôture et prescription de la semaine",
+  1006→    "phrase": "La feuille du pire scénario se relit une fois par jour au maximum, jamais la nuit."
+  1007→   },
+  1008→   {
+  1009→    "phase": 6,
+  1010→    "nom": "Clôture et prescription de la semaine",
+  1011→    "phrase": "»<br><br><strong>Le client.</strong> Il note les doses, garde la dernière minute pour une munajat silencieuse, prend son carnet.<br><br><strong>Observez.</strong> Chiffre qui monte et symptômes de panique : raccourcissez l'intervalle et orientez vers un suivi."
+  1012→   }
+  1013→  ]
+  1014→ },
+  1015→ {
+  1016→  "id": "C",
+  1017→  "nom": "Dépression — L'Aube après la Nuit",
+  1018→  "famille": "clinique",
+  1019→  "public": "musulman",
+  1020→  "hits": [
+  1021→   {
+  1022→    "phase": 1,
+  1023→    "nom": "Accueil et dépistage de sécurité",
+  1024→    "phrase": "<strong>Fait.</strong> Lumière douce, deux chaises en angle, feuille de travail vierge et verre d'eau prêts."
+  1025→   },
+  1026→   {
+  1027→    "phase": 3,
+  1028→    "nom": "Écriture — la plainte adressée (12:86)",
+  1029→    "phrase": "<strong>Fait.</strong> Carnet ouvert, stylo qui coule."
+  1030→   },
+  1031→   {
+  1032→    "phase": 3,
+  1033→    "nom": "Écriture — la plainte adressée (12:86)",
+  1034→    "phrase": "Six minutes d'écriture sans interruption : vous ne lisez pas le carnet."
+  1035→   },
+  1036→   {
+  1037→    "phase": 3,
+  1038→    "nom": "Écriture — la plainte adressée (12:86)",
+  1039→    "phrase": "»<br><br><strong>Le client.</strong> Il écrit six minutes, ajoute sa demande en une phrase, referme le carnet.<br><br><strong>Observez.</strong> Main qui avance par vagues puis ralentit : laissez."
+  1040→   },
+  1041→   {
+  1042→    "phase": 5,
+  1043→    "nom": "Clôture et pont vers la semaine",
+  1044→    "phrase": "»<br><br><strong>Le client.</strong> Il note les trois items, garde la munajat silencieuse pour soi, prend son carnet.<br><br><strong>Observez.</strong> Chiffre identique mais départ plus droit : notez-le."
+  1045→   }
+  1046→  ]
+  1047→ },
+  1048→ {
+  1049→  "id": "D",
+  1050→  "nom": "Colère — Le Miroir Relationnel",
+  1051→  "famille": "clinique",
+  1052→  "public": "musulman",
+  1053→  "hits": [
+  1054→   {
+  1055→    "phase": 4,
+  1056→    "nom": "La munajat écrite de 5 lignes",
+  1057→    "phrase": "»<br><br><strong>Le client.</strong> Il écrit cinq lignes au fil du silence, pleure si ça vient, plie la feuille à la fin.<br><br><strong>Observez.</strong> Écriture régulière puis pause longue à la ligne de demande : laissez le silence tenir."
+  1058→   },
+  1059→   {
+  1060→    "phase": 4,
+  1061→    "nom": "La munajat écrite de 5 lignes",
+  1062→    "phrase": "Main qui s'arrête sur la plainte : rappelez la ligne 3, la demande viendra après.<br><br><strong>Transition.</strong> « La feuille est pliée — posons la règle des 24 heures."
+  1063→   },
+  1064→   {
+  1065→    "phase": 5,
+  1066→    "nom": "Clôture et règle des 24 heures",
+  1067→    "phrase": "» « Une munajat de cinq lignes à chaque montée réelle, sur papier, jamais dans un message."
+  1068→   },
+  1069→   {
+  1070→    "phase": 5,
+  1071→    "nom": "Clôture et règle des 24 heures",
+  1072→    "phrase": "»<br><br><strong>Le client.</strong> Il accepte la règle à voix haute, note la prescription, referme son carnet.<br><br><strong>Observez.</strong> Acceptation rapide mais main qui revient au téléphone : reprenez la règle, une fois, calmement."
+  1073→   }
+  1074→  ]
+  1075→ },
+  1076→ {
+  1077→  "id": "E",
+  1078→  "nom": "Estime de soi — Le Miroir Intérieur",
+  1079→  "famille": "clinique",
+  1080→  "public": "musulman",
+  1081→  "hits": [
+  1082→   {
+  1083→    "phase": 1,
+  1084→    "nom": "Accueil et la spirale intérieure",
+  1085→    "phrase": "<strong>Fait.</strong> Deux chaises en angle, feuille A4 préparée en deux colonnes posée, carnet ouvert."
+  1086→   },
+  1087→   {
+  1088→    "phase": 2,
+  1089→    "nom": "La valeur donnée, pas fabriquée (2:286, 16:97)",
+  1090→    "phrase": "Résistance violente : notez-la, ne débattez pas — la confrontation vient à l'écriture.<br><br><strong>Transition.</strong> « Le socle est posé — les deux colonnes vont l'affronter."
+  1091→   },
+  1092→   {
+  1093→    "phase": 3,
+  1094→    "nom": "Écriture en deux colonnes",
+  1095→    "phrase": "<strong>Fait.</strong> Tracez la feuille en deux colonnes : « Ce que Dieu dit » / « Ce que la spirale dit »."
+  1096→   },
+  1097→   {
+  1098→    "phase": 3,
+  1099→    "nom": "Écriture en deux colonnes",
+  1100→    "phrase": "» « Les deux colonnes vont coexister quelque temps — c'est normal, nous trions plus loin."
+  1101→   },
+  1102→   {
+  1103→    "phase": 3,
+  1104→    "nom": "Écriture en deux colonnes",
+  1105→    "phrase": "»<br><br><strong>Le client.</strong> Il remplit les deux colonnes : trois faits à gauche, la spirale entière à droite.<br><br><strong>Observez.</strong> Honte globalisante qui déborde à droite : « Un exemple précis à la fois."
+  1106→   },
+  1107→   {
+  1108→    "phase": 3,
+  1109→    "nom": "Écriture en deux colonnes",
+  1110→    "phrase": "» Colonne gauche qui s'accélère : laissez — les faits viennent quand la plume se met à chercher.<br><br><strong>Transition.</strong> « Les deux colonnes sont pleines — passons au tri."
+  1111→   },
+  1112→   {
+  1113→    "phase": 4,
+  1114→    "nom": "Trier les voix",
+  1115→    "phrase": "Honte globalisante qui monte : ralentissez et orientez — un noyau de ce type se poursuit en psychothérapie ; ici, on reste sur des faits datés.<br><br><strong>Transition.</strong> « Le tri est fait — la colonne gauche devient votre liste de paroles crédibles."
+  1116→   },
+  1117→   {
+  1118→    "phase": 5,
+  1119→    "nom": "Clôture et exercice de la semaine",
+  1120→    "phrase": "»<br><br><strong>Le client.</strong> Il note la prescription, prend sa feuille pliée en deux, garde la munajat pour soi.<br><br><strong>Observez.</strong> Chiffre stable mais voix plus ferme en reprenant la colonne : c'est le résultat réel."
+  1121→   }
+  1122→  ]
+  1123→ },
+  1124→ {
+  1125→  "id": "EN2",
+  1126→  "nom": "Enfant — Le Volcan de la Colère",
+  1127→  "famille": "clinique",
+  1128→  "public": "enfants",
+  1129→  "hits": [
+  1130→   {
+  1131→    "phase": 1,
+  1132→    "nom": "Accueil — l'histoire du volcan",
+  1133→    "phrase": "<strong>Fait.</strong> Installez-vous à table ou au sol, feuilles et crayons déjà en place — l'enfant n'attend jamais bien."
+  1134→   },
+  1135→   {
+  1136→    "phase": 2,
+  1137→    "nom": "Dessiner son volcan et repérer la lave",
+  1138→    "phrase": "<strong>Fait.</strong> Grande feuille, dessin libre du volcan — petit, énorme, avec des flammes, comme il le sent."
+  1139→   },
+  1140→   {
+  1141→    "phase": 4,
+  1142→    "nom": "Le plan de secours dessiné",
+  1143→    "phrase": "<strong>Fait.</strong> Nouvelle feuille : son plan en trois cases, comme une BD dont il est le héros."
+  1144→   },
+  1145→   {
+  1146→    "phase": 4,
+  1147→    "nom": "Le plan de secours dessiné",
+  1148→    "phrase": "Affichez le plan où IL choisit : chambre ou frigo — c'est son plan, pas votre affiche éducative.<br><br><strong>Dites.</strong> « Case 1 : je repère ma lave — dessine un de tes signaux."
+  1149→   },
+  1150→   {
+  1151→    "phase": 4,
+  1152→    "nom": "Le plan de secours dessiné",
+  1153→    "phrase": "» « Où on l'affiche ?"
+  1154→   }
+  1155→  ]
+  1156→ },
+  1157→ {
+  1158→  "id": "EN3",
+  1159→  "nom": "Enfant — Trois Graines de Gratitude",
+  1160→  "famille": "pratique",
+  1161→  "public": "enfants",
+  1162→  "hits": [
+  1163→   {
+  1164→    "phase": 1,
+  1165→    "nom": "Le rituel du soir s'installe",
+  1166→    "phrase": "Installez le carnet des graines et le pot décoré par l'enfant sur son chevet."
+  1167→   },
+  1168→   {
+  1169→    "phase": 1,
+  1170→    "nom": "Le rituel du soir s'installe",
+  1171→    "phrase": "»<br><br><strong>L'enfant.</strong> Il installe son pot, ouvre le carnet, valide le moment du soir.<br><br><strong>Observez.</strong> Enfant qui ne trouve rien à remercier plusieurs soirs de suite, tristesse ou repli qui s'installent : consultez le médecin ou un pédopsychologue — la gratitude forcée"
+  1172→   },
+  1173→   {
+  1174→    "phase": 2,
+  1175→    "nom": "Les trois graines du jour",
+  1176→    "phrase": "Ne corrigez jamais un choix de graine : ce soir, c'est SON carnet.<br><br><strong>Dites.</strong> « C'est quoi tes trois graines aujourd'hui ?"
+  1177→   },
+  1178→   {
+  1179→    "phase": 3,
+  1180→    "nom": "Le pot qui se remplit",
+  1181→    "phrase": "<strong>Fait.</strong> Après les trois graines du carnet, l'enfant dépose une vraie graine ou une bille dans le pot, une par merci."
+  1182→   },
+  1183→   {
+  1184→    "phase": 4,
+  1185→    "nom": "Clôture douce et rendez-vous du vendredi",
+  1186→    "phrase": "Rangez le carnet et le pot avec lui : le rituel se ferme comme il s'ouvre, en gestes."
+  1187→   },
+  1188→   {
+  1189→    "phase": 4,
+  1190→    "nom": "Clôture douce et rendez-vous du vendredi",
+  1191→    "phrase": "« Chaque vendredi, on relit ensemble quelques pages du carnet avant de planter les graines du soir : on va revoir toutes tes graines de la semaine."
+  1192→   },
+  1193→   {
+  1194→    "phase": 4,
+  1195→    "nom": "Clôture douce et rendez-vous du vendredi",
+  1196→    "phrase": "»<br><br><strong>L'enfant.</strong> Il dit sa phrase, range pot et carnet, repart vers son lit les yeux bien ouverts.<br><br><strong>Observez.</strong> Si l'enfant dit je ne sais pas, je n'ai rien eu de bien aujourd'hui plusieurs soirs de suite : ne forcez pas les graines — écoutez ce que cette phra"
+  1197→   }
+  1198→  ]
+  1199→ },
+  1200→ {
+  1201→  "id": "EN4",
+  1202→  "nom": "Enfant — Le Ballon Qui Se Gonfle et Se Dégonfle",
+  1203→  "famille": "clinique",
+  1204→  "public": "enfants",
+  1205→  "hits": [
+  1206→   {
+  1207→    "phase": 2,
+  1208→    "nom": "Gonfler et dégonfler — le souffle 4-4",
+  1209→    "phrase": "» « Souffle comme la petite bise qui pousse une feuille."
+  1210→   },
+  1211→   {
+  1212→    "phase": 5,
+  1213→    "nom": "Fermeture — carnet et pont",
+  1214→    "phrase": "<strong>Fait.</strong> Dessin en deux minutes du ballon et du refuge, une seule feuille, aucun critère de beauté."
+  1215→   },
+  1216→   {
+  1217→    "phase": 5,
+  1218→    "nom": "Fermeture — carnet et pont",
+  1219→    "phrase": "Prescription de la semaine en une phrase simple, UN rappel concret, message pour le parent, annonce de la suite, clôture par le geste affectueux choisi par l'enfant.<br><br><strong>Dites.</strong> « Dessine ton ballon et ta cabane sur la même feuille — comme tu veux."
+  1220→   },
+  1221→   {
+  1222→    "phase": 5,
+  1223→    "nom": "Fermeture — carnet et pont",
+  1224→    "phrase": "Dessin sans refuge : proposez de l'ajouter demain — la feuille reste ouverte.<br><br><strong>Transition.</strong> Séance close — deux minutes chaque soir, la clé dans la poche, la peluche en rappel."
+  1225→   }
+  1226→  ]
+  1227→ },
+  1228→ {
+  1229→  "id": "EN5",
+  1230→  "nom": "Enfant — Le Volcan et le Magma Calme",
+  1231→  "famille": "clinique",
+  1232→  "public": "enfants",
+  1233→  "hits": [
+  1234→   {
+  1235→    "phase": 1,
+  1236→    "nom": "Accueil — mon volcan à moi",
+  1237→    "phrase": "<strong>Fait.</strong> Installez-vous à table, feuilles, crayons et feutres rouge/orange déjà en place."
+  1238→   },
+  1239→   {
+  1240→    "phase": 3,
+  1241→    "nom": "Le thermomètre de la colère, de 0 à 10",
+  1242→    "phrase": "»<br><br><strong>L'enfant.</strong> Il situe ses situations, marque ses deux seuils, montre son chiffre actuel.<br><br><strong>Observez.</strong> Tout à 10 : normal au début du jeu — proposez des situations plus petites pour calibrer le bas de l'échelle."
+  1243→   },
+  1244→   {
+  1245→    "phase": 5,
+  1246→    "nom": "Plan de secours et clôture",
+  1247→    "phrase": "<strong>Fait.</strong> Dernière feuille : SON plan en trois cases façon BD."
+  1248→   },
+  1249→   {
+  1250→    "phase": 5,
+  1251→    "nom": "Plan de secours et clôture",
+  1252→    "phrase": "Écrivez ses mots exacts sous chaque case, affichez le plan où IL choisit : chambre, frigo, cartable."
+  1253→   }
+  1254→  ]
+  1255→ },
+  1256→ {
+  1257→  "id": "EN6",
+  1258→  "nom": "Enfant — Le Pot de Graines",
+  1259→  "famille": "pratique",
+  1260→  "public": "enfants",
+  1261→  "hits": [
+  1262→   {
+  1263→    "phase": 1,
+  1264→    "nom": "Le pot et son rituel",
+  1265→    "phrase": "<strong>Fait.</strong> Choisissez un moment fixe du soir — juste avant l'histoire du soir est idéal — et installez le pot décoré par l'enfant avec les petits papiers-graines ou les billes à côté."
+  1266→   },
+  1267→   {
+  1268→    "phase": 1,
+  1269→    "nom": "Le pot et son rituel",
+  1270→    "phrase": "»<br><br><strong>L'enfant.</strong> Il installe son pot à son endroit, pose les papiers ou les billes à côté, valide le moment.<br><br><strong>Observez.</strong> Pot vide plusieurs semaines, un rien ne compte qui s'installe partout — école, jeux, amis — avec sommeil ou alimentation perturbés : ne fo"
+  1271→   },
+  1272→   {
+  1273→    "phase": 2,
+  1274→    "nom": "Les trois graines du jour",
+  1275→    "phrase": "L'enfant écrit ou dessine chaque graine sur un petit papier — ou dépose une bille par graine s'il préfère le geste au mot."
+  1276→   },
+  1277→   {
+  1278→    "phase": 2,
+  1279→    "nom": "Les trois graines du jour",
+  1280→    "phrase": "Vous notez ses phrases exactes au dos des papiers ou dans le carnet d'archive.<br><br><strong>Dites.</strong> « Quelles sont tes trois graines aujourd'hui ?"
+  1281→   },
+  1282→   {
+  1283→    "phase": 3,
+  1284→    "nom": "Dans le pot",
+  1285→    "phrase": "<strong>Fait.</strong> L'enfant dépose ses trois graines une par une — papier plié ou billes — avec le petit geste qu'il choisit : les faire rouler, les compter, les jeter doucement comme dans une fontaine."
+  1286→   },
+  1287→   {
+  1288→    "phase": 4,
+  1289→    "nom": "La relecture du dimanche",
+  1290→    "phrase": "Laissez l'enfant piocher, lire ou faire lire, redire pourquoi il avait choisi tel papier."
+  1291→   },
+  1292→   {
+  1293→    "phase": 4,
+  1294→    "nom": "La relecture du dimanche",
+  1295→    "phrase": "Un seul geste ajouté : garder les TROIS graines préférées de la semaine, choisies librement par lui, dans le carnet d'archive ou une boîte à trésors.<br><br><strong>Dites.</strong> « On vide le pot ensemble : pioche un papier, relis-le ou fais-le lire, et redis pourquoi tu l'avais choisi."
+  1296→   }
+  1297→  ]
+  1298→ },
+  1299→ {
+  1300→  "id": "F",
+  1301→  "nom": "Deuil — La Mer de l'Âme",
+  1302→  "famille": "clinique",
+  1303→  "public": "musulman",
+  1304→  "hits": [
+  1305→   {
+  1306→    "phase": 1,
+  1307→    "nom": "Accueil et cadre du deuil",
+  1308→    "phrase": "Cartez en une question où va son attention depuis le décès, notez les réponses : elles dessinent le point de travail.<br><br><strong>Dites.</strong> « Ici, on ne va pas aller mieux de force."
+  1309→   },
+  1310→   {
+  1311→    "phase": 6,
+  1312→    "nom": "Clôture",
+  1313→    "phrase": "»<br><br><strong>Le client.</strong> Il note les trois outils, garde la munajat silencieuse, prend son carnet.<br><br><strong>Observez.</strong> Départ mou mais souffle régulier : acceptable."
+  1314→   }
+  1315→  ]
+  1316→ },
+  1317→ {
+  1318→  "id": "G",
+  1319→  "nom": "Peur — Le Spectre",
+  1320→  "famille": "clinique",
+  1321→  "public": "musulman",
+  1322→  "hits": [
+  1323→   {
+  1324→    "phase": 1,
+  1325→    "nom": "Accueil et cadre",
+  1326→    "phrase": "<strong>Fait.</strong> Deux chaises en angle, fiche « identification du spectre » prête, carnet."
+  1327→   },
+  1328→   {
+  1329→    "phase": 1,
+  1330→    "nom": "Accueil et cadre",
+  1331→    "phrase": "Peau qui monte aux joues : ralentissez, la peur se nomme à son rythme.<br><br><strong>Transition.</strong> « Le spectre a un nom — remplissons maintenant sa fiche."
+  1332→   },
+  1333→   {
+  1334→    "phase": 2,
+  1335→    "nom": "La fiche d'identification du spectre",
+  1336→    "phrase": "<strong>Fait.</strong> Faites remplir la fiche à l'écrit, question par question : vous ne commentez pas pendant l'écriture."
+  1337→   },
+  1338→   {
+  1339→    "phase": 2,
+  1340→    "nom": "La fiche d'identification du spectre",
+  1341→    "phrase": "Une seule peur entre dans la fiche.<br><br><strong>Dites.</strong> « De quoi exactement ?"
+  1342→   },
+  1343→   {
+  1344→    "phase": 2,
+  1345→    "nom": "La fiche d'identification du spectre",
+  1346→    "phrase": "»<br><br><strong>Le client.</strong> Il remplit la fiche, la relit à voix haute, encercle sa cible.<br><br><strong>Observez.</strong> Pourcentage qui s'écrit avec un souffle plus léger : la donnée travaille déjà."
+  1347→   },
+  1348→   {
+  1349→    "phase": 4,
+  1350→    "nom": "Mini-exposition graduelle",
+  1351→    "phrase": "<strong>Fait.</strong> Faites construire l'échelle orale en cinq marches, de la plus légère à la plus lourde, adaptée à l'objet réel."
+  1352→   },
+  1353→   {
+  1354→    "phase": 4,
+  1355→    "nom": "Mini-exposition graduelle",
+  1356→    "phrase": "Observez entre les répétitions.<br><br><strong>Dites.</strong> « Nous allons approcher l'objet de peur le plus léger de votre échelle — pas le plus dur."
+  1357→   },
+  1358→   {
+  1359→    "phase": 5,
+  1360→    "nom": "Plan de la semaine et clôture",
+  1361→    "phrase": "<strong>Fait.</strong> Écrivez le plan de la semaine avec les conditions de montée, reprenez la fiche et le créneau, rappelez la sécurité, clôturez par munajat silencieuse brève chacun pour soi.<br><br><strong>Dites.</strong> « Marche 1 chaque jour à heure fixe, suivie du dhikr compté."
+  1362→   },
+  1363→   {
+  1364→    "phase": 5,
+  1365→    "nom": "Plan de la semaine et clôture",
+  1366→    "phrase": "» « La fiche se relit une fois par semaine, vraisemblance mise à jour — le spectre perd du poids à chaque donnée."
+  1367→   },
+  1368→   {
+  1369→    "phase": 5,
+  1370→    "nom": "Plan de la semaine et clôture",
+  1371→    "phrase": "»<br><br><strong>Le client.</strong> Il note le plan et la relecture hebdomadaire de la fiche, garde la munajat pour soi.<br><br><strong>Observez.</strong> Plan trop serré : réduisez à quatre jours sur sept."
+  1372→   },
+  1373→   {
+  1374→    "phase": 5,
+  1375→    "nom": "Plan de la semaine et clôture",
+  1376→    "phrase": "Départ avec la fiche pliée dans le carnet : le cadre voyage avec lui.<br><br><strong>Transition.</strong> Séance close — plan daté, créneau fixé, rendez-vous posé."
+  1377→   }
+  1378→  ]
+  1379→ },
+  1380→ {
+  1381→  "id": "H",
+  1382→  "nom": "Solitude — Le Retour à Soi",
+  1383→  "famille": "clinique",
+  1384→  "public": "musulman",
+  1385→  "hits": [
+  1386→   {
+  1387→    "phase": 1,
+  1388→    "nom": "Accueil et carte de la solitude",
+  1389→    "phrase": "<strong>Fait.</strong> Deux chaises en angle, chaise stable réservée à la murāqaba, carnet et verre d'eau."
+  1390→   },
+  1391→   {
+  1392→    "phase": 1,
+  1393→    "nom": "Accueil et carte de la solitude",
+  1394→    "phrase": "Cartez d'abord les heures qui pèsent, puis posez l'ordre du travail — vertical d'abord, horizontal ensuite — et la sécurité.<br><br><strong>Dites.</strong> « À quels moments la solitude pèse-t-elle le plus — heure, lieu, jour ?"
+  1395→   },
+  1396→   {
+  1397→    "phase": 1,
+  1398→    "nom": "Accueil et carte de la solitude",
+  1399→    "phrase": "Notez la carte : elle indique où le plan devra se placer."
+  1400→   },
+  1401→   {
+  1402→    "phase": 1,
+  1403→    "nom": "Accueil et carte de la solitude",
+  1404→    "phrase": "»<br><br><strong>Le client.</strong> Il dresse sa carte des heures, accepte l'ordre du travail.<br><br><strong>Observez.</strong> Isolement total, fonctions perdues, idées noires : orientation professionnelle posée avant de poursuivre."
+  1405→   },
+  1406→   {
+  1407→    "phase": 1,
+  1408→    "nom": "Accueil et carte de la solitude",
+  1409→    "phrase": "Carte concentrée sur les soirées : notez-le — le plan horizontal s'y placera.<br><br><strong>Transition.</strong> « La carte est dressée — entrons dans la murāqaba."
+  1410→   },
+  1411→   {
+  1412→    "phase": 5,
+  1413→    "nom": "Clôture et cercle partagé",
+  1414→    "phrase": "»<br><br><strong>Le client.</strong> Il note la prescription, garde la munajat pour soi, prend sa carte des heures.<br><br><strong>Observez.</strong> Départ avec les deux plans écrits : le cadre voyage."
+  1415→   }
+  1416→  ]
+  1417→ },
+  1418→ {
+  1419→  "id": "I",
+  1420→  "nom": "Addictions — La Soif de l'Âme",
+  1421→  "famille": "clinique",
+  1422→  "public": "musulman",
+  1423→  "hits": [
+  1424→   {
+  1425→    "phase": 1,
+  1426→    "nom": "Accueil et vérification du cadre médical",
+  1427→    "phrase": "<strong>Fait.</strong> Deux chaises en angle, feuille de cartographie, chapelet ou main, coordonnées écrites du médecin ou du service d'addictologie visibles."
+  1428→   },
+  1429→   {
+  1430→    "phase": 2,
+  1431→    "nom": "La fausse source et la Source",
+  1432→    "phrase": "<strong>Fait.</strong> Reprenez la carte du participant : une seule valeur cherchée, nommée."
+  1433→   },
+  1434→   {
+  1435→    "phase": 3,
+  1436→    "nom": "Cartographie des heures des rituels perdus",
+  1437→    "phrase": "» « Pour chaque créneau chaud : quoi remplacer, où, avec quoi dans les mains — eau, carnet, chapelet."
+  1438→   },
+  1439→   {
+  1440→    "phase": 5,
+  1441→    "nom": "Prescription — le plan des 40 jours",
+  1442→    "phrase": "Chaque jour, trois présences fixes : le dhikr de substitution aux heures chaudes ; le créneau du matin — trois séries de dix cycles ; une ligne de carnet le soir : vague traversée ou non, sans humiliation si non."
+  1443→   },
+  1444→   {
+  1445→    "phase": 6,
+  1446→    "nom": "Clôture et filet de sécurité",
+  1447→    "phrase": "<strong>Fait.</strong> Reprenez l'échelle d'envie de départ, notez celle de fin sans commenter l'écart."
+  1448→   }
+  1449→  ]
+  1450→ },
+  1451→ {
+  1452→  "id": "J",
+  1453→  "nom": "Burnout — Rallumer la Flamme",
+  1454→  "famille": "clinique",
+  1455→  "public": "musulman",
+  1456→  "hits": [
+  1457→   {
+  1458→    "phase": 1,
+  1459→    "nom": "Accueil et inventaire d'énergie",
+  1460→    "phrase": "<strong>Fait.</strong> Deux chaises en angle, feuille en deux colonnes (vide/remplit), copie de l'arrêt de travail sur la table si existant."
+  1461→   },
+  1462→   {
+  1463→    "phase": 1,
+  1464→    "nom": "Accueil et inventaire d'énergie",
+  1465→    "phrase": "» « Listez ce qui vous vide — tâches, personnes, horaires — et ce qui vous remplit, même à cinq pour cent."
+  1466→   },
+  1467→   {
+  1468→    "phase": 1,
+  1469→    "nom": "Accueil et inventaire d'énergie",
+  1470→    "phrase": "Deux colonnes, huit minutes d'honnêteté."
+  1471→   },
+  1472→   {
+  1473→    "phase": 1,
+  1474→    "nom": "Accueil et inventaire d'énergie",
+  1475→    "phrase": "»<br><br><strong>Le client.</strong> Il raconte son corps, remplit les deux colonnes, répond sur le cadre médical.<br><br><strong>Observez.</strong> Colonne « remplit » vide ou presque : ne commentez pas — elle devient le matériau de la clôture."
+  1476→   },
+  1477→   {
+  1478→    "phase": 3,
+  1479→    "nom": "L'arrêt prescrit est une prescription",
+  1480→    "phrase": "<strong>Fait.</strong> Faites écrire les règles d'arrêt réelles — une à trois, réalistes, datées de leur début — et l'exception par écrit aussi."
+  1481→   },
+  1482→   {
+  1483→    "phase": 3,
+  1484→    "nom": "L'arrêt prescrit est une prescription",
+  1485→    "phrase": "Soupir au téléphone hors chambre : la règle juste pique — gardez-la.<br><br><strong>Transition.</strong> « Les règles tiennent sur papier — posons maintenant une limite à voix haute."
+  1486→   }
+  1487→  ]
+  1488→ },
+  1489→ {
+  1490→  "id": "K",
+  1491→  "nom": "Culpabilité — Le Poids du Passé",
+  1492→  "famille": "clinique",
+  1493→  "public": "musulman",
+  1494→  "hits": [
+  1495→   {
+  1496→    "phase": 1,
+  1497→    "nom": "Accueil et dépistage — culpabilité ou honte",
+  1498→    "phrase": "<strong>Fait.</strong> Deux chaises en angle, mouchoirs à portée, feuille en deux colonnes prête, verre d'eau."
+  1499→   },
+  1500→   {
+  1501→    "phase": 1,
+  1502→    "nom": "Accueil et dépistage — culpabilité ou honte",
+  1503→    "phrase": "Y a-t-il des événements d'abus — subis, pas commis — dans le tableau ?"
+  1504→   },
+  1505→   {
+  1506→    "phase": 1,
+  1507→    "nom": "Accueil et dépistage — culpabilité ou honte",
+  1508→    "phrase": "» « Si le tableau est une faute précise : aujourd'hui, une faute, trois actes, une remise."
+  1509→   },
+  1510→   {
+  1511→    "phase": 2,
+  1512→    "nom": "Choisir UNE faute",
+  1513→    "phrase": "La liste complète attendra : une affaire traitée jusqu'au bout vaut dix affaires effleurées."
+  1514→   },
+  1515→   {
+  1516→    "phase": 5,
+  1517→    "nom": "La remise du poids (39:53)",
+  1518→    "phrase": "»<br><br><strong>Le client.</strong> Il relit, ouvre les mains, écrit ses trois lignes, referme le carnet.<br><br><strong>Observez.</strong> Mains qui restent ouvertes plus longtemps que prévu : laissez."
+  1519→   },
+  1520→   {
+  1521→    "phase": 6,
+  1522→    "nom": "Responsabilité utile vs rumination",
+  1523→    "phrase": "<strong>Fait.</strong> Tracez la distinction finale à l'écrit, deux colonnes brèves."
+  1524→   },
+  1525→   {
+  1526→    "phase": 6,
+  1527→    "nom": "Responsabilité utile vs rumination",
+  1528→    "phrase": "»<br><br><strong>Le client.</strong> Il note les deux colonnes et la prescription, garde la munajat pour soi.<br><br><strong>Observez.</strong> Poids inchangé mais actes écrits : soulignez les actes, pas l'émotion."
+  1529→   }
+  1530→  ]
+  1531→ },
+  1532→ {
+  1533→  "id": "L",
+  1534→  "nom": "Fana standard — l'assise centrale",
+  1535→  "famille": "spirituel",
+  1536→  "public": "musulman",
+  1537→  "hits": [
+  1538→   {
+  1539→    "phase": 4,
+  1540→    "nom": "Le Point Noir — l'attention derrière le sternum",
+  1541→    "phrase": "C'est un lieu où l'attention repose — comme un oiseau qui se pose, pas un tableau que vous fabriquez."
+  1542→   },
+  1543→   {
+  1544→    "phase": 5,
+  1545→    "nom": "Reprise par paliers",
+  1546→    "phrase": "Puis deux lignes de carnet, et la règle de sécurité rappelée en fin de séance."
+  1547→   },
+  1548→   {
+  1549→    "phase": 5,
+  1550→    "nom": "Reprise par paliers",
+  1551→    "phrase": "Voix encore lointaine : allongez le palier corps, eau, avant le carnet.<br><br><strong>Transition.</strong> Séance close — carnet daté, prochaine assise au même créneau."
+  1552→   }
+  1553→  ]
+  1554→ },
+  1555→ {
+  1556→  "id": "M",
+  1557→  "nom": "Tajalli guidé — la seule question",
+  1558→  "famille": "spirituel",
+  1559→  "public": "musulman",
+  1560→  "hits": [
+  1561→   {
+  1562→    "phase": 1,
+  1563→    "nom": "Installation et choix du passage",
+  1564→    "phrase": "Installez le participant à une table, mus'haf ou fiche bilingue devant lui, carnet fermé à côté, lumière suffisante, téléphone hors de la pièce."
+  1565→   },
+  1566→   {
+  1567→    "phase": 4,
+  1568→    "nom": "Écriture d'une phrase",
+  1569→    "phrase": "Le carnet se ferme ensuite."
+  1570→   },
+  1571→   {
+  1572→    "phase": 4,
+  1573→    "nom": "Écriture d'une phrase",
+  1574→    "phrase": "Vous ne lisez pas la phrase : elle ne sort jamais du carnet.<br><br><strong>Dites.</strong> « Écrivez ce que le verset vous a dit, à vous, maintenant."
+  1575→   },
+  1576→   {
+  1577→    "phase": 4,
+  1578→    "nom": "Écriture d'une phrase",
+  1579→    "phrase": "»<br><br><strong>Le client.</strong> Il écrit sa phrase, la relit une fois pour lui-même, referme le carnet.<br><br><strong>Observez.</strong> Phrase trop longue : coupez à une — la contrainte protège la sincérité."
+  1580→   },
+  1581→   {
+  1582→    "phase": 5,
+  1583→    "nom": "Clôture — la phrase se garde",
+  1584→    "phrase": "» « Aucun tour de table si la séance se fait en groupe : la phrase ne sort jamais du carnet — c'est le prix de la sincérité, et la protection de la séance elle-même."
+  1585→   },
+  1586→   {
+  1587→    "phase": 5,
+  1588→    "nom": "Clôture — la phrase se garde",
+  1589→    "phrase": "Empressement : ralentissez les trois gestes — la séance finit comme elle a commencé, posée.<br><br><strong>Transition.</strong> Séance close — rendez-vous hebdomadaire fixé, phrase gardée au carnet."
+  1590→   }
+  1591→  ]
+  1592→ },
+  1593→ {
+  1594→  "id": "N",
+  1595→  "nom": "Munajat du soir — 5 lignes",
+  1596→  "famille": "spirituel",
+  1597→  "public": "musulman",
+  1598→  "hits": [
+  1599→   {
+  1600→    "phase": 1,
+  1601→    "nom": "Préparation — papier et wudū léger",
+  1602→    "phrase": "Préparez une feuille simple — papier brouillon, pas le beau carnet — un stylo qui coule, écrans éteints, lumière douce, minuterie silencieuse."
+  1603→   },
+  1604→   {
+  1605→    "phase": 1,
+  1606→    "nom": "Préparation — papier et wudū léger",
+  1607→    "phrase": "»<br><br><strong>Le client.</strong> Il pose la feuille, teste le stylo, s'assoit.<br><br><strong>Observez.</strong> Colère brûlante au seuil : attendre que la vague baisse, ou réduire à trois lignes."
+  1608→   },
+  1609→   {
+  1610→    "phase": 1,
+  1611→    "nom": "Préparation — papier et wudū léger",
+  1612→    "phrase": "Détente des épaules à « telles qu'elles sont » : le cadre est franchi.<br><br><strong>Transition.</strong> « Le papier est prêt — les deux premières lignes : la louange vraie."
+  1613→   },
+  1614→   {
+  1615→    "phase": 4,
+  1616→    "nom": "Écriture — la demande précise (lignes 4-5)",
+  1617→    "phrase": "Vérifiez la formulation avant de laisser clore la feuille.<br><br><strong>Dites.</strong> « Lignes 4 et 5, la demande précise : une seule, datée — pas « que ma vie s'arrange », mais « la force de parler à mon frère demain à midi », « le sommeil avant une heure »."
+  1618→   },
+  1619→   {
+  1620→    "phase": 4,
+  1621→    "nom": "Écriture — la demande précise (lignes 4-5)",
+  1622→    "phrase": "Épaules qui s'abaissent à la dernière ligne : la munajat a trouvé sa forme.<br><br><strong>Transition.</strong> « Les cinq lignes sont écrites — la feuille ne se conserve pas."
+  1623→   },
+  1624→   {
+  1625→    "phase": 5,
+  1626→    "nom": "Clôture — plier ou brûler",
+  1627→    "phrase": "On ne relit PAS en brûlant : la flamme prend la feuille entière, mots vers le haut.<br><br><strong>Dites.</strong> « Pliée en quatre, déposée sous le tapis de prière ou dans un livre fermé — ou brûlée sans relecture."
+  1628→   },
+  1629→   {
+  1630→    "phase": 5,
+  1631→    "nom": "Clôture — plier ou brûler",
+  1632→    "phrase": "»<br><br><strong>Le client.</strong> Il plie ou brûle sa feuille, éteint la lumière, garde son carnet pour la ligne du lendemain.<br><br><strong>Observez.</strong> Envie de relire avant de brûler : coupez avec douceur — « la flamme prend la feuille entière »."
+  1633→   },
+  1634→   {
+  1635→    "phase": 5,
+  1636→    "nom": "Clôture — plier ou brûler",
+  1637→    "phrase": "Feuille pliée avec soin : le dépôt est fait.<br><br><strong>Transition.</strong> Rituel clos — rendez-vous au lendemain soir, même heure."
+  1638→   }
+  1639→  ]
+  1640→ },
+  1641→ {
+  1642→  "id": "O",
+  1643→  "nom": "Béance courte — le seuil",
+  1644→  "famille": "spirituel",
+  1645→  "public": "musulman",
+  1646→  "hits": [
+  1647→   {
+  1648→    "phase": 3,
+  1649→    "nom": "L'assise orientée sans paroles",
+  1650→    "phrase": "» « Si l'esprit part en liste de courses ou en dispute d'hier, on laisse la pensée passer et l'assise continue, trouée, imparfaite : c'est sa forme normale."
+  1651→   }
+  1652→  ]
+  1653→ },
+  1654→ {
+  1655→  "id": "P",
+  1656→  "nom": "Dhikr du cœur débutant",
+  1657→  "famille": "spirituel",
+  1658→  "public": "musulman",
+  1659→  "hits": [
+  1660→   {
+  1661→    "phase": 1,
+  1662→    "nom": "Stade 1 — la langue parle",
+  1663→    "phrase": "Le dhikr est une réponse à une invitation — pas une performance à afficher."
+  1664→   },
+  1665→   {
+  1666→    "phase": 4,
+  1667→    "nom": "Reprise et comptage",
+  1668→    "phrase": "Voix encore intérieure : allongez les respirations, eau, avant le carnet.<br><br><strong>Transition.</strong> « Le compte est fait — une ligne au carnet."
+  1669→   },
+  1670→   {
+  1671→    "phase": 5,
+  1672→    "nom": "Le carnet d'une ligne et la prescription",
+  1673→    "phrase": "<strong>Fait.</strong> Une ligne au carnet : date, cycles, stade d'arrêt naturel."
+  1674→   },
+  1675→   {
+  1676→    "phase": 5,
+  1677→    "nom": "Le carnet d'une ligne et la prescription",
+  1678→    "phrase": "»<br><br><strong>Le client.</strong> Il écrit sa ligne, note son créneau, referme le carnet.<br><br><strong>Observez.</strong> Ligne trop bavarde : ramenez aux trois données."
+  1679→   }
+  1680→  ]
+  1681→ },
+  1682→ {
+  1683→  "id": "Q",
+  1684→  "nom": "Qiyām à trois segments",
+  1685→  "famille": "spirituel",
+  1686→  "public": "musulman",
+  1687→  "hits": [
+  1688→   {
+  1689→    "phase": 5,
+  1690→    "nom": "Clôture nette — le witr",
+  1691→    "phrase": "Une ligne au carnet le matin.<br><br><strong>Dites.</strong> « La nuit a une fin prévue."
+  1692→   },
+  1693→   {
+  1694→    "phase": 5,
+  1695→    "nom": "Clôture nette — le witr",
+  1696→    "phrase": "Au carnet, une ligne le matin : durée réelle, un mot sur l'état au réveil."
+  1697→   },
+  1698→   {
+  1699→    "phase": 5,
+  1700→    "nom": "Clôture nette — le witr",
+  1701→    "phrase": "Envie de prolonger : rappelez la borne — la régularité se construit sur la fin respectée.<br><br><strong>Transition.</strong> Nuit close — ligne au carnet au matin, version minimale toujours disponible."
+  1702→   }
+  1703→  ]
+  1704→ },
+  1705→ {
+  1706→  "id": "R",
+  1707→  "nom": "Tawba en trois actes",
+  1708→  "famille": "spirituel",
+  1709→  "public": "musulman",
+  1710→  "hits": [
+  1711→   {
+  1712→    "phase": 1,
+  1713→    "nom": "Cadre et choix de LA faute",
+  1714→    "phrase": "<strong>Fait.</strong> Lieu privé, feuilles brouillon, stylo, montre ou minuterie, récipient non inflammable si brûlage."
+  1715→   },
+  1716→   {
+  1717→    "phase": 1,
+  1718→    "nom": "Cadre et choix de LA faute",
+  1719→    "phrase": "» « Et le cadre de fin, dès maintenant : la feuille du regret ne sera ni conservée ni affichée — pliée ou brûlée."
+  1720→   },
+  1721→   {
+  1722→    "phase": 2,
+  1723→    "nom": "Acte 1 — le regret exact",
+  1724→    "phrase": "Vous ne relisez pas la feuille."
+  1725→   },
+  1726→   {
+  1727→    "phase": 2,
+  1728→    "nom": "Acte 1 — le regret exact",
+  1729→    "phrase": "En marge du carnet : la date, rien d'autre.<br><br><strong>Dites.</strong> « Le regret s'écrit UNE fois, en une phrase exacte : quoi exactement, quand, envers qui, au prix de quoi."
+  1730→   },
+  1731→   {
+  1732→    "phase": 3,
+  1733→    "nom": "Acte 2 — l'arrêt réel",
+  1734→    "phrase": "<strong>Fait.</strong> Nouvelle feuille, trois composantes écrites : la porte, la coupure, le remplacement — une phrase par composante, datée."
+  1735→   },
+  1736→   {
+  1737→    "phase": 3,
+  1738→    "nom": "Acte 2 — l'arrêt réel",
+  1739→    "phrase": "Le plan se garde dans le carnet : le seul papier de la séance qui survit."
+  1740→   },
+  1741→   {
+  1742→    "phase": 5,
+  1743→    "nom": "La clôture — plier ou brûler",
+  1744→    "phrase": "<strong>Fait.</strong> La feuille du regret est pliée sans relecture, ou brûlée au-dessus du récipient, sans être retournée pour relire."
+  1745→   },
+  1746→   {
+  1747→    "phase": 5,
+  1748→    "nom": "La clôture — plier ou brûler",
+  1749→    "phrase": "Le plan et la réparation restent au carnet."
+  1750→   },
+  1751→   {
+  1752→    "phase": 5,
+  1753→    "nom": "La clôture — plier ou brûler",
+  1754→    "phrase": "» « La feuille part entière : pliée sans relecture, ou brûlée sans retourner les mots vers tes yeux."
+  1755→   },
+  1756→   {
+  1757→    "phase": 5,
+  1758→    "nom": "La clôture — plier ou brûler",
+  1759→    "phrase": "Le plan, lui, se garde : c'est le seul papier qui survit."
+  1760→   },
+  1761→   {
+  1762→    "phase": 5,
+  1763→    "nom": "La clôture — plier ou brûler",
+  1764→    "phrase": "»<br><br><strong>Le client.</strong> Il plie ou brûle, garde son carnet ouvert au plan.<br><br><strong>Observez.</strong> Envie de relire avant de détruire : coupez avec douceur."
+  1765→   },
+  1766→   {
+  1767→    "phase": 5,
+  1768→    "nom": "La clôture — plier ou brûler",
+  1769→    "phrase": "Feuille qui part sans résistance : la séance est complète.<br><br><strong>Transition.</strong> Tawba close — plan au carnet, réparation datée, prochaine séance à convenir."
+  1770→   }
+  1771→  ]
+  1772→ },
+  1773→ {
+  1774→  "id": "S",
+  1775→  "nom": "Istighfār matin/soir",
+  1776→  "famille": "spirituel",
+  1777→  "public": "musulman",
+  1778→  "hits": [
+  1779→   {
+  1780→    "phase": 1,
+  1781→    "nom": "Préparation commune — la carte du poids",
+  1782→    "phrase": "<strong>Fait.</strong> Carnet dédié, carte d'un côté, lignes quotidiennes de l'autre."
+  1783→   },
+  1784→   {
+  1785→    "phase": 1,
+  1786→    "nom": "Préparation commune — la carte du poids",
+  1787→    "phrase": "Le compte sans la carte ne ferme rien."
+  1788→   },
+  1789→   {
+  1790→    "phase": 1,
+  1791→    "nom": "Préparation commune — la carte du poids",
+  1792→    "phrase": "» « La carte se révise une fois par semaine, jamais chaque soir — le soir ne fait que marquer."
+  1793→   },
+  1794→   {
+  1795→    "phase": 1,
+  1796→    "nom": "Préparation commune — la carte du poids",
+  1797→    "phrase": "Trois portes maximum : la carte reste courte pour rester tenable."
+  1798→   },
+  1799→   {
+  1800→    "phase": 1,
+  1801→    "nom": "Préparation commune — la carte du poids",
+  1802→    "phrase": "Quatre portes qui surgissent : trois maintenant, la quatrième attend la révision hebdomadaire.<br><br><strong>Transition.</strong> « La carte est dressée — la pratique du matin."
+  1803→   },
+  1804→   {
+  1805→    "phase": 2,
+  1806→    "nom": "Pratique du matin — la carte et la porte à risque",
+  1807→    "phrase": "Minute 1 : ouvrir le carnet à la carte, la lire UNE fois, sans se confesser."
+  1808→   },
+  1809→   {
+  1810→    "phase": 2,
+  1811→    "nom": "Pratique du matin — la carte et la porte à risque",
+  1812→    "phrase": "Le praticien vérifie le créneau tenu, pas le contenu des portes.<br><br><strong>Dites.</strong> « Lis la carte une fois : voici les portes."
+  1813→   },
+  1814→   {
+  1815→    "phase": 2,
+  1816→    "nom": "Pratique du matin — la carte et la porte à risque",
+  1817→    "phrase": "»<br><br><strong>Le client.</strong> Il lit sa carte, écrit sa porte à risque et sa coupure du jour.<br><br><strong>Observez.</strong> Relecture qui dérive en confession : fermez le carnet, passez au compte."
+  1818→   },
+  1819→   {
+  1820→    "phase": 3,
+  1821→    "nom": "Pratique du matin — l'istighfār au compte fixe",
+  1822→    "phrase": "Le carnet se referme — les lignes du soir feront le relevé."
+  1823→   },
+  1824→   {
+  1825→    "phase": 4,
+  1826→    "nom": "Pratique du soir — le relevé de la journée",
+  1827→    "phrase": "Minute 1 : la journée se relève en une question de carte — une seule porte traitée par soir, même si deux ont cédé."
+  1828→   },
+  1829→   {
+  1830→    "phase": 4,
+  1831→    "nom": "Pratique du soir — le relevé de la journée",
+  1832→    "phrase": "»<br><br><strong>Le client.</strong> Il relève sa journée, écrit sa ligne, referme le carnet.<br><br><strong>Observez.</strong> Deux portes cédées : traitez-en une, calmement — la culpabilité en série nourrit le scrupule."
+  1833→   },
+  1834→   {
+  1835→    "phase": 5,
+  1836→    "nom": "Pratique du soir — l'istighfār et la clôture",
+  1837→    "phrase": "Tu vas dormir — la carte travaille pendant que tu dors."
+  1838→   },
+  1839→   {
+  1840→    "phase": 5,
+  1841→    "nom": "Pratique du soir — l'istighfār et la clôture",
+  1842→    "phrase": "»<br><br><strong>Le client.</strong> Il compte ses cent, les yeux posés sur sa ligne si la porte a cédé, referme le carnet.<br><br><strong>Observez.</strong> Comptage qui s'étire au-delà du compte : ramenez au cadre — le compte protège de l'obsession."
+  1843→   },
+  1844→   {
+  1845→    "phase": 6,
+  1846→    "nom": "Ce qui change en 40 jours",
+  1847→    "phrase": "Relire les lignes du soir dans l'ordre, une seule passe, et observer trois choses : quelles portes ont cessé d'être marquées ; quels plans de coupure sont restés debout plus de deux semaines ; ce qui a changé hors de la carte — sommeil, parole, relations."
+  1848→   },
+  1849→   {
+  1850→    "phase": 6,
+  1851→    "nom": "Ce qui change en 40 jours",
+  1852→    "phrase": "Puis la carte se redresse et l'on repart pour 40 jours.<br><br><strong>Dites.</strong> « Relis sans juger."
+  1853→   },
+  1854→   {
+  1855→    "phase": 6,
+  1856→    "nom": "Ce qui change en 40 jours",
+  1857→    "phrase": "Ce qui n'a pas tenu, la carte te montre par quelle porte — la séance d'après ajuste le plan, jamais la culpabilité."
+  1858→   },
+  1859→   {
+  1860→    "phase": 6,
+  1861→    "nom": "Ce qui change en 40 jours",
+  1862→    "phrase": "» « À J+40, la carte se redresse : les portes fermées sortent, les portes vivantes restent."
+  1863→   },
+  1864→   {
+  1865→    "phase": 6,
+  1866→    "nom": "Ce qui change en 40 jours",
+  1867→    "phrase": "Puis l'on repart pour 40 jours, carte revue : le rythme est le maître-d'œuvre, pas l'intensité."
+  1868→   },
+  1869→   {
+  1870→    "phase": 6,
+  1871→    "nom": "Ce qui change en 40 jours",
+  1872→    "phrase": "» « Si une carte est restée identique quarante jours durant, c'est un signal pour chercher de l'aide : un accompagnement humain d'abord, la pratique continue avec lui."
+  1873→   },
+  1874→   {
+  1875→    "phase": 6,
+  1876→    "nom": "Ce qui change en 40 jours",
+  1877→    "phrase": "»<br><br><strong>Le client.</strong> Il relit ses lignes en une passe, redresse sa carte, repart pour 40 jours.<br><br><strong>Observez.</strong> Relecture qui dérive en jugement : ramenez aux trois observations."
+  1878→   },
+  1879→   {
+  1880→    "phase": 6,
+  1881→    "nom": "Ce qui change en 40 jours",
+  1882→    "phrase": "Carte identique à J+40 : orientation posée sans dramatisation.<br><br><strong>Transition.</strong> Bilan close — nouveau cycle de 40 jours, carte revue."
+  1883→   }
+  1884→  ]
+  1885→ },
+  1886→ {
+  1887→  "id": "T",
+  1888→  "nom": "Shukr — le carnet de grâces",
+  1889→  "famille": "spirituel",
+  1890→  "public": "musulman",
+  1891→  "hits": [
+  1892→   {
+  1893→    "phase": 1,
+  1894→    "nom": "Ouvrir le carnet — le geste du soir",
+  1895→    "phrase": "<strong>Fait.</strong> Le carnet vit au chevet, ouvert à la page du jour, stylo posé dessus."
+  1896→   },
+  1897→   {
+  1898→    "phase": 1,
+  1899→    "nom": "Ouvrir le carnet — le geste du soir",
+  1900→    "phrase": "Le praticien, s'il accompagne le rituel, reste à l'angle du lit, sans voir la page.<br><br><strong>Dites.</strong> « Le carnet est ouvert, le stylo posé : ce qui est posé se fait, ce qui est rangé se repousse."
+  1901→   },
+  1902→   {
+  1903→    "phase": 1,
+  1904→    "nom": "Ouvrir le carnet — le geste du soir",
+  1905→    "phrase": "»<br><br><strong>Le client.</strong> Il s'assoit au bord du lit, pose ses mains, laisse passer les trente secondes.<br><br><strong>Observez.</strong> Carnet introuvable : repositionnez-le au chevet — l'objet posé fait le rituel."
+  1906→   },
+  1907→   {
+  1908→    "phase": 5,
+  1909→    "nom": "La clôture — jamais deux soirs sautés",
+  1910→    "phrase": "<strong>Fait.</strong> Geste bref, identique chaque soir : les trois lignes relues une fois en silence, le carnet refermé, posé au même endroit."
+  1911→   },
+  1912→   {
+  1913→    "phase": 5,
+  1914→    "nom": "La clôture — jamais deux soirs sautés",
+  1915→    "phrase": "» « Le carnet a réussi si, dans quelques semaines, tu verras les grains avant d'ouvrir la page."
+  1916→   },
+  1917→   {
+  1918→    "phase": 5,
+  1919→    "nom": "La clôture — jamais deux soirs sautés",
+  1920→    "phrase": "Le carnet s'efface, l'œil reste."
+  1921→   },
+  1922→   {
+  1923→    "phase": 5,
+  1924→    "nom": "La clôture — jamais deux soirs sautés",
+  1925→    "phrase": "»<br><br><strong>Le client.</strong> Il relit, referme, pose le carnet au chevet, éteint.<br><br><strong>Observez.</strong> Deux soirs déjà sautés cette semaine : reprenez la règle sans culpabiliser — un grain unique est admis les soirs de crise."
+  1926→   }
+  1927→  ]
+  1928→ },
+  1929→ {
+  1930→  "id": "U",
+  1931→  "nom": "Tawakkul — recentralisation",
+  1932→  "famille": "spirituel",
+  1933→  "public": "musulman",
+  1934→  "hits": [
+  1935→   {
+  1936→    "phase": 1,
+  1937→    "nom": "Installation et liste brute",
+  1938→    "phrase": "<strong>Fait.</strong> Table dégagée, téléphone hors de portée, feuille A4 en paysage : trois colonnes tracées mais vides — les intitulés n'arrivent qu'à la phase suivante, sinon le tri se fait avant la collecte."
+  1939→   },
+  1940→   {
+  1941→    "phase": 1,
+  1942→    "nom": "Installation et liste brute",
+  1943→    "phrase": "»<br><br><strong>Le client.</strong> Il écrit sa liste brute, une ligne par item, jusqu'à vingt.<br><br><strong>Observez.</strong> Liste bloquée sur trois items lourds : proposez la question « qu'est-ce qui tourne en boucle ?"
+  1944→   },
+  1945→   {
+  1946→    "phase": 1,
+  1947→    "nom": "Installation et liste brute",
+  1948→    "phrase": "Liste qui dépasse vingt : coupez, le reste attend la prochaine séance.<br><br><strong>Transition.</strong> « Les poches sont vidées — le tri en trois cercles."
+  1949→   },
+  1950→   {
+  1951→    "phase": 2,
+  1952→    "nom": "Le tri en trois cercles",
+  1953→    "phrase": "<strong>Fait.</strong> Les trois colonnes reçoivent leurs intitulés, écrits au-dessus : Influence — un acte seul possible ; Partage — quelqu'un d'autre d'abord ; Contrôle — ce qu'on s'acharne à piloter sans en avoir les clés : résultats, autres, passé."
+  1954→   },
+  1955→   {
+  1956→    "phase": 2,
+  1957→    "nom": "Le tri en trois cercles",
+  1958→    "phrase": "» « Le compte des colonnes n'est pas une note : une liste à 80 % en contrôle n'est pas un échec — c'est le constat qui rend la remise possible."
+  1959→   },
+  1960→   {
+  1961→    "phase": 3,
+  1962→    "nom": "La remise à Dieu du troisième cercle",
+  1963→    "phrase": "»<br><br><strong>Le client.</strong> Il relit, dit sa phrase, la voit notée dans le carnet.<br><br><strong>Observez.</strong> Main qui revient vers un item remis pendant la séance : notez-le sans honte — c'est son entraînement qui compte."
+  1964→   },
+  1965→   {
+  1966→    "phase": 4,
+  1967→    "nom": "UNE action dans le cercle d'influence",
+  1968→    "phrase": "Le carnet reçoit la ligne d'engagement.<br><br><strong>Dites.</strong> « UNE action, dans ta colonne d'influence : un verbe concret — appeler, écrire, réserver, poser la question."
+  1969→   },
+  1970→   {
+  1971→    "phase": 4,
+  1972→    "nom": "UNE action dans le cercle d'influence",
+  1973→    "phrase": "Et le premier geste physique : ouvrir le contact, sortir le document, noter la question sur un papier visible."
+  1974→   },
+  1975→   {
+  1976→    "phase": 4,
+  1977→    "nom": "UNE action dans le cercle d'influence",
+  1978→    "phrase": "»<br><br><strong>Le client.</strong> Il écrit quoi, quand, premier geste — et la ligne au carnet.<br><br><strong>Observez.</strong> Action trop grande ou floue : réduisez jusqu'au verbe concret avec heure."
+  1979→   },
+  1980→   {
+  1981→    "phase": 4,
+  1982→    "nom": "UNE action dans le cercle d'influence",
+  1983→    "phrase": "Deux actions qui poussent : l'autre attend la séance suivante.<br><br><strong>Transition.</strong> « L'action est datée — la feuille se referme."
+  1984→   },
+  1985→   {
+  1986→    "phase": 5,
+  1987→    "nom": "Clôture — la corde et la feuille",
+  1988→    "phrase": "<strong>Fait.</strong> Clôture matérielle : les colonnes d'influence et de partage, feuille pliée, se gardent ; la colonne de contrôle peut partir à la poubelle — la remise a une adresse."
+  1989→   },
+  1990→   {
+  1991→    "phase": 5,
+  1992→    "nom": "Clôture — la corde et la feuille",
+  1993→    "phrase": "À la séance suivante, la ligne d'action se relit en premier, faite ou non, sans jugement.<br><br><strong>Dites.</strong> « La feuille d'influence et de partage se plie et se garde : elles nourrissent les séances suivantes."
+  1994→   },
+  1995→   {
+  1996→    "phase": 5,
+  1997→    "nom": "Clôture — la corde et la feuille",
+  1998→    "phrase": "» « Si l'anxiété de la liste dépasse la séance — insomnie, crises répétées — l'orientation clinique prime : ce tri est un outil d'hygiène, pas un traitement d'un trouble anxieux installé."
+  1999→   },
+  2000→   {
+
+[showing lines 1-2000 of 2242; use offset=2001 with limit to continue reading]

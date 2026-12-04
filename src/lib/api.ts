@@ -217,6 +217,13 @@ export interface Seance {
   titre: string;
   arabe: string;
   html: string;
+  voie: string;
+  paire: number | null;
+}
+
+export interface Chapitre {
+  titre: string;
+  html: string;
 }
 
 export interface Livre {
@@ -225,6 +232,7 @@ export interface Livre {
   titre: string;
   resume: string;
   statut: string;
+  chapitres: string;
 }
 
 export interface Article {

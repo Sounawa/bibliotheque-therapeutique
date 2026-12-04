@@ -8,6 +8,7 @@ import { fetchJson } from "@/lib/api";
 import { useNav } from "@/lib/store";
 import { Prose, Toc } from "@/components/librairie/prose";
 import { PRODUCTS } from "@/components/librairie/meta";
+import { CartographieView } from "@/components/librairie/views/cartographie-view";
 
 const SECTION_BACK: Record<string, { label: string; view: any }> = {
   madarij: { label: "Madārij", view: { name: "podcast-show", slug: "madarij-podcast" } },
@@ -32,6 +33,12 @@ export function ArticleView({ slug }: { slug: string }) {
     );
   }
   if (!data) return <p className="p-12 text-center text-muted-foreground">Page introuvable.</p>;
+
+  // L'article « aiguillage » porte l'arbre interactif : on le rend directement,
+  // plutôt qu'un div vide non hydraté.
+  if (slug === "cartographie-aiguillage") {
+    return <CartographieView />;
+  }
 
   const back = SECTION_BACK[data.section];
 

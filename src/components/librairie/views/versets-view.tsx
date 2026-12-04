@@ -7,12 +7,13 @@ import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
 import { fetchJson } from "@/lib/api";
+import { QueryError } from "@/components/librairie/query-retry";
 import { cn } from "@/lib/utils";
 
 export function VersetsView() {
   const [theme, setTheme] = useState<string>("all");
   const [q, setQ] = useState("");
-  const { data, isLoading } = useQuery({ queryKey: ["versets"], queryFn: fetchJson.versets });
+  const { data, isLoading, isError, refetch } = useQuery({ queryKey: ["versets"], queryFn: fetchJson.versets });
   const { data: protos } = useQuery({ queryKey: ["protocoles"], queryFn: fetchJson.protocoles });
 
   /** Nombre de protocoles qui s'appuient sur chaque verset (lien inversé) */
@@ -87,11 +88,12 @@ export function VersetsView() {
         ))}
       </div>
 
-      {isLoading ? (
+      {isError && <QueryError onRetry={() => refetch()} label="le corpus des versets" />}
+      {!isError && isLoading ? (
         <div className="mt-6 space-y-4">
           {Array.from({ length: 5 }).map((_, i) => <Skeleton key={i} className="h-40 rounded-xl" />)}
         </div>
-      ) : (
+      ) : !isError && (
         <div className="mt-6 space-y-4">
           {filtered.map((v) => {
             const used = usage.get(v.ref) ?? 0;
