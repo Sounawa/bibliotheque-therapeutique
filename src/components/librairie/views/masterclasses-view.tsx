@@ -111,7 +111,7 @@ export function MasterclassesView() {
         Chaque masterclass est un intensif de <strong className="text-[#d9b356]">2 à 3 heures</strong> bâti sur une
         méthode de la bibliothèque : enseignée, pratiquée en direct, puis installée par un plan de 21 ou 40 jours.
         Vendable seule, en session privée ou en groupe : chaque masterclass arrive avec son kit animateur
-        complet (deck de projection HD, script d'animation, livret, logistique).{" "}
+        complet (deck de projection HD, script d’animation, livret, logistique).{" "}
         <strong className="text-[#d9b356]">Deux voies en parité parfaite</strong> : les mêmes thèmes existent dans les
         deux, portés différemment — pour chaque sujet, choisissez la manière d&apos;entrer qui vous ressemble.
       </p>
@@ -265,8 +265,8 @@ export function MasterclassesView() {
         <Sparkles className="h-4.5 w-4.5 text-[#d9b356] shrink-0 mt-0.5" aria-hidden />
         <p className="text-xs text-muted-foreground leading-relaxed">
           <strong className="text-[#d9b356]">Grille premium — dès 120 €</strong> (session privée 1:1) · 990 € en groupe privé
-          (jusqu'à 12 personnes) · 180 € / 1490 € pour les masterclass de 3 heures. Le tarif couvre le live,
-          le replay 30 jours et les livrables (deck de projection complet, guide d'animation, livret participant,
+          (jusqu’à 12 personnes) · 180 € / 1490 € pour les masterclass de 3 heures. Le tarif couvre la session en direct
+          et les livrables (deck de projection complet, guide d’animation, livret participant,
           feuilles de route). La voie universelle n&apos;exige aucun prérequis religieux ; la voie musulmane ancre la
           méthode dans le Coran et les protocoles spirituels. Les masterclass cliniques (trauma, burn-out,
           dépression) rappellent systématiquement : elles accompagnent un suivi médical, elles ne le

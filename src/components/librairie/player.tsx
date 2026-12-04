@@ -1,11 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Gauge, Loader2, Pause, Play, Square, X } from "lucide-react";
+import { Gauge, Loader2, Pause, Play, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Slider } from "@/components/ui/slider";
 import { usePlayer } from "@/lib/store";
-import { cn } from "@/lib/utils";
 
 /**
  * Global bottom player — synthesizes the episode script chunk-by-chunk

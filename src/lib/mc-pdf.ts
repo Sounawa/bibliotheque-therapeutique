@@ -56,8 +56,11 @@ function groupPrice(mc: McPdfData): number {
   return mc.priceGroupe > 0 ? mc.priceGroupe : mc.duration === 3 ? 1490 : 990;
 }
 
-function installDays(mc: McPdfData): "40" | "21" {
-  return /40/.test(mc.method) ? "40" : "21";
+function installDays(mc: McPdfData): "21" | "30" | "40" {
+  const hay = `${mc.method} ${mc.promise} ${mc.segments.map((s) => s.title + " " + s.content).join(" ")}`;
+  if (/40 jours|quarante jours/i.test(hay)) return "40";
+  if (/\b30 jours\b|trente jours/i.test(hay)) return "30";
+  return "21";
 }
 
 /** La vue affiche son bloc sécurité uniquement pour les masterclass « cliniques ». */
@@ -569,7 +572,7 @@ function buildLogistique(b: PdfLayout, mc: McPdfData): void {
 
   b.h2("Disposition de la salle");
   b.bullet("Présentiel : arc de cercle ouvert (pas de rangées de fond) — les pratiques guidées demandent que vous voyiez chaque visage.");
-  b.bullet("Variante visio : partage d'écran 1080p minimum, micro casque, caméra à hauteur des yeux ; co-animateur pour la collecte des questions en chat ; enregistrez — le replay 30 jours est un argument de vente.");
+  b.bullet("Variante visio : partage d'écran 1080p minimum, micro casque, caméra à hauteur des yeux ; co-animateur pour la collecte des questions en chat ; si vous enregistrez, annoncez-le en ouverture et obtenez le feu vert du groupe.");
 
   b.h2("Timing des pauses");
   b.bullet(`Arrivée : ${mc.duration * 60 - 20} min avant H-0 — test projecteur, micro, deck.`);
@@ -622,7 +625,7 @@ function buildVente(b: PdfLayout, mc: McPdfData): void {
   b.h2("Tarifs");
   b.priceRow("Session privée — 1 à 1", `${mc.price} €`, "En présentiel ou en visio : la masterclass intégrale à votre rythme, kit participant complet envoyé après la session.");
   b.priceRow("Groupe privé — jusqu'à 12 personnes", `${gp} €`, "Famille, équipe, association : une seule session pour tout le monde, livrets imprimés inclus, date choisie ensemble.");
-  b.priceRow("Entreprise & institution — sur devis", `dès ${devis} €`, "Grille ×1,5 du tarif groupe : QVT, séminaires, institutions — facturation, liste de participants, replay prolongé.");
+  b.priceRow("Entreprise & institution — sur devis", `dès ${devis} €`, "Grille ×1,5 du tarif groupe : QVT, séminaires, institutions — facturation, liste de participants, livrables complets.");
 
   b.h2("Arguments de vente");
   b.bullet("Produit autonome : il tient sa promesse seul — aucun autre achat nécessaire.");

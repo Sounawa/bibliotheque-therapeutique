@@ -1,7 +1,6 @@
 "use client";
 
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { useState } from "react";
 import { AppShell } from "@/components/librairie/app-shell";
 
 const queryClient = new QueryClient({

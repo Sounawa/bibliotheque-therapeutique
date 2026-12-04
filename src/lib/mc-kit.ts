@@ -4,7 +4,7 @@
  * deck de projection (SVG) + guide d'animation + livret participant + fiche logistique.
  */
 
-import { MCDeckData, MCSeg, SegKind, segKind, stripTags, parseTC, fmtTC, fmtTCShort } from "./mc-slides";
+import { MCDeckData, MCSeg, SegKind, segKind, stripTags, parseTC, fmtTC } from "./mc-slides";
 
 const SEG_LABEL: Record<SegKind, string> = {
   pause: "Pause",
@@ -22,10 +22,12 @@ function tcMinutes(t: string): number | null {
   return parseTC(t)?.minutes ?? null;
 }
 
-/** Détection du plan d'installation : 40 jours si la méthode/promise/segments le disent, sinon 21. */
-function planDays(mc: MCDeckData): "40" | "21" {
+/** Détection du plan d'installation : 40 ou 30 jours si la méthode/promise/segments le disent, sinon 21. */
+function planDays(mc: MCDeckData): "21" | "30" | "40" {
   const hay = `${mc.method} ${mc.promise} ${mc.segments.map((s) => s.title + " " + s.content).join(" ")}`;
-  return /40 jours|quarante jours/i.test(hay) ? "40" : "21";
+  if (/40 jours|quarante jours/i.test(hay)) return "40";
+  if (/\b30 jours\b|trente jours/i.test(hay)) return "30";
+  return "21";
 }
 
 /* ─────────────────────── Guide de l'animateur ─────────────────────── */
@@ -103,7 +105,7 @@ export function livretParticipant(mc: MCDeckData): string {
   parts.push(`\n## Ce que vous saurez faire à la fin\n`);
   mc.outcomes.forEach((o) => parts.push(`- [ ] ${o}`));
   parts.push(`\n## Votre programme\n\n*Horaires en heures — de 0 h 00 à ${mc.duration} h 00 ; la durée de chaque séquence est indiquée en minutes.\nPour chaque bloc : notez dans « Mes notes » ce que vous voulez garder, tester, écrire.*\n`);
-  mc.segments.forEach((s, i) => {
+  mc.segments.forEach((s) => {
     const kind = segKind(s.title);
     parts.push(`### ${fmtTC(s.t)} (${tcMinutes(s.t) ?? "?"} min) — ${s.title}`);
     parts.push(`*${SEG_LABEL[kind]}*`);
@@ -155,7 +157,7 @@ export function ficheLogistique(mc: MCDeckData): string {
 - Micro casque, caméra à hauteur des yeux
 - Co-animateur recommandé pour la collecte des questions en chat
 - Pratiques guidées : caméras ouvertes si le groupe est à l'aise, sinon audio seul
-- Enregistrez : le replay 30 jours est un argument de vente
+- Enregistrement : rien d'automatique — si vous décidez d'enregistrer, annoncez-le en ouverture et obtenez le feu vert du groupe
 
 ### Checklist
 | Quand | Action |
@@ -243,7 +245,7 @@ export function ficheVente(mc: MCDeckData): string {
     {
       c: "1. Le particulier qui porte ce sujet",
       a: `Quiconque vit avec « ${theme.toLowerCase()} » — ou en voit la charge dans sa semaine — et veut une méthode, pas des généralités.`,
-      p: `Angle de vente : « ${court} pour apprendre le geste exact, avec un protocole précis et un plan de 21 jours ». Insistez sur le concret : il pratiquera EN séance, pas « après ».`,
+      p: `Angle de vente : « ${court} pour apprendre le geste exact, avec un protocole précis et un plan de ${planDays(mc)} jours ». Insistez sur le concret : il pratiquera EN séance, pas « après ».`,
       f: `Session privée ${mc.price} € (1 à 1, présentiel ou visio) — c'est l'offre d'entrée la plus facile à vendre.`,
     },
     {
@@ -257,7 +259,7 @@ export function ficheVente(mc: MCDeckData): string {
       a: /burn-out|stress|travail|leadership|réussi/i.test(mc.title)
         ? `Équipes, managers, RH : QVT, prévention du risque d'épuisement, séminaires — cette masterclass sur « ${theme.toLowerCase()} » EST un atelier d'entreprise prêt à dérouler.`
         : `Entreprises et institutions dont les collaborateurs portent ce sujet (charge mentale, tensions, épreuves en équipe) : journées QVT, séminaires, prévention — la séance devient un atelier prêt à dérouler.`,
-      p: `Angle de vente : un module de prévention clé en main — slides HD, livrets imprimables, plan 21 jours mesurable ; facturation simple, replay 30 jours pour les absents.`,
+      p: `Angle de vente : un module de prévention clé en main — slides HD, livrets imprimables, plan de ${planDays(mc)} jours mesurable ; facturation simple, kit participant complet envoyé aux absents.`,
       f: `Sur devis à partir de ${devis} € ( demi-journée, jusqu'à 20 personnes, reporting de participation inclus ).`,
     },
     {
@@ -275,11 +277,11 @@ export function ficheVente(mc: MCDeckData): string {
     parts.push("");
   }
 
-  parts.push(`\n## Présentiel ou en ligne — les deux variantes\n\n- **Présentiel :** salle en arc de cercle, pratiques d'écriture au calme, pauses réelles — la fiche logistique du kit liste tout le matériel. C'est la version la plus forte, recommandez-la quand c'est possible.\n- **Visio (Zoom/Meet) :** partage d'écran 1080p, caméras ouvertes pour les pratiques si le groupe y est à l'aise, co-animateur pour le chat ; le replay 30 jours devient un argument de vente propre.\n- **Hybride :** un animateur dans la salle, un relais en ligne — idéal pour un groupe dispersé ; le deck est le même.\n`);
+  parts.push(`\n## Présentiel ou en ligne — les deux variantes\n\n- **Présentiel :** salle en arc de cercle, pratiques d'écriture au calme, pauses réelles — la fiche logistique du kit liste tout le matériel. C'est la version la plus forte, recommandez-la quand c'est possible.\n- **Visio (Zoom/Meet) :** partage d'écran 1080p, caméras ouvertes pour les pratiques si le groupe y est à l'aise, co-animateur pour le chat ; le kit participant envoyé le lendemain à chacun fait proprement le suivi.\n- **Hybride :** un animateur dans la salle, un relais en ligne — idéal pour un groupe dispersé ; le deck est le même.\n`);
 
-  parts.push(`\n## Les trois objections et leurs réponses\n\n1. **« C'est cher pour deux heures. »** — Deux heures DANS le sujet : un protocole complet pratiqué en direct, un plan de 21 jours daté, un kit participant envoyé sous 24 h, et une session privée à votre rythme. Comparez au coût d'une semaine d'errance sans méthode, pas au tarif horaire.\n2. **« Je peux trouver ça gratuitement en ligne. »** — Vous trouvez du contenu ; ici vous repartez en ayant PRATIQUÉ, avec votre situation traitée par écrit et un plan mesurable. Le kit est le même que celui vendu aux animateurs : c'est un outil de travail, pas un souvenir.\n3. **« Je ne suis pas à l'aise en groupe. »** — La session privée existe pour ça : ${mc.price} €, 1 à 1, votre rythme, vos questions. Beaucoup démarrent seul puis rejoignent un groupe.\n`);
+  parts.push(`\n## Les trois objections et leurs réponses\n\n1. **« C'est cher pour deux heures. »** — Deux heures DANS le sujet : un protocole complet pratiqué en direct, un plan de ${planDays(mc)} jours daté, un kit participant envoyé sous 24 h, et une session privée à votre rythme. Comparez au coût d'une semaine d'errance sans méthode, pas au tarif horaire.\n2. **« Je peux trouver ça gratuitement en ligne. »** — Vous trouvez du contenu ; ici vous repartez en ayant PRATIQUÉ, avec votre situation traitée par écrit et un plan mesurable. Le kit est le même que celui vendu aux animateurs : c'est un outil de travail, pas un souvenir.\n3. **« Je ne suis pas à l'aise en groupe. »** — La session privée existe pour ça : ${mc.price} €, 1 à 1, votre rythme, vos questions. Beaucoup démarrent seul puis rejoignent un groupe.\n`);
 
-  parts.push(`\n## Ce qui différencie ce produit (à rappeler dans toute vente)\n\n- **Produit autonome** : il tient sa promesse seul — aucun autre achat nécessaire.\n- **Double voie** : même thème existe en jumelle ${mc.voie === "musulman" ? "universelle" : "musulmane"} — deux entrées, même exigence ; vendez la vôtre sans imposer l'autre.\n- **Kit complet inclus** : deck HD, script d'animation, livret, logistique — lisible en ligne avant l'achat, rien de caché.\n- **Plan d'installation** : 21 ou 40 jours datés, mesuré par écrit — le client VOIT sa progression.\n- **Cadre honnête** : aucune promesse médicale ; la session s'ajoute à un suivi, jamais elle ne le remplace.\n`);
+  parts.push(`\n## Ce qui différencie ce produit (à rappeler dans toute vente)\n\n- **Produit autonome** : il tient sa promesse seul — aucun autre achat nécessaire.\n- **Double voie** : même thème existe en jumelle ${mc.voie === "musulman" ? "universelle" : "musulmane"} — deux entrées, même exigence ; vendez la vôtre sans imposer l'autre.\n- **Kit complet inclus** : deck HD, script d'animation, livret, logistique — lisible en ligne avant l'achat, rien de caché.\n- **Plan d'installation** : daté et mesuré par écrit (21, 30 ou 40 jours selon la session) — le client VOIT sa progression.\n- **Cadre honnête** : aucune promesse médicale ; la session s'ajoute à un suivi, jamais elle ne le remplace.\n`);
 
   parts.push(`\n## Et les formations ?\n\nLa masterclass et la formation sont deux produits distincts : la masterclass est une séance complète autonome (${court}, un protocole, un plan) ; la formation est un parcours long multi-niveaux. Vendez la masterclass librement — et si un client veut continuer, ${mc.upsellFormation ? `la formation « ${mc.upsellFormationName ?? mc.upsellFormation} » prend le relais naturellement (${mc.upsellNote})` : "le parcours long de la bibliothèque prend le relais"} — sans jamais conditionner l'achat de l'un à l'autre.\n`);
 
@@ -314,7 +316,7 @@ export const TARIFS = (mc: MCDeckData) => {
       sub: "sur devis",
       price: `dès ${Math.round(gp * 1.5 / 10) * 10} €`,
       detail:
-        "QVT, séminaires, institutions éducatives : facturation, liste de participants, suivi dédié et replay prolongé.",
+        "QVT, séminaires, institutions éducatives : facturation, liste de participants, suivi dédié et livrables complets.",
     },
   ] as const;
 };

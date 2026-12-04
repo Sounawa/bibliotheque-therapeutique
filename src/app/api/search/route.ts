@@ -34,7 +34,6 @@ export async function GET(req: NextRequest) {
   try {
     const q = (req.nextUrl.searchParams.get("q") ?? "").trim();
     if (q.length < 2) return NextResponse.json({ hits: [], total: 0 });
-    const like = `%${q}%`;
 
     const [eps, mcs, feps, versets, protocoles, cartes, maladies, seances, articles, livres, shows, forms] = await Promise.all([
       db.podcastEpisode.findMany({ where: { search: { contains: q } }, take: 12, include: { show: { select: { title: true } } } }),

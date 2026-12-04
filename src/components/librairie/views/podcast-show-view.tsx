@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useMemo, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { CheckCircle2, ChevronLeft, ListFilter, Search } from "lucide-react";
-import { fetchJson, type EpisodeListItem, type ShowDetail } from "@/lib/api";
+import { fetchJson, type EpisodeListItem } from "@/lib/api";
 import { useNav, useProgress } from "@/lib/store";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";

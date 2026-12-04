@@ -194,7 +194,7 @@ export function HomeView() {
               <p className="text-sm text-muted-foreground mt-1.5 leading-relaxed">
                 Un protocole par session : enseigné, pratiqué en direct, installé par un plan de 21 ou 40 jours.
                 Pour musulmans, professionnels, familles, jeunes — et pour toute personne curieuse, sans exigence
-                de foi. Sessions premium dès 120&nbsp;€, replay 30 jours, kit animateur complet inclus.
+                de foi. Sessions premium dès 120&nbsp;€, kit animateur complet et livret participant inclus.
               </p>
             </div>
             <button

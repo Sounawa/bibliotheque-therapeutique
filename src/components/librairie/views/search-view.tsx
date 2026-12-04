@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Search, SearchX } from "lucide-react";
 import { Input } from "@/components/ui/input";
@@ -50,6 +50,11 @@ function routeToView(hit: SearchHit): View {
 export function SearchView({ initialQuery }: { initialQuery?: string }) {
   const [q, setQ] = useState(initialQuery ?? "");
   const [submitted, setSubmitted] = useState(initialQuery ?? "");
+  // Recherche live : la requête part automatiquement 350 ms après la dernière frappe.
+  useEffect(() => {
+    const t = setTimeout(() => setSubmitted(q.trim().length >= 2 ? q : ""), 350);
+    return () => clearTimeout(t);
+  }, [q]);
   const navigate = useNav((s) => s.navigate);
   const { data: boot } = useQuery({ queryKey: ["bootstrap"], queryFn: fetchJson.bootstrap });
 

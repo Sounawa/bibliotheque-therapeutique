@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, Calculator, Layers, Map, Mic2, ScrollText, Sparkles } from "lucide-react";
+import { BookOpen, Calculator, Layers, Map, ScrollText, Sparkles } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 /** Product identity used across views. */

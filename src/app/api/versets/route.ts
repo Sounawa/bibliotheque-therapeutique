@@ -3,7 +3,7 @@ import { db } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
 
-/** GET /api/versets?theme= — 57 versets, optionally filtered by theme */
+/** GET /api/versets?theme= — 111 versets, optionally filtered by theme */
 export async function GET(req: NextRequest) {
   try {
     const theme = req.nextUrl.searchParams.get("theme");

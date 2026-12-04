@@ -91,7 +91,7 @@ interface VoieState {
 
 export const useVoie = create<VoieState>()(
   persist(
-    (set, get) => ({
+    (set) => ({
       voie: "musulman" as Voie,
       setVoie: (v) => set({ voie: v }),
     }),
@@ -123,7 +123,7 @@ export interface PlayerState {
 
 /** Convert episode script HTML into TTS-ready plain-text chunks (<=950 chars). */
 function scriptToChunks(scriptHtml: string): string[] {
-  let text = scriptHtml
+  const text = scriptHtml
     .replace(/<span class="stage-note">[\s\S]*?<\/span>/g, " ")
     .replace(/<h4[^>]*>/g, "\n\n")
     .replace(/<h3[^>]*>/g, "\n\n")

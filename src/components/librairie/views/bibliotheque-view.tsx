@@ -94,7 +94,7 @@ function LivreReader({ livre, onClose }: { livre: LivreT; onClose: () => void })
                 <p className="text-xs text-[#cbb98a] leading-relaxed">
                   <b className="text-[#d9b356]">Mode de lecture :</b> un chapitre par jour ou par semaine — le livre se
                   tient par la régularité, pas par le marathon. Les sommaires ci-dessus sont réels : cliquez pour lire
-                  en ligne, dans l'ordre, sans rien télécharger.
+                  en ligne, dans l’ordre, sans rien télécharger.
                 </p>
               </div>
               {chapitres.length > 0 && (

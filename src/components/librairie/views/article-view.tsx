@@ -8,7 +8,6 @@ import { QueryError } from "@/components/librairie/query-retry";
 import { fetchJson } from "@/lib/api";
 import { useNav } from "@/lib/store";
 import { Prose, Toc } from "@/components/librairie/prose";
-import { PRODUCTS } from "@/components/librairie/meta";
 import { CartographieView } from "@/components/librairie/views/cartographie-view";
 
 const SECTION_BACK: Record<string, { label: string; view: any }> = {
