@@ -1,0 +1,31 @@
+=== 1. Overlap trigrammes ===
+AVANT (F9 db × ancien F10 « Tom ») : inter=81 A=359 B=339
+   Jaccard = 13.13 %  | inter/min = 23.89 %
+APRÈS (F9 db × F10 db « Théo »)   : inter=3 A=359 B=354
+   Jaccard = 0.42 %  | inter/min = 0.85 %
+Cible < 11 % : ✓ ATTEINTE (Jaccard) — ✓ (inter/min)
+
+=== 2. Longueurs ===
+avant : 1942 c. | après : 2100 c. | tolérance ±10 % = [1748–2136] → ✓
+
+=== 3. Pas de troncature ===
+fin actuelle : « …es messagers de ton corps.</p> » → ✓
+(ancien finissait par : « …pprendre leur langue.</em></p> »)
+
+=== 4. Html valide ===
+F10 ep1 balises équilibrées : ✓ | F9 ep1 : ✓
+
+=== 5. Zéro référence religieuse (F10, voie universelle) ===
+occurrences : 0 ✓
+
+=== 6. Langue enfant ===
+tutoiement : 17 occurrences | vouvoiement : 0 ✓
+
+=== 7. F9 ep1 intact (byte à byte vs data-source) ===
+DB 2033 c. vs source 2033 c. → ✓ IDENTIQUE — aucune écriture
+
+=== 8. Objectif pédagogique (comparaison avant/après) ===
+AVANT (Tom)    :  Ce soir, en montant les marches, tu as senti un truc bizarre dans ta poitrine : un mélange de fatigue, d'envie de rire et d'un nuage qui ne dit pas son nom. Personne ne le voit. Personne ne peut l'ouvrir. Et pourtant, c'est chez toi. Bienvenue dans ton château. 
+ Tom, neuf ans, est rentré de l'école et a claqué la por
+APRÈS (Théo)   :  Le sac est posé, les dents brossées — et pourtant la journée te suit sous la couette. La victoire de la récré, le mot qui a piqué à midi, la chanson du bus : tout ça vit en toi, sur plusieurs étages. Ce soir, tu vas faire ce que très peu de gens font : visiter ton monde intérieur, pièce par pièce.  Théo, neuf ans, a t
+titre DB : « 01 — Ton château intérieur » level=N1 | source : « Le voyage du miroir »

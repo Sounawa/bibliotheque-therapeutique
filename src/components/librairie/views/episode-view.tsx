@@ -8,6 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Prose } from "@/components/librairie/prose";
+import { QueryError } from "@/components/librairie/query-retry";
 import { AUDIENCE_LABEL, PRODUCTS } from "@/components/librairie/meta";
 import { cn } from "@/lib/utils";
 
@@ -15,7 +16,7 @@ export function EpisodeView({ id }: { id: string }) {
   const navigate = useNav((s) => s.navigate);
   const player = usePlayer();
   const { done, favs, markDone, unmarkDone, toggleFav } = useProgress();
-  const { data, isLoading } = useQuery({ queryKey: ["episode", id], queryFn: () => fetchJson.episode(id) });
+  const { data, isLoading, isError, isSuccess, refetch } = useQuery({ queryKey: ["episode", id], queryFn: () => fetchJson.episode(id) });
 
   if (isLoading) {
     return (
@@ -26,7 +27,25 @@ export function EpisodeView({ id }: { id: string }) {
       </div>
     );
   }
-  if (!data) return <p className="p-12 text-center text-muted-foreground">Épisode introuvable.</p>;
+  // Requête en échec (retries épuisés) : bloc d'erreur avec relance — jamais de « introuvable » mensonger.
+  if (isError) {
+    return (
+      <div className="mx-auto max-w-3xl px-5 pt-12">
+        <QueryError onRetry={() => refetch()} label="l'épisode" />
+      </div>
+    );
+  }
+  // « Introuvable » uniquement si la requête a réussi sans retourner de données.
+  if (!data) {
+    if (isSuccess) return <p className="p-12 text-center text-muted-foreground">Épisode introuvable.</p>;
+    return (
+      <div className="mx-auto max-w-3xl px-5 py-12 space-y-4">
+        <Skeleton className="h-8 w-48" />
+        <Skeleton className="h-14 rounded-xl" />
+        <Skeleton className="h-80 rounded-xl" />
+      </div>
+    );
+  }
 
   const prod = PRODUCTS[data.show.product];
   const isPlayingThis = player.episodeId === data.id;

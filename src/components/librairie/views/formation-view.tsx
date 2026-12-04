@@ -8,13 +8,14 @@ import { useNav, useProgress } from "@/lib/store";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
+import { QueryError } from "@/components/librairie/query-retry";
 import { cn } from "@/lib/utils";
 
 export function FormationView({ code }: { code: string }) {
   const navigate = useNav((s) => s.navigate);
   const done = useProgress((s) => s.done);
   const [level, setLevel] = useState<string>("all");
-  const { data, isLoading } = useQuery({ queryKey: ["formation", code], queryFn: () => fetchJson.formation(code) });
+  const { data, isLoading, isError, isSuccess, refetch } = useQuery({ queryKey: ["formation", code], queryFn: () => fetchJson.formation(code) });
 
   if (isLoading) {
     return (
@@ -25,7 +26,25 @@ export function FormationView({ code }: { code: string }) {
       </div>
     );
   }
-  if (!data) return <p className="p-12 text-center text-muted-foreground">Formation introuvable.</p>;
+  // Requête en échec (retries épuisés) : bloc d'erreur avec relance — jamais de « introuvable » mensonger.
+  if (isError) {
+    return (
+      <div className="mx-auto max-w-4xl px-5 pt-12">
+        <QueryError onRetry={() => refetch()} label="la formation" />
+      </div>
+    );
+  }
+  // « Introuvable » uniquement si la requête a réussi sans retourner de données.
+  if (!data) {
+    if (isSuccess) return <p className="p-12 text-center text-muted-foreground">Formation introuvable.</p>;
+    return (
+      <div className="mx-auto max-w-4xl px-5 py-12 space-y-4">
+        <Skeleton className="h-8 w-40" />
+        <Skeleton className="h-24 rounded-xl" />
+        <Skeleton className="h-96 rounded-xl" />
+      </div>
+    );
+  }
 
   const levels = [...new Set(data.episodes.map((e) => e.level))];
   const filtered = level === "all" ? data.episodes : data.episodes.filter((e) => e.level === level);
@@ -148,6 +167,50 @@ export function FormationView({ code }: { code: string }) {
           </ul>
         </div>
       )}
+
+      {/* ─── Stratégie de vente — angles par cible ───────── */}
+      <section className="mt-8" aria-label="Stratégie de vente de la formation">
+        <h2 className="font-titre text-xl sm:text-2xl font-semibold text-[#d9b356]">Vendre cette formation — trois angles, trois cibles</h2>
+        <p className="text-sm text-muted-foreground mt-1.5 leading-relaxed">
+          Une formation est un <b className="text-[#cbb98a]">parcours long</b> ({data.levels.length} niveaux,{" "}
+          {data.episodes.length} épisodes) : elle ne se vend pas comme une masterclass (séance unique autonome), mais par
+          angles — selon la cible, le contenu du parcours et le contexte d&apos;achat.
+        </p>
+        <div className="mt-5 grid gap-3 md:grid-cols-3">
+          {[
+            {
+              c: "Particulier engagé",
+              t: "L'angle du parcours personnel",
+              d: `Celui qui a déjà goûté au sujet (« ${data.name} ») et veut une progression : ${data.levels.length} niveaux, un niveau après l'autre, avec suivi de complétion. Argument central : « ${data.promise} » Vendez le niveau 1 comme porte d'entrée — la suite se vend par le chemin déjà parcouru.`,
+              f: "Vente à l'unité par niveau, ou parcours complet remisé — cible : client fidèle, bouche-à-oreille.",
+            },
+            {
+              c: "Entreprise & institution",
+              t: "L'angle du programme structuré",
+              d: `Formations internes, plans de développement, instituts de soin et d'accompagnement : un programme déjà découpé en niveaux et séances se branche sur une politique de formation sans réécriture. Argument : la traçabilité (progression mesurée), la régularité (un épisode = une séance), le cadre d'honnêteté de la bibliothèque.`,
+              f: "Sur devis par cohorte (5 à 20 participants), licence d'usage des supports — argumenter en coût par participant, pas en prix du contenu.",
+            },
+            {
+              c: "Praticiens & accompagnants",
+              t: "L'angle de la boîte à outils",
+              d: `Éducateurs, bénévoles, accompagnants, animateurs de groupes : la formation leur donne une méthode à transmettre — chaque niveau se déroule tel quel en séance. Argument : « vous apprenez à faire, pas seulement à comprendre » ; la bibliothèque fournit les supports de séance.`,
+              f: "Tarif praticien + option supervision de groupe — cible récurrente : centres de formation, associations professionnelles.",
+            },
+          ].map((a) => (
+            <div key={a.c} className="rounded-xl border border-border bg-card/50 p-5 flex flex-col">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#cfaeec]">{a.c}</p>
+              <p className="font-titre text-base font-semibold mt-1.5">{a.t}</p>
+              <p className="text-xs text-muted-foreground leading-relaxed mt-2.5 flex-1">{a.d}</p>
+              <p className="text-[11px] text-[#cbb98a] leading-relaxed mt-3 border-t border-border/60 pt-3">{a.f}</p>
+            </div>
+          ))}
+        </div>
+        <p className="text-[11px] text-muted-foreground mt-4 leading-relaxed">
+          Règle de cohérence : la formation n&apos;est <b className="text-[#cbb98a]">jamais condition d&apos;achat</b> d&apos;une
+          masterclass, et inversement — deux produits distincts, deux stratégies ; chaque page de vente doit pouvoir se
+          lire seule.
+        </p>
+      </section>
     </div>
   );
 }

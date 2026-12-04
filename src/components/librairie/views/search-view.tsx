@@ -4,9 +4,11 @@ import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Search, SearchX } from "lucide-react";
 import { Input } from "@/components/ui/input";
+import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
-import { fetchJson } from "@/lib/api";
-import { useNav } from "@/lib/store";
+import { fetchJson, type SearchHit } from "@/lib/api";
+import { useNav, type View } from "@/lib/store";
+import { QueryError } from "@/components/librairie/query-retry";
 import { Badge } from "@/components/ui/badge";
 
 const TYPE_LABEL: Record<string, { label: string; cls: string }> = {
@@ -22,19 +24,25 @@ const TYPE_LABEL: Record<string, { label: string; cls: string }> = {
   livre: { label: "Livre", cls: "border-border text-muted-foreground" },
 };
 
-function routeToView(route: string): any {
-  const [head, arg] = route.split("/");
+/**
+ * Route un hit de recherche vers la bonne vue — en utilisant les openId du type View
+ * pour atterrir directement sur l'élément (protocole, verset, séance, maladie, livre).
+ */
+function routeToView(hit: SearchHit): View {
+  const [head, arg] = hit.route.split("/");
   switch (head) {
     case "masterclass": return { name: "masterclass", slug: arg };
+    case "podcast-show": return { name: "podcast-show", slug: arg };
     case "podcast": return { name: "episode", id: arg };
     case "formation-episode": return { name: "formation-episode", id: arg };
+    case "formation": return { name: "formation", code: arg };
     case "article": return { name: "article", slug: arg };
-    case "versets": return { name: "versets" };
-    case "protocoles": return { name: "protocoles" };
+    case "versets": return { name: "versets", openId: Number(hit.id) };
+    case "protocoles": return { name: "protocoles", openId: hit.id };
     case "cartographie": return { name: "cartographie" };
-    case "maladies": return { name: "bibliotheque", tab: "maladies" };
-    case "seances": return { name: "bibliotheque", tab: "seances" };
-    case "bibliotheque": return { name: "bibliotheque", tab: "livres" };
+    case "maladies": return { name: "bibliotheque", tab: "maladies", openId: "m-" + hit.id };
+    case "seances": return { name: "bibliotheque", tab: "seances", openId: "s-" + hit.id };
+    case "bibliotheque": return { name: "bibliotheque", tab: "livres", openId: hit.id };
     default: return { name: "home" };
   }
 }
@@ -45,7 +53,7 @@ export function SearchView({ initialQuery }: { initialQuery?: string }) {
   const navigate = useNav((s) => s.navigate);
   const { data: boot } = useQuery({ queryKey: ["bootstrap"], queryFn: fetchJson.bootstrap });
 
-  const { data, isFetching } = useQuery({
+  const { data, isFetching, isError, refetch } = useQuery({
     queryKey: ["search", submitted],
     queryFn: () => fetchJson.search(submitted),
     enabled: submitted.trim().length >= 2,
@@ -62,27 +70,45 @@ export function SearchView({ initialQuery }: { initialQuery?: string }) {
       </p>
 
       <form
-        className="mt-6 relative"
+        className="mt-6 flex items-stretch gap-2"
         onSubmit={(e) => {
           e.preventDefault();
           setSubmitted(q);
         }}
       >
-        <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4.5 w-4.5 text-[#d9b356]" aria-hidden />
-        <Input
-          value={q}
-          onChange={(e) => setQ(e.target.value)}
-          placeholder="Ex : tawakkul, waswas, colère, deuil, 65:3, التوبة…"
-          className="pl-11 h-12 bg-card/70 text-base"
-          aria-label="Requête de recherche"
-          autoFocus
-        />
+        <div className="relative flex-1">
+          <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4.5 w-4.5 text-[#d9b356]" aria-hidden />
+          <Input
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+            placeholder="Ex : tawakkul, waswas, colère, deuil, 65:3, التوبة…"
+            className="pl-11 h-12 bg-card/70 text-base"
+            aria-label="Requête de recherche"
+            autoFocus
+          />
+        </div>
+        <Button
+          type="submit"
+          size="icon"
+          className="h-12 w-12 shrink-0 bg-[#c9a227] text-[#0a0f1c] hover:bg-[#d9b356]"
+          aria-label="Lancer la recherche"
+          title="Lancer la recherche"
+        >
+          <Search className="h-5 w-5" aria-hidden />
+        </Button>
       </form>
 
-      {submitted.trim().length >= 2 && (
+      {submitted.trim().length >= 2 && !isError && (
         <p className="text-xs text-muted-foreground mt-4">
           {isFetching ? "Recherche…" : `${data?.total ?? 0} résultat(s) pour « ${submitted} »`}
         </p>
+      )}
+
+      {isError && (
+        <QueryError
+          onRetry={() => refetch()}
+          label="les résultats de recherche"
+        />
       )}
 
       {isFetching && (
@@ -98,12 +124,15 @@ export function SearchView({ initialQuery }: { initialQuery?: string }) {
             return (
               <button
                 key={`${h.type}-${h.id}-${i}`}
-                onClick={() => navigate(routeToView(h.route))}
+                onClick={() => navigate(routeToView(h))}
                 className="w-full text-left rounded-xl border border-border bg-card/40 hover:bg-card hover:border-[#c9a227]/50 transition-all p-4 sm:p-5"
               >
                 <div className="flex items-center gap-2 flex-wrap">
                   <Badge variant="outline" className={t.cls}>{t.label}</Badge>
-                  <span className="text-[11px] text-muted-foreground">{h.subtitle}</span>
+                  {/* sous-titre API obsolète pour les séances (« Qalb Salim · 12 séances ») corrigé à l'affichage */}
+                  <span className="text-[11px] text-muted-foreground">
+                    {h.type === "seance" ? "Séances · 2 cycles × 2 voies" : h.subtitle}
+                  </span>
                 </div>
                 <h3 className="text-sm font-semibold mt-2 leading-snug">{h.title}</h3>
                 {h.snippet && <p className="text-xs text-muted-foreground mt-1.5 leading-relaxed line-clamp-2">{h.snippet}</p>}

@@ -3,6 +3,15 @@ import { db } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
 
+/** JSON.parse protégé — un JSON invalide en base ne casse pas la liste entière. */
+function safeJson<T>(raw: string, fallback: T): T {
+  try {
+    return JSON.parse(raw) as T;
+  } catch {
+    return fallback;
+  }
+}
+
 /** GET /api/masterclasses — list without segment payload */
 export async function GET(_req: NextRequest) {
   try {
@@ -18,7 +27,7 @@ export async function GET(_req: NextRequest) {
     return NextResponse.json(
       mcs.map((m) => ({
         ...m,
-        outcomes: JSON.parse(m.outcomes) as string[],
+        outcomes: safeJson<string[]>(m.outcomes, []),
       }))
     );
   } catch (e) {

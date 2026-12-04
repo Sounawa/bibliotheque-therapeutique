@@ -4,7 +4,7 @@
  * deck de projection (SVG) + guide d'animation + livret participant + fiche logistique.
  */
 
-import { MCDeckData, MCSeg, SegKind, segKind, stripTags, parseTC } from "./mc-slides";
+import { MCDeckData, MCSeg, SegKind, segKind, stripTags, parseTC, fmtTC, fmtTCShort } from "./mc-slides";
 
 const SEG_LABEL: Record<SegKind, string> = {
   pause: "Pause",
@@ -22,6 +22,12 @@ function tcMinutes(t: string): number | null {
   return parseTC(t)?.minutes ?? null;
 }
 
+/** Détection du plan d'installation : 40 jours si la méthode/promise/segments le disent, sinon 21. */
+function planDays(mc: MCDeckData): "40" | "21" {
+  const hay = `${mc.method} ${mc.promise} ${mc.segments.map((s) => s.title + " " + s.content).join(" ")}`;
+  return /40 jours|quarante jours/i.test(hay) ? "40" : "21";
+}
+
 /* ─────────────────────── Guide de l'animateur ─────────────────────── */
 
 function mdSeg(mc: MCDeckData, seg: MCSeg, i: number, n: number): string {
@@ -29,8 +35,9 @@ function mdSeg(mc: MCDeckData, seg: MCSeg, i: number, n: number): string {
   const mins = tcMinutes(seg.t);
   const script = stripTags(seg.content);
   const lines: string[] = [];
-  lines.push(`### ${seg.t} — ${seg.title}`);
-  lines.push(`*${SEG_LABEL[kind]} · ${mins ?? "?"} min · séquence ${i + 1}/${n}*`);
+  lines.push(`### Séquence ${i + 1}/${n} — ${fmtTC(seg.t)} (${mins ?? "?"} min)`);
+  lines.push(`**${seg.title}**`);
+  lines.push(`*${SEG_LABEL[kind]} · séquence ${i + 1}/${n} — horaires en heures : la session va de 0 h 00 à ${mc.duration} h 00.*`);
   lines.push(`**Objectif du bloc :** ${seg.objective}`);
   if (kind === "pause") {
     lines.push("");
@@ -64,6 +71,9 @@ export function guideAnimateur(mc: MCDeckData): string {
   parts.push(`**Méthode mobilisée :** ${mc.method}`);
   parts.push(`\n> **Promesse de la session :** ${mc.promise}`);
   parts.push(
+    `\n> **Horaires :** le déroulé ci-dessous est exprimé en **heures** — de 0 h 00 à ${mc.duration} h 00. « 1 h 35 → 1 h 50 » signifie « de la 96e à la 110e minute ». Chaque séquence affiche aussi sa durée en minutes entre parenthèses.`
+  );
+  parts.push(
     `\n## Votre rôle aujourd'hui\n\nVous n'êtes pas là pour « donner un cours » : vous transmettez une maîtrise. Trois postures à tenir :\n\n1. **Guider** — chaque bloc a un objectif clair : dites-le, déroulez le script, tenez le temps.\n2. **Faire pratiquer** — les blocs marqués « Pratique guidée » sont le cœur de la masterclass : les participants doivent PRATIQUER, pas écouter.\n3. **Encadrer** — aucune promesse médicale ; rappelez le cadre de sécurité ci-dessous.\n${
       clinical
         ? "\n## Cadre de sécurité (à rappeler à l'oral)\n\nCette masterclass accompagne un suivi médical ou psychothérapeutique, elle ne le remplace jamais. Si un participant exprime des idées noires, une anhédonie depuis plus de trois semaines ou un arrêt de travail prescrit : le médecin d'abord. Proposez un échange privé après la session.\n"
@@ -92,11 +102,11 @@ export function livretParticipant(mc: MCDeckData): string {
   parts.push(`\n> ${mc.promise}`);
   parts.push(`\n## Ce que vous saurez faire à la fin\n`);
   mc.outcomes.forEach((o) => parts.push(`- [ ] ${o}`));
-  parts.push(`\n## Votre programme\n`);
+  parts.push(`\n## Votre programme\n\n*Horaires en heures — de 0 h 00 à ${mc.duration} h 00 ; la durée de chaque séquence est indiquée en minutes.\nPour chaque bloc : notez dans « Mes notes » ce que vous voulez garder, tester, écrire.*\n`);
   mc.segments.forEach((s, i) => {
     const kind = segKind(s.title);
-    parts.push(`### ${s.t} — ${s.title}`);
-    parts.push(`*${SEG_LABEL[kind]}${tcMinutes(s.t) ? ` · ${tcMinutes(s.t)} min` : ""}*`);
+    parts.push(`### ${fmtTC(s.t)} (${tcMinutes(s.t) ?? "?"} min) — ${s.title}`);
+    parts.push(`*${SEG_LABEL[kind]}*`);
     parts.push(`**Ce que vous apprenez ici :** ${s.objective}`);
     if (kind !== "pause") {
       parts.push(`\nMes notes :\n\n\n\n`);
@@ -108,7 +118,7 @@ export function livretParticipant(mc: MCDeckData): string {
     if (q) parts.push(`\n## La phrase à garder\n\n> ${q}\n`);
   }
   parts.push(`\n## Mes trois engagements (à écrire pendant la clôture)\n\n1. ________________________________\n2. ________________________________\n3. ________________________________\n`);
-  parts.push(`\n## Ce que vous recevez après la session\n\n- Le plan d'installation (${/40/.test(mc.method) ? "40" : "21"} jours) détaillé pendant la session`);
+  parts.push(`\n## Ce que vous recevez après la session\n\n- Le plan d'installation (${planDays(mc)} jours) détaillé pendant la session`);
   mc.bonus.forEach((b) => parts.push(`- ${b}`));
   parts.push(`\n---\n\n*Bibliothèque Thérapeutique Sounawa — masterclass animée en direct. Ce livret accompagne la session, il ne remplace pas un avis médical.*`);
   return parts.join("\n");
@@ -195,8 +205,8 @@ VENDRE CETTE MASTERCLASS
 - Individuel (session privée 1:1) : ${mc.price} €
 - Groupe privé (jusqu'à 12 personnes) : ${groupPrice(mc)} €
 - Entreprise / institution : sur devis (à partir de ${Math.round(groupPrice(mc) * 1.5 / 10) * 10} €)
-La masterclass est un produit complet et autonome : elle ne nécessite aucune
-autre purchase pour tenir sa promesse.
+La masterclass est un produit complet et autonome : elle ne nécessite aucun
+autre achat pour tenir sa promesse.
 
 RAPPEL DE CADRE
 ───────────────
@@ -204,6 +214,77 @@ Contenu thérapeutique de soutien : il accompagne un suivi médical, il ne le
 remplace jamais. Rappelez ce cadre à l'oral (guide, section dédiée).
 
 Bibliothèque Thérapeutique Sounawa`;
+}
+
+/* ─────────────────────── Fiche de vente — multi-angles, multi-cibles ─────────────────────── */
+
+/**
+ * La masterclass est un produit AUTONOME vendable en direct — présentiel ou en ligne —
+ * indépendamment des formations. Cette fiche donne les angles par cible et les arguments
+ * pour vendre chaque masterclass comme un produit à part entière.
+ */
+export function ficheVente(mc: MCDeckData): string {
+  const gp = groupPrice(mc);
+  const devis = Math.round((gp * 1.5) / 10) * 10;
+  const theme = mc.title.replace(/\s*[—–-]\s*.*$/, "").trim();
+  const court = mc.duration === 3 ? "trois heures" : "deux heures";
+  const parts: string[] = [];
+
+  parts.push(`# FICHE DE VENTE`);
+  parts.push(`## ${mc.title}`);
+  parts.push(
+    `*Produit autonome — ${court} en direct, présentiel ou visio. Cette masterclass se vend telle quelle, sans obligation de rien acheter d'autre.*`
+  );
+
+  parts.push(`\n## Le pitch de trente secondes (à dire, à écrire, à poster)\n\n> ${mc.promise} Méthode mobilisée : ${mc.method}. Vous repartez avec une pratique que vous savez mener seul et un plan d'installation daté — ${court} qui tient sa promesse seule.\n`);
+
+  parts.push(`\n## Quatre cibles, quatre angles\n`);
+  const angles = [
+    {
+      c: "1. Le particulier qui porte ce sujet",
+      a: `Quiconque vit avec « ${theme.toLowerCase()} » — ou en voit la charge dans sa semaine — et veut une méthode, pas des généralités.`,
+      p: `Angle de vente : « ${court} pour apprendre le geste exact, avec un protocole précis et un plan de 21 jours ». Insistez sur le concret : il pratiquera EN séance, pas « après ».`,
+      f: `Session privée ${mc.price} € (1 à 1, présentiel ou visio) — c'est l'offre d'entrée la plus facile à vendre.`,
+    },
+    {
+      c: "2. Le proche qui veut offrir une méthode",
+      a: `Parents, conjoints, amis : celui qui ne souffre pas lui-même mais voit quelqu'un s'enliser — ${mc.voie === "musulman" ? "et qui préfère un cadre spirituel" : "et qui cherche un cadre sans dimension religieuse"}.`,
+      p: `Angle de vente : « offrez la séance » — carte cadeau, date choisie ensemble. Le kit participant envoyé après la session fait la preuve de la valeur.`,
+      f: `Session privée offerte (${mc.price} €) ou mini-groupe famille ${gp} € jusqu'à 12 personnes — deux frères et une mère peuvent tenir sur une même session.`,
+    },
+    {
+      c: "3. L'équipe, l'entreprise, l'institution",
+      a: /burn-out|stress|travail|leadership|réussi/i.test(mc.title)
+        ? `Équipes, managers, RH : QVT, prévention du risque d'épuisement, séminaires — cette masterclass sur « ${theme.toLowerCase()} » EST un atelier d'entreprise prêt à dérouler.`
+        : `Entreprises et institutions dont les collaborateurs portent ce sujet (charge mentale, tensions, épreuves en équipe) : journées QVT, séminaires, prévention — la séance devient un atelier prêt à dérouler.`,
+      p: `Angle de vente : un module de prévention clé en main — slides HD, livrets imprimables, plan 21 jours mesurable ; facturation simple, replay 30 jours pour les absents.`,
+      f: `Sur devis à partir de ${devis} € ( demi-journée, jusqu'à 20 personnes, reporting de participation inclus ).`,
+    },
+    {
+      c: "4. La communauté, l'association, le groupe informel",
+      a: `Associations, mosquées${mc.voie === "musulman" ? "" : " / paroisses / maisons de quartier"}, cercles d'étude, groupes de parole : une soirée structurée au lieu d'une conférence débat.`,
+      p: `Angle de vente : « faites VIVRE le sujet, pas seulement le discuter » — chaque participant pratique, repart avec son plan ; l'animateur local peut l'animer lui-même avec le kit complet.`,
+      f: `Groupe privé ${gp} € — divisible entre participants, souvent financé par l'association.`,
+    },
+  ];
+  for (const ang of angles) {
+    parts.push(`### ${ang.c}`);
+    parts.push(`**Qui :** ${ang.a}`);
+    parts.push(`**${ang.p}**`);
+    parts.push(`**Tarif conseillé :** ${ang.f}`);
+    parts.push("");
+  }
+
+  parts.push(`\n## Présentiel ou en ligne — les deux variantes\n\n- **Présentiel :** salle en arc de cercle, pratiques d'écriture au calme, pauses réelles — la fiche logistique du kit liste tout le matériel. C'est la version la plus forte, recommandez-la quand c'est possible.\n- **Visio (Zoom/Meet) :** partage d'écran 1080p, caméras ouvertes pour les pratiques si le groupe y est à l'aise, co-animateur pour le chat ; le replay 30 jours devient un argument de vente propre.\n- **Hybride :** un animateur dans la salle, un relais en ligne — idéal pour un groupe dispersé ; le deck est le même.\n`);
+
+  parts.push(`\n## Les trois objections et leurs réponses\n\n1. **« C'est cher pour deux heures. »** — Deux heures DANS le sujet : un protocole complet pratiqué en direct, un plan de 21 jours daté, un kit participant envoyé sous 24 h, et une session privée à votre rythme. Comparez au coût d'une semaine d'errance sans méthode, pas au tarif horaire.\n2. **« Je peux trouver ça gratuitement en ligne. »** — Vous trouvez du contenu ; ici vous repartez en ayant PRATIQUÉ, avec votre situation traitée par écrit et un plan mesurable. Le kit est le même que celui vendu aux animateurs : c'est un outil de travail, pas un souvenir.\n3. **« Je ne suis pas à l'aise en groupe. »** — La session privée existe pour ça : ${mc.price} €, 1 à 1, votre rythme, vos questions. Beaucoup démarrent seul puis rejoignent un groupe.\n`);
+
+  parts.push(`\n## Ce qui différencie ce produit (à rappeler dans toute vente)\n\n- **Produit autonome** : il tient sa promesse seul — aucun autre achat nécessaire.\n- **Double voie** : même thème existe en jumelle ${mc.voie === "musulman" ? "universelle" : "musulmane"} — deux entrées, même exigence ; vendez la vôtre sans imposer l'autre.\n- **Kit complet inclus** : deck HD, script d'animation, livret, logistique — lisible en ligne avant l'achat, rien de caché.\n- **Plan d'installation** : 21 ou 40 jours datés, mesuré par écrit — le client VOIT sa progression.\n- **Cadre honnête** : aucune promesse médicale ; la session s'ajoute à un suivi, jamais elle ne le remplace.\n`);
+
+  parts.push(`\n## Et les formations ?\n\nLa masterclass et la formation sont deux produits distincts : la masterclass est une séance complète autonome (${court}, un protocole, un plan) ; la formation est un parcours long multi-niveaux. Vendez la masterclass librement — et si un client veut continuer, ${mc.upsellFormation ? `la formation « ${mc.upsellFormationName ?? mc.upsellFormation} » prend le relais naturellement (${mc.upsellNote})` : "le parcours long de la bibliothèque prend le relais"} — sans jamais conditionner l'achat de l'un à l'autre.\n`);
+
+  parts.push(`\n---\n\n*Bibliothèque Thérapeutique Sounawa — fiche de vente de la masterclass « ${mc.title} ». Prix indicatifs ajustables selon le contexte, jamais en dessous du plancher de qualité.*`);
+  return parts.join("\n");
 }
 
 /* ─────────────────────── Tarifs affichés ─────────────────────── */

@@ -118,7 +118,7 @@ export function AppShell() {
             <Button
               variant="ghost"
               size="icon"
-              onClick={() => navigate({ name: "search" })}
+              onClick={() => navigate({ name: "search", q: "" })}
               className="text-muted-foreground hover:text-[#d9b356]"
               aria-label="Rechercher dans la bibliothèque"
             >

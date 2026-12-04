@@ -36,7 +36,7 @@ export async function GET(req: NextRequest) {
     if (q.length < 2) return NextResponse.json({ hits: [], total: 0 });
     const like = `%${q}%`;
 
-    const [eps, mcs, feps, versets, protocoles, cartes, maladies, seances, articles, livres] = await Promise.all([
+    const [eps, mcs, feps, versets, protocoles, cartes, maladies, seances, articles, livres, shows, forms] = await Promise.all([
       db.podcastEpisode.findMany({ where: { search: { contains: q } }, take: 12, include: { show: { select: { title: true } } } }),
       db.masterclass.findMany({ where: { search: { contains: q } }, take: 8 }),
       db.formationEpisode.findMany({ where: { search: { contains: q } }, take: 12, include: { formation: { select: { name: true } } } }),
@@ -47,6 +47,8 @@ export async function GET(req: NextRequest) {
       db.seance.findMany({ where: { search: { contains: q } }, take: 6 }),
       db.article.findMany({ where: { search: { contains: q } }, take: 6 }),
       db.livre.findMany({ where: { search: { contains: q } }, take: 6 }),
+      db.podcastShow.findMany({ where: { OR: [{ title: { contains: q } }, { tagline: { contains: q } }] }, take: 4 }),
+      db.formation.findMany({ where: { OR: [{ name: { contains: q } }, { promise: { contains: q } }] }, take: 4 }),
     ]);
 
     const mcHits = mcs.map((m) => ({
@@ -60,6 +62,22 @@ export async function GET(req: NextRequest) {
 
     const hits: Hit[] = [
       ...mcHits,
+      ...shows.map((s) => ({
+        type: "podcast",
+        id: s.slug,
+        title: s.title,
+        subtitle: `Podcast · ${s.format}`,
+        snippet: snippet(s.tagline, q, 140),
+        route: `podcast-show/${s.slug}`,
+      })),
+      ...forms.map((f) => ({
+        type: "formation",
+        id: f.code,
+        title: f.name,
+        subtitle: `Formation · ${f.audience}`,
+        snippet: snippet(f.promise, q, 140),
+        route: `formation/${f.code}`,
+      })),
       ...eps.map((e) => ({
         type: "podcast",
         id: e.id,
@@ -81,7 +99,7 @@ export async function GET(req: NextRequest) {
         id: String(v.id),
         title: v.ref,
         subtitle: `Verset · ${v.theme}`,
-        snippet: v.french,
+        snippet: snippet(v.french, q, 140),
         route: "versets",
       })),
       ...protocoles.map((p) => ({
@@ -112,7 +130,7 @@ export async function GET(req: NextRequest) {
         type: "seance",
         id: String(s.id),
         title: `Séance ${s.num} — ${s.titre}`,
-        subtitle: "Qalb Salim · 12 séances",
+        subtitle: "Séances · 2 cycles × 2 voies",
         snippet: snippet(s.html, q, 140),
         route: "seances",
       })),
@@ -129,7 +147,7 @@ export async function GET(req: NextRequest) {
         id: String(l.id),
         title: l.titre,
         subtitle: `Bibliothèque · ${l.cat}`,
-        snippet: l.resume,
+        snippet: snippet(l.resume, q, 140),
         route: "bibliotheque",
       })),
     ];

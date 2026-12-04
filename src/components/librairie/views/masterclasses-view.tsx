@@ -1,17 +1,20 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import Image from "next/image";
 import { useQuery } from "@tanstack/react-query";
 import { motion } from "framer-motion";
 import { ArrowRight, Clock, Repeat, Sparkles, Ticket } from "lucide-react";
 import { fetchJson } from "@/lib/api";
 import { QueryError } from "@/components/librairie/query-retry";
-import { useNav } from "@/lib/store";
+import { useNav, useVoie } from "@/lib/store";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { cn } from "@/lib/utils";
+
+/** Abonnement vide — utilisé avec useSyncExternalStore pour détecter le montage (garde d'hydratation). */
+const emptySubscribe = () => () => {};
 
 export const PILLAR_META: Record<string, { label: string; cls: string }> = {
   coeur: { label: "Cœur & âme", cls: "border-[#c9a227]/60 text-[#d9b356] bg-[#c9a227]/10" },
@@ -67,7 +70,12 @@ function McCover({ slug, className }: { slug: string; className?: string }) {
 
 export function MasterclassesView() {
   const navigate = useNav((s) => s.navigate);
-  const [voie, setVoie] = useState<"musulman" | "universel">("musulman");
+  // Voie globale persistée — garde d'hydratation : useSyncExternalStore rend la voie par défaut
+  // côté serveur ET pendant l'hydratation, puis bascule sur la valeur réelle du store après montage.
+  const voieStore = useVoie((s) => s.voie);
+  const setVoie = useVoie((s) => s.setVoie);
+  const mounted = useSyncExternalStore(emptySubscribe, () => true, () => false);
+  const voie = mounted ? voieStore : "musulman";
   const [pillar, setPillar] = useState<string>("all");
   const { data, isLoading, isError, refetch } = useQuery({ queryKey: ["masterclasses"], queryFn: fetchJson.masterclasses });
   const { data: boot } = useQuery({ queryKey: ["bootstrap"], queryFn: fetchJson.bootstrap });
@@ -80,9 +88,17 @@ export function MasterclassesView() {
   const filtered = pillar === "all" ? voieList : voieList.filter((m) => m.pillar === pillar);
   const vMeta = VOIE_META[voie];
 
-  const switchVoie = (v: "musulman" | "universel") => {
-    setVoie(v);
+  // Reset du pilier quand la voie change — que ce soit via le toggle ici ou un changement
+  // de voie ailleurs dans l'application (bibliothèque, protocoles…). Ajustement d'état
+  // pendant le rendu (pattern React « derived state », comme dans protocoles-view).
+  const [lastVoie, setLastVoie] = useState(voie);
+  if (lastVoie !== voie) {
+    setLastVoie(voie);
     setPillar("all");
+  }
+
+  const switchVoie = (v: "musulman" | "universel") => {
+    setVoie(v); // store global persisté — le reset du pilier suit via l'ajustement ci-dessus
   };
 
   return (
@@ -140,7 +156,7 @@ export function MasterclassesView() {
               <div className={cn("absolute inset-0 bg-gradient-to-r", meta.grad)} aria-hidden />
               <div className="relative p-6">
                 <p className="text-[10px] uppercase tracking-[0.24em] text-[#cbb98a]">
-                  {n === null ? "52 masterclass · parité complète" : `${n} masterclass · parité complète`}
+                  {n === null ? "54 masterclass · parité complète" : `${n} masterclass · parité complète`}
                 </p>
                 <h2 className="font-titre text-xl sm:text-2xl font-semibold mt-1.5 text-[#f3ead3]">{meta.label}</h2>
                 <p className="text-xs sm:text-[13px] text-[#cfc7b4] mt-2 leading-relaxed max-w-md">{meta.desc}</p>

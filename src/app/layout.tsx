@@ -1,5 +1,14 @@
 import type { Metadata, Viewport } from "next";
-import { Amiri, Cormorant_Garamond, Inter } from "next/font/google";
+// Fonts self-hostées via @fontsource (aucune dépendance réseau au rendu).
+import "@fontsource/inter/300.css";
+import "@fontsource/inter/400.css";
+import "@fontsource/inter/500.css";
+import "@fontsource/inter/600.css";
+import "@fontsource/cormorant-garamond/500.css";
+import "@fontsource/cormorant-garamond/600.css";
+import "@fontsource/cormorant-garamond/700.css";
+import "@fontsource/amiri/400.css";
+import "@fontsource/amiri/700.css";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
 import { db } from "@/lib/db";
@@ -17,7 +26,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const formationCount = await getFormationCount();
   return {
     title: "La Bibliothèque Thérapeutique — Sounawa",
-    description: `Quatre formations thérapeutiques, 121 épisodes de podcasts, ${formationCount} épisodes de formation, 57 versets, 48 protocoles avec déroulé complet (musulmans, universels, ados et enfants) et la Cartographie du Cœur : tout l'écosystème Sounawa réuni, avec aiguillage de sécurité.`,
+    description: `Quatre formations thérapeutiques, 121 épisodes de podcasts, ${formationCount} épisodes de formation, 111 versets, 54 protocoles avec déroulé complet (musulmans, universels, ados et enfants) et la Cartographie du Cœur : tout l'écosystème Sounawa réuni, avec aiguillage de sécurité.`,
     keywords: [
       "thérapie coranique",
       "tadabbur",
@@ -38,31 +47,11 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  display: "swap",
-});
-
-const cormorant = Cormorant_Garamond({
-  variable: "--font-cormorant",
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  display: "swap",
-});
-
-const amiri = Amiri({
-  variable: "--font-amiri",
-  subsets: ["arabic", "latin"],
-  weight: ["400", "700"],
-  display: "swap",
-});
-
 export const viewport: Viewport = {
   themeColor: "#0a0f1c",
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({
@@ -72,7 +61,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr" className="dark" suppressHydrationWarning>
-      <body className={`${inter.variable} ${cormorant.variable} ${amiri.variable} antialiased bg-background text-foreground`}>
+      <body className="antialiased bg-background text-foreground">
         {children}
         <Toaster />
       </body>

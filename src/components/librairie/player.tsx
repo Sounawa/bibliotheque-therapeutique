@@ -144,6 +144,11 @@ export function Player() {
             </span>
           </div>
           {p.error && <p className="text-[10px] text-[#e08b7e] mt-1">{p.error}</p>}
+          {p.truncated && !p.error && (
+            <p className="text-[10px] text-[#cbb98a] mt-1">
+              Lecture limitée à l&apos;essentiel du script — le texte intégral reste lisible dans la page.
+            </p>
+          )}
         </div>
 
         {/* speed */}

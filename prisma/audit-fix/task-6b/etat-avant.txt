@@ -1,0 +1,60 @@
+=== TCC dans les 48 séances (état actuel) ===
+num= 1 voie=musulman id=85 → —
+num= 2 voie=musulman id=86 → —
+num= 3 voie=musulman id=87 → —
+num= 4 voie=musulman id=88 → —
+num= 5 voie=musulman id=89 → —
+num= 6 voie=musulman id=90 → —
+num= 7 voie=musulman id=91 → —
+num= 8 voie=musulman id=92 → —
+num= 9 voie=musulman id=93 → restructuration
+num=10 voie=musulman id=94 → pleine conscience
+num=11 voie=musulman id=95 → —
+num=12 voie=musulman id=96 → —
+num=13 voie=musulman id=121 → —
+num=14 voie=musulman id=122 → pleine conscience
+num=15 voie=musulman id=123 → activation
+num=16 voie=musulman id=124 → —
+num=17 voie=musulman id=125 → —
+num=18 voie=musulman id=126 → —
+num=19 voie=musulman id=127 → exposition, activation
+num=20 voie=musulman id=128 → —
+num=21 voie=musulman id=129 → —
+num=22 voie=musulman id=130 → —
+num=23 voie=musulman id=131 → —
+num=24 voie=musulman id=132 → restructuration
+num= 1 voie=universel id=97 → —
+num= 2 voie=universel id=98 → —
+num= 3 voie=universel id=99 → —
+num= 4 voie=universel id=100 → —
+num= 5 voie=universel id=101 → —
+num= 6 voie=universel id=102 → —
+num= 7 voie=universel id=103 → pleine conscience
+num= 8 voie=universel id=104 → —
+num= 9 voie=universel id=105 → restructuration
+num=10 voie=universel id=106 → —
+num=11 voie=universel id=107 → —
+num=12 voie=universel id=108 → —
+num=13 voie=universel id=109 → exposition
+num=14 voie=universel id=110 → restructuration
+num=15 voie=universel id=111 → activation
+num=16 voie=universel id=112 → restructuration
+num=17 voie=universel id=113 → restructuration
+num=18 voie=universel id=114 → —
+num=19 voie=universel id=115 → exposition
+num=20 voie=universel id=116 → —
+num=21 voie=universel id=117 → pleine conscience
+num=22 voie=universel id=118 → activation
+num=23 voie=universel id=119 → —
+num=24 voie=universel id=120 → —
+
+=== Totaux par mécanisme (séances contenant le nom) ===
+restructuration: 6 séances
+pleine conscience: 4 séances
+activation: 4 séances
+exposition: 3 séances
+
+=== Overlap F9 ep1 / F10 ep1 (Jaccard trigrammes) ===
+F9 ep1: 2033 c. | F10 ep1: 2100 c.
+trigrammes: A=359 B=354 inter=3 union=710
+Jaccard = 0.42 % | contenu-A = 0.84 % | contenu-B = 0.85 %

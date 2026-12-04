@@ -8,7 +8,7 @@ const ORDER: string[] = [
   "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K",
   "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U",
   "V", "W", "X", "Y", "Z", "AA", "AB", "AC", "AE", "AF", "AG",
-  "AH", "AI", "AJ", "AK", "AL", "AM", "AN",
+  "AH", "AI", "AJ", "AK", "AL", "AM", "AN", "AO", "AP", "AQ",
   "AD1", "AD2", "AD3", "AD4", "AD5", "AD6",
   "EN1", "EN2", "EN3", "EN4", "EN5", "EN6",
 ];
@@ -30,7 +30,7 @@ function parseVersetRefs(raw: string): string[] {
     .filter((s) => /^\d{1,3}:\d{1,3}(-\d{1,3})?$/.test(s));
 }
 
-/** GET /api/protocoles — 51 protocoles, tous avec déroulé complet + versets résolus */
+/** GET /api/protocoles — 54 protocoles, tous avec déroulé complet + versets résolus */
 export async function GET(_req: NextRequest) {
   try {
     const rows = await db.protocole.findMany();

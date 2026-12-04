@@ -16,9 +16,9 @@ export type View =
   | { name: "masterclasses" }
   | { name: "masterclass"; slug: string }
   | { name: "cartographie" }
-  | { name: "versets" }
+  | { name: "versets"; openId?: number }
   | { name: "protocoles"; openId?: string }
-  | { name: "bibliotheque"; tab?: string }
+  | { name: "bibliotheque"; tab?: string; openId?: string }
   | { name: "article"; slug: string }
   | { name: "search"; q: string };
 
@@ -80,6 +80,25 @@ export const useProgress = create<ProgressState>()(
   )
 );
 
+/* ─── Voie (persistée — musulman | universel) ────────────────── */
+
+export type Voie = "musulman" | "universel";
+
+interface VoieState {
+  voie: Voie;
+  setVoie: (v: Voie) => void;
+}
+
+export const useVoie = create<VoieState>()(
+  persist(
+    (set, get) => ({
+      voie: "musulman" as Voie,
+      setVoie: (v) => set({ voie: v }),
+    }),
+    { name: "bt-voie" }
+  )
+);
+
 /* ─── Lecteur audio (TTS par segments) ───────────────────────── */
 
 export interface PlayerState {
@@ -91,6 +110,8 @@ export interface PlayerState {
   loading: boolean;
   speed: number;
   error: string | null;
+  /** true si le script dépasse la limite de chunks et est écouté en version tronquée */
+  truncated: boolean;
   open: (episodeId: string, title: string, scriptHtml: string) => void;
   close: () => void;
   play: () => void;
@@ -125,7 +146,7 @@ function scriptToChunks(scriptHtml: string): string[] {
     }
   }
   if (cur.trim()) chunks.push(cur.trim());
-  return chunks.slice(0, 40); // safety cap
+  return chunks; // cap appliqué par le lecteur (voir open)
 }
 
 export const usePlayer = create<PlayerState>((set, get) => ({
@@ -137,11 +158,12 @@ export const usePlayer = create<PlayerState>((set, get) => ({
   loading: false,
   speed: 0.9,
   error: null,
+  truncated: false,
   open: (episodeId, title, scriptHtml) => {
-    const chunks = scriptToChunks(scriptHtml);
-    set({ episodeId, title, chunks, current: 0, playing: true, loading: true, error: null });
+    const all = scriptToChunks(scriptHtml);
+    set({ episodeId, title, chunks: all.slice(0, 40), truncated: all.length > 40, current: 0, playing: true, loading: true, error: null });
   },
-  close: () => set({ episodeId: null, title: "", chunks: [], current: 0, playing: false, loading: false, error: null }),
+  close: () => set({ episodeId: null, title: "", chunks: [], current: 0, playing: false, loading: false, error: null, truncated: false }),
   play: () => set({ playing: true, error: null }),
   pause: () => set({ playing: false }),
   next: () => {

@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import {
   ArrowLeftRight,
@@ -20,7 +20,7 @@ import { Prose } from "@/components/librairie/prose";
 import { fetchJson } from "@/lib/api";
 import { QueryError } from "@/components/librairie/query-retry";
 import type { Protocole } from "@/lib/api";
-import { useNav } from "@/lib/store";
+import { useNav, useVoie } from "@/lib/store";
 import { cn } from "@/lib/utils";
 
 const FAMILLE_LABEL: Record<string, string> = {
@@ -66,12 +66,30 @@ function voieOf(p: Protocole): "musulman" | "universel" {
 
 export function ProtocolesView() {
   const viewOpenId = useNav((s) => (s.view.name === "protocoles" ? s.view.openId ?? null : null));
+  // Voie globale persistée : le filtre public suit la voie (musulman ↔ musulman, universel ↔ universel).
+  // Aucune marque rendue ne dépend de `voie` au premier paint (le filtre démarre à "all" des deux
+  // côtés, l'effet ci-dessous synchronise après le montage) → pas de risque de mismatch SSR.
+  const voie = useVoie((s) => s.voie);
+  const setVoie = useVoie((s) => s.setVoie);
   const [q, setQ] = useState("");
   const [cible, setCible] = useState<Cible>("all");
   const [famille, setFamille] = useState<Famille>("all");
   const [openId, setOpenId] = useState<string | null>(null);
   const [lastNavId, setLastNavId] = useState<string | null>(null);
   const { data, isLoading, isError, refetch } = useQuery({ queryKey: ["protocoles"], queryFn: fetchJson.protocoles });
+
+  // Synchronisation du filtre public avec la voie globale — au montage et chaque fois que
+  // la voie change ailleurs (masterclass, bibliothèque, jumelles…).
+  useEffect(() => {
+    setCible(voie);
+  }, [voie]);
+
+  // Clic sur une chip : musulman/universel = la voie globale (le filtre suit) ;
+  // ados/enfants/all restent des filtres locaux qui ne changent pas la voie.
+  const pickCible = (key: Cible) => {
+    if (key === "musulman" || key === "universel") setVoie(key);
+    setCible(key); // couvre aussi le cas où la voie est déjà celle demandée (l'effet ne redéclenche pas)
+  };
 
   // Ouverture directe depuis l'aiguillage (view.openId) — dérivation pendant le rendu
   if (viewOpenId && viewOpenId !== lastNavId && data?.some((p) => p.id === viewOpenId)) {
@@ -106,7 +124,7 @@ export function ProtocolesView() {
         <div>
           <p className="text-[#d9b356] tracking-[0.26em] uppercase text-xs">Les protocoles</p>
           <h1 className="font-titre text-2xl sm:text-3xl font-semibold mt-1">
-            {data?.length ?? 48} protocoles de séance — avec déroulé complet
+            {data?.length ?? 54} protocoles de séance — avec déroulé complet
           </h1>
         </div>
       </div>
@@ -131,7 +149,7 @@ export function ProtocolesView() {
         {CIBLES.map((c) => (
           <button
             key={c.key}
-            onClick={() => setCible(c.key)}
+            onClick={() => pickCible(c.key)}
             className={cn(
               "rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors",
               cible === c.key

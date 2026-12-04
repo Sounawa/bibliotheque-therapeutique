@@ -1,12 +1,13 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { ScrollText, Search } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
 import { fetchJson } from "@/lib/api";
+import { useNav } from "@/lib/store";
 import { QueryError } from "@/components/librairie/query-retry";
 import { cn } from "@/lib/utils";
 
@@ -15,6 +16,30 @@ export function VersetsView() {
   const [q, setQ] = useState("");
   const { data, isLoading, isError, refetch } = useQuery({ queryKey: ["versets"], queryFn: fetchJson.versets });
   const { data: protos } = useQuery({ queryKey: ["protocoles"], queryFn: fetchJson.protocoles });
+
+  // Ouverture depuis la recherche : view.openId = id du verset → amène le verset à l'écran
+  const viewOpenId = useNav((s) => (s.view.name === "versets" ? s.view.openId ?? null : null));
+  const [highlightId, setHighlightId] = useState<number | null>(null);
+  const handledViewId = useRef<number | null>(null);
+
+  // Au montage (venue de la recherche) : si view.openId correspond à un verset,
+  // on défile jusqu'à sa carte et on la met en évidence quelques secondes.
+  // Updates d'état dans requestAnimationFrame (hors corps synchrone de l'effet).
+  useEffect(() => {
+    if (!viewOpenId || !data || handledViewId.current === viewOpenId) return;
+    const target = data.versets.find((v) => v.id === viewOpenId);
+    if (!target) return;
+    const raf = requestAnimationFrame(() => {
+      handledViewId.current = viewOpenId;
+      setHighlightId(target.id);
+      document.getElementById(`verset-${target.id}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+    const fade = setTimeout(() => setHighlightId(null), 6000);
+    return () => {
+      cancelAnimationFrame(raf);
+      clearTimeout(fade);
+    };
+  }, [viewOpenId, data]);
 
   /** Nombre de protocoles qui s'appuient sur chaque verset (lien inversé) */
   const usage = useMemo(() => {
@@ -44,7 +69,7 @@ export function VersetsView() {
         <div>
           <p className="text-[#d9b356] tracking-[0.26em] uppercase text-xs">Le corpus des versets</p>
           <h1 className="font-titre text-2xl sm:text-3xl font-semibold mt-1">
-            {data?.versets.length ?? 84} versets d&apos;ancrage, référencés
+            {data?.versets.length ?? 111} versets d&apos;ancrage, référencés
           </h1>
         </div>
       </div>
@@ -98,7 +123,14 @@ export function VersetsView() {
           {filtered.map((v) => {
             const used = usage.get(v.ref) ?? 0;
             return (
-              <article key={v.id} className="rounded-xl border border-[#907521]/40 bg-card/50 p-5 sm:p-6">
+              <article
+                key={v.id}
+                id={`verset-${v.id}`}
+                className={cn(
+                  "rounded-xl border bg-card/50 p-5 sm:p-6 transition-colors",
+                  highlightId === v.id ? "border-[#c9a227]/70 ring-1 ring-[#c9a227]/40" : "border-[#907521]/40"
+                )}
+              >
                 <div className="flex items-center justify-between gap-2 flex-wrap">
                   <div className="flex items-center gap-2">
                     <Badge variant="outline" className="border-[#c9a227]/50 text-[#d9b356]">{v.ref}</Badge>

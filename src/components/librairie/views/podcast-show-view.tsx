@@ -11,6 +11,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Prose } from "@/components/librairie/prose";
+import { QueryError } from "@/components/librairie/query-retry";
 import { AUDIENCE_LABEL, PRODUCTS } from "@/components/librairie/meta";
 import { cn } from "@/lib/utils";
 
@@ -41,7 +42,7 @@ export function PodcastShowView({ slug }: { slug: string }) {
   const navigate = useNav((s) => s.navigate);
   const [audience, setAudience] = useState<string>("all");
   const [q, setQ] = useState("");
-  const { data, isLoading } = useQuery({ queryKey: ["show", slug], queryFn: () => fetchJson.show(slug) });
+  const { data, isLoading, isError, isSuccess, refetch } = useQuery({ queryKey: ["show", slug], queryFn: () => fetchJson.show(slug) });
 
   const audiences = useMemo(() => {
     if (!data) return [];
@@ -68,7 +69,25 @@ export function PodcastShowView({ slug }: { slug: string }) {
       </div>
     );
   }
-  if (!data) return <p className="p-12 text-center text-muted-foreground">Show introuvable.</p>;
+  // Requête en échec (retries épuisés) : bloc d'erreur avec relance — jamais de « introuvable » mensonger.
+  if (isError) {
+    return (
+      <div className="mx-auto max-w-4xl px-5 pt-12">
+        <QueryError onRetry={() => refetch()} label="le podcast" />
+      </div>
+    );
+  }
+  // « Introuvable » uniquement si la requête a réussi sans retourner de données.
+  if (!data) {
+    if (isSuccess) return <p className="p-12 text-center text-muted-foreground">Show introuvable.</p>;
+    return (
+      <div className="mx-auto max-w-4xl px-5 py-12 space-y-6">
+        <Skeleton className="h-8 w-40" />
+        <Skeleton className="h-52 rounded-2xl" />
+        <Skeleton className="h-96 rounded-xl" />
+      </div>
+    );
+  }
 
   const prod = PRODUCTS[data.product];
 

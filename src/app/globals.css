@@ -1,6 +1,14 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+/* Fonts self-hostées (@fontsource) — variables consommées par @theme inline */
+:root {
+  --font-inter: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-cormorant: "Cormorant Garamond", Georgia, serif;
+  --font-amiri: "Amiri", "Traditional Arabic", Georgia, serif;
+}
+
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {

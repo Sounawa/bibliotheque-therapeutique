@@ -1,0 +1,830 @@
+     1→/**
+     2→ * Générateur de deck de projection pour les masterclass.
+     3→ * Format : 1920×1080 (16:9), une idée par slide, lisibilité salle (titres ≥ 54px équivalent),
+     4→ * conforme aux bonnes pratiques de projection : sobriété, cohérence, storytelling.
+     5→ * Utilisé côté client (mode projection + vignettes + téléchargement SVG) et côté serveur.
+     6→ * Aucune dépendance DOM : SVG produit en chaîne de caractères.
+     7→ */
+     8→
+     9→export interface MCSeg {
+    10→  t: string;
+    11→  title: string;
+    12→  objective: string;
+    13→  content: string;
+    14→}
+    15→
+    16→export interface MCDeckData {
+    17→  slug: string;
+    18→  title: string;
+    19→  tagline: string;
+    20→  promise: string;
+    21→  method: string;
+    22→  voie: "musulman" | "universel";
+    23→  pillar: string;
+    24→  pillarLabel: string;
+    25→  audience: string;
+    26→  duration: number;
+    27→  price: number;
+    28→  priceGroupe: number;
+    29→  outcomes: string[];
+    30→  bonus: string[];
+    31→  segments: MCSeg[];
+    32→}
+    33→
+    34→export type SlideDef =
+    35→  | { kind: "cover" }
+    36→  | { kind: "promise"; text: string }
+    37→  | { kind: "method"; text: string }
+    38→  | { kind: "outcomes"; items: string[] }
+    39→  | { kind: "agenda"; items: { t: string; title: string }[] }
+    40→  | { kind: "regles" }
+    41→  | { kind: "materiel" }
+    42→  | { kind: "safety"; note: string }
+    43→  | { kind: "segment"; num: number; total: number; t: string; title: string; objective: string; isPratique: boolean; minutes: number | null }
+    44→  | { kind: "pause"; t: string; title: string; minutes: number | null }
+    45→  | { kind: "points"; num: number; t: string; title: string; points: string[] }
+    46→  | { kind: "steps"; num: number; t: string; title: string; steps: string[] }
+    47→  | { kind: "quote"; num: number; t: string; text: string; ref: string }
+    48→  | { kind: "instruction"; num: number; t: string; title: string; text: string }
+    49→  | { kind: "bonus"; items: string[] }
+    50→  | { kind: "closing"; items: string[] };
+    51→
+    52→export interface DeckSlide {
+    53→  def: SlideDef;
+    54→  /** Notes de l'animateur affichées en mode présentation */
+    55→  notes: string;
+    56→}
+    57→
+    58→/* ───────────────────────── Palette par voie ─────────────────────── */
+    59→
+    60→const PAL = {
+    61→  musulman: {
+    62→    accent: "#D9B356",
+    63→    deep: "#C9A227",
+    64→    dim: "rgba(217,179,86,0.13)",
+    65→    dimStroke: "rgba(217,179,86,0.45)",
+    66→    bg1: "#1A150F",
+    67→    bg2: "#0D0A07",
+    68→    label: "VOIE MUSULMANE",
+    69→  },
+    70→  universel: {
+    71→    accent: "#E8A184",
+    72→    deep: "#D97E5E",
+    73→    dim: "rgba(232,161,132,0.12)",
+    74→    dimStroke: "rgba(232,161,132,0.45)",
+    75→    bg1: "#1B130E",
+    76→    bg2: "#0D0A08",
+    77→    label: "VOIE UNIVERSELLE",
+    78→  },
+    79→} as const;
+    80→
+    81→const INK = "#F2ECE0";
+    82→const MUTED = "#B3A78F";
+    83→const FAINT = "rgba(179,167,143,0.55)";
+    84→
+    85→const SERIF = "Georgia, 'Times New Roman', serif";
+    86→const SANS = "Arial, Helvetica, sans-serif";
+    87→
+    88→const BRAND = "BIBLIOTHÈQUE THÉRAPEUTIQUE SOUNAWA";
+    89→
+    90→/* ───────────────────────── Utilitaires texte ────────────────────── */
+    91→
+    92→function esc(s: string): string {
+    93→  return s
+    94→    .replace(/&/g, "&amp;")
+    95→    .replace(/</g, "&lt;")
+    96→    .replace(/>/g, "&gt;")
+    97→    .replace(/"/g, "&quot;")
+    98→    .replace(/'/g, "&#39;");
+    99→}
+   100→
+   101→export function stripTags(html: string): string {
+   102→  return html
+   103→    .replace(/<br\s*\/?>/gi, "\n")
+   104→    .replace(/<\/(p|div|blockquote)>/gi, "\n")
+   105→    .replace(/<[^>]+>/g, "")
+   106→    .replace(/&nbsp;/g, " ")
+   107→    .replace(/&amp;/g, "&")
+   108→    .replace(/&lt;/g, "<")
+   109→    .replace(/&gt;/g, ">")
+   110→    .replace(/&quot;/g, '"')
+   111→    .replace(/&#39;|&apos;/g, "'")
+   112→    .replace(/[ \t]+/g, " ")
+   113→    .replace(/\n{2,}/g, "\n")
+   114→    .trim();
+   115→}
+   116→
+   117→/** Découpe un texte en lignes (par mots), maxLines avec ellipsis si débordement. */
+   118→function wrap(text: string, maxChars: number, maxLines: number): string[] {
+   119→  const words = text.replace(/\s+/g, " ").trim().split(" ");
+   120→  const lines: string[] = [];
+   121→  let cur = "";
+   122→  for (const w of words) {
+   123→    const cand = cur ? `${cur} ${w}` : w;
+   124→    if (cand.length <= maxChars) {
+   125→      cur = cand;
+   126→    } else {
+   127→      if (cur) lines.push(cur);
+   128→      cur = w.length > maxChars ? w.slice(0, maxChars - 1) + "…" : w;
+   129→    }
+   130→  }
+   131→  if (cur) lines.push(cur);
+   132→  if (lines.length <= maxLines) return lines;
+   133→  const truncated = lines.slice(0, maxLines);
+   134→  truncated[maxLines - 1] = truncated[maxLines - 1].replace(/[\s.,;:]+$/, "") + "…";
+   135→  return truncated;
+   136→}
+   137→
+   138→export function parseTC(t: string): { start: number; end: number; minutes: number } | null {
+   139→  const m = /(\d{1,2}):(\d{2})\s*[—–-]\s*(\d{1,2}):(\d{2})/.exec(t);
+   140→  if (!m) return null;
+   141→  const start = parseInt(m[1], 10) * 60 + parseInt(m[2], 10);
+   142→  const end = parseInt(m[3], 10) * 60 + parseInt(m[4], 10);
+   143→  return { start, end, minutes: Math.max(0, end - start) };
+   144→}
+   145→
+   146→/** "01:50 — 02:00" → "1 h 50 → 2 h 00" : les horaires sont des HEURES, jamais des minutes. */
+   147→export function fmtTC(t: string): string {
+   148→  const tc = parseTC(t);
+   149→  if (!tc) return t;
+   150→  const h = (min: number) => `${Math.floor(min / 60)} h ${String(min % 60).padStart(2, "0")}`;
+   151→  return `${h(tc.start)} → ${h(tc.end)}`;
+   152→}
+   153→
+   154→/** "01:50 — 02:00" → "1h50" (début compact, pour agenda de slide). */
+   155→export function fmtTCShort(t: string): string {
+   156→  const tc = parseTC(t);
+   157→  if (!tc) return t;
+   158→  const m = /(\d{1,2}):(\d{2})/.exec(t);
+   159→  if (!m) return t;
+   160→  return `${parseInt(m[1], 10)}h${m[2]}`;
+   161→}
+   162→
+   163→export type SegKind = "pause" | "pratique" | "qna" | "content";
+   164→export function segKind(title: string): SegKind {
+   165→  if (/^pause/i.test(title.trim())) return "pause";
+   166→  if (/pratique|exercice/i.test(title)) return "pratique";
+   167→  if (/question/i.test(title)) return "qna";
+   168→  return "content";
+   169→}
+   170→
+   171→function strongPhrases(html: string): string[] {
+   172→  const out: string[] = [];
+   173→  const re = /<strong>([\s\S]*?)<\/strong>/gi;
+   174→  let m: RegExpExecArray | null;
+   175→  while ((m = re.exec(html))) {
+   176→    const txt = stripTags(m[1]).replace(/\s+/g, " ").trim();
+   177→    if (txt.length >= 10 && txt.length <= 150 && !out.includes(txt)) out.push(txt);
+   178→    if (out.length >= 4) break;
+   179→  }
+   180→  return out;
+   181→}
+   182→
+   183→/** Tous les blockquotes du segment (premier + second, pour les segments à double citation). */
+   184→function allQuotes(html: string, max = 2): { text: string; ref: string }[] {
+   185→  const out: { text: string; ref: string }[] = [];
+   186→  const re = /<blockquote>([\s\S]*?)<\/blockquote>/gi;
+   187→  let m: RegExpExecArray | null;
+   188→  while ((m = re.exec(html)) && out.length < max) {
+   189→    const raw = stripTags(m[1]).replace(/\s+/g, " ").trim();
+   190→    if (!raw) continue;
+   191→    const pm = /^(.*?)[\s]*\(([^)]+)\)\s*$/.exec(raw);
+   192→    if (pm && pm[1].length > 12) out.push({ text: pm[1].trim(), ref: pm[2].trim() });
+   193→    else out.push({ text: raw, ref: "" });
+   194→  }
+   195→  return out;
+   196→}
+   197→
+   198→/** Extrait la consigne écrite du segment : « <em>Micro-instruction : ...</em> » */
+   199→function microInstruction(html: string): string | null {
+   200→  const m = /<em>\s*Micro-instruction[^:]*:\s*(.*?)<\/em>/i.exec(html);
+   201→  if (!m) return null;
+   202→  const txt = stripTags(m[1]).replace(/\s+/g, " ").trim();
+   203→  return txt.length >= 15 && txt.length <= 320 ? txt : null;
+   204→}
+   205→
+   206→/** Extrait les étapes numérotées « <strong>1.</strong> … » d'un déroulé de pratique. */
+   207→function numberedSteps(html: string, max = 6): string[] {
+   208→  const parts = html.split(/<strong>\s*\d{1,2}\.\s*<\/strong>/i);
+   209→  const steps: string[] = [];
+   210→  for (let i = 2; i < parts.length; i += 2) {
+   211→    const txt = stripTags(parts[i]).replace(/\s+/g, " ").trim();
+   212→    if (!txt) continue;
+   213→    const first = txt.split("\n")[0] ?? txt;
+   214→    const cut = first.search(/[.;!?](\s|$)/);
+   215→    const line = (cut > 40 ? first.slice(0, cut + 1) : first).trim();
+   216→    steps.push(line.length > 190 ? line.slice(0, 189) + "…" : line);
+   217→    if (steps.length >= max) break;
+   218→  }
+   219→  return steps.length >= 2 ? steps : [];
+   220→}
+   221→
+   222→/* ───────────────────────── Primitives SVG ───────────────────────── */
+   223→
+   224→function linesToSvg(
+   225→  lines: string[],
+   226→  x: number,
+   227→  y: number,
+   228→  fs: number,
+   229→  lh: number,
+   230→  opts: {
+   231→    fill?: string;
+   232→    anchor?: "start" | "middle" | "end";
+   233→    family?: string;
+   234→    weight?: string | number;
+   235→    italic?: boolean;
+   236→    ls?: number;
+   237→    opacity?: number;
+   238→  } = {}
+   239→): string {
+   240→  return lines
+   241→    .map(
+   242→      (l, i) =>
+   243→        `<text x="${x}" y="${y + i * lh}" font-family="${opts.family ?? SANS}" font-size="${fs}"${
+   244→          opts.weight ? ` font-weight="${opts.weight}"` : ""
+   245→        }${opts.italic ? ` font-style="italic"` : ""}${opts.ls ? ` letter-spacing="${opts.ls}"` : ""} fill="${
+   246→          opts.fill ?? INK
+   247→        }"${opts.opacity ? ` opacity="${opts.opacity}"` : ""} text-anchor="${opts.anchor ?? "start"}">${esc(l)}</text>`
+   248→    )
+   249→    .join("");
+   250→}
+   251→
+   252→function pill(cx: number, cy: number, label: string, fs: number, pal: (typeof PAL)["musulman"], opts: { filled?: boolean; ls?: number } = {}): string {
+   253→  const w = Math.round(label.length * (fs * 0.62 + (opts.ls ?? 3)) + 64);
+   254→  const h = Math.round(fs + 30);
+   255→  const x = Math.round(cx - w / 2);
+   256→  const y = Math.round(cy - h / 2);
+   257→  return (
+   258→    `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h / 2}" fill="${opts.filled ? pal.dim : "none"}" stroke="${pal.dimStroke}" stroke-width="1.5"/>` +
+   259→    `<text x="${cx}" y="${cy + fs * 0.36}" font-family="${SANS}" font-size="${fs}" letter-spacing="${opts.ls ?? 3}" fill="${pal.accent}" text-anchor="middle" font-weight="600">${esc(label)}</text>`
+   260→  );
+   261→}
+   262→
+   263→function diamond(cx: number, cy: number, size: number, fill: string): string {
+   264→  return `<rect x="${cx - size / 2}" y="${cy - size / 2}" width="${size}" height="${size}" fill="${fill}" transform="rotate(45 ${cx} ${cy})"/>`;
+   265→}
+   266→
+   267→function star(cx: number, cy: number, s: number, pal: (typeof PAL)["musulman"]): string {
+   268→  return (
+   269→    `<g stroke="${pal.accent}" fill="none" stroke-width="1.6" opacity="0.9">` +
+   270→    `<rect x="${cx - s / 2}" y="${cy - s / 2}" width="${s}" height="${s}"/>` +
+   271→    `<rect x="${cx - s / 2}" y="${cy - s / 2}" width="${s}" height="${s}" transform="rotate(45 ${cx} ${cy})"/>` +
+   272→    `</g>` +
+   273→    `<circle cx="${cx}" cy="${cy}" r="${Math.round(s / 7)}" fill="${pal.accent}"/>`
+   274→  );
+   275→}
+   276→
+   277→function bg(pal: (typeof PAL)["musulman"], id: string): string {
+   278→  return (
+   279→    `<defs>` +
+   280→    `<linearGradient id="g${id}" x1="0" y1="0" x2="1" y2="1">` +
+   281→    `<stop offset="0" stop-color="${pal.bg1}"/><stop offset="1" stop-color="${pal.bg2}"/></linearGradient>` +
+   282→    `<radialGradient id="r${id}" cx="0.72" cy="0.1" r="1.15">` +
+   283→    `<stop offset="0" stop-color="${pal.accent}" stop-opacity="0.11"/>` +
+   284→    `<stop offset="0.5" stop-color="${pal.accent}" stop-opacity="0.035"/>` +
+   285→    `<stop offset="1" stop-color="${pal.accent}" stop-opacity="0"/>` +
+   286→    `</radialGradient>` +
+   287→    `<linearGradient id="b${id}" x1="0" y1="1" x2="1" y2="0">` +
+   288→    `<stop offset="0" stop-color="${pal.accent}" stop-opacity="0.05"/>` +
+   289→    `<stop offset="0.6" stop-color="${pal.accent}" stop-opacity="0"/>` +
+   290→    `</linearGradient>` +
+   291→    `</defs>` +
+   292→    `<rect width="1920" height="1080" fill="url(#g${id})"/>` +
+   293→    `<rect width="1920" height="1080" fill="url(#r${id})"/>` +
+   294→    `<rect width="1920" height="1080" fill="url(#b${id})"/>` +
+   295→    cornerDiamonds(pal, 1868, 128, 96) +
+   296→    cornerDiamonds(pal, 52, 956, 96)
+   297→  );
+   298→}
+   299→
+   300→/** Losanges décoratifs d'angle — signature visuelle de la charte (discret, hors zone de lecture). */
+   301→function cornerDiamonds(pal: (typeof PAL)["musulman"], x: number, y: number, s: number): string {
+   302→  const dir = x > 960 ? -1 : 1;
+   303→  let out = "";
+   304→  for (let i = 0; i < 3; i++) {
+   305→    const size = s - i * 26;
+   306→    const cx = x + dir * i * 30;
+   307→    const cy = y + i * 30;
+   308→    out += `<rect x="${cx - size / 2}" y="${cy - size / 2}" width="${size}" height="${size}" fill="none" stroke="${pal.dimStroke}" stroke-width="1" opacity="${0.34 - i * 0.11}" transform="rotate(45 ${cx} ${cy})"/>`;
+   309→  }
+   310→  out += diamond(x, y, 9, pal.accent);
+   311→  return out;
+   312→}
+   313→
+   314→function footer(mc: MCDeckData, index: number, total: number, pal: (typeof PAL)["musulman"]): string {
+   315→  const t = mc.title.length > 34 ? mc.title.slice(0, 33) + "…" : mc.title;
+   316→  return (
+   317→    `<line x1="120" y1="1012" x2="1800" y2="1012" stroke="${FAINT}" stroke-width="1" opacity="0.35"/>` +
+   318→    `<text x="120" y="1048" font-family="${SANS}" font-size="18" letter-spacing="3" fill="${MUTED}" opacity="0.85">SOUNAWA · MASTERCLASS</text>` +
+   319→    `<text x="960" y="1048" font-family="${SANS}" font-size="19" fill="${MUTED}" opacity="0.6" text-anchor="middle">${esc(t)}</text>` +
+   320→    `<text x="1800" y="1048" font-family="${SANS}" font-size="21" fill="${pal.accent}" opacity="0.9" text-anchor="end">${index + 1} / ${total}</text>`
+   321→  );
+   322→}
+   323→
+   324→function kicker(text: string, pal: (typeof PAL)["musulman"], y = 128): string {
+   325→  return `<text x="120" y="${y}" font-family="${SANS}" font-size="25" letter-spacing="7" fill="${pal.accent}" font-weight="700">${esc(text)}</text>`;
+   326→}
+   327→
+   328→function slideTitle(lines: string[], y: number, fs = 58, accentRule = true, pal?: (typeof PAL)["musulman"]): string {
+   329→  const p = pal ?? PAL.musulman;
+   330→  return (
+   331→    linesToSvg(lines, 120, y, fs, fs * 1.24, { family: SERIF, weight: 700 }) +
+   332→    (accentRule ? `<rect x="120" y="${y + 28 + lines.length * fs * 1.24 - fs * 1.24 + fs * 0.62}" width="120" height="5" rx="2.5" fill="${p.accent}"/>` : "")
+   333→  );
+   334→}
+   335→
+   336→/* ───────────────────────── Rendu par type ───────────────────────── */
+   337→
+   338→function renderCover(mc: MCDeckData, pal: (typeof PAL)["musulman"]): string {
+   339→  const parts: string[] = [];
+   340→  parts.push(`<rect x="36" y="36" width="1848" height="1008" fill="none" stroke="${pal.dimStroke}" stroke-width="1.5"/>`);
+   341→  parts.push(`<rect x="54" y="54" width="1812" height="972" fill="none" stroke="${pal.dimStroke}" stroke-width="0.8" opacity="0.55"/>`);
+   342→  for (const [cx, cy] of [
+   343→    [54, 54],
+   344→    [1866, 54],
+   345→    [54, 1026],
+   346→    [1866, 1026],
+   347→  ]) {
+   348→    parts.push(diamond(cx, cy, 13, pal.accent));
+   349→  }
+   350→  parts.push(`<text x="960" y="168" font-family="${SANS}" font-size="24" letter-spacing="9" fill="${MUTED}" text-anchor="middle">${esc(BRAND)}</text>`);
+   351→  parts.push(star(960, 250, 40, pal));
+   352→  parts.push(pill(960, 344, pal.label, 23, pal, { filled: true, ls: 5 }));
+   353→
+   354→  const titleLines = wrap(mc.title, Math.floor(1560 / (88 * 0.5)), 3);
+   355→  const titleStart = 480 + (titleLines.length >= 3 ? -20 : 0);
+   356→  parts.push(linesToSvg(titleLines, 960, titleStart, 88, 112, { family: SERIF, weight: 700, anchor: "middle" }));
+   357→
+   358→  const tagY = titleStart + titleLines.length * 112 + 44;
+   359→  parts.push(linesToSvg(wrap(mc.tagline, Math.floor(1360 / (29 * 0.52)), 3), 960, tagY, 29, 44, { family: SERIF, italic: true, anchor: "middle", fill: MUTED }));
+   360→
+   361→  parts.push(pill(700, 880, `${mc.duration} HEURES EN DIRECT`, 23, pal, { filled: true, ls: 4 }));
+   362→  parts.push(pill(1220, 880, "SESSION PRIVÉE OU GROUPE", 23, pal, { filled: true, ls: 4 }));
+   363→  parts.push(`<text x="960" y="972" font-family="${SANS}" font-size="21" letter-spacing="4" fill="${FAINT}" text-anchor="middle">${esc("ENSEIGNEMENT · PRATIQUE GUIDÉE · PLAN D'INSTALLATION")}</text>`);
+   364→  return parts.join("");
+   365→}
+   366→
+   367→function renderPromise(text: string, mc: MCDeckData, pal: (typeof PAL)["musulman"]): string {
+   368→  return (
+   369→    kicker("POURQUOI CETTE SESSION", pal) +
+   370→    slideTitle(["La promesse de cette masterclass"], 210, 58, true, pal) +
+   371→    `<rect x="120" y="330" width="6" height="300" rx="3" fill="${pal.accent}" opacity="0.85"/>` +
+   372→    linesToSvg(wrap(text, Math.floor(1560 / (40 * 0.55)), 9), 170, 410, 40, 66, { family: SERIF, fill: INK })
+   373→  );
+   374→}
+   375→
+   376→function renderMethod(text: string, pal: (typeof PAL)["musulman"]): string {
+   377→  const lines = wrap(text, Math.floor(1180 / (42 * 0.52)), 5);
+   378→  const h = Math.max(240, lines.length * 62 + 110);
+   379→  return (
+   380→    kicker("LE CŒUR DE LA MÉTHODE", pal) +
+   381→    slideTitle(["Une méthode éprouvée, transmise en direct"], 210, 58, true, pal) +
+   382→    `<rect x="360" y="440" width="1200" height="${h}" rx="26" fill="${pal.dim}" stroke="${pal.dimStroke}" stroke-width="1.5"/>` +
+   383→    star(960, 440 + 52, 22, pal) +
+   384→    linesToSvg(lines, 960, 440 + 130, 42, 62, { family: SERIF, anchor: "middle" })
+   385→  );
+   386→}
+   387→
+   388→function renderOutcomes(items: string[], mc: MCDeckData, pal: (typeof PAL)["musulman"]): string {
+   389→  const parts: string[] = [];
+   390→  parts.push(kicker("VOTRE CAP", pal));
+   391→  parts.push(slideTitle([`À la fin de ces ${mc.duration} heures, vous…`], 210, 56, true, pal));
+   392→  let y = 356;
+   393→  for (const o of items.slice(0, 5)) {
+   394→    const lines = wrap(o, Math.floor(1480 / (36 * 0.55)), 2);
+   395→    parts.push(diamond(146, y - 12, 14, pal.accent));
+   396→    parts.push(linesToSvg(lines, 200, y, 36, 50));
+   397→    y += lines.length * 50 + 34;
+   398→  }
+   399→  return parts.join("");
+   400→}
+   401→
+   402→function renderAgenda(items: { t: string; title: string }[], mc: MCDeckData, pal: (typeof PAL)["musulman"]): string {
+   403→  const parts: string[] = [];
+   404→  parts.push(kicker("LE PLAN DE VOL", pal));
+   405→  parts.push(slideTitle([`Le déroulé — ${mc.duration} h en direct`], 210, 56, true, pal));
+   406→  const rowH = Math.min(88, Math.floor(600 / items.length));
+   407→  let y = 336;
+   408→  for (const it of items) {
+   409→    const title = it.title.length > 60 ? it.title.slice(0, 59) + "…" : it.title;
+   410→    parts.push(
+   411→      `<rect x="120" y="${y - 34}" width="268" height="52" rx="10" fill="${pal.dim}" stroke="${pal.dimStroke}" stroke-width="1"/>` +
+   412→        `<text x="254" y="${y + 1}" font-family="${SANS}" font-size="25" letter-spacing="1.5" fill="${pal.accent}" font-weight="700" text-anchor="middle">${esc(fmtTCShort(it.t))}</text>` +
+   413→        linesToSvg([title], 438, y, 33, 40)
+   414→    );
+   415→    parts.push(`<line x1="120" y1="${y + 34}" x2="1800" y2="${y + 34}" stroke="${FAINT}" stroke-width="1" opacity="0.22"/>`);
+   416→    y += rowH;
+   417→  }
+   418→  parts.push(`<text x="120" y="${y + 22}" font-family="${SANS}" font-size="22" letter-spacing="2" fill="${MUTED}" opacity="0.8">Horaires en heures — de 0 h 00 à ${mc.duration} h 00. Pratiques guidées et pauses projetées en temps réel.</text>`);
+   419→  return parts.join("");
+   420→}
+   421→
+   422→function renderSegment(def: Extract<SlideDef, { kind: "segment" }>, pal: (typeof PAL)["musulman"]): string {
+   423→  const parts: string[] = [];
+   424→  parts.push(kicker(`SÉQUENCE ${def.num} / ${def.total}  ·  ${fmtTC(def.t)}`, pal));
+   425→  if (def.isPratique && def.minutes) {
+   426→    parts.push(pill(1660, 122, `PRATIQUE GUIDÉE · ${def.minutes} MIN`, 22, pal, { filled: true, ls: 3 }));
+   427→  }
+   428→  parts.push(slideTitle(wrap(def.title, Math.floor(1620 / (62 * 0.52)), 2), 236, 62, true, pal));
+   429→  const objY = 420;
+   430→  parts.push(`<rect x="120" y="${objY - 40}" width="6" height="${def.objective.length > 120 ? 210 : 140}" rx="3" fill="${pal.accent}" opacity="0.8"/>`);
+   431→  parts.push(linesToSvg(wrap(def.objective, Math.floor(1560 / (36 * 0.52)), 4), 170, objY, 36, 52, { family: SERIF, italic: true, fill: MUTED }));
+   432→  if (def.isPratique) {
+   433→    parts.push(
+   434→      `<rect x="120" y="830" width="1680" height="110" rx="18" fill="${pal.dim}" stroke="${pal.dimStroke}" stroke-width="1.2"/>` +
+   435→        `<text x="960" y="896" font-family="${SANS}" font-size="29" letter-spacing="2" fill="${pal.accent}" text-anchor="middle" font-weight="700">VOUS PRATIQUEZ EN DIRECT — GUIDÉ PAS À PAS, AU RYTHME DU GROUPE</text>`
+   436→    );
+   437→  }
+   438→  return parts.join("");
+   439→}
+   440→
+   441→function renderPause(def: Extract<SlideDef, { kind: "pause" }>, pal: (typeof PAL)["musulman"]): string {
+   442→  const sub = def.title.replace(/^pause\s*[—–-]\s*/i, "");
+   443→  const mins = def.minutes ? `${def.minutes} minutes` : "";
+   444→  return (
+   445→    star(960, 320, 34, pal) +
+   446→    `<text x="960" y="560" font-family="${SERIF}" font-size="130" letter-spacing="26" fill="${INK}" text-anchor="middle" font-weight="700">PAUSE</text>` +
+   447→    (mins ? pill(960, 660, mins.toUpperCase(), 24, pal, { filled: true, ls: 4 }) : "") +
+   448→    linesToSvg(wrap(sub, Math.floor(1200 / (32 * 0.55)), 2), 960, 760, 32, 46, {
+   449→      family: SERIF,
+   450→      italic: true,
+   451→      anchor: "middle",
+   452→      fill: MUTED,
+   453→    })
+   454→  );
+   455→}
+   456→
+   457→function renderRegles(pal: (typeof PAL)["musulman"], mc: MCDeckData): string {
+   458→  const parts: string[] = [];
+   459→  parts.push(kicker("NOS RÈGLES DE SESSION", pal));
+   460→  parts.push(slideTitle(["Quatre accords pour que tout le monde respire"], 210, 54, true, pal));
+   461→  const regles = [
+   462→    { t: "Participation réelle", d: "Chacun pratique en direct : les blocs marqués « pratique guidée » se font, ils ne se regardent pas." },
+   463→    { t: "Confidentialité", d: "Ce qui se dit dans la session reste dans la session — les exemples personnels ne sortent pas." },
+   464→    { t: "Pauses sans écran", d: `Deux arrêts courts sont prévus (${mc.duration} h de travail) : on les respecte, ils font partie de la méthode.` },
+   465→    { t: "Questions en fin de bloc", d: "On note les questions au fil de l'eau ; un temps dédié y répond, rien ne reste sans réponse." },
+   466→  ];
+   467→  const positions: [number, number][] = [[120, 380], [980, 380], [120, 700], [980, 700]];
+   468→  regles.forEach((r, i) => {
+   469→    const [x, y] = positions[i];
+   470→    parts.push(
+   471→      `<rect x="${x}" y="${y}" width="820" height="260" rx="20" fill="${pal.dim}" stroke="${pal.dimStroke}" stroke-width="1.2"/>` +
+   472→        diamond(x + 56, y + 62, 16, pal.accent) +
+   473→        `<text x="${x + 92}" y="${y + 70}" font-family="${SERIF}" font-size="34" font-weight="700" fill="${INK}">${esc(r.t)}</text>` +
+   474→        linesToSvg(wrap(r.d, Math.floor(700 / (26 * 0.52)), 4), x + 56, y + 128, 26, 40, { fill: MUTED })
+   475→    );
+   476→  });
+   477→  return parts.join("");
+   478→}
+   479→
+   480→function renderMateriel(pal: (typeof PAL)["musulman"]): string {
+   481→  const parts: string[] = [];
+   482→  parts.push(kicker("AVANT DE COMMENCER", pal));
+   483→  parts.push(slideTitle(["Ce qu'il vous faut — cinq choses, rien de plus"], 210, 54, true, pal));
+   484→  const items = [
+   485→    "Une feuille et un stylo — les pratiques d'écriture sont au cœur de la séance",
+   486→    "Un espace calme, une chaise correcte, les pieds au sol",
+   487→    "De l'eau à portée de main — la bouche sèche fait partie des montées",
+   488→    "Téléphone en silencieux, écrans inutiles fermés",
+   489→    "Aucune préparation théorique : la séance suffit, elle est complète",
+   490→  ];
+   491→  let y = 380;
+   492→  for (const it of items) {
+   493→    const lines = wrap(it, Math.floor(1450 / (34 * 0.55)), 2);
+   494→    parts.push(
+   495→      `<rect x="120" y="${y - 38}" width="54" height="54" rx="12" fill="${pal.dim}" stroke="${pal.dimStroke}" stroke-width="1.2"/>` +
+   496→        `<path d="M ${140} ${y - 11} l 8 9 l 16 -19" stroke="${pal.accent}" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>` +
+   497→        linesToSvg(lines, 220, y, 34, 48)
+   498→    );
+   499→    y += lines.length * 48 + 34;
+   500→  }
+   501→  return parts.join("");
+   502→}
+   503→
+   504→function renderSafety(note: string, pal: (typeof PAL)["musulman"]): string {
+   505→  return (
+   506→    kicker("À CONNAÎTRE AVANT LES PRATIQUES", pal) +
+   507→    slideTitle(["Le cadre de sécurité"], 210, 58, true, pal) +
+   508→    `<rect x="120" y="360" width="1680" height="470" rx="26" fill="${pal.dim}" stroke="${pal.dimStroke}" stroke-width="1.5"/>` +
+   509→    star(960, 430, 24, pal) +
+   510→    linesToSvg(wrap(note, Math.floor(1460 / (34 * 0.55)), 8), 960, 520, 34, 54, { family: SERIF, anchor: "middle", fill: INK }) +
+   511→    `<text x="960" y="920" font-family="${SANS}" font-size="24" letter-spacing="3" fill="${pal.accent}" text-anchor="middle" font-weight="700">CE CADRE EST RAPPELÉ À L'ORAL — ET REPRODUIT DANS LE LIVRET</text>`
+   512→  );
+   513→}
+   514→
+   515→function renderInstruction(def: Extract<SlideDef, { kind: "instruction" }>, pal: (typeof PAL)["musulman"]): string {
+   516→  return (
+   517→    kicker(`SÉQUENCE ${def.num} · ${fmtTC(def.t)}`, pal, 110) +
+   518→    pill(1660, 106, "PRATIQUE ÉCRITE", 22, pal, { filled: true, ls: 3 }) +
+   519→    slideTitle(["À vous maintenant"], 210, 60, true, pal) +
+   520→    linesToSvg(wrap(def.text, Math.floor(1500 / (44 * 0.55)), 6), 960, 460, 44, 66, { family: SERIF, anchor: "middle", fill: INK }) +
+   521→    `<text x="960" y="880" font-family="${SANS}" font-size="25" letter-spacing="2" fill="${MUTED}" text-anchor="middle" font-style="italic">Écrivez avec vos mots — la consigne n'attend pas une belle phrase, elle attend la vraie.</text>`
+   522→  );
+   523→}
+   524→
+   525→function renderBonus(items: string[], pal: (typeof PAL)["musulman"]): string {
+   526→  const parts: string[] = [];
+   527→  parts.push(kicker("INCLUS DANS LA SESSION", pal));
+   528→  parts.push(slideTitle(["Ce que vous recevez après la séance"], 210, 56, true, pal));
+   529→  let y = 372;
+   530→  items.slice(0, 5).forEach((b, i) => {
+   531→    const lines = wrap(b, Math.floor(1380 / (32 * 0.55)), 2);
+   532→    parts.push(
+   533→      `<circle cx="156" cy="${y - 12}" r="27" fill="none" stroke="${pal.accent}" stroke-width="2"/>` +
+   534→        `<text x="156" y="${y - 2}" font-family="${SERIF}" font-size="27" fill="${pal.accent}" text-anchor="middle" font-weight="700">${i + 1}</text>` +
+   535→        linesToSvg(lines, 216, y, 32, 46)
+   536→    );
+   537→    y += lines.length * 46 + 38;
+   538→  });
+   539→  return parts.join("");
+   540→}
+   541→
+   542→function renderPoints(def: Extract<SlideDef, { kind: "points" }>, pal: (typeof PAL)["musulman"]): string {
+   543→  const parts: string[] = [];
+   544→  parts.push(kicker(`SÉQUENCE ${def.num} · POINTS CLÉS`, pal));
+   545→  parts.push(slideTitle(wrap(def.title, Math.floor(1640 / (48 * 0.52)), 2), 210, 48, true, pal));
+   546→  let y = 412;
+   547→  for (const p of def.points.slice(0, 3)) {
+   548→    const lines = wrap(p, Math.floor(1520 / (38 * 0.55)), 2);
+   549→    parts.push(diamond(146, y - 13, 15, pal.accent));
+   550→    parts.push(linesToSvg(lines, 200, y, 38, 54));
+   551→    y += lines.length * 54 + 52;
+   552→  }
+   553→  return parts.join("");
+   554→}
+   555→
+   556→function renderSteps(def: Extract<SlideDef, { kind: "steps" }>, pal: (typeof PAL)["musulman"]): string {
+   557→  const parts: string[] = [];
+   558→  parts.push(kicker(`SÉQUENCE ${def.num} · ${fmtTC(def.t)}`, pal));
+   559→  parts.push(slideTitle(wrap(`Pas à pas — ${def.title}`, Math.floor(1640 / (50 * 0.52)), 2), 210, 50, true, pal));
+   560→  let y = 384;
+   561→  def.steps.forEach((st, i) => {
+   562→    const lines = wrap(st, Math.floor(1420 / (30 * 0.55)), 2);
+   563→    parts.push(
+   564→      `<circle cx="152" cy="${y - 11}" r="24" fill="${pal.dim}" stroke="${pal.accent}" stroke-width="1.8"/>` +
+   565→        `<text x="152" y="${y - 2}" font-family="${SERIF}" font-size="25" fill="${pal.accent}" text-anchor="middle" font-weight="700">${i + 1}</text>` +
+   566→        linesToSvg(lines, 208, y, 30, 44)
+   567→    );
+   568→    y += lines.length * 44 + 30;
+   569→  });
+   570→  return parts.join("");
+   571→}
+   572→
+   573→function renderQuote(def: Extract<SlideDef, { kind: "quote" }>, pal: (typeof PAL)["musulman"]): string {
+   574→  return (
+   575→    kicker(`SÉQUENCE ${def.num} · ${def.t}`, pal, 110) +
+   576→    `<text x="960" y="330" font-family="${SERIF}" font-size="110" fill="${pal.accent}" opacity="0.55" text-anchor="middle">«</text>` +
+   577→    linesToSvg(wrap(def.text, Math.floor(1460 / (48 * 0.5)), 5), 960, 440, 48, 68, {
+   578→      family: SERIF,
+   579→      italic: true,
+   580→      anchor: "middle",
+   581→    }) +
+   582→    (def.ref
+   583→      ? `<text x="960" y="${440 + 5 * 68 + 40}" font-family="${SANS}" font-size="27" letter-spacing="3" fill="${pal.accent}" text-anchor="middle">— ${esc(def.ref)} —</text>`
+   584→      : "")
+   585→  );
+   586→}
+   587→
+   588→function renderClosing(items: string[], pal: (typeof PAL)["musulman"]): string {
+   589→  const parts: string[] = [];
+   590→  parts.push(kicker("POUR CONTINUER CHEZ VOUS", pal));
+   591→  parts.push(slideTitle(["Vos trois gestes à retenir"], 210, 58, true, pal));
+   592→  let y = 400;
+   593→  items.slice(0, 3).forEach((g, i) => {
+   594→    const lines = wrap(g, Math.floor(1400 / (38 * 0.55)), 2);
+   595→    parts.push(
+   596→      `<circle cx="156" cy="${y - 13}" r="30" fill="none" stroke="${pal.accent}" stroke-width="2"/>` +
+   597→        `<text x="156" y="${y - 2}" font-family="${SERIF}" font-size="30" fill="${pal.accent}" text-anchor="middle" font-weight="700">${i + 1}</text>`
+   598→    );
+   599→    parts.push(linesToSvg(lines, 226, y, 38, 54));
+   600→    y += lines.length * 54 + 54;
+   601→  });
+   602→  parts.push(
+   603→    `<text x="960" y="920" font-family="${SERIF}" font-size="33" font-style="italic" fill="${MUTED}" text-anchor="middle">Merci — prenez soin de ce que vous venez de semer.</text>`
+   604→  );
+   605→  return parts.join("");
+   606→}
+   607→
+   608→/* ───────────────────────── Rendu d'une slide ────────────────────── */
+   609→
+   610→export function renderSlideSvg(def: SlideDef, mc: MCDeckData, index: number, total: number): string {
+   611→  const pal = PAL[mc.voie];
+   612→  let inner = "";
+   613→  switch (def.kind) {
+   614→    case "cover":
+   615→      inner = renderCover(mc, pal);
+   616→      break;
+   617→    case "promise":
+   618→      inner = renderPromise(def.text, mc, pal);
+   619→      break;
+   620→    case "method":
+   621→      inner = renderMethod(def.text, pal);
+   622→      break;
+   623→    case "outcomes":
+   624→      inner = renderOutcomes(def.items, mc, pal);
+   625→      break;
+   626→    case "agenda":
+   627→      inner = renderAgenda(def.items, mc, pal);
+   628→      break;
+   629→    case "regles":
+   630→      inner = renderRegles(pal, mc);
+   631→      break;
+   632→    case "materiel":
+   633→      inner = renderMateriel(pal);
+   634→      break;
+   635→    case "safety":
+   636→      inner = renderSafety(def.note, pal);
+   637→      break;
+   638→    case "segment":
+   639→      inner = renderSegment(def, pal);
+   640→      break;
+   641→    case "pause":
+   642→      inner = renderPause(def, pal);
+   643→      break;
+   644→    case "points":
+   645→      inner = renderPoints(def, pal);
+   646→      break;
+   647→    case "steps":
+   648→      inner = renderSteps(def, pal);
+   649→      break;
+   650→    case "quote":
+   651→      inner = renderQuote(def, pal);
+   652→      break;
+   653→    case "instruction":
+   654→      inner = renderInstruction(def, pal);
+   655→      break;
+   656→    case "bonus":
+   657→      inner = renderBonus(def.items, pal);
+   658→      break;
+   659→    case "closing":
+   660→      inner = renderClosing(def.items, pal);
+   661→      break;
+   662→  }
+   663→  const withFooter = ["cover", "pause", "quote", "instruction"].includes(def.kind) ? "" : footer(mc, index, total, pal);
+   664→  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="${esc(mc.title)} — slide ${index + 1}">${bg(pal, mc.slug)}${inner}${withFooter}</svg>`;
+   665→}
+   666→
+   667→/* ───────────────────────── Construction du deck ─────────────────── */
+   668→
+   669→const SEG_LABEL: Record<SegKind, string> = {
+   670→  pause: "pause",
+   671→  pratique: "pratique guidée",
+   672→  qna: "questions-réponses",
+   673→  content: "enseignement",
+   674→};
+   675→
+   676→export function buildDeck(mc: MCDeckData): DeckSlide[] {
+   677→  const deck: DeckSlide[] = [];
+   678→  const segs = mc.segments;
+   679→  const push = (def: SlideDef, notes: string) => deck.push({ def, notes });
+   680→
+   681→  push(
+   682→    { kind: "cover" },
+   683→    "Accueil : téléphones en silencieux, cahier et stylo à portée. Annoncez le thème, la durée, les pauses, et le fait que tout le monde pratiquera en direct. Présentez-vous en une minute : qui vous êtes, pourquoi ce sujet vous traverse."
+   684→  );
+   685→  push(
+   686→    { kind: "promise", text: mc.promise },
+   687→    `Lisez la promesse posément, puis demandez au groupe : « Qui se reconnaît dans ces mots ? » Prenez deux réponses courtes sans commenter. ${stripTags(mc.promise)}`
+   688→  );
+   689→  push(
+   690→    { kind: "method", text: mc.method },
+   691→    "Montrez que la méthode ne sort pas de nulle part : elle s'appuie sur les protocoles de la bibliothèque. Nommez les références à voix haute, dites une phrase sur votre propre pratique de la méthode."
+   692→  );
+   693→  push(
+   694→    { kind: "outcomes", items: mc.outcomes },
+   695→    "Lisez les cinq résultats, un par un, en marquant une pause après chacun. Dites : « À la fin, vous repartirez avec un plan d'installation concret — pas juste des idées. »"
+   696→  );
+   697→  push(
+   698→    { kind: "agenda", items: segs.map((s) => ({ t: s.t, title: s.title })) },
+   699→    `Donnez les règles du jeu : pratiques en direct, pauses sans écran, questions gardées pour la fin. Précisez que les horaires sont en HEURES — la session va de 0 h 00 à ${mc.duration} h 00. Pointez les pauses sur l'écran pour rassurer les fatigués.`
+   700→  );
+   701→  push(
+   702→    { kind: "regles" },
+   703→    "Lisez les quatre accords en un mot chacun (participation, confidentialité, pauses, questions). Demandez un signe de la main silencieux pour l'accord collectif — ça prend dix secondes et installe le cadre."
+   704→  );
+   705→  push(
+   706→    { kind: "materiel" },
+   707→    "Faites vérifier en dix secondes : feuille, stylo, eau, téléphone en silencieux. En visio, ajoutez : casque conseillé pour les pratiques. Puis enchaînez sans commenter davantage."
+   708→  );
+   709→
+   710→  const clinical = ["coeur", "pro", "famille"].includes(mc.pillar) || /burn-out|tristesse|deuil|anxi/i.test(mc.title);
+   711→  if (clinical) {
+   712→    push(
+   713→      { kind: "safety", note: "Cette session accompagne un suivi médical ou psychothérapeutique — elle ne le remplace jamais. Si des idées noires, une anhédonie de plus de trois semaines ou un arrêt de travail prescrit apparaissent : le médecin d'abord. Aucune pratique n'est obligatoire : chacun reste aux commandes de son niveau, et « je passe mon tour » est une réponse parfaitement acceptable." },
+   714→      "Lisez le cadre en entier, calmement — c'est la slide la plus sérieuse du deck. Proposez l'échange privé après la session pour qui en ressent le besoin. Ne demandez jamais à quelqu'un de partager une difficulté à voix haute."
+   715→    );
+   716→  }
+   717→
+   718→  segs.forEach((s, i) => {
+   719→    const kind = segKind(s.title);
+   720→    const tc = parseTC(s.t);
+   721→    const num = i + 1;
+   722→    const total = segs.length;
+   723→    const scriptText = stripTags(s.content);
+   724→
+   725→    if (kind === "pause") {
+   726→      push(
+   727→        { kind: "pause", t: s.t, title: s.title, minutes: tc?.minutes ?? null },
+   728→        `Chronomètre visible de tous. Rien à projeter de plus : laissez le silence. Option : musique douce très basse. À la reprise, un mot de transition avant la séquence suivante « ${segs[i + 1]?.title ?? "clôture"} ».`
+   729→      );
+   730→      return;
+   731→    }
+   732→
+   733→    push(
+   734→      {
+   735→        kind: "segment",
+   736→        num,
+   737→        total,
+   738→        t: s.t,
+   739→        title: s.title,
+   740→        objective: s.objective,
+   741→        isPratique: kind === "pratique",
+   742→        minutes: kind === "pratique" ? (tc?.minutes ?? null) : null,
+   743→      },
+   744→      `Segment de ${SEG_LABEL[kind]} — ${tc?.minutes ?? "?"} minutes (horaires en heures : ${fmtTC(s.t)}).\n\nÀ transmettre (votre script) :\n${scriptText}`
+   745→    );
+   746→
+   747→    const points = strongPhrases(s.content);
+   748→    if (kind !== "qna" && points.length >= 2) {
+   749→      push(
+   750→        { kind: "points", num, t: s.t, title: s.title, points: points.slice(0, 3) },
+   751→        `Projeté pendant votre développement oral. Ces trois phrases sont les ancrages du segment — développez chacune avec un exemple vécu, puis enchaînez. Script :\n${scriptText}`
+   752→      );
+   753→    }
+   754→
+   755→    const quotes = allQuotes(s.content, 2);
+   756→    quotes.forEach((q, qi) => {
+   757→      if (kind === "qna") return;
+   758→      push(
+   759→        { kind: "quote", num, t: s.t, text: q.text, ref: q.ref },
+   760→        (qi === 0
+   761→          ? `Lisez le texte à voix haute, lentement. Puis 5 secondes de silence complet — c'est le temps où l'audience s'approprie.`
+   762→          : `Seconde citation du segment : faites-la précéder d'une phrase de contexte (« il y a aussi cette autorisation… »), lisez lentement, 3 secondes de silence.`) +
+   763→          ` Reprenez avec la première phrase de votre script :\n${scriptText.slice(0, 220)}…`
+   764→      );
+   765→    });
+   766→
+   767→    const steps = numberedSteps(s.content);
+   768→    if ((kind === "pratique" && steps.length >= 2) || (kind === "content" && steps.length >= 3)) {
+   769→      push(
+   770→        { kind: "steps", num, t: s.t, title: s.title, steps },
+   771→        `Le déroulé structuré du segment, étape par étape — projeté pendant la pratique, vous suivez les étapes à l'oral pendant que chacun avance à son rythme. Ne vous éloignez pas de l'ordre : les étapes s'enchaînent (corps d'abord, attention ensuite, écrit pour finir).`
+   772→      );
+   773→    }
+   774→
+   775→    if (kind === "content") {
+   776→      const instr = microInstruction(s.content);
+   777→      if (instr) {
+   778→        push(
+   779→          { kind: "instruction", num, t: s.t, title: s.title, text: instr },
+   780→          `Consigne écrite du segment. Annoncez : « deux minutes, par écrit, pour vous — sans montrer à personne. » Laissez le silence complet, chronomètre lancé. À la reprise, ne demandez PAS de lecture à voix haute : demandez simplement « qui a écrit quelque chose d'utilisable ? » (mains levées, sans commentaire).`
+   781→        );
+   782→      }
+   783→    }
+   784→  });
+   785→
+   786→  push(
+   787→    { kind: "bonus", items: mc.bonus },
+   788→    "Annoncez les livrables post-session en une phrase chacun : c'est ce que les participants relisent à J+7 — dites-leur quand ils les recevront (24 h). Ne distribuez rien avant la fin : le plan d'installation se remplit pendant la séance."
+   789→  );
+   790→  push(
+   791→    { kind: "closing", items: mc.outcomes.slice(0, 3) },
+   792→    "Faites écrire les trois gestes par chacun, dans ses propres mots (2 minutes de silence). Annoncez ce qui part après la session : le livret, le plan d'installation, vos réponses aux questions restées ouvertes. Remerciez, terminez à l'heure."
+   793→  );
+   794→
+   795→  return deck;
+   796→}
+   797→
+   798→/* ───────────────────────── Noms de fichiers ─────────────────────── */
+   799→
+   800→const KIND_NAME: Record<SlideDef["kind"], string> = {
+   801→  cover: "couverture",
+   802→  promise: "la-promesse",
+   803→  method: "la-methode",
+   804→  outcomes: "vos-resultats",
+   805→  agenda: "le-deroule",
+   806→  regles: "regles-de-session",
+   807→  materiel: "ce-qu-il-vous-faut",
+   808→  safety: "cadre-de-securite",
+   809→  segment: "sequence",
+   810→  pause: "pause",
+   811→  points: "points-cles",
+   812→  steps: "pas-a-pas",
+   813→  quote: "citation",
+   814→  instruction: "pratique-ecrite",
+   815→  bonus: "ce-que-vous-recevez",
+   816→  closing: "cloture",
+   817→};
+   818→
+   819→export function slideFilename(s: DeckSlide, index: number): string {
+   820→  const def = s.def;
+   821→  const n = String(index + 1).padStart(2, "0");
+   822→  const extra = def.kind === "segment" || def.kind === "points" || def.kind === "quote" || def.kind === "instruction" ? `-seq${def.num}` : "";
+   823→  return `${n}-${KIND_NAME[def.kind]}${extra}.svg`;
+   824→}
+   825→
+   826→export function deckTotalLabel(deck: DeckSlide[]): string {
+   827→  const segs = deck.filter((d) => d.def.kind === "segment").length;
+   828→  return `${deck.length} slides · ${segs} séquences`;
+   829→}
+   830→

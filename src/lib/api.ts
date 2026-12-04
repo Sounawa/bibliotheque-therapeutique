@@ -186,6 +186,8 @@ export interface Protocole {
 export interface CarteVerset {
   a: string;
   f: string;
+  /** référence — clé "r" en base (ex : "Manuel, § 5", "94 ash-Sharḥ, 6") */
+  r?: string;
   ref?: string;
 }
 
@@ -198,6 +200,10 @@ export interface Carte {
   combo: string;
   garde: string;
   versets: CarteVerset[];
+  /** musulman | universel — la voie pédagogique de la carte */
+  voie: string;
+  /** id de la carte jumelle dans l'autre voie */
+  paire: number | null;
 }
 
 export interface Maladie {
@@ -232,6 +238,10 @@ export interface Livre {
   titre: string;
   resume: string;
   statut: string;
+  /** musulman | universel */
+  voie: string;
+  /** id du livre jumeau dans l'autre voie */
+  paire: number | null;
   chapitres: string;
 }
 

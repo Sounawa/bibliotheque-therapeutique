@@ -22,9 +22,10 @@ import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/component
 import { Prose } from "@/components/librairie/prose";
 import { MdView } from "@/components/librairie/md-view";
 import { ProjectionOverlay } from "@/components/librairie/projection-overlay";
+import { QueryError } from "@/components/librairie/query-retry";
 import { PILLAR_META, VOIE_META } from "@/components/librairie/views/masterclasses-view";
-import { MCDeckData, buildDeck, renderSlideSvg, slideFilename, deckTotalLabel } from "@/lib/mc-slides";
-import { TARIFS, guideAnimateur, livretParticipant, ficheLogistique, lisezMoi } from "@/lib/mc-kit";
+import { MCDeckData, buildDeck, renderSlideSvg, slideFilename, deckTotalLabel, fmtTC } from "@/lib/mc-slides";
+import { TARIFS, guideAnimateur, livretParticipant, ficheLogistique, lisezMoi, ficheVente } from "@/lib/mc-kit";
 import { toast } from "@/hooks/use-toast";
 import { cn } from "@/lib/utils";
 
@@ -34,15 +35,36 @@ const KIND_LABEL: Record<string, string> = {
   method: "La méthode",
   outcomes: "Vos résultats",
   agenda: "Le déroulé",
+  regles: "Règles de session",
+  materiel: "Ce qu'il vous faut",
+  safety: "Cadre de sécurité",
   segment: "Séquence",
+  steps: "Pas à pas",
   pause: "Pause",
   points: "Points clés",
   quote: "Citation",
+  instruction: "Pratique écrite",
+  bonus: "Ce que vous recevez",
   closing: "Clôture",
 };
 
+const PDF_KIT_DOCS: Record<"guide" | "livret" | "logistique" | "vente", { hint: string }> = {
+  guide: {
+    hint: "Script complet : cadre de sécurité, déroulé minuté et contenu intégral de chaque séquence avec repères d'animation et pages de notes.",
+  },
+  livret: {
+    hint: "À imprimer pour chaque inscrit : promesse, résultats attendus, programme horaire avec espaces « Mes notes », plan d'installation et page bonus.",
+  },
+  logistique: {
+    hint: "Matériel déduit du programme, disposition de la salle, timing des pauses et cadre de sécurité — toute la préparation en un document.",
+  },
+  vente: {
+    hint: "Promesse, résultats, pour qui, inclus et tarifs (privée, groupe, entreprise ×1,5) avec les arguments et les réponses aux objections.",
+  },
+};
+
 export function MasterclassView({ slug }: { slug: string }) {
-  const { data, isLoading } = useQuery({ queryKey: ["masterclass", slug], queryFn: () => fetchJson.masterclass(slug) });
+  const { data, isLoading, isError, refetch } = useQuery({ queryKey: ["masterclass", slug], queryFn: () => fetchJson.masterclass(slug) });
 
   if (isLoading) {
     return (
@@ -50,6 +72,13 @@ export function MasterclassView({ slug }: { slug: string }) {
         <Skeleton className="h-8 w-40" />
         <Skeleton className="h-56 rounded-xl" />
         <Skeleton className="h-96 rounded-xl" />
+      </div>
+    );
+  }
+  if (isError) {
+    return (
+      <div className="mx-auto max-w-4xl px-5 py-12">
+        <QueryError onRetry={() => refetch()} label="la masterclass" />
       </div>
     );
   }
@@ -63,7 +92,7 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
   const [openIdx, setOpenIdx] = useState<number | null>(0);
   const [projAt, setProjAt] = useState<number | null>(null);
   const [zipping, setZipping] = useState(false);
-  const [kitTab, setKitTab] = useState<"guide" | "livret" | "logistique">("guide");
+  const [kitTab, setKitTab] = useState<"guide" | "livret" | "logistique" | "vente">("guide");
 
   const meta = PILLAR_META[data.pillar] ?? { label: data.pillar, cls: "border-border text-muted-foreground" };
   const vMeta = VOIE_META[data.voie] ?? VOIE_META.musulman;
@@ -164,6 +193,7 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
       zip.file("GUIDE-ANIMATEUR.md", guideAnimateur(mcDeck));
       zip.file("LIVRET-PARTICIPANT.md", livretParticipant(mcDeck));
       zip.file("FICHE-LOGISTIQUE.md", ficheLogistique(mcDeck));
+      zip.file("FICHE-DE-VENTE.md", ficheVente(mcDeck));
       zip.file("LISEZ-MOI.txt", lisezMoi(mcDeck));
       const blob = await zip.generateAsync({ type: "blob" });
       triggerDownload(blob, `${data.slug}-kit-animateur.zip`);
@@ -318,8 +348,8 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
       <section className="mt-10" aria-label="Tarifs de la session">
         <h2 className="font-titre text-xl sm:text-2xl font-semibold text-[#d9b356]">Vendre cette masterclass</h2>
         <p className="text-sm text-muted-foreground mt-1.5">
-          Un produit complet et autonome : elle tient sa promesse seule, sans rien acheter d&apos;autre.
-          Trois formats de vente possibles.
+          Un produit complet et autonome : elle tient sa promesse seule, sans rien acheter d&apos;autre — en présentiel
+          comme en ligne. Trois formats de vente, quatre cibles détaillées dans l&apos;onglet « Fiche de vente » du kit ci-dessous.
         </p>
         <div className="mt-5 grid gap-3 sm:grid-cols-3">
           {tarifs.map((t, i) => (
@@ -356,10 +386,12 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
       {/* ─── Programme minuté ─────────────────────────────── */}
       <section className="mt-10" aria-label="Programme minuté">
         <h2 className="font-titre text-xl sm:text-2xl font-semibold text-[#d9b356]">
-          Programme minuté — {data.duration}h
+          Programme minuté — {data.duration} h en direct
         </h2>
         <p className="text-sm text-muted-foreground mt-1.5">
-          {data.segments.length} séquences : enseignement, pratiques guidées en direct, pause, plan d&apos;installation.
+          {data.segments.length} séquences, de <b className="text-[#cbb98a]">0 h 00 à {data.duration} h 00</b> — les horaires
+          sont en <b className="text-[#cbb98a]">heures et minutes</b> (ex. « 1 h 35 → 1 h 50 » signifie la 96e à la 110e
+          minute de la session) : enseignement, pratiques guidées en direct, pauses, plan d&apos;installation.
         </p>
 
         <div className="mt-5 space-y-2.5">
@@ -378,8 +410,9 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
                       "shrink-0 mt-0.5 inline-flex h-8 items-center justify-center rounded-md border px-2 text-[11px] font-semibold tabular-nums",
                       isOpen ? "border-[#c9a227] text-[#d9b356] bg-[#c9a227]/10" : "border-[#907521]/40 bg-[#0d1424] text-[#cbb98a]"
                     )}
+                    title="Horaires en heures et minutes depuis le début de la session"
                   >
-                    {seg.t}
+                    {fmtTC(seg.t)}
                   </span>
                   <div className="flex-1 min-w-0">
                     <h3 className="text-sm font-semibold leading-snug">{seg.title}</h3>
@@ -454,9 +487,11 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
         <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 max-h-120 overflow-y-auto pr-1 pb-2">
           {deck.map((s, i) => {
             const label =
-              s.def.kind === "segment" || s.def.kind === "points" || s.def.kind === "quote"
+              s.def.kind === "segment" || s.def.kind === "points"
                 ? `${KIND_LABEL[s.def.kind] ?? "Slide"} ${s.def.num} — ${s.def.title}`
-                : KIND_LABEL[s.def.kind] ?? "Slide";
+                : s.def.kind === "quote"
+                  ? `${KIND_LABEL.quote} ${s.def.num} — ${s.def.ref}`
+                  : KIND_LABEL[s.def.kind] ?? "Slide";
             return (
               <button
                 key={i}
@@ -497,7 +532,7 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
         </h2>
         <p className="text-sm text-muted-foreground mt-1.5">
           Rien n&apos;est caché dans un fichier : le guide complet, le livret et la logistique se lisent ci-dessous, en ligne.
-          Le zip sert uniquement à emporter la version imprimable.
+          Chaque onglet dispose aussi de <b className="text-[#cbb98a]">son vrai PDF téléchargeable</b>, généré prêt à imprimer.
         </p>
 
         <div className="mt-5 rounded-xl border border-border bg-card/50 overflow-hidden">
@@ -506,6 +541,7 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
               { key: "guide", label: "Guide de l'animateur", icon: ListChecks },
               { key: "livret", label: "Livret du participant", icon: FileText },
               { key: "logistique", label: "Fiche logistique", icon: MapPin },
+              { key: "vente", label: "Fiche de vente", icon: Ticket },
             ] as const).map((t) => (
               <button
                 key={t.key}
@@ -523,10 +559,25 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
               </button>
             ))}
           </div>
+          {/* Barre PDF : bouton de téléchargement propre à l'onglet actif */}
+          <div className="flex items-start sm:items-center justify-between gap-3 px-5 sm:px-7 py-3 border-b border-border/60 bg-[#c9a227]/5 flex-wrap">
+            <p className="text-[11px] text-muted-foreground leading-relaxed flex-1 min-w-56">
+              {PDF_KIT_DOCS[kitTab].hint}
+            </p>
+            <a
+              href={`/api/masterclasses/${data.slug}/pdf?doc=${kitTab}`}
+              download={`${data.slug}-${kitTab}.pdf`}
+              className="shrink-0 inline-flex items-center gap-2 rounded-full border border-[#907521] bg-[#0d1424] px-4 py-2 text-xs font-semibold text-[#d9b356] hover:bg-[#907521]/15 transition-colors"
+            >
+              <Download className="h-3.5 w-3.5" aria-hidden />
+              Télécharger le PDF
+            </a>
+          </div>
           <div className="max-h-[520px] overflow-y-auto px-5 sm:px-7 py-5 kit-scroll">
             {kitTab === "guide" && <MdView md={guideAnimateur(mcDeck)} />}
             {kitTab === "livret" && <MdView md={livretParticipant(mcDeck)} />}
             {kitTab === "logistique" && <MdView md={ficheLogistique(mcDeck)} />}
+            {kitTab === "vente" && <MdView md={ficheVente(mcDeck)} />}
           </div>
         </div>
 
@@ -535,7 +586,7 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
             {
               icon: Download,
               name: "Tout emporter (.zip)",
-              desc: `${deck.length} slides SVG + les 3 documents ci-dessus en fichiers séparés — prêts à imprimer ou projeter hors ligne.`,
+              desc: `${deck.length} slides SVG + les 4 documents ci-dessus en fichiers séparés — prêts à imprimer ou projeter hors ligne.`,
             },
             {
               icon: MonitorPlay,

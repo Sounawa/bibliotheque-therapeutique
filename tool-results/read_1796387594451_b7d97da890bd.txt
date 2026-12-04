@@ -1,0 +1,691 @@
+     1→"use client";
+     2→
+     3→import Image from "next/image";
+     4→import { useQuery } from "@tanstack/react-query";
+     5→import { useMemo, useState } from "react";
+     6→import {
+     7→  BookOpen, CheckCircle2, ChevronDown, ChevronLeft, Clock, Download, FileText,
+     8→  Gift, Headphones, ImageIcon, ListChecks, MapPin, MonitorPlay, Package,
+     9→  Repeat, ShieldAlert, Ticket, Users,
+    10→} from "lucide-react";
+    11→import { fetchJson, post } from "@/lib/api";
+    12→import type { MasterclassDetail as MCDetail } from "@/lib/api";
+    13→import { useNav, usePlayer } from "@/lib/store";
+    14→import { Badge } from "@/components/ui/badge";
+    15→import { Button } from "@/components/ui/button";
+    16→import { Skeleton } from "@/components/ui/skeleton";
+    17→import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
+    18→import { Input } from "@/components/ui/input";
+    19→import { Label } from "@/components/ui/label";
+    20→import { Textarea } from "@/components/ui/textarea";
+    21→import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
+    22→import { Prose } from "@/components/librairie/prose";
+    23→import { MdView } from "@/components/librairie/md-view";
+    24→import { ProjectionOverlay } from "@/components/librairie/projection-overlay";
+    25→import { PILLAR_META, VOIE_META } from "@/components/librairie/views/masterclasses-view";
+    26→import { MCDeckData, buildDeck, renderSlideSvg, slideFilename, deckTotalLabel } from "@/lib/mc-slides";
+    27→import { TARIFS, guideAnimateur, livretParticipant, ficheLogistique, lisezMoi } from "@/lib/mc-kit";
+    28→import { toast } from "@/hooks/use-toast";
+    29→import { cn } from "@/lib/utils";
+    30→
+    31→const KIND_LABEL: Record<string, string> = {
+    32→  cover: "Couverture",
+    33→  promise: "La promesse",
+    34→  method: "La méthode",
+    35→  outcomes: "Vos résultats",
+    36→  agenda: "Le déroulé",
+    37→  segment: "Séquence",
+    38→  pause: "Pause",
+    39→  points: "Points clés",
+    40→  quote: "Citation",
+    41→  closing: "Clôture",
+    42→};
+    43→
+    44→export function MasterclassView({ slug }: { slug: string }) {
+    45→  const { data, isLoading } = useQuery({ queryKey: ["masterclass", slug], queryFn: () => fetchJson.masterclass(slug) });
+    46→
+    47→  if (isLoading) {
+    48→    return (
+    49→      <div className="mx-auto max-w-4xl px-5 py-12 space-y-4">
+    50→        <Skeleton className="h-8 w-40" />
+    51→        <Skeleton className="h-56 rounded-xl" />
+    52→        <Skeleton className="h-96 rounded-xl" />
+    53→      </div>
+    54→    );
+    55→  }
+    56→  if (!data) return <p className="p-12 text-center text-muted-foreground">Masterclass introuvable.</p>;
+    57→  return <MasterclassProduct data={data} />;
+    58→}
+    59→
+    60→function MasterclassProduct({ data }: { data: MCDetail }) {
+    61→  const navigate = useNav((s) => s.navigate);
+    62→  const openPlayer = usePlayer((s) => s.open);
+    63→  const [openIdx, setOpenIdx] = useState<number | null>(0);
+    64→  const [projAt, setProjAt] = useState<number | null>(null);
+    65→  const [zipping, setZipping] = useState(false);
+    66→  const [kitTab, setKitTab] = useState<"guide" | "livret" | "logistique">("guide");
+    67→
+    68→  const meta = PILLAR_META[data.pillar] ?? { label: data.pillar, cls: "border-border text-muted-foreground" };
+    69→  const vMeta = VOIE_META[data.voie] ?? VOIE_META.musulman;
+    70→  const clinical = ["coeur", "pro"].includes(data.pillar) || /burn-out|tristesse|deuil|anxi/i.test(data.title);
+    71→
+    72→  const mcDeck: MCDeckData = useMemo(
+    73→    () => ({
+    74→      slug: data.slug,
+    75→      title: data.title,
+    76→      tagline: data.tagline,
+    77→      promise: data.promise,
+    78→      method: data.method,
+    79→      voie: data.voie,
+    80→      pillar: data.pillar,
+    81→      pillarLabel: meta.label,
+    82→      audience: data.audience,
+    83→      duration: data.duration,
+    84→      price: data.price,
+    85→      priceGroupe: data.priceGroupe,
+    86→      outcomes: data.outcomes,
+    87→      bonus: data.bonus,
+    88→      segments: data.segments,
+    89→    }),
+    90→    [data, meta.label]
+    91→  );
+    92→
+    93→  const deck = useMemo(() => buildDeck(mcDeck), [mcDeck]);
+    94→  const tarifs = useMemo(() => TARIFS(mcDeck), [mcDeck]);
+    95→
+    96→  /* ─── Réservation ─────────────────────────────────────── */
+    97→  const [bookOpen, setBookOpen] = useState(false);
+    98→  const [bookFormat, setBookFormat] = useState<"individuel" | "groupe">("individuel");
+    99→  const [bookName, setBookName] = useState("");
+   100→  const [bookEmail, setBookEmail] = useState("");
+   101→  const [bookDate, setBookDate] = useState("");
+   102→  const [bookMsg, setBookMsg] = useState("");
+   103→  const [sending, setSending] = useState(false);
+   104→  const [bookError, setBookError] = useState<string | null>(null);
+   105→
+   106→  const openBooking = (fmt: "individuel" | "groupe") => {
+   107→    setBookFormat(fmt);
+   108→    setBookError(null);
+   109→    setBookOpen(true);
+   110→  };
+   111→
+   112→  const submitBooking = async () => {
+   113→    if (sending) return;
+   114→    setBookError(null);
+   115→    setSending(true);
+   116→    try {
+   117→      await post(`/api/masterclasses/${data.slug}/lead`, {
+   118→        name: bookName,
+   119→        email: bookEmail,
+   120→        format: bookFormat,
+   121→        preferredDate: bookDate,
+   122→        message: bookMsg,
+   123→      });
+   124→      setBookOpen(false);
+   125→      toast({
+   126→        title: "Demande envoyée",
+   127→        description: `« ${data.title} » — nous revenons vers vous sous 48 h pour confirmer la date et les modalités.`,
+   128→      });
+   129→      setBookName(""); setBookEmail(""); setBookDate(""); setBookMsg("");
+   130→    } catch {
+   131→      setBookError("Vérifiez votre nom et votre e-mail, puis réessayez.");
+   132→    } finally {
+   133→      setSending(false);
+   134→    }
+   135→  };
+   136→
+   137→  const triggerDownload = (blob: Blob, filename: string) => {
+   138→    const url = URL.createObjectURL(blob);
+   139→    const a = document.createElement("a");
+   140→    a.href = url;
+   141→    a.download = filename;
+   142→    document.body.appendChild(a);
+   143→    a.click();
+   144→    a.remove();
+   145→    setTimeout(() => URL.revokeObjectURL(url), 4000);
+   146→  };
+   147→
+   148→  const downloadSlide = (i: number) => {
+   149→    const svg = renderSlideSvg(deck[i].def, mcDeck, i, deck.length);
+   150→    triggerDownload(new Blob([svg], { type: "image/svg+xml;charset=utf-8" }), slideFilename(deck[i], i));
+   151→    toast({ title: "Slide téléchargée", description: `${slideFilename(deck[i], i)} — image HD 1920×1080, prête à projeter.` });
+   152→  };
+   153→
+   154→  const downloadZip = async () => {
+   155→    if (zipping) return;
+   156→    setZipping(true);
+   157→    try {
+   158→      const JSZip = (await import("jszip")).default;
+   159→      const zip = new JSZip();
+   160→      const deckFolder = zip.folder("deck");
+   161→      deck.forEach((s, i) => {
+   162→        deckFolder?.file(slideFilename(s, i), renderSlideSvg(s.def, mcDeck, i, deck.length));
+   163→      });
+   164→      zip.file("GUIDE-ANIMATEUR.md", guideAnimateur(mcDeck));
+   165→      zip.file("LIVRET-PARTICIPANT.md", livretParticipant(mcDeck));
+   166→      zip.file("FICHE-LOGISTIQUE.md", ficheLogistique(mcDeck));
+   167→      zip.file("LISEZ-MOI.txt", lisezMoi(mcDeck));
+   168→      const blob = await zip.generateAsync({ type: "blob" });
+   169→      triggerDownload(blob, `${data.slug}-kit-animateur.zip`);
+   170→      toast({
+   171→        title: "Kit animateur téléchargé",
+   172→        description: `${deck.length} slides + guide d'animation + livret participant + fiche logistique.`,
+   173→      });
+   174→    } catch {
+   175→      toast({ title: "Téléchargement impossible", description: "Réessayez dans un instant." });
+   176→    } finally {
+   177→      setZipping(false);
+   178→    }
+   179→  };
+   180→
+   181→  return (
+   182→    <div className="fade-up mx-auto max-w-4xl px-5 py-10 pb-20">
+   183→      <Button variant="ghost" size="sm" onClick={() => navigate({ name: "masterclasses" })} className="mb-4 -ml-2 text-muted-foreground">
+   184→        <ChevronLeft className="h-4 w-4" aria-hidden /> Toutes les masterclass
+   185→      </Button>
+   186→
+   187→      {/* ─── Hero ─────────────────────────────────────────── */}
+   188→      <header className="rounded-2xl border border-[#907521]/40 bg-card/60 overflow-hidden">
+   189→        <Image
+   190→          src={`/images/mc/${data.slug}.png`}
+   191→          alt=""
+   192→          width={1152}
+   193→          height={864}
+   194→          className="h-44 sm:h-56 w-full object-cover"
+   195→          onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }}
+   196→          priority
+   197→        />
+   198→        <div className="p-6">
+   199→          <div className="flex items-center gap-2 flex-wrap">
+   200→            <Badge variant="outline" className={vMeta.cls}>{vMeta.label}</Badge>
+   201→            <Badge variant="outline" className={meta.cls}>{meta.label}</Badge>
+   202→            <Badge variant="outline" className="border-border text-muted-foreground">
+   203→              <Clock className="h-3 w-3 mr-1" aria-hidden /> {data.duration}h en direct
+   204→            </Badge>
+   205→            <Badge variant="outline" className="border-[#c9a227]/60 text-[#d9b356]">
+   206→              <Ticket className="h-3 w-3 mr-1" aria-hidden /> Session privée {data.price}&nbsp;€
+   207→            </Badge>
+   208→            <Badge variant="outline" className="border-[#c9a227]/60 text-[#d9b356]">
+   209→              <Users className="h-3 w-3 mr-1" aria-hidden /> Groupe {data.priceGroupe}&nbsp;€
+   210→            </Badge>
+   211→            <Badge variant="outline" className="border-[#8fd494]/50 text-[#8fd494]">
+   212→              <Package className="h-3 w-3 mr-1" aria-hidden /> Produit autonome
+   213→            </Badge>
+   214→          </div>
+   215→          <h1 className="font-titre text-2xl sm:text-3xl font-semibold mt-3 leading-snug">{data.title}</h1>
+   216→          <p className="text-sm text-[#cbb98a] mt-2 leading-relaxed">{data.tagline}</p>
+   217→          <p className="text-xs text-muted-foreground mt-3 flex items-start gap-2">
+   218→            <BookOpen className="h-4 w-4 text-[#d9b356] shrink-0 mt-0.5" aria-hidden />
+   219→            <span><b className="text-[#d9b356]">Méthode :</b> {data.method}</span>
+   220→          </p>
+   221→          <p className="text-sm text-foreground/90 mt-4 leading-relaxed">{data.promise}</p>
+   222→
+   223→          <div className="flex flex-col sm:flex-row gap-3 mt-5">
+   224→            <button
+   225→              onClick={() => openBooking("individuel")}
+   226→              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#c9a227] px-6 py-3 text-sm font-semibold text-[#0a0f1c] hover:bg-[#d9b356] transition-colors pulse-gold"
+   227→            >
+   228→              <Ticket className="h-4 w-4" aria-hidden />
+   229→              Réserver — session privée, {data.price}&nbsp;€
+   230→            </button>
+   231→            <button
+   232→              onClick={() => openBooking("groupe")}
+   233→              className="inline-flex items-center justify-center gap-2 rounded-full border border-[#907521] px-6 py-3 text-sm font-semibold text-[#d9b356] hover:bg-[#907521]/15 transition-colors"
+   234→            >
+   235→              <Users className="h-4 w-4" aria-hidden />
+   236→              Réserver pour un groupe — {data.priceGroupe}&nbsp;€
+   237→            </button>
+   238→            <button
+   239→              onClick={() => setProjAt(0)}
+   240→              className="inline-flex items-center justify-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-semibold text-muted-foreground hover:text-[#d9b356] hover:border-[#907521] transition-colors"
+   241→            >
+   242→              <MonitorPlay className="h-4 w-4" aria-hidden />
+   243→              Mode projection
+   244→            </button>
+   245→          </div>
+   246→          <p className="text-[11px] text-muted-foreground mt-3 leading-relaxed">
+   247→            Deux manières de vivre cette masterclass : <b className="text-[#cbb98a]">la réserver en direct</b> — session privée ou groupe, animée par Sounawa — ou <b className="text-[#cbb98a]">l&apos;animer vous-même</b> grâce au kit animateur complet inclus ci-dessous : deck de projection, script d&apos;animation, livret, logistique.
+   248→          </p>
+   249→        </div>
+   250→      </header>
+   251→
+   252→      {/* ─── La jumelle — même thème, autre voie ─────────── */}
+   253→      {data.pair && (
+   254→        <div className="mt-4 flex flex-col sm:flex-row sm:items-center gap-3 rounded-xl border border-[#66bb6a]/40 bg-[#66bb6a]/8 p-4">
+   255→          <Repeat className="h-5 w-5 text-[#8fd494] shrink-0" aria-hidden />
+   256→          <div className="flex-1 min-w-0">
+   257→            <p className="text-xs font-semibold text-[#8fd494]">
+   258→              Le même thème existe en {data.pair.voie === "musulman" ? "voie musulmane" : "voie universelle"}
+   259→            </p>
+   260→            <p className="text-xs text-muted-foreground mt-0.5 leading-relaxed">
+   261→              « {data.pair.title} » — approche différente, même exigence : comparez les deux programmes et choisissez
+   262→              la manière d&apos;entrer qui vous ressemble.
+   263→            </p>
+   264→          </div>
+   265→          <button
+   266→            onClick={() => navigate({ name: "masterclass", slug: data.pair!.slug })}
+   267→            className="shrink-0 inline-flex items-center justify-center gap-2 rounded-full border border-[#66bb6a]/60 px-4 py-2 text-xs font-semibold text-[#8fd494] hover:bg-[#66bb6a]/15 transition-colors"
+   268→          >
+   269→            Ouvrir la jumelle <ChevronLeft className="h-3.5 w-3.5 rotate-180" aria-hidden />
+   270→          </button>
+   271→        </div>
+   272→      )}
+   273→
+   274→      {/* ─── À qui / résultats / bonus ────────────────────── */}
+   275→      <div className="mt-8 grid gap-4 md:grid-cols-2">
+   276→        <section className="rounded-xl border border-border bg-card/50 p-5" aria-label="Résultats concrets">
+   277→          <h2 className="text-xs uppercase tracking-[0.2em] text-[#d9b356] mb-3">Ce que vous saurez faire</h2>
+   278→          <ul className="space-y-2.5">
+   279→            {data.outcomes.map((o) => (
+   280→              <li key={o} className="flex items-start gap-2.5 text-sm leading-relaxed">
+   281→                <CheckCircle2 className="h-4 w-4 text-[#66bb6a] shrink-0 mt-0.5" aria-hidden />
+   282→                {o}
+   283→              </li>
+   284→            ))}
+   285→          </ul>
+   286→        </section>
+   287→
+   288→        <section className="rounded-xl border border-border bg-card/50 p-5" aria-label="Public et livrables">
+   289→          <h2 className="text-xs uppercase tracking-[0.2em] text-[#d9b356] mb-3">
+   290→            <span className="inline-flex items-center gap-1.5"><Users className="h-3.5 w-3.5" aria-hidden /> Pour qui</span>
+   291→          </h2>
+   292→          <p className="text-sm text-muted-foreground leading-relaxed">{data.forWho}</p>
+   293→          <h3 className="text-xs uppercase tracking-[0.2em] text-[#d9b356] mt-4 mb-2.5">
+   294→            <span className="inline-flex items-center gap-1.5"><Gift className="h-3.5 w-3.5" aria-hidden /> Inclus dans le kit participant</span>
+   295→          </h3>
+   296→          <ul className="space-y-1.5">
+   297→            {data.bonus.map((b) => (
+   298→              <li key={b} className="flex items-start gap-2 text-xs text-muted-foreground leading-relaxed">
+   299→                <span className="text-[#c9a227] shrink-0" aria-hidden>—</span> {b}
+   300→              </li>
+   301→            ))}
+   302→          </ul>
+   303→        </section>
+   304→      </div>
+   305→
+   306→      {clinical && (
+   307→        <div className="mt-4 flex gap-3 rounded-xl border border-[#d97e5e]/40 bg-[#d97e5e]/8 p-4">
+   308→          <ShieldAlert className="h-5 w-5 text-[#e8a184] shrink-0 mt-0.5" aria-hidden />
+   309→          <p className="text-xs text-[#cfc7b4] leading-relaxed">
+   310→            <b className="text-[#e8a184]">Cadre de sécurité.</b> Cette masterclass accompagne un suivi
+   311→            médical ou psychothérapeutique, elle ne le remplace jamais. Signaux d&apos;alerte (idées noires,
+   312→            anhédonie &gt; 3 semaines, arrêt de travail prescrit) : le médecin d&apos;abord.
+   313→          </p>
+   314→        </div>
+   315→      )}
+   316→
+   317→      {/* ─── Tarifs : comment vous vendez cette session ───── */}
+   318→      <section className="mt-10" aria-label="Tarifs de la session">
+   319→        <h2 className="font-titre text-xl sm:text-2xl font-semibold text-[#d9b356]">Vendre cette masterclass</h2>
+   320→        <p className="text-sm text-muted-foreground mt-1.5">
+   321→          Un produit complet et autonome : elle tient sa promesse seule, sans rien acheter d&apos;autre.
+   322→          Trois formats de vente possibles.
+   323→        </p>
+   324→        <div className="mt-5 grid gap-3 sm:grid-cols-3">
+   325→          {tarifs.map((t, i) => (
+   326→            <div
+   327→              key={t.key}
+   328→              className={cn(
+   329→                "rounded-xl border p-5 flex flex-col",
+   330→                i === 0 ? "border-[#c9a227]/60 bg-[#c9a227]/8" : "border-border bg-card/50"
+   331→              )}
+   332→            >
+   333→              <p className={cn("text-xs font-bold uppercase tracking-[0.16em]", i === 0 ? "text-[#d9b356]" : "text-muted-foreground")}>
+   334→                {t.label}
+   335→              </p>
+   336→              <p className="font-titre text-2xl font-semibold mt-2">{t.price}</p>
+   337→              <p className="text-[11px] text-[#cbb98a] mt-0.5">{t.sub}</p>
+   338→              <p className="text-xs text-muted-foreground leading-relaxed mt-3 flex-1">{t.detail}</p>
+   339→              <button
+   340→                onClick={() => openBooking(t.key === "individuel" ? "individuel" : "groupe")}
+   341→                className={cn(
+   342→                  "mt-4 inline-flex items-center justify-center gap-2 rounded-full px-4 py-2.5 text-xs font-semibold transition-colors",
+   343→                  i === 0
+   344→                    ? "bg-[#c9a227] text-[#0a0f1c] hover:bg-[#d9b356]"
+   345→                    : "border border-[#907521] text-[#d9b356] hover:bg-[#907521]/15"
+   346→                )}
+   347→              >
+   348→                <Ticket className="h-3.5 w-3.5" aria-hidden />
+   349→                {t.key === "individuel" ? "Réserver en privé" : t.key === "groupe" ? "Réserver en groupe" : "Demander un devis"}
+   350→              </button>
+   351→            </div>
+   352→          ))}
+   353→        </div>
+   354→      </section>
+   355→
+   356→      {/* ─── Programme minuté ─────────────────────────────── */}
+   357→      <section className="mt-10" aria-label="Programme minuté">
+   358→        <h2 className="font-titre text-xl sm:text-2xl font-semibold text-[#d9b356]">
+   359→          Programme minuté — {data.duration}h
+   360→        </h2>
+   361→        <p className="text-sm text-muted-foreground mt-1.5">
+   362→          {data.segments.length} séquences : enseignement, pratiques guidées en direct, pause, plan d&apos;installation.
+   363→        </p>
+   364→
+   365→        <div className="mt-5 space-y-2.5">
+   366→          {data.segments.map((seg, i) => {
+   367→            const isOpen = openIdx === i;
+   368→            return (
+   369→              <Collapsible
+   370→                key={`${data.slug}-${i}`}
+   371→                open={isOpen}
+   372→                onOpenChange={(o) => setOpenIdx(o ? i : null)}
+   373→                className="rounded-xl border border-border bg-card/40 overflow-hidden"
+   374→              >
+   375→                <div className="flex items-start gap-3 px-4 py-3.5">
+   376→                  <span
+   377→                    className={cn(
+   378→                      "shrink-0 mt-0.5 inline-flex h-8 items-center justify-center rounded-md border px-2 text-[11px] font-semibold tabular-nums",
+   379→                      isOpen ? "border-[#c9a227] text-[#d9b356] bg-[#c9a227]/10" : "border-[#907521]/40 bg-[#0d1424] text-[#cbb98a]"
+   380→                    )}
+   381→                  >
+   382→                    {seg.t}
+   383→                  </span>
+   384→                  <div className="flex-1 min-w-0">
+   385→                    <h3 className="text-sm font-semibold leading-snug">{seg.title}</h3>
+   386→                    <p className="text-[11px] text-muted-foreground mt-0.5 leading-relaxed">{seg.objective}</p>
+   387→                  </div>
+   388→                  <div className="flex items-center gap-1 shrink-0">
+   389→                    <Button
+   390→                      variant="ghost"
+   391→                      size="icon"
+   392→                      className="h-8 w-8 text-muted-foreground hover:text-[#d9b356]"
+   393→                      aria-label={`Écouter le segment ${seg.title}`}
+   394→                      onClick={(e) => {
+   395→                        e.stopPropagation();
+   396→                        openPlayer(`mc-${data.slug}-${i}`, `${data.title} — ${seg.title}`, seg.content);
+   397→                      }}
+   398→                    >
+   399→                      <Headphones className="h-4 w-4" aria-hidden />
+   400→                    </Button>
+   401→                    <CollapsibleTrigger asChild>
+   402→                      <Button
+   403→                        variant="ghost"
+   404→                        size="icon"
+   405→                        className="h-8 w-8 text-muted-foreground hover:text-[#d9b356]"
+   406→                        aria-label={isOpen ? `Replier le segment ${seg.title}` : `Déplier le segment ${seg.title}`}
+   407→                      >
+   408→                        <ChevronDown className={cn("h-4 w-4 transition-transform", isOpen && "rotate-180")} aria-hidden />
+   409→                      </Button>
+   410→                    </CollapsibleTrigger>
+   411→                  </div>
+   412→                </div>
+   413→                <CollapsibleContent>
+   414→                  <div className="border-t border-border/60 px-4 sm:px-6 py-4">
+   415→                    <Prose html={seg.content} />
+   416→                  </div>
+   417→                </CollapsibleContent>
+   418→              </Collapsible>
+   419→            );
+   420→          })}
+   421→        </div>
+   422→      </section>
+   423→
+   424→      {/* ─── Deck de projection ───────────────────────────── */}
+   425→      <section className="mt-10" aria-label="Deck de projection">
+   426→        <div className="flex items-start justify-between gap-4 flex-wrap">
+   427→          <div>
+   428→            <h2 className="font-titre text-xl sm:text-2xl font-semibold text-[#d9b356] flex items-center gap-2">
+   429→              <ImageIcon className="h-5 w-5" aria-hidden /> Deck de projection
+   430→            </h2>
+   431→            <p className="text-sm text-muted-foreground mt-1.5">
+   432→              {deckTotalLabel(deck)} HD 1920×1080 — à l&apos;écran derrière vous quand vous animez, sur rétroprojecteur ou en visio.
+   433→              Une idée par slide, lisible du dernier rang.
+   434→            </p>
+   435→          </div>
+   436→          <div className="flex gap-2.5">
+   437→            <button
+   438→              onClick={() => setProjAt(0)}
+   439→              className="inline-flex items-center gap-2 rounded-full bg-[#c9a227] px-5 py-2.5 text-xs font-semibold text-[#0a0f1c] hover:bg-[#d9b356] transition-colors"
+   440→            >
+   441→              <MonitorPlay className="h-4 w-4" aria-hidden /> Mode projection
+   442→            </button>
+   443→            <button
+   444→              onClick={downloadZip}
+   445→              disabled={zipping}
+   446→              className="inline-flex items-center gap-2 rounded-full border border-[#907521] px-5 py-2.5 text-xs font-semibold text-[#d9b356] hover:bg-[#907521]/15 transition-colors disabled:opacity-60"
+   447→            >
+   448→              <Download className={cn("h-4 w-4", zipping && "animate-bounce")} aria-hidden />
+   449→              {zipping ? "Préparation…" : "Tout télécharger (.zip)"}
+   450→            </button>
+   451→          </div>
+   452→        </div>
+   453→
+   454→        <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 max-h-120 overflow-y-auto pr-1 pb-2">
+   455→          {deck.map((s, i) => {
+   456→            const label =
+   457→              s.def.kind === "segment" || s.def.kind === "points" || s.def.kind === "quote"
+   458→                ? `${KIND_LABEL[s.def.kind] ?? "Slide"} ${s.def.num} — ${s.def.title}`
+   459→                : KIND_LABEL[s.def.kind] ?? "Slide";
+   460→            return (
+   461→              <button
+   462→                key={i}
+   463→                onClick={() => setProjAt(i)}
+   464→                className="group text-left rounded-lg border border-border bg-card/40 overflow-hidden hover:border-[#c9a227]/70 transition-colors"
+   465→                aria-label={`Projeter la slide ${i + 1} : ${label}`}
+   466→              >
+   467→                <div
+   468→                  className="aspect-video w-full [&>svg]:h-full [&>svg]:w-full"
+   469→                  dangerouslySetInnerHTML={{ __html: renderSlideSvg(s.def, mcDeck, i, deck.length) }}
+   470→                />
+   471→                <div className="flex items-center justify-between gap-2 px-3 py-2 border-t border-border/60">
+   472→                  <span className="text-[10px] font-semibold text-muted-foreground truncate">
+   473→                    <span className="text-[#d9b356] tabular-nums">{String(i + 1).padStart(2, "0")}</span> · {label}
+   474→                  </span>
+   475→                  <span
+   476→                    role="button"
+   477→                    tabIndex={0}
+   478→                    onClick={(e) => { e.stopPropagation(); downloadSlide(i); }}
+   479→                    onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.stopPropagation(); e.preventDefault(); downloadSlide(i); } }}
+   480→                    className="shrink-0 text-muted-foreground hover:text-[#d9b356] transition-colors"
+   481→                    aria-label={`Télécharger la slide ${i + 1} en SVG`}
+   482→                    title="Télécharger cette slide (.svg)"
+   483→                  >
+   484→                    <Download className="h-3.5 w-3.5" aria-hidden />
+   485→                  </span>
+   486→                </div>
+   487→              </button>
+   488→            );
+   489→          })}
+   490→        </div>
+   491→      </section>
+   492→
+   493→      {/* ─── Kit animateur ────────────────────────────────── */}
+   494→      <section className="mt-10" aria-label="Kit animateur">
+   495→        <h2 className="font-titre text-xl sm:text-2xl font-semibold text-[#d9b356] flex items-center gap-2">
+   496→          <Package className="h-5 w-5" aria-hidden /> Kit animateur — tout est prêt, lisible ici même
+   497→        </h2>
+   498→        <p className="text-sm text-muted-foreground mt-1.5">
+   499→          Rien n&apos;est caché dans un fichier : le guide complet, le livret et la logistique se lisent ci-dessous, en ligne.
+   500→          Le zip sert uniquement à emporter la version imprimable.
+   501→        </p>
+   502→
+   503→        <div className="mt-5 rounded-xl border border-border bg-card/50 overflow-hidden">
+   504→          <div className="flex gap-1 px-3 pt-3 border-b border-border/60 flex-wrap" role="tablist" aria-label="Lire le kit animateur">
+   505→            {([
+   506→              { key: "guide", label: "Guide de l'animateur", icon: ListChecks },
+   507→              { key: "livret", label: "Livret du participant", icon: FileText },
+   508→              { key: "logistique", label: "Fiche logistique", icon: MapPin },
+   509→            ] as const).map((t) => (
+   510→              <button
+   511→                key={t.key}
+   512→                role="tab"
+   513→                aria-selected={kitTab === t.key}
+   514→                onClick={() => setKitTab(t.key)}
+   515→                className={cn(
+   516→                  "inline-flex items-center gap-1.5 rounded-t-lg px-3.5 py-2 text-xs font-semibold transition-colors border-b-2",
+   517→                  kitTab === t.key
+   518→                    ? "border-[#c9a227] text-[#d9b356] bg-[#c9a227]/8"
+   519→                    : "border-transparent text-muted-foreground hover:text-foreground"
+   520→                )}
+   521→              >
+   522→                <t.icon className="h-3.5 w-3.5" aria-hidden /> {t.label}
+   523→              </button>
+   524→            ))}
+   525→          </div>
+   526→          <div className="max-h-[520px] overflow-y-auto px-5 sm:px-7 py-5 kit-scroll">
+   527→            {kitTab === "guide" && <MdView md={guideAnimateur(mcDeck)} />}
+   528→            {kitTab === "livret" && <MdView md={livretParticipant(mcDeck)} />}
+   529→            {kitTab === "logistique" && <MdView md={ficheLogistique(mcDeck)} />}
+   530→          </div>
+   531→        </div>
+   532→
+   533→        <div className="mt-4 grid gap-3 sm:grid-cols-2">
+   534→          {[
+   535→            {
+   536→              icon: Download,
+   537→              name: "Tout emporter (.zip)",
+   538→              desc: `${deck.length} slides SVG + les 3 documents ci-dessus en fichiers séparés — prêts à imprimer ou projeter hors ligne.`,
+   539→            },
+   540→            {
+   541→              icon: MonitorPlay,
+   542→              name: "Mode projection",
+   543→              desc: `${deck.length} slides HD avec notes de l'animateur intégrées (touche N), plein écran, flèches pour avancer.`,
+   544→            },
+   545→          ].map((k) => {
+   546→            const Icon = k.icon;
+   547→            return (
+   548→              <div key={k.name} className="flex gap-3 rounded-xl border border-border bg-card/50 p-4">
+   549→                <span className="mt-0.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[#c9a227]/50 bg-[#c9a227]/10">
+   550→                  <Icon className="h-4 w-4 text-[#d9b356]" aria-hidden />
+   551→                </span>
+   552→                <div className="min-w-0">
+   553→                  <p className="text-sm font-semibold">{k.name}</p>
+   554→                  <p className="text-xs text-muted-foreground leading-relaxed mt-1">{k.desc}</p>
+   555→                </div>
+   556→              </div>
+   557→            );
+   558→          })}
+   559→        </div>
+   560→        <button
+   561→          onClick={downloadZip}
+   562→          disabled={zipping}
+   563→          className="mt-4 inline-flex items-center gap-2 rounded-full border border-[#907521] px-5 py-2.5 text-sm font-semibold text-[#d9b356] hover:bg-[#907521]/15 transition-colors disabled:opacity-60"
+   564→        >
+   565→          <Download className={cn("h-4 w-4", zipping && "animate-bounce")} aria-hidden />
+   566→          {zipping ? "Préparation du kit…" : "Télécharger le kit complet (.zip)"}
+   567→        </button>
+   568→      </section>
+   569→
+   570→      {/* ─── Suite du parcours — pont vers la formation ───── */}
+   571→      {data.upsellFormation && (
+   572→        <section className="mt-10 rounded-xl border border-[#b78ce0]/40 bg-[#b78ce0]/5 p-5" aria-label="Pour aller plus loin">
+   573→          <p className="text-xs uppercase tracking-[0.2em] text-[#cfaeec] mb-2">Après la masterclass — le parcours long</p>
+   574→          <h2 className="font-titre text-lg font-semibold">Continuer avec {data.upsellFormationName ?? "la formation associée"}</h2>
+   575→          <p className="text-sm text-[#cfc7b4] mt-2 leading-relaxed">{data.upsellNote}</p>
+   576→          <button
+   577→            onClick={() => navigate({ name: "formation", code: data.upsellFormation! })}
+   578→            className="mt-3 inline-flex items-center justify-center gap-2 rounded-full border border-[#b78ce0]/60 px-5 py-2.5 text-sm font-semibold text-[#cfaeec] hover:bg-[#b78ce0]/15 transition-colors"
+   579→          >
+   580→            Ouvrir la formation <ChevronLeft className="h-3.5 w-3.5 rotate-180" aria-hidden />
+   581→          </button>
+   582→        </section>
+   583→      )}
+   584→
+   585→      {/* ─── Mode projection plein écran ──────────────────── */}
+   586→      {projAt !== null && <ProjectionOverlay mc={mcDeck} startIndex={projAt} onClose={() => setProjAt(null)} />}
+   587→
+   588→      {/* ─── Dialogue de réservation ───────────────────────── */}
+   589→      <Dialog open={bookOpen} onOpenChange={setBookOpen}>
+   590→        <DialogContent className="bg-[#0d1424] border-[#22304a] max-w-lg">
+   591→          <DialogHeader>
+   592→            <DialogTitle className="font-titre text-[#efe0b0]">Réserver « {data.title} »</DialogTitle>
+   593→            <DialogDescription className="text-muted-foreground">
+   594→              Session en direct de {data.duration} heures, animée par Sounawa — ou animée par vous-même grâce au kit
+   595→              animateur téléchargeable plus bas. Choisissez votre formule ; nous confirmons la date par e-mail sous 48 h.
+   596→            </DialogDescription>
+   597→          </DialogHeader>
+   598→
+   599→          <div className="grid grid-cols-2 gap-2.5" role="radiogroup" aria-label="Choisir une formule">
+   600→            {([
+   601→              { key: "individuel" as const, label: "Session privée", sub: "1 à 1", price: data.price },
+   602→              { key: "groupe" as const, label: "Groupe privé", sub: "jusqu'à 12 personnes", price: data.priceGroupe },
+   603→            ]).map((f) => (
+   604→              <button
+   605→                key={f.key}
+   606→                role="radio"
+   607→                aria-checked={bookFormat === f.key}
+   608→                onClick={() => setBookFormat(f.key)}
+   609→                className={cn(
+   610→                  "rounded-xl border p-3.5 text-left transition-colors",
+   611→                  bookFormat === f.key
+   612→                    ? "border-[#c9a227] bg-[#c9a227]/10"
+   613→                    : "border-border hover:border-[#907521]/60"
+   614→                )}
+   615→              >
+   616→                <p className="text-xs font-semibold text-[#d9b356]">{f.label}</p>
+   617→                <p className="text-[10px] text-muted-foreground mt-0.5">{f.sub}</p>
+   618→                <p className="font-titre text-lg font-semibold mt-1.5">{f.price}&nbsp;€</p>
+   619→              </button>
+   620→            ))}
+   621→          </div>
+   622→
+   623→          <div className="grid gap-3">
+   624→            <div className="grid gap-1.5">
+   625→              <Label htmlFor="book-name" className="text-xs text-[#cbb98a]">Nom complet</Label>
+   626→              <Input
+   627→                id="book-name"
+   628→                value={bookName}
+   629→                onChange={(e) => setBookName(e.target.value)}
+   630→                placeholder="Votre nom"
+   631→                className="bg-[#0a0f1c] border-[#22304a]"
+   632→                autoComplete="name"
+   633→              />
+   634→            </div>
+   635→            <div className="grid gap-1.5">
+   636→              <Label htmlFor="book-email" className="text-xs text-[#cbb98a]">E-mail</Label>
+   637→              <Input
+   638→                id="book-email"
+   639→                type="email"
+   640→                value={bookEmail}
+   641→                onChange={(e) => setBookEmail(e.target.value)}
+   642→                placeholder="vous@exemple.com"
+   643→                className="bg-[#0a0f1c] border-[#22304a]"
+   644→                autoComplete="email"
+   645→              />
+   646→            </div>
+   647→            <div className="grid gap-1.5">
+   648→              <Label htmlFor="book-date" className="text-xs text-[#cbb98a]">Date souhaitée (optionnel)</Label>
+   649→              <Input
+   650→                id="book-date"
+   651→                value={bookDate}
+   652→                onChange={(e) => setBookDate(e.target.value)}
+   653→                placeholder="ex : samedi 14 juin, en fin d'après-midi"
+   654→                className="bg-[#0a0f1c] border-[#22304a]"
+   655→              />
+   656→            </div>
+   657→            <div className="grid gap-1.5">
+   658→              <Label htmlFor="book-msg" className="text-xs text-[#cbb98a]">Message (optionnel)</Label>
+   659→              <Textarea
+   660→                id="book-msg"
+   661→                value={bookMsg}
+   662→                onChange={(e) => setBookMsg(e.target.value)}
+   663→                placeholder={bookFormat === "groupe"
+   664→                  ? "Nombre de participants, contexte (famille, équipe, association), lieu ou visio…"
+   665→                  : "Votre situation, vos attentes, présentiel ou visio…"}
+   666→                rows={3}
+   667→                className="bg-[#0a0f1c] border-[#22304a] resize-none"
+   668→              />
+   669→            </div>
+   670→            {bookError && (
+   671→              <p className="text-xs text-[#e8a184]" role="alert">{bookError}</p>
+   672→            )}
+   673→            <button
+   674→              onClick={submitBooking}
+   675→              disabled={sending || bookName.trim().length < 2 || bookEmail.trim().length < 5}
+   676→              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#c9a227] px-6 py-3 text-sm font-semibold text-[#0a0f1c] hover:bg-[#d9b356] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+   677→            >
+   678→              <Ticket className="h-4 w-4" aria-hidden />
+   679→              {sending ? "Envoi…" : `Envoyer ma demande — ${bookFormat === "groupe" ? data.priceGroupe : data.price} €`}
+   680→            </button>
+   681→            <p className="text-[10px] text-muted-foreground text-center leading-relaxed">
+   682→              Sans engagement à ce stade : la demande ouvre la conversation (date, lieu, modalités),
+   683→              le paiement n&apos;intervient qu&apos;après confirmation mutuelle.
+   684→            </p>
+   685→          </div>
+   686→        </DialogContent>
+   687→      </Dialog>
+   688→    </div>
+   689→  );
+   690→}
+   691→

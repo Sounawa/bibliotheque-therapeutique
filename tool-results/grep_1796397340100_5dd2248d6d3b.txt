@@ -1,0 +1,182 @@
+/home/z/my-project/prisma/seed-fix-formations.ts:14:const norm = (s: string) =>
+/home/z/my-project/prisma/seed-fix-formations.ts:197:    const search = norm(`${ep.title} ${ep.html}`);
+/home/z/my-project/prisma/dedupe-fix.ts:10:const norm = (s: string) =>
+/home/z/my-project/prisma/dedupe-fix.ts:36:      data: { title: ep.title, html: ep.html, search: norm(`${ep.title} ${ep.html}`), levelTitle: dup.levelTitle },
+/home/z/my-project/prisma/seed-f1.ts:11:const norm = (s: string) =>
+/home/z/my-project/prisma/seed-f1.ts:74:      search: norm(`${e.title} ${e.html}`),
+/home/z/my-project/prisma/seed-masterclass.ts:20:function norm(s: string): string {
+/home/z/my-project/prisma/seed-masterclass.ts:100:    const search = `${norm(base)} ${deaccent(norm(base))}`;
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-B.js:15:function norm(s) {
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-B.js:91:  const nouveau = norm([before.nom, before.consigne, before.objectif, before.materiel, before.securite, texteDeroule].join(" "));
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-108.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-108.ts:92:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 8, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/seed-cartes-universelles.ts:21:function norm(s: string): string {
+/home/z/my-project/prisma/audit-fix/seed-cartes-universelles.ts:473:        search: norm(c.nom + " " + c.desc + " " + c.combo + " " + c.garde + " " + versets),
+/home/z/my-project/prisma/audit-fix/fix-livres-3.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-3.js:49:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + old.search;
+/home/z/my-project/prisma/audit-fix/fix-livres-16.js:11:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-16.js:82:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/fix-batch2b-masterclass.ts:9:function norm(s: string): string {
+/home/z/my-project/prisma/audit-fix/fix-batch2b-masterclass.ts:28:    data: { segments: JSON.stringify(segs), search: norm(slug + JSON.stringify(segs)) },
+/home/z/my-project/prisma/audit-fix/fix-batch3-versets-cartes.ts:9:function norm(s: string): string {
+/home/z/my-project/prisma/audit-fix/fix-batch3-versets-cartes.ts:27:      search: norm('demande 40:60 Et votre Seigneur dit Invoquez-Moi Je vous répondrai وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ'),
+/home/z/my-project/prisma/audit-fix/fix-batch3-versets-cartes.ts:39:      search: norm('ouverture parole 20:25-28 Seigneur ouvre ma poitrine facilite ma mission dénoue le nœud de ma langue ils comprendront mes paroles'),
+/home/z/my-project/prisma/audit-fix/fix-batch3-versets-cartes.ts:51:      search: norm('danger detresse 21:87-88 Nul dieu que Toi pureté à Toi j\'étais du nombre des injustes Nous l\'exauçâmes et le sauvâmes de l\'angoisse ainsi sauvons-Nous les croyants'),
+/home/z/my-project/prisma/audit-fix/fix-batch3-versets-cartes.ts:125:      data: { id: nextId, ref: v.ref, theme: v.theme, arabic: v.arabic, french: v.french, search: norm(v.theme + ' ' + v.ref + ' ' + v.french + ' ' + v.arabic) },
+/home/z/my-project/prisma/audit-fix/fix-batch3-versets-cartes.ts:138:    await db.carte.update({ where: { id: 329 }, data: { garde, search: norm(c329.nom + ' ' + c329.desc + ' ' + c329.combo + ' ' + garde + ' ' + c329.versets) } });
+/home/z/my-project/prisma/audit-fix/fix-batch3-versets-cartes.ts:152:    await db.carte.update({ where: { id: 352 }, data: { versets: JSON.stringify(versets), search: norm(c352.nom + ' ' + c352.desc + ' ' + c352.combo + ' ' + c352.garde + ' ' + JSON.stringify(versets)) } });
+/home/z/my-project/prisma/audit-fix/fix-batch3-versets-cartes.ts:160:    await db.carte.update({ where: { id: 358 }, data: { desc, search: norm(c358.nom + ' ' + desc + ' ' + c358.combo + ' ' + c358.garde + ' ' + c358.versets) } });
+/home/z/my-project/prisma/audit-fix/fix-batch3-versets-cartes.ts:173:      await db.carte.update({ where: { id }, data: { garde, search: norm(c.nom + ' ' + c.desc + ' ' + c.combo + ' ' + garde + ' ' + c.versets) } });
+/home/z/my-project/prisma/audit-fix/fix-batch3-versets-cartes.ts:184:    await db.maladie.update({ where: { id: m7.id }, data: { nom, description, remede, search: norm(nom + ' ' + description + ' ' + remede + ' ' + m7.categorie + ' ' + m7.arabe) } });
+/home/z/my-project/prisma/audit-fix/fix-batch3-versets-cartes.ts:195:    await db.maladie.update({ where: { id: m13.id }, data: { remede, search: norm(m13.nom + ' ' + m13.description + ' ' + remede + ' ' + m13.categorie + ' ' + m13.arabe) } });
+/home/z/my-project/prisma/audit-fix/tcc-seances.ts:123:const normB = (s: string) =>
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-AM.js:12:const norm = (s) =>
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-AM.js:46:    norm([proto.nom, proto.consigne, proto.objectif, proto.materiel, proto.securite, derouleTexte].join(" ")) +
+/home/z/my-project/prisma/audit-fix/fix-livres-25.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-25.js:20:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/fix-livres-4.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-4.js:48:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + old.search;
+/home/z/my-project/prisma/audit-fix/fix-livres-9.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-9.js:55:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + old.search;
+/home/z/my-project/prisma/audit-fix/fix-f10.ts:9:const norm = (s: string) =>
+/home/z/my-project/prisma/audit-fix/fix-f10.ts:50:      data: { title: ep.title, html: ep.html, search: norm(ep.title + " " + ep.html) },
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-116.ts:10:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-116.ts:113:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: PAIRE, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-19.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-19.js:21:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/fix-livres-22.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-22.js:19:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/fix-batch2-masterclass.ts:10:function norm(s: string): string {
+/home/z/my-project/prisma/audit-fix/fix-batch2-masterclass.ts:17:    search: norm(slug + JSON.stringify(segments)),
+/home/z/my-project/prisma/audit-fix/fix-livres-23.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-23.js:19:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-104.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-104.ts:92:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 4, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-119.ts:11:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-119.ts:96:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: PAIRE, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-15.js:9:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-15.js:68:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-125.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-125.ts:86:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 25, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-24.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-24.js:20:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/fix-livres-26.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-26.js:20:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/fix-livres-11.js:9:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-11.js:66:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/taxonomie-versets.ts:6: * majorité du corpus : norm(theme [synonyme] ref french arabic) — minuscules, apostrophes
+/home/z/my-project/prisma/audit-fix/taxonomie-versets.ts:164:function norm(s: string): string {
+/home/z/my-project/prisma/audit-fix/taxonomie-versets.ts:193:      data: { theme, search: norm(pieces.join(' ')) },
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-J.js:13:function norm(s) {
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-J.js:77:  const nouveau = norm([before.nom, before.consigne, before.objectif, before.materiel, before.securite, texteDeroule].join(" "));
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-126.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-126.ts:84:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 26, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-seances-plaies-universelles.js:21:const norm = (s) =>
+/home/z/my-project/prisma/audit-fix/fix-seances-plaies-universelles.js:354:    const search = norm(`${s.metaLine} ${s.titre} ${html}`);
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-117.ts:10:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-117.ts:94:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: PAIRE, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-batch4-protocoles.ts:9:function norm(s: string): string {
+/home/z/my-project/prisma/audit-fix/fix-batch4-protocoles.ts:92:    await db.protocole.update({ where: { id: 'F' }, data: { materiel, search: norm(f.nom + ' ' + f.consigne + ' ' + f.objectif + ' ' + materiel + ' ' + f.securite + ' ' + f.deroule) } });
+/home/z/my-project/prisma/audit-fix/fix-batch4-protocoles.ts:100:    await db.protocole.update({ where: { id: 'K' }, data: { materiel, search: norm(k.nom + ' ' + k.consigne + ' ' + k.objectif + ' ' + materiel + ' ' + k.securite + ' ' + k.deroule) } });
+/home/z/my-project/prisma/audit-fix/fix-batch4-protocoles.ts:108:    await db.protocole.update({ where: { id: 'E' }, data: { deroule, search: norm(e.nom + ' ' + e.consigne + ' ' + e.objectif + ' ' + e.materiel + ' ' + e.securite + ' ' + deroule) } });
+/home/z/my-project/prisma/audit-fix/fix-batch4-protocoles.ts:116:    await db.protocole.update({ where: { id: 'D' }, data: { deroule, search: norm(d.nom + ' ' + d.consigne + ' ' + d.objectif + ' ' + d.materiel + ' ' + d.securite + ' ' + deroule) } });
+/home/z/my-project/prisma/audit-fix/fix-batch4-protocoles.ts:145:    const search = norm(p.nom + ' ' + p.consigne + ' ' + p.objectif + ' ' + p.materiel + ' ' + p.securite + ' ' + p.phases.map((x) => x.nom + ' ' + x.corps).join(' '));
+/home/z/my-project/prisma/audit-fix/fix-batch4-protocoles.ts:161:    await db.seance.update({ where: { id: s17.id }, data: { arabe: s17.arabe.replace('القيمة', 'تقدير الذات'), search: norm(s17.meta + ' ' + s17.titre + ' ' + s17.html + ' تقدير الذات') } });
+/home/z/my-project/prisma/audit-fix/fix-batch4-protocoles.ts:166:    await db.seance.update({ where: { id: s19.id }, data: { arabe: s19.arabe.replace('الرعب', 'الرهاب'), search: norm(s19.meta + ' ' + s19.titre + ' ' + s19.html + ' الرهاب') } });
+/home/z/my-project/prisma/audit-fix/seed-mc-jumelles.ts:25:function norm(s: string): string {
+/home/z/my-project/prisma/audit-fix/seed-mc-jumelles.ts:77:  return norm(base) + " " + deaccent(norm(base));
+/home/z/my-project/prisma/audit-fix/fix-livres-18.js:12:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-18.js:66:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-K.js:13: * (c) restaure search à orig(7585 car.) + norm(état propre) — la v1 ayant concaténé
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-K.js:22:function norm(s) {
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-K.js:118:  const nouveau = norm([before.nom, before.consigne, before.objectif, before.materiel, before.securite, texteDeroule].join(" "));
+/home/z/my-project/prisma/audit-fix/fix-batch1-religion-doublons.ts:14:function norm(s: string): string {
+/home/z/my-project/prisma/audit-fix/fix-batch1-religion-doublons.ts:38:      const search = norm(c4.title + ' ' + s);
+/home/z/my-project/prisma/audit-fix/fix-batch1-religion-doublons.ts:51:      const search = norm(aq.title + ' ' + s);
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-110.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-110.ts:92:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 10, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-17.js:11:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-17.js:74:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/fix-livres-21.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-21.js:20:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/fix-livres-2.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-2.js:60:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + old.search;
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-105.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-105.ts:83:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 5, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-S.js:12:const norm = (s) =>
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-S.js:46:    norm([proto.nom, proto.consigne, proto.objectif, proto.materiel, proto.securite, derouleTexte].join(" ")) +
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-109.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-109.ts:92:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 9, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-112.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-112.ts:92:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 12, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-114.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-114.ts:101:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 14, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-101.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-101.ts:83:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 1, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-seances-plaies-musulmanes.js:9:const norm = (s) =>
+/home/z/my-project/prisma/audit-fix/fix-seances-plaies-musulmanes.js:341:      search: norm(s.meta + " " + s.titre + " " + s.html),
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-103.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-103.ts:83:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 3, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-8.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-8.js:47:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + old.search;
+/home/z/my-project/prisma/audit-fix/fix-f6.ts:12:const norm = (s: string) =>
+/home/z/my-project/prisma/audit-fix/fix-f6.ts:128:      data: { title: ep.title, html: ep.html, search: norm(ep.title + " " + ep.html), levelTitle: existing.levelTitle },
+/home/z/my-project/prisma/audit-fix/fix-seances-uni.js:15:const norm = (s) =>
+/home/z/my-project/prisma/audit-fix/fix-seances-uni.js:337:    const search = norm(s.metaLine + " " + s.titre + " " + html);
+/home/z/my-project/prisma/audit-fix/merge-books.ts:12:function norm(s: string): string {
+/home/z/my-project/prisma/audit-fix/merge-books.ts:25:    const search = norm(`${j.resume} ${chapitres.map((c: { titre: string; html: string }) => c.titre + ' ' + c.html).join(' ')}`);
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-102.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-102.ts:92:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 2, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-6.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-6.js:50:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + old.search;
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-I.js:16:function norm(s) {
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-I.js:86:  const nouveau = norm([before.nom, before.consigne, before.objectif, before.materiel, before.securite, texteDeroule].join(" "));
+/home/z/my-project/prisma/audit-fix/verify-livres-uni-108-112.js:4:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/verify-livres-uni-108-112.js:22:    const texte = norm(l.titre + " " + l.resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" "));
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-107.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-107.ts:92:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 7, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-20.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-20.js:20:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-115.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-115.ts:101:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 15, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-5.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-5.js:51:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + old.search;
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-113.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-113.ts:101:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 13, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-123.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-123.ts:78:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 23, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-120.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-120.ts:83:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 20, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-124.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-124.ts:77:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 24, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-1.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-1.js:58:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + old.search;
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-X.js:12:const norm = (s) =>
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-X.js:54:    norm([proto.nom, proto.consigne, proto.objectif, proto.materiel, proto.securite, derouleTexte].join(" ")) +
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-118.ts:10:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-118.ts:103:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: PAIRE, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-111.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-111.ts:92:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 11, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-106.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-106.ts:83:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 6, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-AD3.js:13:const norm = (s) =>
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-AD3.js:50:    norm([proto.nom, proto.consigne, proto.objectif, proto.materiel, proto.securite, derouleTexte].join(" ")) +
+/home/z/my-project/prisma/audit-fix/fix-livres-13.js:9:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-13.js:68:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/fix-livres-7.js:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-7.js:47:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + old.search;
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-A.js:13: * Recalcule search : before.search + " " + norm(nom+consigne+objectif+materiel+securite+deroule).
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-A.js:20:function norm(s) {
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-A.js:101:  const nouveau = norm([before.nom, before.consigne, before.objectif, before.materiel, before.securite, texteDeroule].join(" "));
+/home/z/my-project/prisma/audit-fix/fix-livres-10.js:9:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-10.js:72:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-122.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-122.ts:87:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 22, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-V.js:16:const norm = (s) =>
+/home/z/my-project/prisma/audit-fix/fix-proto-listes-V.js:89:    norm([proto.nom, proto.consigne, proto.objectif, proto.materiel, proto.securite, derouleTexte].join(" ")) +
+/home/z/my-project/prisma/audit-fix/fix-livres-12.js:8:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-12.js:64:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/fix-livres-14.js:8:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-14.js:60:  const search = norm(chapitres.map(c => c.titre + " " + c.html).join(" ")) + " " + (before.search || "");
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-121.ts:3:const norm = (s) => s.replace(/<[^>]+>/g, " ").replace(/&#x27;|&#39;|&quot;|&amp;/g, " ").toLowerCase().replace(/['’]/g, " ").replace(/[^a-zà-öø-ÿ0-9]+/g, " ").replace(/\s+/g, " ").trim();
+/home/z/my-project/prisma/audit-fix/fix-livres-uni-121.ts:83:  const data = { cat, titre, resume, statut: "livré", voie: "universel", paire: 21, chapitres: JSON.stringify(chapitres), search: norm(titre + " " + resume + " " + chapitres.map(c => c.titre + " " + c.html).join(" ")) };

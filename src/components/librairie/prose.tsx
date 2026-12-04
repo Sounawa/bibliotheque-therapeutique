@@ -10,6 +10,34 @@ interface ProseProps {
   scroll?: boolean;
 }
 
+/* ─── HTML inline sûr : seuls <br>, <strong>, <em>, <b>, <i> sont autorisés ─── */
+
+const ALLOWED_INLINE = /&lt;(\/?(?:br|strong|em|b|i)\s*\/?)&gt;/gi;
+
+/** Neutralise tout tag HTML puis réautorisé uniquement la liste blanche inline. */
+export function sanitizeInline(html: string): string {
+  return html
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(ALLOWED_INLINE, "<$1>");
+}
+
+/** Rendu d'un fragment HTML court (cartes, fiches) sans balises visibles ni injection. */
+export function InlineHtml({ html, className }: { html: string; className?: string }) {
+  return <span className={className} dangerouslySetInnerHTML={{ __html: sanitizeInline(html) }} />;
+}
+
+/** Texte brut d'un fragment HTML (pour les aperçus line-clamp : aucune balise affichée). */
+export function stripInline(html: string): string {
+  return html
+    .replace(/<br\s*\/?>/gi, " ")
+    .replace(/<\/(p|div|blockquote|h[1-6])>/gi, " ")
+    .replace(/<[^>]+>/g, "")
+    .replace(/&nbsp;/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 interface TocItem {
   id: string;
   text: string;

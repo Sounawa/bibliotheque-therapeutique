@@ -1,15 +1,18 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { useQuery } from "@tanstack/react-query";
-import { AlertTriangle, BookMarked, ChevronDown, ChevronLeft, ChevronRight, HeartPulse, Library, ClipboardList, MoonStar, Sparkle } from "lucide-react";
+import { AlertTriangle, BookMarked, ChevronDown, ChevronLeft, ChevronRight, HeartPulse, Library, ClipboardList, MoonStar, Sparkle, Repeat } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { fetchJson, type Chapitre, type Livre as LivreT } from "@/lib/api";
-import { useNav } from "@/lib/store";
-import { Prose } from "@/components/librairie/prose";
+import { useNav, useVoie } from "@/lib/store";
+import { Prose, InlineHtml, stripInline } from "@/components/librairie/prose";
 import { cn } from "@/lib/utils";
+
+/** Abonnement vide — utilisé avec useSyncExternalStore pour détecter le montage (garde d'hydratation). */
+const emptySubscribe = () => () => {};
 
 /* ─── Lecteur de livre ───────────────────────────────────────── */
 
@@ -41,9 +44,14 @@ function LivreReader({ livre, onClose }: { livre: LivreT; onClose: () => void })
               <p className="text-[10px] uppercase tracking-[0.22em] text-[#cbb98a]">{livre.cat}</p>
               <h2 className="font-titre text-2xl sm:text-3xl font-semibold mt-1 leading-snug">{livre.titre}</h2>
             </div>
-            <Badge variant="outline" className="border-[#66bb6a]/50 text-[#8fd494] shrink-0">
-              <BookOpenIcon /> {total} chapitres · lecture en ligne
-            </Badge>
+            <div className="flex flex-col items-end gap-1.5 shrink-0">
+              <Badge variant="outline" className={livre.voie === "musulman" ? "border-[#c9a227]/50 text-[#d9b356]" : "border-[#d97e5e]/50 text-[#e8a184]"}>
+                {livre.voie === "musulman" ? "Voie musulmane" : "Voie universelle"}
+              </Badge>
+              <Badge variant="outline" className="border-[#66bb6a]/50 text-[#8fd494]">
+                <BookOpenIcon /> {total} chapitres · lecture en ligne
+              </Badge>
+            </div>
           </div>
         </div>
 
@@ -140,29 +148,92 @@ function BookOpenIcon() {
   return <BookMarked className="h-3.5 w-3.5" aria-hidden />;
 }
 
-/* ─── Les 26 livres ──────────────────────────────────────────── */
+/* ─── Les livres : 26 musulmans + 26 universels ─────────────── */
+
+type VoieL = "musulman" | "universel";
 
 function LivresTab() {
   const { data, isLoading } = useQuery({ queryKey: ["livres"], queryFn: fetchJson.livres });
   const [openId, setOpenId] = useState<number | null>(null);
+  // Voie globale persistée — garde d'hydratation : useSyncExternalStore rend la voie par défaut
+  // côté serveur ET pendant l'hydratation, puis bascule sur la valeur réelle du store après montage.
+  const voieStore = useVoie((s) => s.voie);
+  const setVoie = useVoie((s) => s.setVoie);
+  const mounted = useSyncExternalStore(emptySubscribe, () => true, () => false);
+  const voie = mounted ? voieStore : "musulman";
+  // Ouverture directe du lecteur depuis la recherche : view.openId = id du livre
+  const viewOpenId = useNav((s) => (s.view.name === "bibliotheque" ? s.view.openId ?? null : null));
+  const handledViewId = useRef<string | null>(null);
   const open = (data ?? []).find((l) => l.id === openId) ?? null;
+
+  // Au montage (venue de la recherche) : si view.openId correspond à un livre, on ouvre
+  // son lecteur directement et on aligne la voie globale sur celle du livre.
+  // Les mises à jour d'état sont appliquées après le paint (requestAnimationFrame),
+  // jamais synchroniquement dans le corps de l'effet (règle react-hooks/set-state-in-effect).
+  useEffect(() => {
+    if (!viewOpenId || !data || handledViewId.current === viewOpenId) return;
+    const id = Number(viewOpenId);
+    const target = data.find((l) => l.id === id);
+    if (!target) return;
+    const raf = requestAnimationFrame(() => {
+      handledViewId.current = viewOpenId;
+      setVoie(target.voie as VoieL);
+      setOpenId(target.id);
+    });
+    return () => cancelAnimationFrame(raf);
+  }, [viewOpenId, data, setVoie]);
 
   if (isLoading) return <div className="space-y-3 pt-6">{Array.from({ length: 5 }).map((_, i) => <Skeleton key={i} className="h-20 rounded-xl" />)}</div>;
   if (open) return <LivreReader livre={open} onClose={() => setOpenId(null)} />;
 
-  const cats = [...new Set((data ?? []).map((l) => l.cat))];
+  const filtres = (data ?? []).filter((l) => l.voie === voie);
+  const nbMus = (data ?? []).filter((l) => l.voie === "musulman").length;
+  const nbUni = (data ?? []).filter((l) => l.voie === "universel").length;
+  const cats = [...new Set(filtres.map((l) => l.cat))];
   return (
-    <div className="pt-6 space-y-8">
-      <p className="text-xs text-muted-foreground leading-relaxed">
-        26 livres, tous <b className="text-[#8fd494]">livrés</b> : cliquez sur un livre pour le lire en ligne —
-        présentation, sommaire réel, chapitres complets (20 à 30 minutes de lecture par livre). Rien à
-        télécharger pour lire.
-      </p>
+    <div className="pt-6 space-y-6">
+      {/* toggle de voie */}
+      <div className="flex items-center justify-between gap-3 flex-wrap">
+        <div
+          className="inline-flex rounded-full border border-border bg-card/60 p-1"
+          role="tablist"
+          aria-label="Choisir la voie des livres"
+        >
+          <button
+            role="tab"
+            aria-selected={voie === "musulman"}
+            onClick={() => setVoie("musulman")}
+            className={cn(
+              "inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold transition-colors",
+              voie === "musulman" ? "bg-[#c9a227]/15 text-[#d9b356]" : "text-muted-foreground hover:text-foreground"
+            )}
+          >
+            <MoonStar className="h-3.5 w-3.5" aria-hidden /> Voie musulmane <span className="opacity-70">· {nbMus}</span>
+          </button>
+          <button
+            role="tab"
+            aria-selected={voie === "universel"}
+            onClick={() => setVoie("universel")}
+            className={cn(
+              "inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold transition-colors",
+              voie === "universel" ? "bg-[#d97e5e]/15 text-[#e8a184]" : "text-muted-foreground hover:text-foreground"
+            )}
+          >
+            <Sparkle className="h-3.5 w-3.5" aria-hidden /> Voie universelle <span className="opacity-70">· {nbUni}</span>
+          </button>
+        </div>
+        <p className="text-[11px] text-muted-foreground max-w-md leading-relaxed">
+          {voie === "musulman"
+            ? `${nbMus} livres ancrés dans la tradition — tadabbur, thèmes coraniques, paroles de lumière, écoute de la récitation. Chaque livre a son jumeau séculier dans l'autre voie.`
+            : `${nbUni} livres jumeaux séculiers — lecture lente, thèmes thérapeutiques, mots qui soignent, voix et souffle. Zéro prérequis religieux, même exigence de fond.`}
+        </p>
+      </div>
+
       {cats.map((cat) => (
         <section key={cat}>
           <h3 className="font-titre text-lg font-semibold text-[#d9b356] mb-3">{cat}</h3>
           <div className="grid gap-3 sm:grid-cols-2">
-            {(data ?? []).filter((l) => l.cat === cat).map((l) => {
+            {filtres.filter((l) => l.cat === cat).map((l) => {
               const { nbCh, minutes } = (() => {
                 try {
                   const chaps = JSON.parse(l.chapitres || "[]") as Chapitre[];
@@ -170,24 +241,34 @@ function LivresTab() {
                   return { nbCh: chaps.length, minutes: Math.max(10, Math.round(chars / 1400 / 5) * 5) };
                 } catch { return { nbCh: 0, minutes: 0 }; }
               })();
+              const jumelle = l.paire ? (data ?? []).find((x) => x.id === l.paire) : null;
               return (
-                <button
-                  key={l.id}
-                  onClick={() => setOpenId(l.id)}
-                  className="group text-left rounded-xl border border-border bg-card/50 p-4 hover:border-[#c9a227]/70 transition-colors"
-                  aria-label={`Lire « ${l.titre} » en ligne — ${nbCh} chapitres, ${minutes} minutes de lecture`}
-                >
-                  <div className="flex items-start justify-between gap-2">
-                    <h4 className="text-sm font-semibold leading-snug group-hover:text-[#d9b356] transition-colors">{l.titre}</h4>
-                    <span className="inline-flex items-center gap-1 shrink-0 rounded-full border border-[#66bb6a]/40 bg-[#66bb6a]/10 px-2 py-0.5 text-[10px] font-semibold text-[#8fd494]">
-                      <BookOpenIcon /> {nbCh} ch. · {minutes} min
-                    </span>
-                  </div>
-                  <p className="text-xs text-muted-foreground mt-1.5 leading-relaxed line-clamp-4">{l.resume}</p>
-                  <p className="text-[11px] text-[#d9b356] mt-2.5 font-semibold inline-flex items-center gap-1">
-                    Lire en ligne <ChevronRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" aria-hidden />
-                  </p>
-                </button>
+                <div key={l.id} className="flex flex-col">
+                  <button
+                    onClick={() => setOpenId(l.id)}
+                    className="group text-left rounded-xl border border-border bg-card/50 p-4 hover:border-[#c9a227]/70 transition-colors flex-1"
+                    aria-label={`Lire « ${l.titre} » en ligne — ${nbCh} chapitres, ${minutes} minutes de lecture`}
+                  >
+                    <div className="flex items-start justify-between gap-2">
+                      <h4 className="text-sm font-semibold leading-snug group-hover:text-[#d9b356] transition-colors">{l.titre}</h4>
+                      <span className="inline-flex items-center gap-1 shrink-0 rounded-full border border-[#66bb6a]/40 bg-[#66bb6a]/10 px-2 py-0.5 text-[10px] font-semibold text-[#8fd494]">
+                        <BookOpenIcon /> {nbCh} ch. · {minutes} min
+                      </span>
+                    </div>
+                    <p className="text-xs text-muted-foreground mt-1.5 leading-relaxed line-clamp-4">{stripInline(l.resume)}</p>
+                    <p className="text-[11px] text-[#d9b356] mt-2.5 font-semibold inline-flex items-center gap-1">
+                      Lire en ligne <ChevronRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" aria-hidden />
+                    </p>
+                  </button>
+                  {jumelle && (
+                    <button
+                      onClick={() => { setVoie(jumelle.voie as VoieL); setOpenId(jumelle.id); }}
+                      className="mt-1.5 text-[11px] text-muted-foreground hover:text-[#d9b356] transition-colors inline-flex items-center gap-1 px-1"
+                    >
+                      <Repeat className="h-3 w-3" aria-hidden /> Lire la jumelle {jumelle.voie === "musulman" ? "musulmane" : "universelle"} : « {jumelle.titre} »
+                    </button>
+                  )}
+                </div>
               );
             })}
           </div>
@@ -201,6 +282,30 @@ function LivresTab() {
 
 function MaladiesTab() {
   const { data, isLoading } = useQuery({ queryKey: ["maladies"], queryFn: fetchJson.maladies });
+  // Ouverture depuis la recherche : view.openId = "m-<id>" → repère la fiche et l'amène à l'écran
+  const viewOpenId = useNav((s) => (s.view.name === "bibliotheque" ? s.view.openId ?? null : null));
+  const [highlightId, setHighlightId] = useState<number | null>(null);
+  const handledViewId = useRef<string | null>(null);
+
+  // Au montage (venue de la recherche) : si view.openId correspond à une maladie,
+  // on défile jusqu'à sa fiche et on la met en évidence quelques secondes.
+  // Updates d'état dans requestAnimationFrame (hors corps synchrone de l'effet).
+  useEffect(() => {
+    if (!viewOpenId || !viewOpenId.startsWith("m-") || !data || handledViewId.current === viewOpenId) return;
+    const id = Number(viewOpenId.slice(2));
+    if (!data.some((m) => m.id === id)) return;
+    const raf = requestAnimationFrame(() => {
+      handledViewId.current = viewOpenId;
+      setHighlightId(id);
+      document.getElementById(`maladie-${id}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+    const fade = setTimeout(() => setHighlightId(null), 6000);
+    return () => {
+      cancelAnimationFrame(raf);
+      clearTimeout(fade);
+    };
+  }, [viewOpenId, data]);
+
   if (isLoading) return <div className="space-y-3 pt-6">{Array.from({ length: 6 }).map((_, i) => <Skeleton key={i} className="h-24 rounded-xl" />)}</div>;
   const cats = [...new Set((data ?? []).map((m) => m.categorie))];
   return (
@@ -214,7 +319,14 @@ function MaladiesTab() {
           <h3 className="font-titre text-lg font-semibold text-[#d9b356] capitalize mb-3">Maladies de la {cat}</h3>
           <div className="space-y-3">
             {(data ?? []).filter((m) => m.categorie === cat).map((m) => (
-              <div key={m.id} className="rounded-xl border border-border bg-card/50 p-4 sm:p-5">
+              <div
+                key={m.id}
+                id={`maladie-${m.id}`}
+                className={cn(
+                  "rounded-xl border bg-card/50 p-4 sm:p-5 transition-colors",
+                  highlightId === m.id ? "border-[#c9a227]/70 bg-card ring-1 ring-[#c9a227]/40" : "border-border"
+                )}
+              >
                 <div className="flex items-center justify-between gap-3 flex-wrap">
                   <div className="flex items-center gap-2.5">
                     <span className="inline-flex h-7 w-7 items-center justify-center rounded-md bg-[#0d1424] border border-[#907521]/40 text-[11px] font-semibold text-[#d9b356] tabular-nums">
@@ -224,10 +336,14 @@ function MaladiesTab() {
                   </div>
                   <span dir="rtl" className="font-arabic text-xl text-[#efe0b0]/90">{m.arabe}</span>
                 </div>
-                <p className="text-xs text-muted-foreground mt-2.5 leading-relaxed">{m.description}</p>
+                <div className="text-xs text-muted-foreground mt-2.5 leading-relaxed [&_strong]:text-foreground [&_strong]:font-semibold">
+                  <InlineHtml html={m.description} />
+                </div>
                 <p className="text-xs mt-2.5 text-[#8fd494] flex gap-1.5 leading-relaxed">
                   <span className="uppercase tracking-wider text-[#66bb6a] shrink-0 font-semibold">Remède</span>
-                  <span className="text-[#b9d8bd]">{m.remede}</span>
+                  <span className="text-[#b9d8bd] [&_strong]:text-[#c5e0ca] [&_strong]:font-semibold [&_br]:content-['']">
+                    <InlineHtml html={m.remede} />
+                  </span>
                 </p>
               </div>
             ))}
@@ -244,9 +360,32 @@ type Voie = "musulman" | "universel";
 
 function SeancesTab() {
   const [open, setOpen] = useState<number | null>(1);
-  const [voie, setVoie] = useState<Voie>("musulman");
+  // Voie globale persistée (même source que l'onglet livres et les masterclass) —
+  // garde d'hydratation via useSyncExternalStore (voie par défaut rendue pendant l'hydratation).
+  const voieStore = useVoie((s) => s.voie);
+  const setVoie = useVoie((s) => s.setVoie);
+  const mounted = useSyncExternalStore(emptySubscribe, () => true, () => false);
+  const voie = mounted ? voieStore : "musulman";
   const navigate = useNav((s) => s.navigate);
   const { data, isLoading } = useQuery({ queryKey: ["seances"], queryFn: fetchJson.seances });
+
+  // Au montage depuis la recherche : view.openId = "s-<id de séance>" → ouvre l'accordéon
+  // correspondant (l'accordéon est indexé par num et par voie, on aligne donc les deux).
+  // Updates d'état dans requestAnimationFrame (hors corps synchrone de l'effet).
+  const viewOpenId = useNav((s) => (s.view.name === "bibliotheque" ? s.view.openId ?? null : null));
+  const handledViewId = useRef<string | null>(null);
+  useEffect(() => {
+    if (!viewOpenId || !viewOpenId.startsWith("s-") || !data || handledViewId.current === viewOpenId) return;
+    const target = data.find((s) => s.id === Number(viewOpenId.slice(2)));
+    if (!target) return;
+    const raf = requestAnimationFrame(() => {
+      handledViewId.current = viewOpenId;
+      setVoie(target.voie as Voie);
+      setOpen(target.num);
+    });
+    return () => cancelAnimationFrame(raf);
+  }, [viewOpenId, data, setVoie]);
+
   if (isLoading) return <div className="space-y-3 pt-6">{Array.from({ length: 4 }).map((_, i) => <Skeleton key={i} className="h-16 rounded-xl" />)}</div>;
 
   const seances = (data ?? []).filter((s) => s.voie === voie);
@@ -421,7 +560,7 @@ export function BibliothequeView({ initialTab }: { initialTab?: string }) {
             <HeartPulse className="h-3.5 w-3.5" aria-hidden /> 27 maladies
           </TabsTrigger>
           <TabsTrigger value="livres" className="gap-1.5 data-[state=active]:text-[#d9b356]">
-            <BookMarked className="h-3.5 w-3.5" aria-hidden /> 26 livres
+            <BookMarked className="h-3.5 w-3.5" aria-hidden /> 52 livres (2 voies)
           </TabsTrigger>
         </TabsList>
         <TabsContent value="seances"><SeancesTab /></TabsContent>

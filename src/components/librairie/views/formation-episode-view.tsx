@@ -6,6 +6,7 @@ import { useNav, useProgress } from "@/lib/store";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
+import { QueryError } from "@/components/librairie/query-retry";
 import { cn } from "@/lib/utils";
 
 export function FormationEpisodeView({
@@ -33,7 +34,9 @@ export function FormationEpisodeView({
     return res.json();
   };
 
-  const { data, isLoading } = useQuery({
+  const hasTarget = !!(id || (code && level && num));
+
+  const { data, isLoading, isError, isSuccess, refetch } = useQuery({
     queryKey: ["formation-episode", id || `${code}-${level}-${num}`],
     queryFn,
     enabled: !!(id || (code && level && num)),
@@ -48,7 +51,25 @@ export function FormationEpisodeView({
       </div>
     );
   }
-  if (!data) return <p className="p-12 text-center text-muted-foreground">Épisode introuvable.</p>;
+  // Requête en échec (retries épuisés) : bloc d'erreur avec relance — jamais de « introuvable » mensonger.
+  if (isError) {
+    return (
+      <div className="mx-auto max-w-3xl px-5 pt-12">
+        <QueryError onRetry={() => refetch()} label="l'épisode de formation" />
+      </div>
+    );
+  }
+  // « Introuvable » uniquement si la requête a réussi sans données (ou aucune cible demandée).
+  if (!data) {
+    if (isSuccess || !hasTarget) return <p className="p-12 text-center text-muted-foreground">Épisode introuvable.</p>;
+    return (
+      <div className="mx-auto max-w-3xl px-5 py-12 space-y-4">
+        <Skeleton className="h-8 w-48" />
+        <Skeleton className="h-14 rounded-xl" />
+        <Skeleton className="h-72 rounded-xl" />
+      </div>
+    );
+  }
 
   const ep = data as {
     id: string;

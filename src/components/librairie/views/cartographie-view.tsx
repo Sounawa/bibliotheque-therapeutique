@@ -3,15 +3,16 @@
 import { useMemo, useState } from "react";
 import { createPortal } from "react-dom";
 import { motion } from "framer-motion";
-import { AlertTriangle, ArrowRight, CornerUpLeft, Map, Search, ShieldCheck, Sparkles } from "lucide-react";
+import { AlertTriangle, ArrowRight, CornerUpLeft, Map, MoonStar, Search, ShieldCheck, Sparkle, Sparkles } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
 import { fetchJson, type Carte } from "@/lib/api";
 import { QueryError } from "@/components/librairie/query-retry";
+import { InlineHtml } from "@/components/librairie/prose";
 import { useQuery } from "@tanstack/react-query";
-import { useNav } from "@/lib/store";
+import { useNav, useVoie } from "@/lib/store";
 import { TREE } from "@/lib/cartographie-tree";
 import { cn } from "@/lib/utils";
 
@@ -135,7 +136,7 @@ function CarteCard({ c, onOpen }: { c: Carte; onOpen: (c: Carte) => void }) {
         )}
       </div>
       <h3 className="font-titre text-base font-semibold mt-2 leading-snug">{c.nom}</h3>
-      <p className="text-xs text-muted-foreground mt-1.5 leading-relaxed line-clamp-3 flex-1">{c.desc}</p>
+      <p className="text-xs text-muted-foreground mt-1.5 leading-relaxed line-clamp-3 flex-1 [&_strong]:text-foreground [&_strong]:font-semibold"><InlineHtml html={c.desc} /></p>
       {c.combo && <p className="text-[11px] text-[#d9b356] mt-2.5 truncate">{c.combo}</p>}
     </button>
   );
@@ -168,7 +169,7 @@ function CarteDialog({ c, onClose }: { c: Carte | null; onClose: () => void }) {
           </Button>
         </div>
 
-        <p className="text-sm text-[#cfc7b4] leading-relaxed mt-5">{c.desc}</p>
+        <div className="text-sm text-[#cfc7b4] leading-relaxed mt-5 [&_strong]:text-[#efe0b0] [&_strong]:font-semibold"><InlineHtml html={c.desc} /></div>
 
         {c.combo && (
           <div className="mt-4 rounded-xl border border-[#907521]/50 bg-[#907521]/10 p-4">
@@ -189,14 +190,23 @@ function CarteDialog({ c, onClose }: { c: Carte | null; onClose: () => void }) {
         {c.versets.length > 0 && (
           <div className="mt-5">
             <p className="text-xs uppercase tracking-[0.18em] text-muted-foreground mb-3">
-              Versets d&apos;ancrage ({c.versets.length})
+              {c.voie === "universel" ? "Citations d'ancrage" : "Versets d'ancrage"} ({c.versets.length})
             </p>
             <div className="space-y-3">
               {c.versets.map((v, i) => (
                 <div key={i} className="rounded-xl border border-[#907521]/40 bg-[#0a0f1c] p-4">
-                  <p dir="rtl" className="font-arabic text-lg leading-loose text-[#efe0b0] text-right">{v.a}</p>
-                  <p className="text-sm text-muted-foreground mt-2 leading-relaxed">{v.f}</p>
-                  {v.ref && <p className="text-[11px] text-[#d9b356] mt-2">{v.ref}</p>}
+                  {c.voie === "universel" ? (
+                    <>
+                      <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#d9b356]">{v.a}</p>
+                      <p className="text-sm text-[#cfc7b4] mt-2 leading-relaxed">{v.f}</p>
+                    </>
+                  ) : (
+                    <>
+                      <p dir="rtl" className="font-arabic text-lg leading-loose text-[#efe0b0] text-right">{v.a}</p>
+                      <p className="text-sm text-muted-foreground mt-2 leading-relaxed">{v.f}</p>
+                    </>
+                  )}
+                  {(v.ref || v.r) && <p className="text-[11px] text-[#d9b356] mt-2">{v.ref || v.r}</p>}
                 </div>
               ))}
             </div>
@@ -212,6 +222,8 @@ export function CartographieView() {
   const [cat, setCat] = useState<string>("all");
   const [q, setQ] = useState("");
   const [selected, setSelected] = useState<Carte | null>(null);
+  const voie = useVoie((s) => s.voie);
+  const setVoie = useVoie((s) => s.setVoie);
   const { data, isLoading, isError, refetch } = useQuery({ queryKey: ["cartes"], queryFn: fetchJson.cartes });
 
   /** strip arabic diacritics for search */
@@ -220,6 +232,7 @@ export function CartographieView() {
   const filtered = useMemo(() => {
     if (!data) return [];
     return data.filter((c) => {
+      if (c.voie !== voie) return false;
       if (cat !== "all" && c.cat !== cat) return false;
       if (!q) return true;
       const nq = normAr(q.toLowerCase());
@@ -228,9 +241,12 @@ export function CartographieView() {
       );
       return hay.includes(nq);
     });
-  }, [data, cat, q]);
+  }, [data, cat, q, voie]);
 
-  const cats = useMemo(() => (data ? [...new Set(data.map((c) => c.cat))] : []), [data]);
+  const nbMus = useMemo(() => (data ?? []).filter((c) => c.voie === "musulman").length, [data]);
+  const nbUni = useMemo(() => (data ?? []).filter((c) => c.voie === "universel").length, [data]);
+
+  const cats = useMemo(() => [...new Set(filtered.map((c) => c.cat))], [filtered]);
 
   return (
     <div className="fade-up mx-auto max-w-6xl px-5 py-12 pb-20">
@@ -239,11 +255,13 @@ export function CartographieView() {
         <div>
           <p className="text-[#cfaeec] tracking-[0.26em] uppercase text-xs">Cartographie du Cœur — v3</p>
           <h1 className="font-titre text-2xl sm:text-3xl font-semibold mt-1">
-            Aiguillage &amp; 46 cartes d&apos;états intérieurs
+            Aiguillage &amp; 92 cartes d&apos;états intérieurs
           </h1>
         </div>
       </div>
-      <p dir="rtl" className="font-arabic text-xl text-[#cfaeec]/80 mt-2">خَرِيطَةُ القَلْب — أَيُّ تَشَكُّلٍ لِأَيِّ عِلَّةٍ؟</p>
+      {voie === "musulman" && (
+        <p dir="rtl" className="font-arabic text-xl text-[#cfaeec]/80 mt-2">خَرِيطَةُ القَلْب — أَيُّ تَشَكُّلٍ لِأَيِّ عِلَّةٍ؟</p>
+      )}
 
       {/* arbre */}
       <div className="mt-8">
@@ -258,16 +276,56 @@ export function CartographieView() {
           <Badge variant="outline" className="border-border text-muted-foreground">{filtered.length}</Badge>
         </div>
         <p className="text-xs text-muted-foreground mt-2 leading-relaxed max-w-3xl">
-          Chaque carte indique la porte d&apos;entrée (formation première), la combinaison éventuelle,
-          le garde-fou clinique et les versets associés (arabe, traduction, référence).
+          {voie === "musulman"
+            ? "Chaque carte indique la porte d'entrée (formation première), la combinaison éventuelle, le garde-fou clinique et les versets associés (arabe, traduction, référence)."
+            : "Chaque carte indique la porte d'entrée (protocole ou séance), la combinaison éventuelle, le garde-fou clinique et les citations associées (source, citation, référence)."}
         </p>
+
+        {/* toggle de voie — même pattern que la bibliothèque (livres / séances) */}
+        <div className="mt-4 flex items-center justify-between gap-3 flex-wrap">
+          <div
+            className="inline-flex rounded-full border border-border bg-card/60 p-1"
+            role="tablist"
+            aria-label="Choisir la voie des cartes"
+          >
+            <button
+              role="tab"
+              aria-selected={voie === "musulman"}
+              onClick={() => setVoie("musulman")}
+              className={cn(
+                "inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold transition-colors",
+                voie === "musulman" ? "bg-[#c9a227]/15 text-[#d9b356]" : "text-muted-foreground hover:text-foreground"
+              )}
+            >
+              <MoonStar className="h-3.5 w-3.5" aria-hidden /> Voie musulmane <span className="opacity-70">· {nbMus}</span>
+            </button>
+            <button
+              role="tab"
+              aria-selected={voie === "universel"}
+              onClick={() => setVoie("universel")}
+              className={cn(
+                "inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold transition-colors",
+                voie === "universel" ? "bg-[#d97e5e]/15 text-[#e8a184]" : "text-muted-foreground hover:text-foreground"
+              )}
+            >
+              <Sparkle className="h-3.5 w-3.5" aria-hidden /> Voie universelle <span className="opacity-70">· {nbUni}</span>
+            </button>
+          </div>
+          <p className="text-[11px] text-muted-foreground max-w-md leading-relaxed">
+            {voie === "musulman"
+              ? `${nbMus} cartes ancrées dans la tradition — portes de formation, combinaisons canoniques, versets d'ancrage. Chaque carte a sa jumelle séculière dans l'autre voie.`
+              : `${nbUni} cartes jumelles séculières — même mécanique thérapeutique (TCC, respiration, exposition, pleine conscience, habitude inverse), zéro prérequis religieux, citations stoïciennes et cliniques.`}
+          </p>
+        </div>
 
         <div className="mt-4 relative">
           <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" aria-hidden />
           <Input
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            placeholder="Chercher un état (titre, arabe avec ou sans diacritiques, versets…) — ex : colère, غضب, deuil"
+            placeholder={voie === "musulman"
+              ? "Chercher un état (titre, arabe avec ou sans diacritiques, versets…) — ex : colère, غضب, deuil"
+              : "Chercher un état (titre, mécanisme, citation…) — ex : colère, rumination, deuil"}
             className="pl-9 bg-card/60"
             aria-label="Rechercher un état intérieur"
           />

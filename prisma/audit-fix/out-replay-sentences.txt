@@ -1,0 +1,42 @@
+{"slug":"mc-abondance-mental-argent","i":7,"sentence":"Le replay reste disponible trente jours."}
+{"slug":"mc-anxiete-presence-apaisante","i":7,"sentence":"Le replay reste disponible trente jours : refaites la pratique guidée en autonomie dès la première semaine, c’est elle qui porte le protocole."}
+{"slug":"mc-burnout-rallumer-la-flamme","i":7,"sentence":"Pour le repli : la formation indiquée prend le relais pour installer durablement ; le replay reste disponible trente jours — revoyez la pratique guidée seule, autant de fois que nécessaire."}
+{"slug":"mc-burnout-recuperer-l-energie","i":7,"sentence":"Le replay reste disponible trente jours — refaites le body scan en autonomie dès cette semaine."}
+{"slug":"mc-burnout-travail-energie-baraka","i":7,"sentence":"Le replay reste disponible trente jours ; refaites la cartographie en semaine deux, elle aura changé de visage — c'est le meilleur indicateur de départ."}
+{"slug":"mc-colere-apaiser-le-feu","i":7,"sentence":"Le replay reste disponible trente jours pour refaire la pratique guidée en autonomie."}
+{"slug":"mc-colere-miroir-relationnel","i":7,"sentence":"Le replay reste disponible trente jours ; la pratique guidée de la scène se refait en autonomie dès la première semaine."}
+{"slug":"mc-couple-connexion-profonde","i":9,"sentence":"Le replay reste disponible trente jours."}
+{"slug":"mc-culpabilite-auto-compassion","i":7,"sentence":"Le replay reste disponible trente jours pour refaire la pratique guidée en autonomie."}
+{"slug":"mc-culpabilite-tawba-trois-actes","i":7,"sentence":"Le replay reste disponible trente jours ; refaites la lettre des trois colonnes sur un second dossier dès la semaine deux."}
+{"slug":"mc-decider-clarte-mentale","i":7,"sentence":"Le replay reste disponible trente jours."}
+{"slug":"mc-decisions-et-silence","i":7,"sentence":"Le replay reste disponible trente jours ; refaites la pratique guidée sur une seconde décision en semaine deux : le protocole devient fluide dès le deuxième passage."}
+{"slug":"mc-deuil-mer-de-l-ame","i":7,"sentence":"Le replay reste disponible trente jours ; la pratique se refait en autonomie dès la première semaine."}
+{"slug":"mc-deuil-traverser-la-perte","i":7,"sentence":"Le replay reste disponible trente jours pour refaire la pratique guidée en autonomie."}
+{"slug":"mc-dhikr-du-coeur-methode","i":9,"sentence":"replay reste disponible trente jours."}
+{"slug":"mc-dormir-en-paix-nuit-apaisee","i":7,"sentence":"Le replay et les bonus vous attendent."}
+{"slug":"mc-ecrans-presence-numerique","i":7,"sentence":"Le replay et les bonus vous attendent."}
+{"slug":"mc-ecrans-sans-esclavage","i":7,"sentence":"Le replay reste disponible trente jours : refaites l’audit dans trois semaines, les chiffres parleront mieux que les impressions."}
+{"slug":"mc-estime-de-soi-solide","i":7,"sentence":"Le replay reste disponible trente jours pour refaire la pratique guidée en autonomie."}
+{"slug":"mc-estime-miroir-interieur","i":7,"sentence":"Le replay reste disponible trente jours ; refaites la pratique guidée sur une seconde phrase dès la première semaine."}
+{"slug":"mc-habitudes-40-jours","i":9,"sentence":"Le replay reste disponible trente jours — refaites les deux ateliers en autonomie avant de lancer votre deuxième habitude au jour 40."}
+{"slug":"mc-habitudes-baraka-40-jours","i":9,"sentence":"La formation indiquée prolonge ce travail sur 24 épisodes ; le replay reste disponible trente jours."}
+{"slug":"mc-jeunes-focus-et-baraka","i":7,"sentence":"» Le replay et les bonus vous attendent, avec les timecodes de chaque bloc."}
+{"slug":"mc-khushu-priere-vivante","i":7,"sentence":"Le replay et ses timecodes vous attendent, les bonus sont dans votre espace."}
+{"slug":"mc-lacher-prise-art-d-accepter","i":7,"sentence":"Le replay reste disponible trente jours — rejouez la pratique guidée en autonomie dès cette semaine."}
+{"slug":"mc-leadership-du-coeur","i":9,"sentence":"Le replay reste disponible trente jours ; la grille d'équité et le template de shûrâ se réutilisent tels quels à chaque arbitrage du trimestre — et le plan continue, lui, chaque vendredi, trente minutes."}
+{"slug":"mc-meditation-construire-sa-pratique","i":9,"sentence":"Le replay reste disponible trente jours : rejouez les pratiques guidées en autonomie dès la première semaine."}
+{"slug":"mc-pardon-liberation-du-coeur","i":7,"sentence":"» Le replay et les bonus vous attendent."}
+{"slug":"mc-pardon-se-liberer","i":7,"sentence":"Le replay reste disponible trente jours : refaites la lettre en autonomie dès la première semaine, c’est elle qui porte le modèle."}
+{"slug":"mc-parent-serenite-education","i":7,"sentence":"Le replay reste disponible trente jours."}
+{"slug":"mc-parler-en-public-baraka","i":7,"sentence":"» Le replay et les bonus vous attendent, avec les timecodes de chaque bloc."}
+{"slug":"mc-qiyam-batir-ses-nuits","i":7,"sentence":"replay reste disponible trente jours — la pratique guidée s’y regarde seule, autant de fois que votre nuit le demande."}
+{"slug":"mc-ramadan-preparer-son-coeur","i":7,"sentence":"La formation indiquée prolonge ce travail sur 24 épisodes ; le replay reste disponible trente jours."}
+{"slug":"mc-reussir-sans-se-perdre","i":4,"sentence":"Si vous revoyez cette masterclass en replay, respectez la même coupure : le temps mort est ici un temps de travail."}
+{"slug":"mc-reussir-sans-se-perdre","i":9,"sentence":"Le replay reste disponible trente jours : refaites les deux pratiques guidées, c'est à ce passage que les critères deviennent des réflexes."}
+{"slug":"mc-rituel-matin-soir-ancrage","i":7,"sentence":"Le replay reste disponible trente jours — refaites la pratique guidée du matin en autonomie dès cette semaine."}
+{"slug":"mc-rizq-provision-et-confiance","i":4,"sentence":"Et si vous revoyez cette séance en replay, tenez la même règle : la gratitude se pratique à heure fixe, comme le rituel du matin."}
+{"slug":"mc-rizq-provision-et-confiance","i":7,"sentence":"replay reste disponible trente jours ; refaites l'audit complet au jour vingt et un — la colonne non monétaire aura grossi, c'est le signe que le compteur fonctionne enfin."}
+{"slug":"mc-tawakkul-au-travail","i":7,"sentence":"Le replay reste disponible trente jours : refaites la pratique guidée du bloc quatre sur un second dossier en semaine deux — c'est à ce deuxième passage que les colonnes deviennent un réflexe et que la bascule s'accélère."}
+{"slug":"mc-tawakkul-lacher-prise","i":7,"sentence":"La formation indiquée prolonge ce travail sur 24 épisodes ; le replay reste disponible trente jours."}
+{"slug":"mc-tristesse-aube-apres-nuit","i":7,"sentence":"Le replay reste disponible trente jours ; refaites la pratique guidée au matin, dès la première semaine."}
+{"slug":"mc-tristesse-retrouver-la-lumiere","i":7,"sentence":"Le replay reste disponible trente jours pour refaire la pratique guidée en autonomie."}

@@ -10,6 +10,15 @@ interface MCSegment {
   content: string;
 }
 
+/** JSON.parse protégé — un JSON invalide en base ne casse pas la route entière. */
+function safeJson<T>(raw: string, fallback: T): T {
+  try {
+    return JSON.parse(raw) as T;
+  } catch {
+    return fallback;
+  }
+}
+
 /** GET /api/masterclasses/[slug] — full detail with segments + upsell formation name */
 export async function GET(
   _req: NextRequest,
@@ -42,10 +51,10 @@ export async function GET(
       priceGroupe: m.priceGroupe,
       method: m.method,
       promise: m.promise,
-      outcomes: JSON.parse(m.outcomes) as string[],
+      outcomes: safeJson<string[]>(m.outcomes, []),
       forWho: m.forWho,
-      segments: JSON.parse(m.segments) as MCSegment[],
-      bonus: JSON.parse(m.bonus) as string[],
+      segments: safeJson<MCSegment[]>(m.segments, []),
+      bonus: safeJson<string[]>(m.bonus, []),
       upsellFormation: m.upsellFormation,
       upsellNote: m.upsellNote,
       upsellFormationName: formation?.name ?? null,

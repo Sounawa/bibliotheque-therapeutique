@@ -1,0 +1,899 @@
+
+### mc-abondance-mental-argent (universel, 2h, 8 segs)
+  QR anywhere: false | last title: « Plan 21 jours, questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 0
+    00:00 — 00:15  Ouverture — la phrase du compte en banque
+    00:15 — 00:30  La psychologie de la rareté : la boucle du manque
+    00:30 — 00:45  Compter toute votre provision : l’audit élargi
+    00:45 — 01:00  Scripts mentaux : réécrire les phrases qui appauvrissent
+    01:00 — 01:15  Pratique guidée — réécriture et ancrage
+    01:15 — 01:30  Le plan financier apaisé : trois seuils écrits
+    01:30 — 01:45  Sortir de la comparaison : protéger son attention
+    01:45 — 02:00  Plan 21 jours, questions et clôture
+  BONUS (4):
+    - PDF « Audit d’abondance » : la grille d’inventaire en deux colonnes — monétaire et non monétaire
+    - Fiches « Scripts mentaux » : les réécritures types avec exemples remplis
+    - Template « Plan financier apaisé » : les trois seuils calibrés en une page
+    - Replay accessible pendant 30 jours
+
+### mc-anxiete-apaisee-respirer-nommer (universel, 2h, 8 segs)
+  QR anywhere: false | last title: « Q&R — questions fréquentes et limites » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — se poser sans écran» 01:25 — 01:35
+    00:00 — 00:10  Ouverture — ce que l'anxiété est (et n'est pas)
+    00:10 — 00:30  Respirer : le corps tient une poignée
+    00:30 — 00:50  Nommer : le journal de nomination
+    00:50 — 01:10  La routine anti-rumination : retirer les fenêtres
+    01:10 — 01:25  Pratique guidée — une séance complète
+    01:25 — 01:35  Pause — se poser sans écran
+    01:35 — 01:50  Le plan 21 jours : trois semaines, trois réglages
+    01:50 — 02:00  Q&R — questions fréquentes et limites
+  BONUS (4):
+    - PDF — Le protocole en une page : respiration 4-6, journal de nomination, réglages anti-rumination
+    - Le carnet de nomination : modèle de trois lignes prêt à imprimer pour trente soirées
+    - Checklist du plan 21 jours : trois semaines, une case par jour, le jalon du jour 21
+    - Deux audios guidés (respiration 5 minutes, séance complète 15 minutes) + replay disponible 30 jours
+
+### mc-anxiete-presence-apaisante (musulman, 2h, 8 segs)
+  QR anywhere: true | last title: « Questions-réponses et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — dix minutes sans écran, sans effort» 01:25 — 01:35
+    00:00 — 00:15  Ouverture — votre anxiété a une logique
+    00:15 — 00:35  Anatomie de l’anxiété : le futur qui envahit
+    00:35 — 00:55  Le verset 13:28 : le mécanisme de l’apaisement
+    00:55 — 01:10  Pratique guidée : l’ancrage de la présence
+    01:10 — 01:25  Obstacles : quand le dhikr ne suffit pas (encore)
+    01:25 — 01:35  Pause — dix minutes sans écran, sans effort
+    01:35 — 01:50  Votre plan 21 jours — installer la présence
+    01:50 — 02:00  Questions-réponses et clôture
+  BONUS (4):
+    - Le PDF feuille de route 21 jours : les trois temps quotidiens, les versets traduits et le tableau de suivi.
+    - L’audio guidé de l’ancrage de la présence (15 minutes), à utiliser le matin ou au moment des montées d’angoisse.
+    - La checklist hebdomadaire pour mesurer fréquence, intensité et récupération, sans vous transformer en cas clinique.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-burnout-rallumer-la-flamme (musulman, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — dix minutes sans écran» 01:10 — 01:20
+    00:00 — 00:12  Ouverture — ce que le burn-out est, et n’est pas
+    00:12 — 00:32  Le cadre du verset — Allah limite la charge
+    00:32 — 00:50  Les trois fuites — et où la vie bonne se cache
+    00:50 — 01:10  Pratique guidée — le rallumage (18 minutes)
+    01:10 — 01:20  Pause — dix minutes sans écran
+    01:20 — 01:35  Garde-fous — le médecin d’abord, la méthode ensuite
+    01:35 — 01:50  Plan 21 jours — rallumer sans rebrûler
+    01:50 — 02:00  Questions et clôture
+  BONUS (4):
+    - PDF du protocole J en version pas-à-pas (4 pages)
+    - Audio guidé du rallumage, 18 minutes, à réutiliser tel quel
+    - Tableau de suivi 21 jours (PDF imprimable)
+    - Replay disponible 30 jours
+
+### mc-burnout-recuperer-l-energie (universel, 2h, 8 segs)
+  QR anywhere: true | last title: « Questions-réponses et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — dix minutes de vrai repos» 00:52 — 01:02
+    00:00 — 00:12  Ouverture — la cuve est vide, pas le moteur
+    00:12 — 00:32  Anatomie de l’épuisement : trois fuites d’énergie
+    00:32 — 00:52  Pratique guidée : le body scan de récupération
+    00:52 — 01:02  Pause — dix minutes de vrai repos
+    01:02 — 01:22  Hygiène énergétique : le design d’environnement
+    01:22 — 01:42  Réinsertion progressive : la règle des petits pas
+    01:42 — 01:52  Votre plan de 21 jours de récupération
+    01:52 — 02:00  Questions-réponses et clôture
+  BONUS (4):
+    - La grille des trois jauges (corps, cœur, sens) à re-noter chaque semaine.
+    - L’audio du body scan de récupération, vingt minutes, pour pratiquer en autonomie.
+    - La fiche hygiène énergétique : douze leviers classés du plus facile au plus exigeant.
+    - Le plan de réinsertion progressive imprimable : paliers, seuils, cases à cocher.
+
+### mc-burnout-travail-energie-baraka (musulman, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — une restauration en direct» 01:10 — 01:20
+    00:00 — 00:10  Ouverture — la dette silencieuse
+    00:10 — 00:30  Les quatre signaux avant l'effondrement
+    00:30 — 00:50  Le Protocole J — recharger sans fuir
+    00:50 — 01:10  Pratique guidée — cartographie de l'énergie
+    01:10 — 01:20  Pause — une restauration en direct
+    01:20 — 01:35  La baraka dans le temps
+    01:35 — 01:50  Plan 21 jours — durer, avec son garde-fou
+    01:50 — 02:00  Questions et clôture
+  BONUS (4):
+    - PDF « Cartographie d'énergie » : la grille d'audit utilisée en séance
+    - Template « Deux restaurations par jour », avec des formats courts prêts à l'emploi
+    - Checklist des signaux d'usure et du garde-fou médical — quand consulter, quoi respecter
+    - Replay accessible pendant 30 jours
+
+### mc-colere-apaiser-le-feu (universel, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — descente du feu» 01:25 — 01:35
+    00:00 — 00:15  Ouverture — anatomie d’une montée
+    00:15 — 00:35  La fenêtre de réponse : avant le point de non-retour
+    00:35 — 00:55  Défusion : vous avez la colère, elle ne vous a pas
+    00:55 — 01:15  Pratique guidée : traverser la montée
+    01:15 — 01:25  Intégration — ce que la colère dit de vous
+    01:25 — 01:35  Pause — descente du feu
+    01:35 — 01:50  Votre plan 21 jours — désamorcer avant d’exploser
+    01:50 — 02:00  Questions et clôture
+  BONUS (4):
+    - Le PDF « Protocole en 4 étapes » : signaux précurseurs, respiration, défusion, demande en quatre temps.
+    - L’audio guidé « Traverser la montée » (20 minutes), à réécouter avant les conversations difficiles.
+    - Le carnet de détection 21 jours, prêt à imprimer ou à recopier.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-colere-miroir-relationnel (musulman, 2h, 8 segs)
+  QR anywhere: true | last title: « Questions-réponses et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — marcher, boire, se laver les mains» 01:25 — 01:35
+    00:00 — 00:15  Ouverture — la colère n’est pas votre ennemie
+    00:15 — 00:30  La montée : physiologie et miroir relationnel
+    00:30 — 00:55  Retenir, pardonner : les deux gestes du verset
+    00:55 — 01:10  Pratique guidée : ralentir une scène réelle
+    01:10 — 01:25  Le protocole au quotidien : trois temps de travail
+    01:25 — 01:35  Pause — marcher, boire, se laver les mains
+    01:35 — 01:50  Votre plan 21 jours — le journal du miroir
+    01:50 — 02:00  Questions-réponses et clôture
+  BONUS (4):
+    - Le PDF feuille de route 21 jours : cartographie des déclencheurs, journal du miroir en cinq lignes, règles de prévention.
+    - L’audio guidé de la scène au ralenti (15 minutes), à refaire sur une nouvelle situation dès la première semaine.
+    - La checklist hebdomadaire : signaux d’alerte, montées traversées, réparations engagées.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-confiance-assertivite-travail (universel, 2h, 7 segs)
+  QR anywhere: false | last title: « Votre plan de confiance en 30 jours » | lastIsQR/Clôture: false
+  pause segs: 0
+    00:00 — 00:16  Passif, agressif, assertif : trois postures
+    00:16 — 00:34  Vos droits assertifs et vos croyances limitantes
+    00:34 — 00:52  La technique DESC, pas à pas
+    00:52 — 01:12  Pratique : votre premier DESC complet
+    01:12 — 01:30  L'exposition sociale graduée
+    01:30 — 01:46  Ancrage de posture et art de dire non
+    01:46 — 02:00  Votre plan de confiance en 30 jours
+  BONUS (4):
+    - 12 scripts DESC prêts à l'emploi : demande d'augmentation, refus de mission, recadrage, relance
+    - L'échelle d'exposition sociale graduée en 7 situations, à personnaliser
+    - La fiche d'ancrage de posture de 3 minutes, à dérouler avant chaque échange sensible
+    - Le modèle d'email d'après-échange pour consolider l'accord obtenu
+
+### mc-couple-connexion-profonde (universel, 3h, 10 segs)
+  QR anywhere: false | last title: « Plan 21 jours, questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 3 -> «Pause — dix minutes côte à côte» 01:00 — 01:10 ; «Désaccords : la pause avant la cinquième minute» 01:10 — 01:30 ; «Pause — laisser déposer» 01:55 — 02:05
+    00:00 — 00:15  Ouverture — la connexion se répare, elle ne s’invente
+    00:15 — 00:35  Le dialogue réparateur : quatre temps, un sujet
+    00:35 — 01:00  Atelier 1 — écrire votre dialogue réparateur
+    01:00 — 01:10  Pause — dix minutes côte à côte
+    01:10 — 01:30  Désaccords : la pause avant la cinquième minute
+    01:30 — 01:55  Atelier 2 — vos rituels de connexion
+    01:55 — 02:05  Pause — laisser déposer
+    02:05 — 02:25  Protéger le couple face au regard extérieur
+    02:25 — 02:45  Le pacte de connexion : cinq engagements
+    02:45 — 03:00  Plan 21 jours, questions et clôture
+  BONUS (4):
+    - PDF « Le dialogue réparateur » : les quatre temps avec exemples remplis
+    - Cartes « Rituels de connexion » : dix micro-rituels de 5 à 15 minutes à choisir
+    - Modèle « Pacte de connexion » : la feuille à remplir à deux, avec règles de relecture
+    - Replay accessible pendant 30 jours
+
+### mc-couple-et-baraka (musulman, 3h, 10 segs)
+  QR anywhere: false | last title: « Plan 21 jours, questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 2 -> «Pause — ce qui circule quand on se tait» 01:10 — 01:20 ; «Pause — reprendre son souffle à deux» 02:30 — 02:40
+    00:00 — 00:10  Ouverture — le foyer, premier lieu d'adoration
+    00:10 — 00:30  Parler juste : la langue du foyer
+    00:30 — 00:50  Pardonner vite : le désaccord sans dégât
+    00:50 — 01:10  Pratique guidée — les scripts du désaccord
+    01:10 — 01:20  Pause — ce qui circule quand on se tait
+    01:20 — 01:45  Bâtir ensemble : rituels courts et réunion du couple
+    01:45 — 02:05  Protéger le couple : face au beau-frère qui juge
+    02:05 — 02:30  Pratique guidée — le pacte du foyer
+    02:30 — 02:40  Pause — reprendre son souffle à deux
+    02:40 — 03:00  Plan 21 jours, questions et clôture
+  BONUS (4):
+    - PDF — Le protocole du foyer : les trois gestes (parler juste, pardonner vite, bâtir ensemble) en une page
+    - Scripts imprimables : mots de pause, phrases de retour, formules de frontière face à l'entourage
+    - Modèle du pacte du foyer : feuille à remplir à deux avec les règles de relecture à 21 jours
+    - Guide de la réunion hebdomadaire de quinze minutes + replay disponible 30 jours
+
+### mc-culpabilite-auto-compassion (universel, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — la bienveillance en mouvement» 01:25 — 01:35
+    00:00 — 00:15  Ouverture — la voix qui vous juge
+    00:15 — 00:35  Deux culpabilités : l’alarme et l’écrasement
+    00:35 — 00:55  L’auto-compassion : trois gestes entraînés
+    00:55 — 01:15  Pratique guidée : du juge à l’allié
+    01:15 — 01:25  Intégration — la lettre non envoyée
+    01:25 — 01:35  Pause — la bienveillance en mouvement
+    01:35 — 01:50  Votre plan 21 jours — changer la voix intérieure
+    01:50 — 02:00  Questions et clôture
+  BONUS (4):
+    - Le PDF « Test de tri et formule de l’allié » : les trois questions, la séquence complète.
+    - Le modèle de lettre non envoyée, avec les cinq rubriques et la consigne de clôture.
+    - L’audio guidé « Du juge à l’allié » (20 minutes), pour refaire la séance en autonomie.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-culpabilite-tawba-trois-actes (musulman, 2h, 8 segs)
+  QR anywhere: true | last title: « Questions-réponses et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — déposer la plume» 01:25 — 01:35
+    00:00 — 00:15  Ouverture — remords ou rumination ?
+    00:15 — 00:30  Le triple tri : remords, rumination, honte
+    00:30 — 00:50  39:53 : la tawba en trois actes
+    00:50 — 01:10  Pratique guidée : la lettre des trois colonnes
+    01:10 — 01:25  Le poids du passé : droits d’Allah, droits des gens
+    01:25 — 01:35  Pause — déposer la plume
+    01:35 — 01:50  Votre plan 21 jours — agir au lieu de ruminer
+    01:50 — 02:00  Questions-réponses et clôture
+  BONUS (4):
+    - Le PDF feuille de route 21 jours : les trois actes de la tawba, la lettre en trois colonnes et la règle de l’heure de souci.
+    - L’audio guidé de la lettre des trois colonnes (20 minutes), à refaire sur un second dossier dès la semaine deux.
+    - La checklist hebdomadaire : actes de tawba, réparations engagées, ruminations renvoyées à l’heure fixe.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-decider-clarte-mentale (universel, 2h, 8 segs)
+  QR anywhere: false | last title: « Plan 21 jours, questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 0
+    00:00 — 00:15  Ouverture — la décision qui attend depuis des semaines
+    00:15 — 00:30  La fatigue décisionnelle : le cerveau en surcharge
+    00:30 — 00:45  Rumination ou réflexion : le test des trois critères
+    00:45 — 01:00  La matrice de décision : peser sans se noyer
+    01:00 — 01:15  Atelier — votre matrice sur un cas réel
+    01:15 — 01:30  Intuition structurée : écouter sans obéir aveuglément
+    01:30 — 01:45  Décider, écrire, fermer : la fiche et la clause
+    01:45 — 02:00  Plan 21 jours, questions et clôture
+  BONUS (4):
+    - PDF « Matrice de décision » : le gabarit pondéré avec un exemple rempli
+    - Checklist « Fatigue décisionnelle » : les dix choix à automatiser, regrouper ou déléguer
+    - Template « Fiche de décision » : critères, date, clause de révision
+    - Replay accessible pendant 30 jours
+
+### mc-decisions-et-silence (musulman, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — laisser déposer» 01:10 — 01:20
+    00:00 — 00:10  Ouverture — ce que vous savez déjà
+    00:10 — 00:30  Pourquoi vos décisions traînent
+    00:30 — 00:50  L'istikhāra vécue : méthode et erreurs
+    00:50 — 01:10  Pratique guidée — l'istikhāra sur un cas réel
+    01:10 — 01:20  Pause — laisser déposer
+    01:20 — 01:35  Décider, écrire, déposer
+    01:35 — 01:50  Plan 21 jours — la bibliothèque de décisions
+    01:50 — 02:00  Questions et clôture
+  BONUS (4):
+    - PDF « Protocole de silence » : le déroulé de dix minutes, pas à pas
+    - Template « Fiche de décision » : question, critères, date, clause de révision
+    - Checklist istikhāra : les trois erreurs fréquentes et leur correction
+    - Replay accessible pendant 30 jours
+
+### mc-deuil-mer-de-l-ame (musulman, 2h, 8 segs)
+  QR anywhere: true | last title: « Questions-réponses et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — respirer au bord de la mer» 01:25 — 01:35
+    00:00 — 00:10  Ouverture — le chagrin n’est pas une panne de foi
+    00:10 — 00:30  Ce que le deuil fait au cœur et au corps
+    00:30 — 00:50  Yaʿqūb : dire le chagrin au bon destinataire
+    00:50 — 01:10  Pratique guidée : la munājāt du chagrin
+    01:10 — 01:25  Traverser : rituels, vagues et souvenirs
+    01:25 — 01:35  Pause — respirer au bord de la mer
+    01:35 — 01:50  Votre plan 21 jours — traverser par étapes
+    01:50 — 02:00  Questions-réponses et clôture
+  BONUS (4):
+    - Le PDF feuille de route 21 jours : le journal des vagues, la munājāt du chagrin pas à pas et les trois rituels de souvenir.
+    - L’audio guidé de la munājāt du chagrin (15-20 minutes), à refaire au moment calme de la journée.
+    - La checklist hebdomadaire avec le calendrier des dates à vagues et le tableau des rituels tenus.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-deuil-traverser-la-perte (universel, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 2 -> «Le modèle dual : vagues et pauses» 00:15 — 00:35 ; «Pause — respirer au bord» 01:25 — 01:35
+    00:00 — 00:15  Ouverture — votre deuil, vos vagues
+    00:15 — 00:35  Le modèle dual : vagues et pauses
+    00:35 — 00:55  Ritualiser : donner un contenant à la douleur
+    00:55 — 01:15  Pratique guidée : accueillir la vague
+    01:15 — 01:25  Intégration — continuer le lien
+    01:25 — 01:35  Pause — respirer au bord
+    01:35 — 01:50  Votre plan 21 jours — oscillation et jalons
+    01:50 — 02:00  Questions et clôture
+  BONUS (4):
+    - Le PDF « Rituel de contenant » : durée, lieu, geste, fin — plus les variantes courtes.
+    - L’audio guidé « Accueillir la vague » (20 minutes), pour refaire le rituel en autonomie.
+    - Le carnet d’oscillation 21 jours : orientation du jour, ce qui a aidé, jalons des dates sensibles.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-dhikr-du-coeur-methode (musulman, 3h, 10 segs)
+  QR anywhere: false | last title: « Questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 2 -> «Pause — dix minutes de béance» 01:12 — 01:22 ; «Pause — revenir au corps avant la fin» 02:12 — 02:22
+    00:00 — 00:12  Ouverture — tout s’anéantit, tout demeure
+    00:12 — 00:32  La méthode — les trois corps du dhikr
+    00:32 — 00:52  Les trois erreurs qui vident le dhikr
+    00:52 — 01:12  Pratique guidée — l’assise centrale (20 minutes)
+    01:12 — 01:22  Pause — dix minutes de béance
+    01:22 — 01:47  Les corridors — le dhikr dans la journée
+    01:47 — 02:12  Pratique guidée — la séance complète (25 minutes)
+    02:12 — 02:22  Pause — revenir au corps avant la fin
+    02:22 — 02:45  Installer — le plan 40 jours du dhikr
+    02:45 — 03:00  Questions et clôture
+  BONUS (4):
+    - PDF de la méthode en pas-à-pas (assise, séance complète, corridors)
+    - Audio guidé de la séance complète, 25 minutes
+    - Tableau de suivi 40 jours (PDF imprimable)
+    - Replay disponible 30 jours
+
+### mc-dormir-en-paix-nuit-apaisee (musulman, 2h, 8 segs)
+  QR anywhere: false | last title: « Clôture — confier, c’est déjà dormir » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — écouter le corps» 01:05 — 01:15
+    00:00 — 00:15  Accueil — vos nuits ont une histoire
+    00:15 — 00:30  Enseignement — la nuit comme don
+    00:30 — 00:50  Pratique guidée — le dhikr lent, allongé (20 min)
+    00:50 — 01:05  Intégration — hygiène et rituel du coucher
+    01:05 — 01:15  Pause — écouter le corps
+    01:15 — 01:35  Munajat du soir et réveils nocturnes
+    01:35 — 01:50  Le plan 21 jours — la nuit, pas à pas
+    01:50 — 02:00  Clôture — confier, c’est déjà dormir
+  BONUS (4):
+    - Le PDF feuille de route 21 jours : le rituel du coucher en trois étapes et le relevé du matin.
+    - L’audio guidé du dhikr lent (20 minutes), à lancer au lit pour les premières semaines.
+    - La fiche « réveils nocturnes » : le protocole des trois minutes, à poser sur la table de nuit.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-ecrans-presence-numerique (musulman, 2h, 8 segs)
+  QR anywhere: false | last title: « Clôture — consacrer ce qui est repris » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — dix minutes sans téléphone» 01:05 — 01:15
+    00:00 — 00:15  Accueil — l’attention en miettes
+    00:15 — 00:30  Le verset central — ce qui distrait du rappel
+    00:30 — 00:50  Pratique guidée — Protocole L, l’assise centrale
+    00:50 — 01:05  Intégration — les rites de seuil numérique
+    01:05 — 01:15  Pause — dix minutes sans téléphone
+    01:15 — 01:35  L’heure du dhikr protégée et la munajat du soir
+    01:35 — 01:50  Le plan 21 jours — attention rendue
+    01:50 — 02:00  Clôture — consacrer ce qui est repris
+  BONUS (4):
+    - Le PDF feuille de route 21 jours : rites de seuil, plage d’écran assignée et heure de dhikr protégée.
+    - L’audio guidé de l’assise centrale (20 minutes), à utiliser à la place de la première session du matin.
+    - La fiche « décompte d’attention » : le protocole d’une semaine de mesure, sans application supplémentaire.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-ecrans-sans-esclavage (universel, 2h, 8 segs)
+  QR anywhere: true | last title: « Questions-réponses et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — dix minutes sans écran, sans effort» 01:25 — 01:35
+    00:00 — 00:15  Ouverture — qui pilote votre attention ?
+    00:15 — 00:35  La mécanique de la capture : trois leviers
+    00:35 — 00:55  Votre audit d’attention : les trois mesures
+    00:55 — 01:10  Design d’environnement : la friction à votre service
+    01:10 — 01:25  Pratique guidée : votre détox graduée de 7 jours
+    01:25 — 01:35  Pause — dix minutes sans écran, sans effort
+    01:35 — 01:50  Zones sans écran et plan de 21 jours
+    01:50 — 02:00  Questions-réponses et clôture
+  BONUS (4):
+    - Le PDF audit d’attention : les trois mesures à relever, la grille de lecture et le choix de la fenêtre d’attaque.
+    - La checklist de design d’environnement : les réglages de friction classés du plus rentable au plus fin.
+    - Le plan détox graduée 7 jours imprimable, avec les substitutions proposées et la règle de rechute.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-elever-un-enfant-serein (musulman, 2h, 8 segs)
+  QR anywhere: false | last title: « Q&R — limites et signaux d'alerte » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — s'arrêter pour laisser installer» 01:25 — 01:35
+    00:00 — 00:10  Ouverture — le parent comme premier régulateur
+    00:10 — 00:30  La co-régulation : votre système nerveux pilote le sien
+    00:30 — 00:50  La matinée chaotique : l'amorçage avant la demande
+    00:50 — 01:10  Conflit sans cri : le protocole des trois temps
+    01:10 — 01:25  Pratique guidée — vos scripts de phrases
+    01:25 — 01:35  Pause — s'arrêter pour laisser installer
+    01:35 — 01:50  Le plan 21 jours : les dix minutes du soir
+    01:50 — 02:00  Q&R — limites et signaux d'alerte
+  BONUS (4):
+    - PDF — Le thermostat du foyer : la carte de co-régulation, les quatre canaux et vos signaux d'alerte personnels
+    - Scripts de phrases imprimables : 18 phrases courtes pour matinée, refus d'écran, disputes et transitions
+    - Checklist du plan 21 jours : trois semaines, une case par jour, la règle du jour manqué
+    - Fiche des dix minutes du soir à afficher + replay disponible 30 jours
+
+### mc-energie-pro-prevenir-burnout (universel, 2h, 7 segs)
+  QR anywhere: false | last title: « Votre plan de prévention personnel » | lastIsQR/Clôture: false
+  pause segs: 0
+    00:00 — 00:16  L'énergie, un capital à piloter
+    00:16 — 00:34  Travailler par cycles : les ultradiens
+    00:34 — 00:54  Pratique : votre audit d'énergie
+    00:54 — 01:12  Récupération micro : la science du vrai repos
+    01:12 — 01:30  Frontières numériques : reprendre la main
+    01:30 — 01:46  Soirées qui réparent : décompression et sommeil
+    01:46 — 02:00  Votre plan de prévention personnel
+  BONUS (4):
+    - Le questionnaire d'auto-évaluation de l'énergie sur 4 dimensions, avec grille d'interprétation
+    - La cartographie hebdomadaire des cycles ultradiens, à remplir pendant 7 jours
+    - Le menu de récupération micro : 12 protocoles de 2 à 10 minutes, prêts à dérouler
+    - Le plan de frontières numériques, avec modèle de message d'attente à publier
+
+### mc-estime-de-soi-solide (universel, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — se porter témoin» 01:25 — 01:35
+    00:00 — 00:15  Ouverture — la sentence intérieure
+    00:15 — 00:35  Estime conditionnelle, estime fondée
+    00:35 — 00:55  Restructurer : du verdict aux preuves
+    00:55 — 01:15  Pratique guidée : la ligne de vie
+    01:15 — 01:25  Intégration — agir avant de se sentir prêt
+    01:25 — 01:35  Pause — se porter témoin
+    01:35 — 01:50  Votre plan 21 jours — la preuve par les actes
+    01:50 — 02:00  Questions et clôture
+  BONUS (4):
+    - Le PDF « Restructuration en 3 étapes » avec un exemple complété de bout en bout.
+    - Le modèle « Ligne de vie » : rubriques de preuves datées et de valeurs incarnées.
+    - L’audio guidé « La ligne de vie » (20 minutes), pour refaire la séance en autonomie.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-estime-miroir-interieur (musulman, 2h, 8 segs)
+  QR anywhere: true | last title: « Questions-réponses et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — une marche sans téléphone» 01:25 — 01:35
+    00:00 — 00:15  Ouverture — qui vous dit ce que vous valez ?
+    00:15 — 00:40  Les trois miroirs cassés du regard sur soi
+    00:40 — 00:55  Le miroir divin : quatre déclarations à l’épreuve
+    00:55 — 01:10  Pratique guidée : méditer ce que Dieu dit de vous
+    01:10 — 01:25  La voix critique : la reconnaître, lui répondre
+    01:25 — 01:35  Pause — une marche sans téléphone
+    01:35 — 01:50  Votre plan 21 jours — le journal des preuves
+    01:50 — 02:00  Questions-réponses et clôture
+  BONUS (4):
+    - Le PDF feuille de route 21 jours : les quatre déclarations traduites, le journal des preuves et le protocole de recadrage.
+    - L’audio guidé de la méditation du miroir intérieur (15 minutes), à refaire sur une nouvelle phrase dès la semaine une.
+    - La checklist hebdomadaire : déclarations tenues, faits datés, actions bonnes, comparaisons attrapées.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-etudiants-focus-et-sens (universel, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et envoi » | lastIsQR/Clôture: false
+  pause segs: 1 -> «Pause — le relevé de vos écrans» 01:22 — 01:32
+    00:00 — 00:12  Ouverture — l’attention est devenue un luxe
+    00:12 — 00:32  Le bloc profond : cinquante minutes inattaquables
+    00:32 — 00:50  L’anxiété de performance : nommer et respirer
+    00:50 — 01:05  Le sens de l’effort : au-delà de la note
+    01:05 — 01:22  Pratique guidée — le bloc 50 minutes en démo
+    01:22 — 01:32  Pause — le relevé de vos écrans
+    01:32 — 01:47  Plan 21 jours — un bloc par jour
+    01:47 — 02:00  Questions et envoi
+  BONUS (4):
+    - La fiche bloc profond : préparation, trois règles, note de fin — une page (PDF).
+    - Le protocole d’épreuve : nomination écrite, respiration, critère en votre pouvoir.
+    - Le plan de 21 jours avec journal d’effort hebdomadaire, prêt à imprimer.
+    - Le replay intégral avec la pratique guidée et les réponses indexées.
+
+### mc-habitudes-40-jours (universel, 3h, 10 segs)
+  QR anywhere: false | last title: « Votre plan 40 jours — questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 2 -> «Pause — dix minutes hors écran» 00:55 — 01:05 ; «Pause — dix minutes» 01:45 — 01:55
+    00:00 — 00:15  Ouverture — la motivation mentit, les systèmes tiennent
+    00:15 — 00:35  La boucle d’habitude : signal, routine, récompense
+    00:35 — 00:55  Atelier guidé 1 : décoder votre boucle
+    00:55 — 01:05  Pause — dix minutes hors écran
+    01:05 — 01:25  Empilement et design d’environnement
+    01:25 — 01:45  Atelier guidé 2 : empiler et aménager
+    01:45 — 01:55  Pause — dix minutes
+    01:55 — 02:20  Les jalons : 10, 21 et 40 jours
+    02:20 — 02:40  Dépannage : jours manqués et rechutes
+    02:40 — 03:00  Votre plan 40 jours — questions et clôture
+  BONUS (4):
+    - Le décodeur de boucle : la grille signal-routine-récompense à remplir en dix minutes.
+    - Le tableau des 40 jours imprimable, avec les trois jalons matérialisés.
+    - La bibliothèque de signaux et d’empilements : cinquante couples prêts à l’emploi.
+    - Le replay intégral des deux ateliers guidés, accessible trente jours.
+
+### mc-habitudes-baraka-40-jours (musulman, 3h, 10 segs)
+  QR anywhere: false | last title: « Questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 2 -> «Pause — dix minutes au calme» 01:12 — 01:22 ; «Pause — ranger la feuille, respirer» 02:10 — 02:20
+    00:00 — 00:12  Ouverture — pourquoi quarante jours
+    00:12 — 00:32  Le triptyque — tawba, istighfār, shukr
+    00:32 — 00:52  La baraka — ce qui est entretenu croît
+    00:52 — 01:12  Atelier — votre feuille de départ (20 minutes)
+    01:12 — 01:22  Pause — dix minutes au calme
+    01:22 — 01:45  Istighfār au quotidien — les creux de la journée
+    01:45 — 02:10  Atelier — la séance du shukr (25 minutes)
+    02:10 — 02:20  Pause — ranger la feuille, respirer
+    02:20 — 02:45  Le plan 40 jours — les quatre semaines
+    02:45 — 03:00  Questions et clôture
+  BONUS (4):
+    - PDF du système complet (triptyque, feuille de départ, tableau 40 jours)
+    - Audio guidé de la séance du shukr, 25 minutes
+    - Checklist des creux d’istighfār (PDF imprimable)
+    - Replay disponible 30 jours
+
+### mc-jeunes-focus-et-baraka (musulman, 2h, 8 segs)
+  QR anywhere: false | last title: « Clôture — votre effort est vu » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — votre session test de dix minutes» 01:05 — 01:15
+    00:00 — 00:15  Accueil — où part votre attention
+    00:15 — 00:30  Enseignement — l’effort a un sens
+    00:30 — 00:50  Pratique guidée — dhikr du cœur, version courte
+    00:50 — 01:05  Intégration — la session d’étude rythmée
+    01:05 — 01:15  Pause — votre session test de dix minutes
+    01:15 — 01:35  Le carnet de grâces et la semaine type
+    01:35 — 01:50  Le plan 21 jours — une semaine tenue
+    01:50 — 02:00  Clôture — votre effort est vu
+  BONUS (4):
+    - Le PDF feuille de route 21 jours : la semaine type de l’étudiant, sessions rythmées et carnet de grâces.
+    - La fiche « session d’étude rythmée » : le minuteur, les règles du téléphone et le rituel d’entrée en examen.
+    - Le carnet de grâces imprimable en 21 pages de trois lignes, adapté au rythme étudiant.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-khushu-priere-vivante (musulman, 2h, 8 segs)
+  QR anywhere: false | last title: « Clôture — ce que vous emportez ce soir » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — le seuil en expérience» 01:05 — 01:15
+    00:00 — 00:15  Accueil — quand la salāt devient une routine
+    00:15 — 00:30  Le verset central — le cœur cherche son apaisement
+    00:30 — 00:50  Pratique guidée — Protocole P, le dhikr du cœur
+    00:50 — 01:05  Intégration — du dhikr à la salāt
+    01:05 — 01:15  Pause — le seuil en expérience
+    01:15 — 01:35  Protocole O — la béance courte avant chaque prière
+    01:35 — 01:50  Le plan 21 jours — deux prières, un relevé
+    01:50 — 02:00  Clôture — ce que vous emportez ce soir
+  BONUS (4):
+    - Le PDF feuille de route 21 jours : le seuil avant la salāt, les deux prières travaillées et le relevé du soir.
+    - L’audio guidé du dhikr du cœur débutant (15 minutes), à utiliser avant les prières de la semaine.
+    - La fiche « la béance courte » : version trois minutes et version seuil, imprimable pour l’entrée.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-lacher-prise-art-d-accepter (universel, 2h, 8 segs)
+  QR anywhere: false | last title: « Plan 21 jours et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — dix minutes sans effort» 00:52 — 01:02
+    00:00 — 00:12  Ouverture — lâcher-prise n’est pas abandonner
+    00:12 — 00:32  La défusion : se décoller des pensées
+    00:32 — 00:52  Pratique guidée : défusion et moment présent
+    00:52 — 01:02  Pause — dix minutes sans effort
+    01:02 — 01:22  L’acceptation : faire de la place
+    01:22 — 01:42  Les valeurs : la boussole remplace le contrôle
+    01:42 — 01:52  Dépannage : les trois objections classiques
+    01:52 — 02:00  Plan 21 jours et clôture
+  BONUS (4):
+    - La carte de défusion : huit formulations pour se décoller des pensées.
+    - Le questionnaire des valeurs, à relire chaque semaine pendant le plan.
+    - Le plan de remises graduées sur 21 jours, imprimable, avec cases à cocher.
+    - Le replay intégral de la pratique guidée, accessible trente jours.
+
+### mc-leadership-conscient (universel, 3h, 9 segs)
+  QR anywhere: false | last title: « Durer : l'énergie du leader » | lastIsQR/Clôture: false
+  pause segs: 2 -> «Pause» 00:50 — 01:00 ; «Pause» 02:10 — 02:20
+    00:00 — 00:25  Le leadership serviteur n'est pas de la douceur
+    00:25 — 00:50  Feedback factuel : le moteur de la confiance
+    00:50 — 01:00  Pause
+    01:00 — 01:25  Atelier : réécrire vos feedbacks
+    01:25 — 01:50  Régulation d'équipe : désamorcer tôt
+    01:50 — 02:10  Cadrer et déléguer sans micromanagement
+    02:10 — 02:20  Pause
+    02:20 — 02:45  Atelier : votre système de leadership
+    02:45 — 03:00  Durer : l'énergie du leader
+  BONUS (4):
+    - Le protocole de feedback factuel en 5 temps, avec 10 exemples formulés pour s'entraîner
+    - Le déroulé complet d'une réunion de régulation mensuelle, ordre du jour prêt à envoyer
+    - La grille de délégation par niveaux d'autonomie, avec scripts d'annonce de la confiance
+    - La trame de charte d'équipe à co-construire avec vos collaborateurs
+
+### mc-leadership-du-coeur (musulman, 3h, 10 segs)
+  QR anywhere: false | last title: « Questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 2 -> «Pause — déposer la première décision» 01:15 — 01:25 ; «Pause — relire et reconnaître» 02:15 — 02:25
+    00:00 — 00:15  Ouverture — le chef comme miroir
+    00:15 — 00:35  ʿAdl : l'équité comme méthode
+    00:35 — 00:55  Raḥma qui ne se laisse pas déborder
+    00:55 — 01:15  Pratique guidée — la grille d'équité sur un cas
+    01:15 — 01:25  Pause — déposer la première décision
+    01:25 — 01:50  La shûrâ : décider avec, pas contre
+    01:50 — 02:15  Pratique guidée — la consultation difficile
+    02:15 — 02:25  Pause — relire et reconnaître
+    02:25 — 02:45  Plan 21 jours — le rituel de direction
+    02:45 — 03:00  Questions et clôture
+  BONUS (4):
+    - PDF « La grille d'équité » : critères, exemples et erreurs fréquentes pour vos arbitrages
+    - Template « Shûrâ en 45 minutes » : préparation, déroulé, restitution écrite
+    - Checklist du rituel hebdomadaire de direction — trente minutes, vendredi ou dimanche
+    - Replay accessible pendant 30 jours
+
+### mc-meditation-construire-sa-pratique (universel, 3h, 10 segs)
+  QR anywhere: false | last title: « Plan 21 jours, questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 2 -> «Pause — dix minutes pour laisser déposer» 00:40 — 00:50 ; «Pause — dix minutes sans écran» 01:30 — 01:40
+    00:00 — 00:15  Ouverture — méditer n’est pas vider sa tête
+    00:15 — 00:40  Pratique guidée 1 : le body scan complet
+    00:40 — 00:50  Pause — dix minutes pour laisser déposer
+    00:50 — 01:10  L’esprit vagabonde : l’ancre et le retour
+    01:10 — 01:30  Pratique guidée 2 : la respiration 4-6
+    01:30 — 01:40  Pause — dix minutes sans écran
+    01:40 — 02:05  La bienveillance séculière : se traiter en allié
+    02:05 — 02:25  Construire sa pratique : dose, lieu, déclencheur
+    02:25 — 02:45  Obstacles : les cinq blocages classiques
+    02:45 — 03:00  Plan 21 jours, questions et clôture
+  BONUS (4):
+    - Le déroulé complet du body scan, étape par étape, pour pratiquer sans audio.
+    - Le script de la méditation de bienveillance, à personnaliser avec vos trois phrases.
+    - Le plan de 21 jours prérempli : dose de plancher, lieu, déclencheur, cases à cocher.
+    - Le replay intégral des pratiques guidées, accessible trente jours.
+
+### mc-pardon-liberation-du-coeur (musulman, 2h, 8 segs)
+  QR anywhere: false | last title: « Clôture — le cœur déchargé » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — noter ce qui bouge» 01:05 — 01:15
+    00:00 — 00:15  Accueil — ce que la rancune coûte
+    00:15 — 00:30  Enseignement — pardonner n’est pas absoudre
+    00:30 — 00:50  Pratique guidée — Protocole K, trier le fardeau
+    00:50 — 01:05  Intégration — pardon, sécurité et dignité
+    01:05 — 01:15  Pause — noter ce qui bouge
+    01:15 — 01:35  Protocole R — régler d’abord mon compte
+    01:35 — 01:50  La munajat écrite et le plan 21 jours
+    01:50 — 02:00  Clôture — le cœur déchargé
+  BONUS (4):
+    - Le PDF feuille de route 21 jours : le tri du fardeau, les actes de pardon et le relevé du poids.
+    - La fiche « pardon, indulgence, réconciliation » : les trois décisions distinctes et leurs limites de sécurité.
+    - La carte de la munajat de pardon en cinq lignes, avec les formulations d’ouverture.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-pardon-se-liberer (universel, 2h, 8 segs)
+  QR anywhere: true | last title: « Questions-réponses et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — dix minutes sans écran, sans effort» 01:25 — 01:35
+    00:00 — 00:15  Ouverture — le poids que vous portez
+    00:15 — 00:35  Le coût du ressentiment : ce qu’il fait à votre attention
+    00:35 — 00:55  Trois notions à ne plus confondre
+    00:55 — 01:10  Le modèle REACH : les cinq étapes
+    01:10 — 01:25  Pratique guidée : la lettre non envoyée
+    01:25 — 01:35  Pause — dix minutes sans écran, sans effort
+    01:35 — 01:50  Tenir dans le temps : obstacles et plan de 21 jours
+    01:50 — 02:00  Questions-réponses et clôture
+  BONUS (4):
+    - Le PDF des trois notions : pardon, réconciliation, renoncement à la vengeance, avec les critères de décision et les cas limites.
+    - Le modèle de lettre non envoyée pas à pas : les trois passes d’écriture, les consignes et les règles d’usage.
+    - La feuille de route 21 jours pour tenir le pardon : relances, tableau des échos et critère de suite.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-parent-serenite-education (universel, 2h, 8 segs)
+  QR anywhere: false | last title: « Plan 21 jours, questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 0
+    00:00 — 00:15  Ouverture — le parent, thermostat du foyer
+    00:15 — 00:30  Parentalité positive : ferme et chaleureux
+    00:30 — 00:45  Régulation co-émotionnelle : accueillir, puis tenir
+    00:45 — 01:00  Routines familiales : rendre le quotidien prévisible
+    01:00 — 01:15  Pratique guidée — vos scripts de phrases
+    01:15 — 01:30  Quand vous craquez : réparer après l’escalade
+    01:30 — 01:45  Le rituel du soir : dix minutes de reconnexion
+    01:45 — 02:00  Plan 21 jours, questions et clôture
+  BONUS (4):
+    - PDF « Scripts de phrases » : les reformulations types pour matinée, écran et conflits
+    - Gabarit « Routine visuelle » : le support à afficher pour les enfants de 3 à 12 ans
+    - Guide « Rituel du soir » : les dix minutes de reconnexion, pas à pas
+    - Replay accessible pendant 30 jours
+
+### mc-parler-en-public-baraka (musulman, 2h, 8 segs)
+  QR anywhere: false | last title: « Clôture — parler pour servir » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — tester le rituel de scène» 01:05 — 01:15
+    00:00 — 00:15  Accueil — le trac n’est pas un défaut
+    00:15 — 00:30  Enseignement — la niyya et le dépôt
+    00:30 — 00:50  Pratique guidée — Protocole B, présence apaisante
+    00:50 — 01:05  Intégration — la voix posée et les 90 secondes
+    01:05 — 01:15  Pause — tester le rituel de scène
+    01:15 — 01:35  Protocole U — recentralisation et exposition
+    01:35 — 01:50  Le plan 21 jours — cinq paliers bénis
+    01:50 — 02:00  Clôture — parler pour servir
+  BONUS (4):
+    - Le PDF feuille de route 21 jours : l’échelle d’exposition en cinq paliers et le débrief en trois lignes.
+    - La fiche « rituel de scène » : les deux minutes avant de monter, la formule de dépôt et les 90 premières secondes.
+    - Le modèle de recentralisation du tawakkul, à remplir avant chaque intervention réelle.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-parler-en-public-presence (universel, 2h, 7 segs)
+  QR anywhere: false | last title: « Votre plan des 30 prochains jours » | lastIsQR/Clôture: false
+  pause segs: 0
+    00:00 — 00:15  Le trac n'est pas votre ennemi
+    00:15 — 00:33  Restructurer les pensées qui sabotent
+    00:33 — 00:53  Pratique : ancrage, souffle, posture
+    00:53 — 01:11  L'exposition progressive, votre plan d'entraînement
+    01:11 — 01:31  Structurer un propos qui accroche
+    01:31 — 01:46  Voix, regard et silences : la présence
+    01:46 — 02:00  Votre plan des 30 prochains jours
+  BONUS (4):
+    - L'échelle d'exposition progressive en 8 paliers, prête à remplir et à planifier
+    - La grille de restructuration du trac : séparer le fait de l'interprétation en 4 questions
+    - Le script d'ouverture en 4 mouvements pour capter l'attention dès la première minute
+    - La fiche échauffement vocal et postural de 5 minutes, déroulable avant chaque prise de parole
+
+### mc-qiyam-batir-ses-nuits (musulman, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — dix minutes dans la demi-lumière» 01:08 — 01:18
+    00:00 — 00:12  Ouverture — le surcroît qui change le jour
+    00:12 — 00:30  Pourquoi la nuit soigne
+    00:30 — 00:48  La méthode — le qiyām à trois segments
+    00:48 — 01:08  Pratique guidée — un qiyām miniature (15 minutes)
+    01:08 — 01:18  Pause — dix minutes dans la demi-lumière
+    01:18 — 01:33  Les obstacles réels — ce qu’Allah n’exige pas
+    01:33 — 01:48  Plan 21 jours — bâtir sans se casser
+    01:48 — 02:00  Questions et clôture
+  BONUS (4):
+    - PDF du protocole Q en pas-à-pas (trois segments, versions debout et assise)
+    - Audio guidé du qiyām miniature, 15 minutes
+    - Tableau de suivi 21 jours (PDF imprimable)
+    - Replay disponible 30 jours
+
+### mc-ramadan-preparer-son-coeur (musulman, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — dix minutes de silence réel» 01:09 — 01:19
+    00:00 — 00:12  Ouverture — le cœur avant le calendrier
+    00:12 — 00:32  Comprendre — le mois où le verset vous lit
+    00:32 — 00:49  Munājāt — parler après avoir écouté
+    00:49 — 01:09  Pratique guidée — séance pré-Ramadan (20 minutes)
+    01:09 — 01:19  Pause — dix minutes de silence réel
+    01:19 — 01:35  La béance — faire de la place
+    01:35 — 01:50  Plan — l’escalier des quinze jours
+    01:50 — 02:00  Questions et clôture
+  BONUS (4):
+    - PDF de la séance complète en pas-à-pas (quatre étapes)
+    - Audio guidé de la séance pré-Ramadan, 20 minutes
+    - Checklist de l’escalier des 15 jours (PDF imprimable)
+    - Replay disponible 30 jours
+
+### mc-reussir-sans-se-perdre (musulman, 3h, 10 segs)
+  QR anywhere: false | last title: « Plan 21 jours et questions » | lastIsQR/Clôture: false
+  pause segs: 2 -> «Pause — se recentrer» 01:20 — 01:30 ; «Pause — vider et relire» 02:35 — 02:45
+    00:00 — 00:15  Ouverture — la réussite et son prix
+    00:15 — 00:35  Ce que le Coran dit de l'ambition
+    00:35 — 00:55  Le filtre d'iḥsān : trois questions écrites
+    00:55 — 01:20  Pratique guidée — revoir une vraie décision
+    01:20 — 01:30  Pause — se recentrer
+    01:30 — 01:55  Les trois lignes rouges : temps, argent, conscience
+    01:55 — 02:15  Pratique guidée — rédiger sa charte
+    02:15 — 02:35  Héritage : ce qui reste après la carrière
+    02:35 — 02:45  Pause — vider et relire
+    02:45 — 03:00  Plan 21 jours et questions
+  BONUS (4):
+    - PDF « Le filtre d'iḥsān en dix questions » à appliquer à toute décision professionnelle
+    - Template « Charte de limites » : temps, argent, conscience — à remplir, tester, signer
+    - Checklist d'alignement hebdomadaire — quinze minutes, dimanche soir
+    - Replay accessible pendant 30 jours
+
+### mc-reussite-equilibre-ambition (universel, 3h, 9 segs)
+  QR anywhere: false | last title: « Durer sans se perdre : votre revue hebdomadaire » | lastIsQR/Clôture: false
+  pause segs: 2 -> «Pause» 00:50 — 01:00 ; «Pause» 02:10 — 02:20
+    00:00 — 00:25  Le piège de la réussite sans boussole
+    00:25 — 00:50  Clarifier vos valeurs : la boussole intérieure
+    00:50 — 01:00  Pause
+    01:00 — 01:25  Atelier : votre carte des valeurs
+    01:25 — 01:50  Plan de frontières : protéger ce qui compte
+    01:50 — 02:10  La matrice de décision pour arbitrer juste
+    02:10 — 02:20  Pause
+    02:20 — 02:45  Atelier : redesign de votre charge mentale
+    02:45 — 03:00  Durer sans se perdre : votre revue hebdomadaire
+  BONUS (4):
+    - La carte des valeurs en 5 temps, avec exemples remplis pour s'inspirer
+    - Le modèle de matrice de décision pondérée pour arbitrer une opportunité en vingt minutes
+    - Le kit de phrases-frontières pour dire non avec élégance, en réunion comme par écrit
+    - Le modèle d'email de refus et de renégociation d'échéance, prêt à adapter
+
+### mc-rituel-matin-soir-ancrage (universel, 2h, 8 segs)
+  QR anywhere: false | last title: « Plan 21 jours et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — dix minutes de décélération» 01:12 — 01:22
+    00:00 — 00:12  Ouverture — les premiers et derniers quinze minutes
+    00:12 — 00:32  Pourquoi les rituels tiennent : signal et contexte
+    00:32 — 00:52  Le rituel du matin : trois blocs de cinq minutes
+    00:52 — 01:12  Pratique guidée : votre matin répété en direct
+    01:12 — 01:22  Pause — dix minutes de décélération
+    01:22 — 01:42  Le rituel du soir : l’hygiène de sommeil
+    01:42 — 01:52  Dépannage : enfants, horaires décalés, jours sans
+    01:52 — 02:00  Plan 21 jours et clôture
+  BONUS (4):
+    - Les deux scripts de rituels — matin et soir — imprimables, avec variantes courtes.
+    - La checklist d’hygiène de sommeil : quinze leviers classés par coût d’effort.
+    - Le plan de 21 jours matin-soir prérempli, avec règle de reprise.
+    - Le replay intégral de la pratique guidée du matin, accessible trente jours.
+
+### mc-rizq-provision-et-confiance (musulman, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — trois provisions nommées» 01:10 — 01:20
+    00:00 — 00:10  Ouverture — la phrase du compte en banque
+    00:10 — 00:30  Le rizq écrit : compter toute la provision
+    00:30 — 00:50  L'istighfār et le retour au travail
+    00:50 — 01:10  Pratique guidée — l'audit du rizq
+    01:10 — 01:20  Pause — trois provisions nommées
+    01:20 — 01:35  Argent : la juste position
+    01:35 — 01:50  Plan 21 jours — compter, couper, donner
+    01:50 — 02:00  Questions et clôture
+  BONUS (4):
+    - PDF « Audit du rizq » : la grille d'inventaire — colonne monétaire et colonne non monétaire
+    - Template « Règles d'argent » : trois seuils calibrés, avec des exemples remplis
+    - Checklist du rituel du matin : istighfār cadré, trois minutes maximum
+    - Replay accessible pendant 30 jours
+
+### mc-silence-et-presence-initiation (universel, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et ajustements » | lastIsQR/Clôture: false
+  pause segs: 1 -> «Pause sans écran — laisser déposer» 01:25 — 01:35
+    00:00 — 00:15  Ouverture — pourquoi le silence fait si peur
+    00:15 — 00:35  Le narrateur intérieur : comprendre le bruit
+    00:35 — 00:55  Fana simplifié : se taire pour laisser passer
+    00:55 — 01:10  L’adab de l’écoute et la niche de lumière
+    01:10 — 01:25  Pratique guidée — les dix minutes de présence
+    01:25 — 01:35  Pause sans écran — laisser déposer
+    01:35 — 01:50  Plan 21 jours — installer sans se forcer
+    01:50 — 02:00  Questions et ajustements
+  BONUS (4):
+    - Le récapitulatif des trois exercices avec durées et consignes exactes (PDF, 2 pages).
+    - Le modèle de carnet de trois lignes, prêt à imprimer ou à recopier.
+    - Le plan de 21 jours prérempli : paliers, règles de survie, cases à cocher.
+    - Le replay intégral de la session, accessible 30 jours.
+
+### mc-sommeil-retrouver-la-nuit (universel, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et limite médicale » | lastIsQR/Clôture: false
+  pause segs: 1 -> «Pause — le relevé de votre soirée type» 01:25 — 01:35
+    00:00 — 00:12  Ouverture — pourquoi vos nuits sont devenues légères
+    00:12 — 00:32  La décharge : sortir ce qui tourne
+    00:32 — 00:52  La déconnexion : rendre la pente au sommeil
+    00:52 — 01:07  Le rituel de coucher : une descente réglée
+    01:07 — 01:25  Pratique guidée — la routine complète, pas à pas
+    01:25 — 01:35  Pause — le relevé de votre soirée type
+    01:35 — 01:50  Plan 21 jours — reconstruire la pente
+    01:50 — 02:00  Questions et limite médicale
+  BONUS (4):
+    - La routine de coucher complète sur une page, avec les quatre temps chronométrés (PDF).
+    - Le modèle de cahier de décharge du soir, avec les trois lignes de nomination.
+    - Le plan de 21 jours à un seuil par semaine, avec cases à cocher.
+    - Le replay intégral, pratique guidée et rituel indexés dans le temps.
+
+### mc-stress-au-travail-sakina (universel, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et cas particuliers » | lastIsQR/Clôture: false
+  pause segs: 1 -> «Pause — sortir du pic simulé» 01:20 — 01:30
+    00:00 — 00:10  Ouverture — anatomie d’une journée sous tension
+    00:10 — 00:30  La respiration : le frein physiologique
+    00:30 — 00:50  Le recul : nommer avant de répondre
+    00:50 — 01:05  Les repères : trois ancrages dans la journée
+    01:05 — 01:20  Pratique guidée — le protocole sur un cas réel
+    01:20 — 01:30  Pause — sortir du pic simulé
+    01:30 — 01:45  Plan 21 jours — ancrer dans l’agenda réel
+    01:45 — 02:00  Questions et cas particuliers
+  BONUS (4):
+    - La fiche protocole : respiration de rescue, trois lignes, ancrages — une page à garder au bureau (PDF).
+    - Le modèle de décharge de midi et de fermeture du soir, prêt à imprimer.
+    - Le plan de 21 jours avec cases à cocher et règles de survie.
+    - Le replay de la session avec la pratique guidée indexée dans le temps.
+
+### mc-tawakkul-au-travail (musulman, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — dix minutes sans piloter» 01:10 — 01:20
+    00:00 — 00:10  Ouverture — quand le contrôle ne calme plus
+    00:10 — 00:30  Ce que le tawakkul n'est pas
+    00:30 — 00:50  Le Protocole U : monter et déposer
+    00:50 — 01:10  Pratique guidée — le protocole sur un dossier réel
+    01:10 — 01:20  Pause — dix minutes sans piloter
+    01:20 — 01:35  Tawakkul et résultats : que faire du jugement
+    01:35 — 01:50  Plan 21 jours — dix minutes par jour
+    01:50 — 02:00  Questions et clôture
+  BONUS (4):
+    - PDF « Le Protocole U pas à pas », avec les formulations du dépôt
+    - Template « Séparer ce qui dépend de moi » — deux colonnes, avec un exemple rempli
+    - Checklist des 21 jours : dix minutes maximum par jour, cases de suivi
+    - Replay accessible pendant 30 jours
+
+### mc-tawakkul-lacher-prise (musulman, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — dix minutes sans résoudre» 01:09 — 01:19
+    00:00 — 00:12  Ouverture — attache ton chameau
+    00:12 — 00:32  Le mécanisme — la provision vient d’une seule Main
+    00:32 — 00:49  Les deux excès — fatalisme et hypercontrôle
+    00:49 — 01:09  Pratique guidée — la recentralisation (18 minutes)
+    01:09 — 01:19  Pause — dix minutes sans résoudre
+    01:19 — 01:34  Agir puis remettre — la grille de décision
+    01:34 — 01:49  Plan 21 jours — des remises graduées
+    01:49 — 02:00  Questions et clôture
+  BONUS (4):
+    - PDF du protocole U en pas-à-pas (grille à trois cases incluse)
+    - Audio guidé de la recentralisation, 18 minutes
+    - Tableau de suivi 21 jours (PDF imprimable)
+    - Replay disponible 30 jours
+
+### mc-tristesse-aube-apres-nuit (musulman, 2h, 8 segs)
+  QR anywhere: true | last title: « Questions-réponses et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — lumière, mouvement, silence» 01:25 — 01:35
+    00:00 — 00:10  Ouverture — la nuit a une fin annoncée
+    00:10 — 00:35  Tristesse, déprime, dépression : le triple tri
+    00:35 — 00:55  La sourate Ad-Duha : trois mouvements vers l’aube
+    00:55 — 01:10  Pratique guidée : méditer la promesse de l’aube
+    01:10 — 01:25  Le levier de l’action : sortir par les mains
+    01:25 — 01:35  Pause — lumière, mouvement, silence
+    01:35 — 01:50  Votre plan 21 jours — reconquérir l’aube
+    01:50 — 02:00  Questions-réponses et clôture
+  BONUS (4):
+    - Le PDF feuille de route 21 jours : le rituel d’aube minimal, les versets de la sourate traduits et le journal d’état.
+    - L’audio guidé de la méditation de la promesse (15 minutes), à faire au matin près d’une source de lumière.
+    - La checklist hebdomadaire avec le triple tri et le tableau des micro-actions, dosée pour être tenue les mauvais jours.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
+
+### mc-tristesse-retrouver-la-lumiere (universel, 2h, 8 segs)
+  QR anywhere: false | last title: « Questions et clôture » | lastIsQR/Clôture: true
+  pause segs: 1 -> «Pause — lumière et mouvement» 01:25 — 01:35
+    00:00 — 00:15  Ouverture — votre tristesse a une logique
+    00:15 — 00:35  Le cercle du retrait : pourquoi la tristesse s’installe
+    00:35 — 00:55  Le rythme de lumière : matin, soir, écrans
+    00:55 — 01:15  Pratique guidée : la remise en route
+    01:15 — 01:25  Intégration — obstacles et réglages
+    01:25 — 01:35  Pause — lumière et mouvement
+    01:35 — 01:50  Votre plan 21 jours — reconquérir le matin
+    01:50 — 02:00  Questions et clôture
+  BONUS (4):
+    - Le PDF « Cercle du retrait et plan 21 jours » : cartographie, colonnes de suivi, règles de relance.
+    - L’audio guidé de la remise en route (20 minutes), pour refaire la séance en autonomie.
+    - La fiche « Rythme de lumière » : réglages matin/soir, pièges d’écran, greffes sur habitudes existantes.
+    - Le replay intégral accessible 30 jours, avec les timecodes de chaque bloc.
