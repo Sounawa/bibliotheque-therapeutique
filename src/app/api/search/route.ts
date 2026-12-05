@@ -35,11 +35,12 @@ export async function GET(req: NextRequest) {
     const q = (req.nextUrl.searchParams.get("q") ?? "").trim();
     if (q.length < 2) return NextResponse.json({ hits: [], total: 0 });
 
-    const [eps, mcs, feps, versets, protocoles, cartes, maladies, seances, articles, livres, shows, forms] = await Promise.all([
+    const [eps, mcs, feps, versets, ancrages, protocoles, cartes, maladies, seances, articles, livres, shows, forms] = await Promise.all([
       db.podcastEpisode.findMany({ where: { search: { contains: q } }, take: 12, include: { show: { select: { title: true } } } }),
       db.masterclass.findMany({ where: { search: { contains: q } }, take: 8 }),
       db.formationEpisode.findMany({ where: { search: { contains: q } }, take: 12, include: { formation: { select: { name: true } } } }),
       db.verset.findMany({ where: { search: { contains: q } }, take: 8 }),
+      db.ancrage.findMany({ where: { search: { contains: q } }, take: 8 }),
       db.protocole.findMany({ where: { search: { contains: q } }, take: 8 }),
       db.carte.findMany({ where: { search: { contains: q } }, take: 10 }),
       db.maladie.findMany({ where: { search: { contains: q } }, take: 8 }),
@@ -95,10 +96,18 @@ export async function GET(req: NextRequest) {
       })),
       ...versets.map((v) => ({
         type: "verset",
-        id: String(v.id),
+        id: "v-" + String(v.id),
         title: v.ref,
         subtitle: `Verset · ${v.theme}`,
         snippet: snippet(v.french, q, 140),
+        route: "versets",
+      })),
+      ...ancrages.map((a) => ({
+        type: "ancrage",
+        id: "a-" + String(a.id),
+        title: a.ref,
+        subtitle: `Ancrage universel · ${a.theme}`,
+        snippet: snippet(a.texte, q, 140),
         route: "versets",
       })),
       ...protocoles.map((p) => ({

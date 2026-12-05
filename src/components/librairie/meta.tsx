@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, Calculator, Layers, Map, ScrollText, Sparkles } from "lucide-react";
+import { Anchor, BookOpen, Calculator, Layers, Map, ScrollText, Sparkles } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 /** Product identity used across views. */
@@ -43,6 +43,15 @@ export const PRODUCTS: Record<
     badge: "border-[#d97e5e]/60 text-[#e8a184] bg-[#d97e5e]/10",
     icon: BookOpen,
     blurb: "L'approfondissement — la voie longue pour âmes stables.",
+  },
+  "le-port-interieur": {
+    label: "Le Port Intérieur",
+    short: "Le Port",
+    arabic: "",
+    color: "#E8A184",
+    badge: "border-[#D97E5E]/60 text-[#E8A184] bg-[#D97E5E]/10",
+    icon: Anchor,
+    blurb: "Le podcast universel — la régulation émotionnelle sans prérequis, en 13 épisodes.",
   },
   cartographie: {
     label: "La Cartographie du Cœur",

@@ -26,6 +26,7 @@ export async function GET(_req: NextRequest) {
         db.podcastEpisode.count(),
         db.formationEpisode.count(),
         db.verset.count(),
+        db.ancrage.count(),
         db.protocole.count(),
         db.carte.count(),
         db.maladie.count(),
@@ -36,7 +37,7 @@ export async function GET(_req: NextRequest) {
       ]),
     ]);
 
-    const [podcastEpisodes, formationEpisodes, versets, protocoles, cartes, maladies, seances, livres, articles, masterclasses] = counts;
+    const [podcastEpisodes, formationEpisodes, versets, ancrages, protocoles, cartes, maladies, seances, livres, articles, masterclasses] = counts;
 
     const parsedFormations = formations.map((f) => {
       let levels: unknown = [];
@@ -48,7 +49,7 @@ export async function GET(_req: NextRequest) {
       shows: shows.map((s) => ({ ...s, episodeCount: s._count.episodes, _count: undefined })),
       formations: parsedFormations,
       stats: {
-        podcastEpisodes, formationEpisodes, versets, protocoles,
+        podcastEpisodes, formationEpisodes, versets, ancrages, protocoles,
         cartes, maladies, seances, livres, articles, masterclasses,
       },
     });

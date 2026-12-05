@@ -10,13 +10,13 @@ export async function GET(_req: NextRequest, ctx: { params: Promise<{ slug: stri
     const show = await db.podcastShow.findUnique({
       where: { slug },
       select: {
-        slug: true, product: true, title: true, arabic: true, tagline: true,
+        id: true, slug: true, product: true, title: true, arabic: true, tagline: true,
         motto: true, format: true, cover: true, sections: true, introHtml: true, order: true,
       },
     });
     if (!show) return NextResponse.json({ error: "not found" }, { status: 404 });
     const episodes = await db.podcastEpisode.findMany({
-      where: { showId: slug },
+      where: { showId: show.id },
       orderBy: { order: "asc" },
       select: { id: true, code: true, num: true, title: true, audience: true, meta: true, order: true },
     });

@@ -130,12 +130,25 @@ model McLead {
 
 // ─── Corpus référentiels ──────────────────────────────────────────
 
+// ─── Versets (111 versets coraniques, voie musulmane) ────────────
+
 model Verset {
   id     Int    @id
   theme  String
   ref    String
   arabic String
   french String
+  search String
+}
+
+// ─── Ancrages (corpus textuel voie universelle — citations réelles vérifiables) ─
+
+model Ancrage {
+  id     Int    @id
+  theme  String
+  ref    String
+  texte  String
+  usage  String @default("")
   search String
 }
 
@@ -198,6 +211,8 @@ model Maladie {
   nom         String
   description String
   remede      String
+  /** musulman | universel — la jumelle universelle est un "mécanisme" séculier au même num */
+  voie        String @default("musulman")
   search      String
 }
 

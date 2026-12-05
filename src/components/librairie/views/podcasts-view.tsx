@@ -20,7 +20,7 @@ export function PodcastsView() {
     <div className="fade-up mx-auto max-w-6xl px-5 py-12">
       <p className="text-[#d9b356] tracking-[0.26em] uppercase text-xs">Les podcasts</p>
       <h1 className="font-titre text-3xl sm:text-4xl font-semibold mt-2">
-        {data ? `${data.stats.podcastEpisodes} épisodes, quatre voix, un chemin` : "Quatre voix, un chemin"}
+        {data ? `${data.stats.podcastEpisodes} épisodes, ${data.shows.length} voix, un chemin` : "Un chemin, plusieurs voix"}
       </h1>
       <p className="text-muted-foreground text-sm mt-3 max-w-2xl leading-relaxed">
         Scripts intégraux prêts à enregistrer : bible du podcast, identité sonore, structure minutée,
@@ -34,6 +34,7 @@ export function PodcastsView() {
           ? Array.from({ length: 4 }).map((_, i) => <Skeleton key={i} className="h-44 rounded-2xl" />)
           : data?.shows.map((s, i) => {
               const prod = PRODUCTS[s.product];
+              if (!prod) return null;
               const Icon = prod.icon;
               return (
                 <motion.div key={s.slug} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.06 }}>
@@ -51,7 +52,7 @@ export function PodcastsView() {
                           {prod.short}
                         </Badge>
                         <h2 className="font-titre text-xl font-semibold mt-2.5 leading-snug">{s.title}</h2>
-                        <p dir="rtl" className="font-arabic text-lg text-[#d9b356]/80 mt-0.5">{s.arabic}</p>
+                        {s.arabic && <p dir="rtl" className="font-arabic text-lg text-[#d9b356]/80 mt-0.5">{s.arabic}</p>}
                         <p className="text-xs text-muted-foreground mt-2 leading-relaxed">{s.format}</p>
                         <p className="text-sm text-[#d9b356] mt-3 inline-flex items-center gap-1.5 font-medium">
                           <Mic2 className="h-3.5 w-3.5" aria-hidden />
