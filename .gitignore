@@ -58,3 +58,5 @@ server.log
 /upload/
 /download/
 /public/tts-cache/
+# pid du serveur de dev
+.zscripts/dev.pid
