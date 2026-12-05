@@ -106,7 +106,7 @@ export function PodcastShowView({ slug }: { slug: string }) {
             <div className="flex-1 min-w-0">
               <Badge variant="outline" className={prod.badge}>{prod.label}</Badge>
               <h1 className="font-titre text-2xl sm:text-3xl font-semibold mt-2.5 leading-tight">{data.title}</h1>
-              <p dir="rtl" className="font-arabic text-xl text-[#d9b356]/85 mt-1">{data.arabic}</p>
+              {data.arabic && <p dir="rtl" className="font-arabic text-xl text-[#d9b356]/85 mt-1">{data.arabic}</p>}
               <p className="text-sm text-muted-foreground mt-2">{data.tagline}</p>
               <p className="text-xs text-[#907521] mt-2 italic">« {data.motto} »</p>
               <div className="flex flex-wrap gap-2 mt-4">

@@ -37,7 +37,7 @@ function routeToView(hit: SearchHit): View {
     case "formation-episode": return { name: "formation-episode", id: arg };
     case "formation": return { name: "formation", code: arg };
     case "article": return { name: "article", slug: arg };
-    case "versets": return { name: "versets", openId: Number(hit.id) };
+    case "versets": return { name: "versets", openId: hit.id };
     case "protocoles": return { name: "protocoles", openId: hit.id };
     case "cartographie": return { name: "cartographie" };
     case "maladies": return { name: "bibliotheque", tab: "maladies", openId: "m-" + hit.id };
@@ -70,8 +70,8 @@ export function SearchView({ initialQuery }: { initialQuery?: string }) {
       <h1 className="font-titre text-2xl sm:text-3xl font-semibold mt-2">Chercher dans toute la bibliothèque</h1>
       <p className="text-sm text-muted-foreground mt-3 leading-relaxed">
         {boot
-          ? `${boot.stats.podcastEpisodes} épisodes de podcast, ${boot.stats.formationEpisodes} épisodes de formation, ${boot.stats.masterclasses} masterclass, ${boot.stats.versets} versets, ${boot.stats.protocoles} protocoles, ${boot.stats.cartes} cartes, ${boot.stats.maladies} maladies, ${boot.stats.seances} séances, ${boot.stats.livres} livres, les articles — tout est indexé.`
-          : "Masterclass, épisodes, versets, protocoles, cartes, maladies, séances, livres, articles — tout est indexé."}
+          ? `${boot.stats.podcastEpisodes} épisodes de podcast, ${boot.stats.formationEpisodes} épisodes de formation, ${boot.stats.masterclasses} masterclass, ${boot.stats.versets} versets, ${boot.stats.ancrages} ancrages, ${boot.stats.protocoles} protocoles, ${boot.stats.cartes} cartes, ${boot.stats.maladies} fiches, ${boot.stats.seances} séances, ${boot.stats.livres} livres, les articles — tout est indexé.`
+          : "Masterclass, épisodes, versets, ancrages, protocoles, cartes, fiches, séances, livres, articles — tout est indexé."}
       </p>
 
       <form

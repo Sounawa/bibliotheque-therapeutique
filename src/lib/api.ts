@@ -69,6 +69,7 @@ export interface Bootstrap {
     podcastEpisodes: number;
     formationEpisodes: number;
     versets: number;
+    ancrages: number;
     protocoles: number;
     cartes: number;
     maladies: number;
@@ -162,6 +163,14 @@ export interface ProtocoleVersetRef {
   french: string;
 }
 
+export interface Ancrage {
+  id: number;
+  theme: string;
+  ref: string;
+  texte: string;
+  usage: string;
+}
+
 export interface Protocole {
   id: string;
   nom: string;
@@ -214,6 +223,8 @@ export interface Maladie {
   nom: string;
   description: string;
   remede: string;
+  /** musulman | universel — la jumelle universelle est un mécanisme séculier au même num */
+  voie: string;
 }
 
 export interface Seance {
@@ -295,6 +306,7 @@ export const fetchJson = {
   masterclasses: () => api<MasterclassMeta[]>("/api/masterclasses"),
   masterclass: (slug: string) => api<MasterclassDetail>(`/api/masterclasses/${slug}`),
   versets: () => api<{ versets: Verset[]; themes: string[] }>("/api/versets"),
+  ancrages: () => api<{ ancrages: Ancrage[]; themes: string[] }>("/api/ancrages"),
   protocoles: () => api<Protocole[]>("/api/protocoles"),
   cartes: () => api<Carte[]>("/api/cartes"),
   maladies: () => api<Maladie[]>("/api/maladies"),

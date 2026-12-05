@@ -16,7 +16,7 @@ export type View =
   | { name: "masterclasses" }
   | { name: "masterclass"; slug: string }
   | { name: "cartographie" }
-  | { name: "versets"; openId?: number }
+  | { name: "versets"; openId?: string }
   | { name: "protocoles"; openId?: string }
   | { name: "bibliotheque"; tab?: string; openId?: string }
   | { name: "article"; slug: string }

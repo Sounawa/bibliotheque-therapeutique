@@ -280,10 +280,16 @@ function LivresTab() {
   );
 }
 
-/* ─── Les 27 maladies ────────────────────────────────────────── */
+/* ─── Maladies du cœur (musulman) & mécanismes (universel) ────── */
 
 function MaladiesTab() {
   const { data, isLoading, isError, refetch } = useQuery({ queryKey: ["maladies"], queryFn: fetchJson.maladies });
+  // Voie globale persistée — même garde d'hydratation que les autres onglets.
+  const voieStore = useVoie((s) => s.voie);
+  const setVoie = useVoie((s) => s.setVoie);
+  const mounted = useSyncExternalStore(emptySubscribe, () => true, () => false);
+  const voie = mounted ? voieStore : "musulman";
+  const isMus = voie === "musulman";
   // Ouverture depuis la recherche : view.openId = "m-<id>" → repère la fiche et l'amène à l'écran
   const viewOpenId = useNav((s) => (s.view.name === "bibliotheque" ? s.view.openId ?? null : null));
   const [highlightId, setHighlightId] = useState<number | null>(null);
@@ -291,13 +297,16 @@ function MaladiesTab() {
 
   // Au montage (venue de la recherche) : si view.openId correspond à une maladie,
   // on défile jusqu'à sa fiche et on la met en évidence quelques secondes.
+  // Si la fiche appartient à l'autre voie, on bascule d'abord la voie globale.
   // Updates d'état dans requestAnimationFrame (hors corps synchrone de l'effet).
   useEffect(() => {
     if (!viewOpenId || !viewOpenId.startsWith("m-") || !data || handledViewId.current === viewOpenId) return;
     const id = Number(viewOpenId.slice(2));
-    if (!data.some((m) => m.id === id)) return;
+    const target = data.find((m) => m.id === id);
+    if (!target) return;
     const raf = requestAnimationFrame(() => {
       handledViewId.current = viewOpenId;
+      if (target.voie !== voie) setVoie(target.voie as "musulman" | "universel");
       setHighlightId(id);
       document.getElementById(`maladie-${id}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
     });
@@ -306,38 +315,74 @@ function MaladiesTab() {
       cancelAnimationFrame(raf);
       clearTimeout(fade);
     };
-  }, [viewOpenId, data]);
+  }, [viewOpenId, data, voie, setVoie]);
 
   if (isError && !data) return <div className="pt-6"><QueryError onRetry={() => refetch()} label="les maladies du cœur" /></div>;
   if (isLoading) return <div className="space-y-3 pt-6">{Array.from({ length: 6 }).map((_, i) => <Skeleton key={i} className="h-24 rounded-xl" />)}</div>;
-  const cats = [...new Set((data ?? []).map((m) => m.categorie))];
+  const byVoie = (data ?? []).filter((m) => m.voie === voie);
+  const cats = [...new Set(byVoie.map((m) => m.categorie))];
+  const nbMus = (data ?? []).filter((m) => m.voie === "musulman").length;
+  const nbUni = (data ?? []).filter((m) => m.voie === "universel").length;
   return (
     <div className="pt-6 space-y-8">
+      {/* Toggle voie — même bascule persistée que livres et séances */}
+      <div className="inline-flex rounded-full border border-border p-1 gap-1" role="tablist" aria-label="Choix de la voie">
+        <button
+          role="tab"
+          aria-selected={isMus}
+          onClick={() => setVoie("musulman")}
+          className={cn(
+            "rounded-full px-4 py-1.5 text-xs font-semibold transition-colors",
+            isMus ? "bg-[#c9a227]/15 text-[#d9b356] border border-[#c9a227]/60" : "text-muted-foreground hover:text-foreground border border-transparent"
+          )}
+        >
+          Maladies du cœur · {nbMus}
+        </button>
+        <button
+          role="tab"
+          aria-selected={!isMus}
+          onClick={() => setVoie("universel")}
+          className={cn(
+            "rounded-full px-4 py-1.5 text-xs font-semibold transition-colors",
+            !isMus ? "bg-[#E8A184]/15 text-[#E8A184] border border-[#D97E5E]/60" : "text-muted-foreground hover:text-foreground border border-transparent"
+          )}
+        >
+          Mécanismes universels · {nbUni}
+        </button>
+      </div>
       <p className="text-xs text-muted-foreground leading-relaxed">
-        Catalogue des maladies du cœur avec remèdes — le tableau de triage de sécurité reste la première
-        porte : waswas &gt; 1 h/jour, substances, dépression modérée et plus → clinicien d&apos;abord.
+        {isMus
+          ? "Catalogue des maladies du cœur avec remèdes — le tableau de triage de sécurité reste la première porte : waswas > 1 h/jour, substances, dépression modérée et plus → clinicien d'abord."
+          : "Catalogue des mécanismes universels avec remèdes — la même grille de lecture en langage séculier : chaque mécanisme humain a sa jumelle réécrite, au même num, dans l'autre voie. Le triage de sécurité reste la première porte : angoisse persistante, substances, dépression → clinicien d'abord."}
       </p>
       {cats.map((cat) => (
         <section key={cat}>
-          <h3 className="font-titre text-lg font-semibold text-[#d9b356] capitalize mb-3">Maladies de la {cat}</h3>
+          <h3 className={cn("font-titre text-lg font-semibold capitalize mb-3", isMus ? "text-[#d9b356]" : "text-[#E8A184]")}>
+            {isMus ? `Maladies de la ${cat}` : `Mécanismes de la ${cat.split(" — ")[0]}`}
+          </h3>
           <div className="space-y-3">
-            {(data ?? []).filter((m) => m.categorie === cat).map((m) => (
+            {byVoie.filter((m) => m.categorie === cat).map((m) => (
               <div
                 key={m.id}
                 id={`maladie-${m.id}`}
                 className={cn(
                   "rounded-xl border bg-card/50 p-4 sm:p-5 transition-colors",
-                  highlightId === m.id ? "border-[#c9a227]/70 bg-card ring-1 ring-[#c9a227]/40" : "border-border"
+                  highlightId === m.id
+                    ? isMus ? "border-[#c9a227]/70 bg-card ring-1 ring-[#c9a227]/40" : "border-[#D97E5E]/70 bg-card ring-1 ring-[#D97E5E]/40"
+                    : "border-border"
                 )}
               >
                 <div className="flex items-center justify-between gap-3 flex-wrap">
                   <div className="flex items-center gap-2.5">
-                    <span className="inline-flex h-7 w-7 items-center justify-center rounded-md bg-[#0d1424] border border-[#907521]/40 text-[11px] font-semibold text-[#d9b356] tabular-nums">
+                    <span className={cn(
+                      "inline-flex h-7 w-7 items-center justify-center rounded-md bg-[#0d1424] border text-[11px] font-semibold tabular-nums",
+                      isMus ? "border-[#907521]/40 text-[#d9b356]" : "border-[#D97E5E]/40 text-[#E8A184]"
+                    )}>
                       {m.num}
                     </span>
                     <h4 className="text-sm font-semibold">{m.nom}</h4>
                   </div>
-                  <span dir="rtl" className="font-arabic text-xl text-[#efe0b0]/90">{m.arabe}</span>
+                  {m.arabe && <span dir="rtl" className="font-arabic text-xl text-[#efe0b0]/90">{m.arabe}</span>}
                 </div>
                 <div className="text-xs text-muted-foreground mt-2.5 leading-relaxed [&_strong]:text-foreground [&_strong]:font-semibold">
                   <InlineHtml html={m.description} />
@@ -561,7 +606,7 @@ export function BibliothequeView({ initialTab }: { initialTab?: string }) {
             <ClipboardList className="h-3.5 w-3.5" aria-hidden /> 48 séances (2 cycles × 2 voies)
           </TabsTrigger>
           <TabsTrigger value="maladies" className="gap-1.5 data-[state=active]:text-[#d9b356]">
-            <HeartPulse className="h-3.5 w-3.5" aria-hidden /> 27 maladies
+            <HeartPulse className="h-3.5 w-3.5" aria-hidden /> 54 fiches (2 voies)
           </TabsTrigger>
           <TabsTrigger value="livres" className="gap-1.5 data-[state=active]:text-[#d9b356]">
             <BookMarked className="h-3.5 w-3.5" aria-hidden /> 52 livres (2 voies)

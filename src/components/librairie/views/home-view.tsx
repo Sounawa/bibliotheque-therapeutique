@@ -108,7 +108,7 @@ export function HomeView() {
             transition={{ delay: 0.3 }}
             className="text-muted-foreground max-w-2xl mx-auto mt-6 text-sm sm:text-base leading-relaxed"
           >
-            Quatre programmes, leurs accompagnements, leurs exercices — réunis. Un seul chemin :
+            Des programmes, leurs accompagnements, leurs exercices — réunis. Un seul chemin :
             s&apos;orienter, entrer, assainir, maintenir, approfondir.
           </motion.p>
           <motion.div
@@ -258,7 +258,7 @@ export function HomeView() {
       {/* ─── Les 4 produits ───────────────────────────────────── */}
       <div className="mx-auto max-w-6xl px-5 pt-14">
         <h2 className="font-titre text-2xl sm:text-3xl font-semibold text-[#d9b356]">
-          Les quatre programmes
+          {data ? `Les ${data.shows.length} programmes` : "Les programmes"}
         </h2>
         <p className="text-muted-foreground text-sm mt-2">
           Chacune avec son statut : contenu intégral livré, ou sommaire réel attesté.
@@ -267,6 +267,7 @@ export function HomeView() {
           {data &&
             data.shows.map((s, i) => {
               const prod = PRODUCTS[s.product];
+              if (!prod) return null;
               const Icon = prod.icon;
               return (
                 <motion.div
@@ -330,9 +331,9 @@ export function HomeView() {
               Aiguillage — quelle porte pour quel problème ?
             </h3>
             <p className="text-sm text-muted-foreground mt-1.5 leading-relaxed">
-              La Cartographie du Cœur v3 : l&apos;arbre de routage interactif et 46 cartes d&apos;états
-              (émotions, épreuves, addictions, relations, maladies de l&apos;âme) versets référencés,
-              avec garde-fous cliniques.
+              La Cartographie du Cœur v3 : l&apos;arbre de routage interactif et {data ? data.stats.cartes : "92"} cartes
+              d&apos;états (émotions, épreuves, addictions, relations, maladies de l&apos;âme — deux voies)
+              versets et ancrages référencés, avec garde-fous cliniques.
             </p>
           </div>
           <button
