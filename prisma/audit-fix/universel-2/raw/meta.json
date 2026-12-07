@@ -1,0 +1,74 @@
+{
+  "L1": {
+    "code": "L1",
+    "num": "13",
+    "title": "La chaîne fait pause",
+    "audience": "Le Long Cours",
+    "meta": "Long cours · la rechute · cette semaine : le protocole des trois jours — reprendre par le plus petit geste",
+    "order": 61
+  },
+  "L2": {
+    "code": "L2",
+    "num": "14",
+    "title": "Le sommeil, première vague",
+    "audience": "Le Long Cours",
+    "meta": "Long cours · le sommeil · cette semaine : les trois segments de fin de journée — corps, jour, question en incubation, sept nuits",
+    "order": 62
+  },
+  "L3": {
+    "code": "L3",
+    "num": "15",
+    "title": "Le corps en mouvement",
+    "audience": "Le Long Cours",
+    "meta": "Long cours · le corps · cette semaine : la marche de vingt minutes, trois fois, sans objectif de performance",
+    "order": 63
+  },
+  "L4": {
+    "code": "L4",
+    "num": "16",
+    "title": "Les écrans qui nourrissent la vague",
+    "audience": "Le Long Cours",
+    "meta": "Long cours · les écrans · cette semaine : la fenêtre officielle — trois plages de consultation, le reste en silence",
+    "order": 64
+  },
+  "L5": {
+    "code": "L5",
+    "num": "17",
+    "title": "Les relations qui portent",
+    "audience": "Le Long Cours",
+    "meta": "Long cours · le lien · cette semaine : trois personnes-port nommées, un contact repris",
+    "order": 65
+  },
+  "L6": {
+    "code": "L6",
+    "num": "18",
+    "title": "Le sens plus grand que la vague",
+    "audience": "Le Long Cours",
+    "meta": "Long cours · le sens · cette semaine : ta phrase du pourquoi en une ligne, relue chaque matin",
+    "order": 66
+  },
+  "L7": {
+    "code": "L7",
+    "num": "19",
+    "title": "L'inventaire des quatre-vingt-dix jours",
+    "audience": "Le Long Cours",
+    "meta": "Long cours · l'inventaire · cette semaine : une page — plus simple qu'avant, pas encore, ce que je garde",
+    "order": 67
+  },
+  "L8": {
+    "code": "L8",
+    "num": "20",
+    "title": "La carte de tes tempêtes",
+    "audience": "Le Long Cours",
+    "meta": "Long cours · les déclencheurs · cette semaine : ta carte des trois tempêtes, un si-alors pour chacune",
+    "order": 68
+  },
+  "L9": {
+    "code": "L9",
+    "num": "21",
+    "title": "Transmettre — être le port de quelqu'un",
+    "audience": "Le Long Cours",
+    "meta": "Long cours · la transmission · cette semaine : offrir la méthode à qui la demande — et écouter sans réparer",
+    "order": 69
+  }
+}

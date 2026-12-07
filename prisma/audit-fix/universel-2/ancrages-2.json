@@ -1,0 +1,200 @@
+[
+  {
+    "theme": "anxiété et peur",
+    "ref": "Søren Kierkegaard, Le Concept de l'angoisse",
+    "texte": "L'angoisse est le vertige de la liberté.",
+    "usage": "Séance peur (AB). La nuance à poser en séance : l'angoisse n'est pas un dysfonctionnement, elle signale une liberté réelle. Faire écrire ensuite « ce que cette liberté exige de moi »."
+  },
+  {
+    "theme": "anxiété et peur",
+    "ref": "Nelson Mandela, Un long chemin vers la liberté",
+    "texte": "Le courage n'est pas l'absence de peur, c'est la victoire sur elle.",
+    "usage": "Séance peur (AB). Distinguer le courage de la peur zéro : chaque participant note par écrit une fois où il a tremblé et agi quand même, puis la relit s'il le souhaite."
+  },
+  {
+    "theme": "anxiété et peur",
+    "ref": "David Burns, Feeling Good",
+    "texte": "Ce que tu ressens découle entièrement de la façon dont tu regardes les choses.",
+    "usage": "Séance anxiété (W). Introduction de la restructuration : un même événement, deux regards, deux émotions. Démonstration à deux volontaires."
+  },
+  {
+    "theme": "argent et travail",
+    "ref": "Épicure, Lettre à Ménécée",
+    "texte": "La richesse demandée par la nature est bornée et facile à obtenir.",
+    "usage": "Séance burnout (AF) ou argent. La question de l'assez : chacun écrit sa ligne de l'assez, ce qui reste après avoir rayé le superflu de sa liste de besoins."
+  },
+  {
+    "theme": "argent et travail",
+    "ref": "Zhuangzi, d'après le chapitre 3 (le cuisinier Ting)",
+    "texte": "Quand l'attention rejoint le geste, le travail devient fluide.",
+    "usage": "Séance travail. Le flow au travail : chacun décrit une tâche absorbante — ce qui disparaît (le temps, le regard des autres) et ce qui reste."
+  },
+  {
+    "theme": "attention et présence",
+    "ref": "William James, Les Principes de la psychologie",
+    "texte": "Mon expérience, c’est ce sur quoi je consens à régler mon attention.",
+    "usage": "Séance attention (AI). L’attention comme réglage volontaire : trois fois par jour, noter où l’attention s’est posée — et re-régler une fois volontairement."
+  },
+  {
+    "theme": "attention et présence",
+    "ref": "Blaise Pascal, Pensées",
+    "texte": "Tout le malheur des hommes vient d'une seule chose, qui est de ne pas savoir demeurer en repos dans une chambre.",
+    "usage": "Séance solitude/rumination (AC). L'exercice des dix minutes assis sans écran, puis tour de table : ce qui remonte quand on ne s'occupe plus."
+  },
+  {
+    "theme": "attention et présence",
+    "ref": "Jon Kabat-Zinn, d'après le titre de son livre",
+    "texte": "Où que tu ailles, tu es.",
+    "usage": "Séance présence. La fuite intérieure ne change pas le lieu : chacun liste ses trois échappatoires habituelles et note ce que chacune lui coûte."
+  },
+  {
+    "theme": "colère et orgueil",
+    "ref": "Shakespeare, Hamlet, II, 2",
+    "texte": "Il n'y a rien de bon ni de mauvais en soi ; c'est la pensée qui le fait tel.",
+    "usage": "Séance colère (Y). Relecture du même événement avec deux interprétations : au tableau, la ligne événement / pensée / émotion remplie avec le groupe."
+  },
+  {
+    "theme": "colère et orgueil",
+    "ref": "Corneille, Cinna, acte IV",
+    "texte": "Je suis maître de moi comme de l'univers.",
+    "usage": "Séance estime (Z). La maîtrise comme estime fondée : chacun note une fois où il a choisi sa réponse au lieu de subir sa réaction."
+  },
+  {
+    "theme": "confiance et lâcher-prise",
+    "ref": "Émile Coué, La Maîtrise de soi-même",
+    "texte": "Tous les jours, à tous points de vue, je vais de mieux en mieux.",
+    "usage": "Séance confiance (AM — Le Relevé). La formule ne se croit pas, elle s’entend : trois fois par jour, dire la phrase en relevant UNE progression réelle et datée — l’attention se déplace de la promesse vers la preuve."
+  },
+  {
+    "theme": "confiance et lâcher-prise",
+    "ref": "Marsha Linehan, d'après les fiches DBT",
+    "texte": "L'acceptation radicale repose sur l'abandon de l'illusion du contrôle.",
+    "usage": "Séance contrôle (AN). Le tri en trois cercles révisité : abandonner le cercle du non-contrôlable n'est pas renoncer, c'est désarmer. Chacun formule ce qu'il dépose dans ce cercle."
+  },
+  {
+    "theme": "corps et dignité",
+    "ref": "Maria Montessori, d'après sa pédagogie",
+    "texte": "Aide-moi à faire seul.",
+    "usage": "Séance parentalité ou estime (Z). La dignité par l'autonomie : en séance parent-enfant, l'adulte se tait pendant la tâche de l'enfant, puis dit simplement ce qu'il a vu."
+  },
+  {
+    "theme": "corps et dignité",
+    "ref": "Voltaire, Candide, chapitre 30",
+    "texte": "Il faut cultiver notre jardin.",
+    "usage": "Séance burnout (AF). Le jardin comme champ de contrôle : distinguer le champ cultivable du grand théâtre, puis écrire son périmètre réel d'action."
+  },
+  {
+    "theme": "espoir et demande",
+    "ref": "Shakespeare, Hamlet, acte IV",
+    "texte": "Nous savons ce que nous sommes, mais nous ne savons pas ce que nous pouvons être.",
+    "usage": "Séance espoir. Le potentiel non mesuré : chacun écrit une compétence apparue chez lui depuis un an, la preuve que le « peut-être » existe déjà."
+  },
+  {
+    "theme": "espoir et demande",
+    "ref": "Václav Havel, d’après Disturbing the Peace",
+    "texte": "L’espoir n’est pas la conviction que quelque chose réussira, mais la certitude que quelque chose a du sens.",
+    "usage": "Séance dépression (X). Découpler l’espoir du résultat : écrire « ce qui a du sens même sans résultat visible » — la ligne du sens tenu, relue quand l’humeur descend."
+  },
+  {
+    "theme": "famille et couple",
+    "ref": "Donald Winnicott, d'après son concept du parent suffisamment bon",
+    "texte": "Il ne s'agit pas d'être un parent parfait, mais suffisamment bon.",
+    "usage": "Séance parentalité (S24 ou carte 414). L'anti-perfectionnisme parental : la faute réparable plutôt que la faute évitée — chacun écrit une réparation de la semaine."
+  },
+  {
+    "theme": "famille et couple",
+    "ref": "Antoine de Saint-Exupéry, Le Petit Prince",
+    "texte": "Tu deviens responsable pour toujours de ce que tu as apprivoisé.",
+    "usage": "Séance couple/famille. L'apprivoisement comme engagement quotidien : chacun nomme trois gestes d'apprivoisement posés cette semaine."
+  },
+  {
+    "theme": "gratitude et générosité",
+    "ref": "Épictète, d’après le Manuel, XLVI",
+    "texte": "Le plaisir se mesure au moment où il passe ; il ne se rumine pas après.",
+    "usage": "Séance gratitude (AJ). Le carnet note le présent et referme : lire la gratitude du jour sans rouvrir celle d’hier — la gratitude qui apaise, pas celle qui entretient la nostalgia."
+  },
+  {
+    "theme": "gratitude et générosité",
+    "ref": "Bertrand Russell, La Conquête du bonheur",
+    "texte": "Élargis tes intérêts le plus possible, et réponds aux personnes et aux choses avec bienveillance.",
+    "usage": "Séance fermeture/ouverture (carte 410). L'intérêt élargi : chacun rapporte une nouveauté apprise de quelqu'un qu'il ne côtoie pas d'habitude."
+  },
+  {
+    "theme": "intention et clarté",
+    "ref": "Lin Yutang, d'après The Importance of Living (1937)",
+    "texte": "La sagesse de la vie consiste à écarter les choses qui ne sont pas essentielles.",
+    "usage": "Séance clarté. Le tri de l'essentiel en trois colonnes — essentiel, utile, décoratif — puis chacun supprime une ligne décorative de sa semaine."
+  },
+  {
+    "theme": "intention et clarté",
+    "ref": "Montaigne, Essais, I, 10",
+    "texte": "Il faut se réserver une arrière-boutique, toute nôtre.",
+    "usage": "Séance solitude choisie (AC). L'arrière-boutique : chacun écrit la définition de son lieu et de son heure protégés — dix minutes rien qu'à soi."
+  },
+  {
+    "theme": "intention et clarté",
+    "ref": "Mihaly Csikszentmihalyi, Vivre",
+    "texte": "Le contrôle de la conscience détermine la qualité de la vie.",
+    "usage": "Séance attention (AI). La conscience comme budget : l'inventaire d'un mercredi type — où vont les dix-huit heures ?"
+  },
+  {
+    "theme": "recommencer et pardon",
+    "ref": "Carl Rogers, Le Développement de la personne",
+    "texte": "La bonne vie est un processus, non un état ; une direction, non une destination.",
+    "usage": "Séance recommencer (AL). L'anti-perfectionnisme : la direction suffit — chacun note « dans quelle direction j'ai marché cette semaine »."
+  },
+  {
+    "theme": "recommencer et pardon",
+    "ref": "La Rochefoucauld, Maximes",
+    "texte": "Quand nos vices nous quittent pour un temps, notre amour-propre nous flatte que c'est nous qui les quittons.",
+    "usage": "Séance rechute (L1/AI). Le piège du « c'est réglé » : l'inventaire honnête des rechutes camouflées en victoires, en deux colonnes au tableau."
+  },
+  {
+    "theme": "tristesse et patience",
+    "ref": "Léon Tolstoï, Guerre et Paix",
+    "texte": "Les deux guerriers les plus puissants sont la patience et le temps.",
+    "usage": "Séance tristesse/patience. Les deux alliés à appeler : chacun écrit ce que le temps a déjà réglé sans nous, puis ce sur quoi il choisit la patience aujourd'hui."
+  },
+  {
+    "theme": "tristesse et patience",
+    "ref": "Marcel Proust, Pastiches et mélanges",
+    "texte": "Nous ne recevons pas la sagesse ; nous devons la découvrir nous-mêmes après un trajet que personne ne peut nous épargner.",
+    "usage": "Séance deuil (AA). Le trajet incompressible : respecter le rythme de chacun — chacun écrit sa ligne « ce que je sais seulement aujourd'hui »."
+  },
+  {
+    "theme": "sagesse et connaissance",
+    "ref": "Descartes, Discours de la méthode, I",
+    "texte": "Le bon sens est la chose du monde la mieux partagée.",
+    "usage": "Séance clarté. Contre le « je ne suis pas assez intelligent » : chacun a le bon sens — la clarté se construit par la méthode. Faire écrire une méthode personnelle en trois étapes."
+  },
+  {
+    "theme": "sagesse et connaissance",
+    "ref": "Aristote, Éthique à Nicomaque, II",
+    "texte": "Les dispositions se forment en nous par la répétition des actes.",
+    "usage": "Séance habitudes (A8/AM). La vertu s'entraîne comme un muscle : chacun remplit le tableau acte / répétition / disposition sur une habitude en cours."
+  },
+  {
+    "theme": "sagesse et connaissance",
+    "ref": "Emmanuel Kant, Qu'est-ce que les Lumières ?",
+    "texte": "Ose penser par toi-même.",
+    "usage": "Séance intention (AO). Le courage intellectuel : chacun prend position par écrit sur une question qui compte pour lui, sans chercher le consensus."
+  },
+  {
+    "theme": "épreuve et endurance",
+    "ref": "Sénèque, Lettres à Lucilius, 78",
+    "texte": "Le feu éprouve l'or, le malheur les hommes forts.",
+    "usage": "Séance épreuve (S18-AA). L'épreuve comme révélateur : chacun écrit ce que la semaine difficile a montré de réel, sans embellissement ni plainte."
+  },
+  {
+    "theme": "épreuve et endurance",
+    "ref": "Boris Cyrulnik, d'après ses travaux sur la résilience",
+    "texte": "Un traumatisme n'est pas une fatalité.",
+    "usage": "Séance trauma (V/S13). La résilience comme chemin, pas comme caractère : chacun identifie ses trois appuis réels — une personne, un lieu, une pratique."
+  },
+  {
+    "theme": "épreuve et endurance",
+    "ref": "Marc Aurèle, d'après les Pensées pour moi-même, IV, 49",
+    "texte": "Sois comme le rocher que les vagues brisent sans cesse : il tient debout.",
+    "usage": "Séance régulation (W ou AH). Le rocher des vagues : l'image à tenir pendant les trois minutes de respiration — la vague se brise, le rocher reste debout."
+  }
+]

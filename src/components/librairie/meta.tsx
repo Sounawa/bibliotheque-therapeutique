@@ -1,6 +1,6 @@
 "use client";
 
-import { Anchor, BookOpen, Calculator, Layers, Map, ScrollText, Sparkles } from "lucide-react";
+import { Anchor, BookOpen, Calculator, Compass, Layers, Map, Milestone, PenLine, ScrollText, Sparkles } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 /** Product identity used across views. */
@@ -51,7 +51,34 @@ export const PRODUCTS: Record<
     color: "#E8A184",
     badge: "border-[#D97E5E]/60 text-[#E8A184] bg-[#D97E5E]/10",
     icon: Anchor,
-    blurb: "Le podcast universel — la régulation émotionnelle sans prérequis, en 13 épisodes.",
+    blurb: "Le podcast universel — la régulation émotionnelle sans prérequis, en 22 épisodes.",
+  },
+  "route-des-etapes": {
+    label: "La Route des Étapes",
+    short: "La Route",
+    arabic: "",
+    color: "#E8A184",
+    badge: "border-[#D97E5E]/60 text-[#E8A184] bg-[#D97E5E]/10",
+    icon: Milestone,
+    blurb: "Le podcast universel compagnon du cycle — douze étapes, une pratique par semaine.",
+  },
+  "journal-de-bord": {
+    label: "Le Journal de Bord",
+    short: "Journal",
+    arabic: "",
+    color: "#E8A184",
+    badge: "border-[#D97E5E]/60 text-[#E8A184] bg-[#D97E5E]/10",
+    icon: PenLine,
+    blurb: "Le podcast universel journalier — trois moments, trois lignes, un cap.",
+  },
+  "cap-long": {
+    label: "Le Cap Long",
+    short: "Cap Long",
+    arabic: "",
+    color: "#E8A184",
+    badge: "border-[#D97E5E]/60 text-[#E8A184] bg-[#D97E5E]/10",
+    icon: Compass,
+    blurb: "La voie longue universelle — les vingt-et-un protocoles, en audio.",
   },
   cartographie: {
     label: "La Cartographie du Cœur",
