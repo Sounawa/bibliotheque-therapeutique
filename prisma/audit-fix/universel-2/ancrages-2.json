@@ -31,15 +31,15 @@
   },
   {
     "theme": "attention et présence",
-    "ref": "William James, Les Principes de la psychologie",
-    "texte": "Mon expérience, c’est ce sur quoi je consens à régler mon attention.",
-    "usage": "Séance attention (AI). L’attention comme réglage volontaire : trois fois par jour, noter où l’attention s’est posée — et re-régler une fois volontairement."
+    "ref": "Henry David Thoreau, Walden",
+    "texte": "Je suis allé dans les bois parce que je voulais vivre délibérément, ne faire face qu'aux seuls faits essentiels de la vie, et voir si je ne pouvais pas apprendre ce qu'elle avait à enseigner, pour ne pas découvrir, au moment de mourir, que je n'avais pas vécu.",
+    "usage": "Séance attention (AI). Vivre délibérément : la séance relève ce que la semaine a vécu par habitude — puis une chose essentielle choisie à dessein, refaite en présence."
   },
   {
     "theme": "attention et présence",
     "ref": "Blaise Pascal, Pensées",
-    "texte": "Tout le malheur des hommes vient d'une seule chose, qui est de ne pas savoir demeurer en repos dans une chambre.",
-    "usage": "Séance solitude/rumination (AC). L'exercice des dix minutes assis sans écran, puis tour de table : ce qui remonte quand on ne s'occupe plus."
+    "texte": "Nous ne vivons jamais, mais nous espérons de vivre ; et, nous disposant toujours à être heureux, il est inévitable que nous ne le soyons jamais.",
+    "usage": "Séance solitude/rumination (AC). Ne plus habiter « plus tard » : la séance écrit ce que le présent contient réellement — cinq lignes factuelles sur ce qui est là maintenant, sans projet ni regret."
   },
   {
     "theme": "attention et présence",
@@ -109,7 +109,7 @@
   },
   {
     "theme": "gratitude et générosité",
-    "ref": "Épictète, d’après le Manuel, XLVI",
+    "ref": "Épictète, d’après le Manuel",
     "texte": "Le plaisir se mesure au moment où il passe ; il ne se rumine pas après.",
     "usage": "Séance gratitude (AJ). Le carnet note le présent et referme : lire la gratitude du jour sans rouvrir celle d’hier — la gratitude qui apaise, pas celle qui entretient la nostalgia."
   },

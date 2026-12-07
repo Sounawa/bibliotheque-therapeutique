@@ -208,7 +208,7 @@ const ANCRES: A[] = [
   },
   {
     theme: "gratitude et générosité",
-    ref: "Épictète, d'après le Manuel, XLVI",
+    ref: "Épictète, d'après le Manuel",
     texte: "Quand tu prends de l'eau, pense à la source : ce qui te parvient ne te parvient jamais seul.",
     usage: "Séance dette invisible. Lister trois choses reçues ce jour qui ont demandé le travail d'autres mains. La chaîne écrite change la posture de demandeur en posture de relié.",
   },
@@ -254,9 +254,9 @@ const ANCRES: A[] = [
   },
   {
     theme: "espoir et demande",
-    ref: "Rainer Maria Rilke, Lettres à un jeune poète",
-    texte: "Ne cherche pas maintenant les réponses, qui ne pourraient t'être données parce que tu n'as pas pu vivre les questions. Peut-être vivras-tu, petit à petit, sans y prendre garde, un beau jour, la réponse.",
-    usage: "Séance demande sans réponse immédiate. La question écrite est datée et rangée ; on relit la fiche à J+30. Beaucoup de demandes se répondent en mûrissant, pas en insistant.",
+    ref: "Friedrich Hölderlin, Patmos",
+    texte: "Là où est le danger, croît aussi ce qui sauve.",
+    usage: "Séance demande sans réponse immédiate. Le danger porte son remède : la séance écrit une demande précise au cœur même de ce qui menace — et nomme ce qui, déjà, sauve.",
   },
   {
     theme: "espoir et demande",
@@ -300,9 +300,9 @@ const ANCRES: A[] = [
   /* ── recommencer et pardon ───────────────────────────────────────── */
   {
     theme: "recommencer et pardon",
-    ref: "Sénèque, Lettres à Lucilius, VI",
-    texte: "Quand tu reprends un travail, recommence du début — et recommence de tout ton cœur.",
-    usage: "Séance reprise après rupture d'habitude. Règle du projet : pas de rattrapage, pas de dette de jours ratés — on recommence au niveau actuel, du début, proprement.",
+    ref: "Djalâl ad-Dîn Rûmî, d'après le Dîvân-e Shams",
+    texte: "Viens, viens, quoi que tu sois : vagabond, idolâtre, adorateur du feu. Viens encore, même si tu as brisé tes serments mille fois — viens encore, encore, encore.",
+    usage: "Séance reprise après rupture d'habitude. Pas de rattrapage, pas de dette de jours ratés : la pratique se rouvre au niveau actuel. La rupture passée n'est pas un verdict — la porte ne se verrouille pas.",
   },
   {
     theme: "recommencer et pardon",
@@ -390,7 +390,7 @@ const ANCRES: A[] = [
   },
   {
     theme: "épreuve et endurance",
-    ref: "Épictète, d'après le Manuel, X",
+    ref: "Épictète, d'après le Manuel",
     texte: "Chaque difficulté porte en elle le matériau pour l'affronter — c'est en la rencontrant que la nature d'un homme se voit et se forge.",
     usage: "Séance épreuve active. La difficulté de la semaine est écrite avec son matériau : quelle capacité elle appelle (patience, limite, demande d'aide). Le matériau devient la pratique.",
   },
