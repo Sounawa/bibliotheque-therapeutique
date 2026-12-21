@@ -60,3 +60,7 @@ server.log
 /public/tts-cache/
 # pid du serveur de dev
 .zscripts/dev.pid
+
+# secrets locaux
+.env
+.env.local
