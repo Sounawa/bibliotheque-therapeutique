@@ -229,3 +229,32 @@ model Seance {
   paire Int?
   search String
 }
+
+// ─── Thérapies (parcours de soin guidés, 4 sujets × 2 voies) ─────
+
+model Therapie {
+  id   String @id
+  slug String @unique
+  /** anxiete | tristesse | colere | culpabilite */
+  sujet       String
+  titre       String
+  accroche    String
+  /** musulman | universel */
+  voie        String
+  /** slug de la thérapie jumelle dans l'autre voie */
+  pairSlug    String?
+  /** id du protocole central (Protocole.id) */
+  protocoleId String
+  /** slug de la masterclass de prolongation */
+  masterclassSlug String?
+  /** slug du show podcast compagnon */
+  podcastSlug     String?
+  promise     String
+  forWho      String
+  /** ex. « 6 séances · 3 semaines » */
+  duration    String
+  /** JSON: [{num, titre, duree, html, devoir, search}] — les séances du parcours */
+  seances     String  @default("[]")
+  search      String
+  order       Int     @default(0)
+}

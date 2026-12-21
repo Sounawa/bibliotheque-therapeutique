@@ -62,6 +62,37 @@ export interface MasterclassDetail extends MasterclassMeta {
   pair: { slug: string; title: string; voie: "musulman" | "universel" } | null;
 }
 
+/* ─── Thérapies (parcours guidés 4 sujets × 2 voies) ──────────── */
+
+export interface TherapieSeanceT {
+  num: number;
+  titre: string;
+  duree: string;
+  html: string;
+  devoir: string;
+}
+
+export interface TherapieMeta {
+  slug: string;
+  sujet: string;
+  titre: string;
+  accroche: string;
+  voie: "musulman" | "universel";
+  pairSlug: string | null;
+  protocoleId: string;
+  masterclassSlug: string | null;
+  podcastSlug: string | null;
+  promise: string;
+  duration: string;
+  order: number;
+}
+
+export interface TherapieDetail extends TherapieMeta {
+  forWho: string;
+  seances: TherapieSeanceT[];
+  pair: { slug: string; titre: string; voie: "musulman" | "universel" } | null;
+}
+
 export interface Bootstrap {
   shows: ShowMeta[];
   formations: FormationMeta[];
@@ -77,6 +108,7 @@ export interface Bootstrap {
     livres: number;
     articles: number;
     masterclasses: number;
+    therapies: number;
   };
 }
 
@@ -305,6 +337,8 @@ export const fetchJson = {
   formationEpisode: (id: string) => api<FormationEpisodeDetail>(`/api/formation-episodes/${id}`),
   masterclasses: () => api<MasterclassMeta[]>("/api/masterclasses"),
   masterclass: (slug: string) => api<MasterclassDetail>(`/api/masterclasses/${slug}`),
+  therapies: () => api<TherapieMeta[]>("/api/therapies"),
+  therapie: (slug: string) => api<TherapieDetail>(`/api/therapies/${slug}`),
   versets: () => api<{ versets: Verset[]; themes: string[] }>("/api/versets"),
   ancrages: () => api<{ ancrages: Ancrage[]; themes: string[] }>("/api/ancrages"),
   protocoles: () => api<Protocole[]>("/api/protocoles"),

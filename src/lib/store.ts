@@ -15,6 +15,8 @@ export type View =
   | { name: "formation-episode"; id: string; code?: string; level?: string; num?: number }
   | { name: "masterclasses" }
   | { name: "masterclass"; slug: string }
+  | { name: "therapies" }
+  | { name: "therapie"; slug: string; num?: number }
   | { name: "cartographie" }
   | { name: "versets"; openId?: string }
   | { name: "protocoles"; openId?: string }

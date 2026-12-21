@@ -34,10 +34,10 @@ export async function GET(_req: NextRequest) {
         db.livre.count(),
         db.article.count(),
         db.masterclass.count(),
-      ]),
-    ]);
+        db.therapie.count(),
+      ]);
 
-    const [podcastEpisodes, formationEpisodes, versets, ancrages, protocoles, cartes, maladies, seances, livres, articles, masterclasses] = counts;
+    const [podcastEpisodes, formationEpisodes, versets, ancrages, protocoles, cartes, maladies, seances, livres, articles, masterclasses, therapies] = counts;
 
     const parsedFormations = formations.map((f) => {
       let levels: unknown = [];
@@ -50,7 +50,7 @@ export async function GET(_req: NextRequest) {
       formations: parsedFormations,
       stats: {
         podcastEpisodes, formationEpisodes, versets, ancrages, protocoles,
-        cartes, maladies, seances, livres, articles, masterclasses,
+        cartes, maladies, seances, livres, articles, masterclasses, therapies,
       },
     });
   } catch (e) {
