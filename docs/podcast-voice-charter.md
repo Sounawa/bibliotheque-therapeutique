@@ -7,8 +7,8 @@ Document de référence pour toute réécriture/création d'épisodes. Vérifiab
 | Série | Mots/épisode | Minutes | Tolérance |
 |---|---|---|---|
 | Adultes (toutes séries) | 1 750 – 2 600 | 12 – 18 | ± 3 min par série |
-| Ados | 1 200 – 1 600 | 8 – 11 | ± 2 min |
-| Enfants (7-11) | 750 – 1 000 | 5 – 7 | ± 1,5 min |
+| Ados (par série, selon promesse show) | 620 – 1 960 | 4,3 – 13,5 | ± 1 min sur la promesse affichée |
+| Enfants (7-11, selon promesse show) | 520 – 1 030 | 3,6 – 7 | ± 1 min sur la promesse affichée |
 
 Calibrage Madārij v9 (déc. 2025) : 22 épisodes à 1 750-2 230 mots (12,0-15,4 min), moyenne 12,8 min — dans la bande « 10-15 min bien / 20 excellent » validée avec l'auteur, conforme au standard solo éducatif pratique (~15 min).
 
@@ -87,3 +87,6 @@ tadabbur (méditation profonde du verset) · niyya (intention) · dhikr (rappel)
 8. Synthèse unique (pas de doublon avec les autres épisodes).
 9. Disclaimer clinique présent.
 10. Lu à voix haute mentalement : aucune phrase qu'on ne dirait pas à quelqu'un assis en face de soi.
+
+
+Mise à jour v9.1 : les cibles ados/enfants s’alignent sur les promesses affichées de chaque show (le format est la promesse, pas une norme globale).
