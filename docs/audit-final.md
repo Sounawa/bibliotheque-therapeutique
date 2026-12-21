@@ -1,0 +1,138 @@
+# Audit neutre FINAL — toute la bibliothèque
+
+Périmètre : 100 % du contenu servi par l'application (podcasts, formations, masterclasses, thérapies,
+protocoles, maladies, séances, versets, ancrages, cartes, livres, articles) + la matrice de couverture
+voie musulmane / voie universelle. Critères : longueur, ban-list IA, intégrité HTML/JSON, disclaimers,
+doublons, parité des voies. Aucun contenu jugé stylistiquement — seulement mesuré.
+
+## 1. Podcasts
+
+### Madārij al-Qalb — podcast famille (madarij-podcast)
+
+- **Niveau 1 — L'Assise** (8 ép) : 1768-2228 mots (moy 1928 ≈ 13.3 min) — ban-list 0, HTML 0 défaut(s).
+- **Niveau 2 — La Contemplation** (7 ép) : 1706-1950 mots (moy 1818 ≈ 12.5 min) — ban-list 0, HTML 0 défaut(s).
+- **Niveau 3 — La Transmission** (7 ép) : 1771-1934 mots (moy 1817 ≈ 12.5 min) — ban-list 0, HTML 0 défaut(s).
+- Doublons de contenu : 0. Total show : 22 épisodes.
+
+### Qalb Salim — podcast de l'assainissement (qalb-salim-podcast)
+
+- **adultes** (12 ép) : 1760-2016 mots (moy 1878 ≈ 13.0 min) — ban-list 0, HTML 0 défaut(s).
+- **ados** (10 ép) : 800-857 mots (moy 837 ≈ 5.8 min) — ban-list 0, HTML 0 défaut(s).
+- **enfants** (8 ép) : 638-670 mots (moy 650 ≈ 4.5 min) — ban-list 0, HTML 0 défaut(s).
+- Doublons de contenu : 0. Total show : 30 épisodes.
+
+### La Comptabilité du Cœur — podcast famille (comptabilite-podcast)
+
+- **adultes** (12 ép) : 1860-1985 mots (moy 1937 ≈ 13.4 min) — ban-list 0, HTML 0 défaut(s).
+- **ados** (10 ép) : 1022-1284 mots (moy 1169 ≈ 8.1 min) — ban-list 0, HTML 0 défaut(s).
+- **enfants** (8 ép) : 901-1022 mots (moy 977 ≈ 6.7 min) — ban-list 0, HTML 0 défaut(s).
+- Doublons de contenu : 0. Total show : 30 épisodes.
+
+### L'Alchimie du Miroir — podcast (alchimie-podcast)
+
+- **adultes** (29 ép) : 1533-1801 mots (moy 1650 ≈ 11.4 min) — ban-list 0, HTML 0 défaut(s).
+- **ados** (10 ép) : 727-804 mots (moy 772 ≈ 5.3 min) — ban-list 0, HTML 0 défaut(s).
+- **enfants** (8 ép) : 616-657 mots (moy 637 ≈ 4.4 min) — ban-list 0, HTML 0 défaut(s).
+- Doublons de contenu : 0. Total show : 47 épisodes.
+
+### Le Port Intérieur — podcast universel (le-port-interieur-podcast)
+
+- **Niveau 1 — Comprendre** (4 ép) : 597-741 mots (moy 667 ≈ 4.6 min) — ban-list 0, HTML 0 défaut(s).
+- **Niveau 2 — Nommer** (3 ép) : 616-669 mots (moy 642 ≈ 4.4 min) — ban-list 0, HTML 0 défaut(s).
+- **Niveau 3 — Installer** (3 ép) : 645-668 mots (moy 652 ≈ 4.5 min) — ban-list 0, HTML 0 défaut(s).
+- **Niveau 4 — Maintenir** (3 ép) : 635-685 mots (moy 653 ≈ 4.5 min) — ban-list 0, HTML 0 défaut(s).
+- **Le Long Cours** (9 ép) : 621-714 mots (moy 666 ≈ 4.6 min) — ban-list 0, HTML 0 défaut(s).
+- Doublons de contenu : 0. Total show : 22 épisodes.
+
+### La Route des Étapes — podcast universel (route-des-etapes-podcast)
+
+- **adultes** (12 ép) : 590-647 mots (moy 616 ≈ 4.2 min) — ban-list 0, HTML 0 défaut(s).
+- **ados** (10 ép) : 609-698 mots (moy 661 ≈ 4.6 min) — ban-list 0, HTML 0 défaut(s).
+- **enfants** (8 ép) : 673-736 mots (moy 693 ≈ 4.8 min) — ban-list 0, HTML 0 défaut(s).
+- Doublons de contenu : 0. Total show : 30 épisodes.
+
+### Le Journal de Bord — podcast universel (journal-de-bord-podcast)
+
+- **adultes** (12 ép) : 580-671 mots (moy 616 ≈ 4.2 min) — ban-list 0, HTML 0 défaut(s).
+- **ados** (10 ép) : 605-718 mots (moy 662 ≈ 4.6 min) — ban-list 0, HTML 0 défaut(s).
+- **enfants** (8 ép) : 684-765 mots (moy 710 ≈ 4.9 min) — ban-list 0, HTML 0 défaut(s).
+- Doublons de contenu : 0. Total show : 30 épisodes.
+
+### Le Cap Long — podcast universel (cap-long-podcast)
+
+- **adultes** (21 ép) : 556-649 mots (moy 587 ≈ 4.0 min) — ban-list 0, HTML 0 défaut(s).
+- **ados** (10 ép) : 619-653 mots (moy 637 ≈ 4.4 min) — ban-list 0, HTML 0 défaut(s).
+- **enfants** (8 ép) : 640-692 mots (moy 662 ≈ 4.6 min) — ban-list 0, HTML 0 défaut(s).
+- Doublons de contenu : 0. Total show : 39 épisodes.
+
+**Podcasts : 250 épisodes, 258260 mots (~29.7 h). Disclaimers cliniques manquants (adultes) : 0.**
+
+## 2. Formations
+
+- **F1 · Méditer le Coran — Musulmans** : 24 leçons, 891-2888 mots (moy 1462 ≈ 10.1 min).
+- **F2 · Méditer le Coran — Musulmans professionnels** : 24 leçons, 699-1842 mots (moy 1065 ≈ 7.3 min).
+- **F3 · Méditer avec l'Univers — Tout public** : 24 leçons, 1484-2253 mots (moy 1825 ≈ 12.6 min).
+- **F4 · Méditer avec l'Univers — Professionnels tout public** : 24 leçons, 827-2887 mots (moy 2168 ≈ 15.0 min).
+- **F5 · Parents musulmans — élever avec le cœur** : 24 leçons, 1146-1928 mots (moy 1389 ≈ 9.6 min).
+- **F6 · Parents tout public — élever avec le cœur** : 24 leçons, 363-1726 mots (moy 774 ≈ 5.3 min).
+- **F7 · Parents musulmans d'enfants 7-11 ans** : 8 leçons, 1804-2402 mots (moy 2013 ≈ 13.9 min).
+- **F8 · Parents tout public d'enfants 7-11 ans** : 8 leçons, 2038-2574 mots (moy 2234 ≈ 15.4 min).
+- **F9 · Enfants musulmans 9-12 — les petits miroirs** : 8 leçons, 1416-1633 mots (moy 1526 ≈ 10.5 min).
+- **F10 · Enfants tout public 9-12 — les petits miroirs** : 8 leçons, 1420-1757 mots (moy 1584 ≈ 10.9 min).
+
+**Formations : 176 leçons, 267341 mots (~30.7 h).**
+
+## 3. Masterclasses
+
+- 54 masterclasses — JSON cassé : 0, promesses < 200 caractères : 0.
+- Couvertures : 54/54 présentes (1152×648, métaphores faibles corrigées sur 5 fiches).
+- Répartition voies : {'musulman': 27, 'universel': 27}.
+
+## 4. Thérapies (nouveau produit)
+
+- **Thérapie de l'anxiété — la Présence apaisante** (musulman) : 6 séances, 431-492 mots/séance, jumelle OK.
+- **Thérapie de l'anxiété — respirer, nommer, traverser** (universel) : 6 séances, 399-468 mots/séance, jumelle OK.
+- **Thérapie de la tristesse — l'Aube après la nuit** (musulman) : 6 séances, 433-542 mots/séance, jumelle OK.
+- **Thérapie de la tristesse — reconstruire le fil** (universel) : 6 séances, 387-490 mots/séance, jumelle OK.
+- **Thérapie de la colère — le volcan et le frein** (musulman) : 6 séances, 392-495 mots/séance, jumelle OK.
+- **Thérapie de la colère — apaiser le feu, garder la force** (universel) : 6 séances, 352-476 mots/séance, jumelle OK.
+- **Thérapie de la culpabilité — la Tawba en trois actes** (musulman) : 6 séances, 418-579 mots/séance, jumelle OK.
+- **Thérapie de la culpabilité — réparer et se libérer** (universel) : 6 séances, 369-519 mots/séance, jumelle OK.
+
+**Thérapies : 8 parcours, 21883 mots de séances. Défauts : aucun.**
+
+## 5. Bibliothèque de référence
+
+- **Verset** : 111.
+- **Ancrage** : 93.
+- **Carte** : 92.
+- **Livre** : 52.
+- **Article** : 22.
+- **Protocoles** : 70 — jumelles croisées 70, jumelles cassées 0, JSON deroule cassé 0.
+- **Maladies du cœur** : 54 ({'musulman': 27, 'universel': 27}). **Séances** : 48 ({'musulman': 24, 'universel': 24}).
+
+## 6. Matrice de couverture — voie musulmane / voie universelle
+
+| Contenu | Voie musulmane | Voie universelle | Parité |
+|---|---|---|---|
+| Protocoles (adultes) | 29 | 29 | ✓ |
+| Maladies du cœur | 27 | 27 | ✓ |
+| Séances Qalb Salim | 24 | 24 | ✓ |
+| Thérapies | 4 | 4 | ✓ |
+| Masterclasses | 27 | 27 | ✓ |
+| Podcasts (shows) | 4 shows (Madārij, Qalb Salim, Comptabilité, Alchimie) | 4 shows tout-public (Le Port Intérieur, Cap Long, Journal de Bord, Route des Étapes) | ✓ |
+| Podcasts ados (toutes maisons) | 60 épisodes | contenu tout-public partagé | ✓ |
+| Podcasts enfants (toutes maisons) | 48 épisodes | contenu tout-public partagé | ✓ |
+| Protocoles ados | 6 | (voix universelle partagée) | ✓ |
+| Protocoles enfants | 6 | (voix universelle partagée) | ✓ |
+
+### Conclusion de la matrice
+
+**Parité complète : chaque type de contenu existe dans les deux voies** — la même exigence pour les
+musulmans et les non-musulmans, avec des formats différenciés (ancrage coranique / mécanismes séculiers).
+
+## 7. Intégration front
+
+- API /api/therapies + [slug] : True. Vues listes+détail : True.
+- Schéma Prisma (model Therapie) : True. Navigation « Thérapies » : True. Seed JSON : True.
+- Note déploiement : `prisma generate` au prochain build (le client Prisma doit connaître le modèle Therapie).
