@@ -24,7 +24,7 @@ doublons, parité des voies. Aucun contenu jugé stylistiquement — seulement m
 ### La Comptabilité du Cœur — podcast famille (comptabilite-podcast)
 
 - **adultes** (12 ép) : 1860-1985 mots (moy 1937 ≈ 13.4 min) — ban-list 0, HTML 0 défaut(s).
-- **ados** (10 ép) : 1022-1284 mots (moy 1169 ≈ 8.1 min) — ban-list 0, HTML 0 défaut(s).
+- **ados** (10 ép) : 1170-1360 mots (moy 1258 ≈ 8.7 min) — ban-list 0, HTML 0 défaut(s).
 - **enfants** (8 ép) : 901-1022 mots (moy 977 ≈ 6.7 min) — ban-list 0, HTML 0 défaut(s).
 - Doublons de contenu : 0. Total show : 30 épisodes.
 
@@ -65,7 +65,7 @@ doublons, parité des voies. Aucun contenu jugé stylistiquement — seulement m
 - **enfants** (8 ép) : 640-692 mots (moy 662 ≈ 4.6 min) — ban-list 0, HTML 0 défaut(s).
 - Doublons de contenu : 0. Total show : 39 épisodes.
 
-**Podcasts : 250 épisodes, 258260 mots (~29.7 h). Disclaimers cliniques manquants (adultes) : 0.**
+**Podcasts : 250 épisodes, 259152 mots (~29.8 h). Disclaimers cliniques manquants (adultes) : 0.**
 
 ## 2. Formations
 
@@ -74,13 +74,13 @@ doublons, parité des voies. Aucun contenu jugé stylistiquement — seulement m
 - **F3 · Méditer avec l'Univers — Tout public** : 24 leçons, 1484-2253 mots (moy 1825 ≈ 12.6 min).
 - **F4 · Méditer avec l'Univers — Professionnels tout public** : 24 leçons, 827-2887 mots (moy 2168 ≈ 15.0 min).
 - **F5 · Parents musulmans — élever avec le cœur** : 24 leçons, 1146-1928 mots (moy 1389 ≈ 9.6 min).
-- **F6 · Parents tout public — élever avec le cœur** : 24 leçons, 363-1726 mots (moy 774 ≈ 5.3 min).
+- **F6 · Parents tout public — élever avec le cœur** : 24 leçons, 901-1988 mots (moy 1230 ≈ 8.5 min).
 - **F7 · Parents musulmans d'enfants 7-11 ans** : 8 leçons, 1804-2402 mots (moy 2013 ≈ 13.9 min).
 - **F8 · Parents tout public d'enfants 7-11 ans** : 8 leçons, 2038-2574 mots (moy 2234 ≈ 15.4 min).
 - **F9 · Enfants musulmans 9-12 — les petits miroirs** : 8 leçons, 1416-1633 mots (moy 1526 ≈ 10.5 min).
 - **F10 · Enfants tout public 9-12 — les petits miroirs** : 8 leçons, 1420-1757 mots (moy 1584 ≈ 10.9 min).
 
-**Formations : 176 leçons, 267341 mots (~30.7 h).**
+**Formations : 176 leçons, 278289 mots (~32.0 h).**
 
 ## 3. Masterclasses
 
@@ -90,16 +90,16 @@ doublons, parité des voies. Aucun contenu jugé stylistiquement — seulement m
 
 ## 4. Thérapies (nouveau produit)
 
-- **Thérapie de l'anxiété — la Présence apaisante** (musulman) : 6 séances, 431-492 mots/séance, jumelle OK.
-- **Thérapie de l'anxiété — respirer, nommer, traverser** (universel) : 6 séances, 399-468 mots/séance, jumelle OK.
-- **Thérapie de la tristesse — l'Aube après la nuit** (musulman) : 6 séances, 433-542 mots/séance, jumelle OK.
-- **Thérapie de la tristesse — reconstruire le fil** (universel) : 6 séances, 387-490 mots/séance, jumelle OK.
-- **Thérapie de la colère — le volcan et le frein** (musulman) : 6 séances, 392-495 mots/séance, jumelle OK.
-- **Thérapie de la colère — apaiser le feu, garder la force** (universel) : 6 séances, 352-476 mots/séance, jumelle OK.
-- **Thérapie de la culpabilité — la Tawba en trois actes** (musulman) : 6 séances, 418-579 mots/séance, jumelle OK.
-- **Thérapie de la culpabilité — réparer et se libérer** (universel) : 6 séances, 369-519 mots/séance, jumelle OK.
+- **Thérapie de l'anxiété — la Présence apaisante** (musulman) : 6 séances, 1272-1424 mots/séance, jumelle OK.
+- **Thérapie de l'anxiété — respirer, nommer, traverser** (universel) : 6 séances, 1227-1369 mots/séance, jumelle OK.
+- **Thérapie de la tristesse — l'Aube après la nuit** (musulman) : 6 séances, 1167-1322 mots/séance, jumelle OK.
+- **Thérapie de la tristesse — reconstruire le fil** (universel) : 6 séances, 1091-1312 mots/séance, jumelle OK.
+- **Thérapie de la colère — le volcan et le frein** (musulman) : 6 séances, 1082-1283 mots/séance, jumelle OK.
+- **Thérapie de la colère — apaiser le feu, garder la force** (universel) : 6 séances, 1172-1258 mots/séance, jumelle OK.
+- **Thérapie de la culpabilité — la Tawba en trois actes** (musulman) : 6 séances, 1135-1427 mots/séance, jumelle OK.
+- **Thérapie de la culpabilité — réparer et se libérer** (universel) : 6 séances, 1051-1413 mots/séance, jumelle OK.
 
-**Thérapies : 8 parcours, 21883 mots de séances. Défauts : aucun.**
+**Thérapies : 8 parcours, 60150 mots de séances. Défauts : aucun.**
 
 ## 5. Bibliothèque de référence
 
