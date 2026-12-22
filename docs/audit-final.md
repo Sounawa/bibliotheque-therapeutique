@@ -46,26 +46,26 @@ doublons, parité des voies. Aucun contenu jugé stylistiquement — seulement m
 
 ### La Route des Étapes — podcast universel (route-des-etapes-podcast)
 
-- **adultes** (12 ép) : 590-647 mots (moy 616 ≈ 4.2 min) — ban-list 0, HTML 0 défaut(s).
+- **adultes** (12 ép) : 1645-1787 mots (moy 1712 ≈ 11.8 min) — ban-list 0, HTML 0 défaut(s).
 - **ados** (10 ép) : 609-698 mots (moy 661 ≈ 4.6 min) — ban-list 0, HTML 0 défaut(s).
 - **enfants** (8 ép) : 673-736 mots (moy 693 ≈ 4.8 min) — ban-list 0, HTML 0 défaut(s).
 - Doublons de contenu : 0. Total show : 30 épisodes.
 
 ### Le Journal de Bord — podcast universel (journal-de-bord-podcast)
 
-- **adultes** (12 ép) : 580-671 mots (moy 616 ≈ 4.2 min) — ban-list 0, HTML 0 défaut(s).
+- **adultes** (12 ép) : 1694-1884 mots (moy 1795 ≈ 12.4 min) — ban-list 0, HTML 0 défaut(s).
 - **ados** (10 ép) : 605-718 mots (moy 662 ≈ 4.6 min) — ban-list 0, HTML 0 défaut(s).
 - **enfants** (8 ép) : 684-765 mots (moy 710 ≈ 4.9 min) — ban-list 0, HTML 0 défaut(s).
 - Doublons de contenu : 0. Total show : 30 épisodes.
 
 ### Le Cap Long — podcast universel (cap-long-podcast)
 
-- **adultes** (21 ép) : 556-649 mots (moy 587 ≈ 4.0 min) — ban-list 0, HTML 0 défaut(s).
+- **adultes** (21 ép) : 1446-1630 mots (moy 1567 ≈ 10.8 min) — ban-list 0, HTML 0 défaut(s).
 - **ados** (10 ép) : 619-653 mots (moy 637 ≈ 4.4 min) — ban-list 0, HTML 0 défaut(s).
 - **enfants** (8 ép) : 640-692 mots (moy 662 ≈ 4.6 min) — ban-list 0, HTML 0 défaut(s).
 - Doublons de contenu : 0. Total show : 39 épisodes.
 
-**Podcasts : 250 épisodes, 259152 mots (~29.8 h). Disclaimers cliniques manquants (adultes) : 0.**
+**Podcasts : 250 épisodes, 307014 mots (~35.3 h). Disclaimers cliniques manquants (adultes) : 0.**
 
 ## 2. Formations
 
@@ -136,3 +136,21 @@ musulmans et les non-musulmans, avec des formats différenciés (ancrage coraniq
 - API /api/therapies + [slug] : True. Vues listes+détail : True.
 - Schéma Prisma (model Therapie) : True. Navigation « Thérapies » : True. Seed JSON : True.
 - Note déploiement : `prisma generate` au prochain build (le client Prisma doit connaître le modèle Therapie).
+
+## Élevage v3 — parité musulmane / universelle (épisodes adultes)
+
+| Jumelle musulmane | Jumelle universelle | Musulman | Universel | Ratio |
+|---|---|---|---|---|
+| Qalb Salim (30 ép) | La Route des Étapes (30 ép) | 36 127 mots | 32 710 mots | 91 % |
+| La Comptabilité du Cœur (30 ép) | Le Journal de Bord (30 ép) | ~43 600 mots | ~43 900 mots | ~100 % |
+| L'Alchimie du Miroir (47 ép) | Le Cap Long (39 ép) | adultes ~47 000 | adultes ~32 500 → **1 446-1 630 mots/ép (10-11 min)** | adultes ~96 % |
+| Madārij al-Qalb (22 ép) | Le Port Intérieur (22 ép) | 40 876 mots | 14 510 mots | 35 % — **chantier tour suivant** |
+
+- Route des Étapes adultes A1-A12 : **1 645-1 787 mots (~12 min)** — 24 blocs (laboratoire de la semaine + cas du vendredi + mesure du mois + protocole en dix lignes).
+- Journal de Bord adultes 1-12 : **1 694-1 884 mots (~12,5 min)** — 24 blocs.
+- Cap Long adultes A-A…A-U : **1 446-1 630 mots (~10,8 min)** — 42 blocs (scène élargie + protocole approfondi + mesure du mois + carte en dix lignes).
+- Restant tour suivant : Le Port Intérieur (22 ép, 35 %), épisodes ados/enfants universels fin (cap-long ados/enfants, journal enfants 5 ép).
+
+## Couvertures masterclasses v3
+
+- **54/54 couvertures régénérées** au total (11 en v1-v2 + 43 en v3), format exact 1152×648, charte des 4 prompt-mères : l'Aube (deuil, burn-out, sommeil, ramadan, jeûne), le Seuil (habitudes, rituels, écrans, parler en public), les Mains & le Souffle (colère, culpabilité, tawakkul, estime, pardon, dhikr, khushū', stress, méditation, rizq), l'Horizon (réussite, leadership, décisions, confiance, énergie, qiyām). Échantillons vérifiés visuellement : bateau à la lanterne (deuil), qiyām à la lampe unique, couple à l'heure dorée, aube Ad-Duha.
