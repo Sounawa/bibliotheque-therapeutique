@@ -144,3 +144,11 @@ musulmans et les non-musulmans, avec des formats différenciés (ancrage coraniq
 **Standards de vente appliqués** (28 critères convergents des guides de page de vente) : réassurance sous les 2 CTA (« découverte 20 min offerte, décidez après avoir vécu »), section FAQ 6 questions sur chaque page masterclass (accordéons, adaptés par voie), compteurs honnêtes disponibles, déroulé de séance. Reste au propriétaire : collecte de témoignages réels (message type fourni — ne jamais inventer d'avis), choix de la politique de garantie (3 options documentées), saisonnalité Ramadan/40 jours.
 
 **Kit commercial livré** (download/) : playbook docx 11 pages (pitch 30 s, 6 arguments, 5 cibles avec démarches, 4 scripts dont appel découverte 20 min et relance J+7, 12 objections traitées, FAQ 12 questions, plan 30 jours avec KPI du tunnel McLead, grilles de prix ancrées au marché EHPAD 60-100 €/h) + 3 flyers A4 print-ready (public universel, EHPAD B2B, associations musulmanes — vectoriels, meta complets, zones contact 【à compléter】 marquées).
+
+## Kit prospects + YouTube (décembre 2026)
+
+**Kit de prospection (face-prospect, download/)** : dossier de présentation 5 pages A4 (méthode, formats et tarifs affichés, 4 contextes avec démarches, FAQ 7 questions, prochaine étape) + 2 nouveaux flyers (entreprises QVCT, parents) rejoignant les 3 existants (public, EHPAD, associations). Zones contact 【à compléter】 conservées tant que l'utilisateur n'a pas fourni site/email.
+
+**YouTube** : docx 12 pages — avis honnête (notoriété + capture de demande existante, pas de vente directe audio ; tunnel → découverte offerte), formats et durées sourcés (Shorts 30-60 s, psychoéducation 8-12 min, pratiques guidées 15-22 min, long 25-40 min = 57 % du watch time 2025), 6 scripts complets mot à mot avec timecodes, miniatures, descriptions SEO prêtes à coller, calendrier 8 semaines, règles titres/miniatures/playlists.
+
+**Parité v5** : 8 shows complets en interne ; paires jumelles — Route/Qalb 109 %, Journal/Compta 93 %, Madārij/Port 86 %, Alchimie/Cap Long 86 % (Cap Long : arc E manquant, 39 vs 47 épisodes ≈ 8 épisodes ~9-10 k mots). Parité masterclass 27/27 parfaite. Verdict : non bloquant pour la vente ; 2 chantiers planifiés post-lancement.
