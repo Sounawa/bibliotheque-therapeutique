@@ -8,7 +8,7 @@ import {
   Gift, Headphones, ImageIcon, ListChecks, MapPin, MonitorPlay, Package,
   Repeat, ShieldAlert, Ticket, Users,
 } from "lucide-react";
-import { fetchJson, post } from "@/lib/api";
+import { fetchJson, post, STATIC } from "@/lib/api";
 import type { MasterclassDetail as MCDetail } from "@/lib/api";
 import { useNav, usePlayer } from "@/lib/store";
 import { Badge } from "@/components/ui/badge";
@@ -141,6 +141,16 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
   const submitBooking = async () => {
     if (sending) return;
     setBookError(null);
+    if (STATIC) {
+      // Version statique (GitHub Pages) : pas de serveur pour enregistrer la demande.
+      setBookOpen(false);
+      toast({
+        title: "Version statique — demande non transmise",
+        description: "Sur cette version du site, la réservation en ligne est désactivée. Toutes les masterclass restent animables en autonomie grâce au kit animateur téléchargeable ci-dessous.",
+      });
+      setBookName(""); setBookEmail(""); setBookDate(""); setBookMsg("");
+      return;
+    }
     setSending(true);
     try {
       await post(`/api/masterclasses/${data.slug}/lead`, {
@@ -613,14 +623,25 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
             <p className="text-[11px] text-muted-foreground leading-relaxed flex-1 min-w-56">
               {PDF_KIT_DOCS[kitTab].hint}
             </p>
-            <a
-              href={`/api/masterclasses/${data.slug}/pdf?doc=${kitTab}`}
-              download={`${data.slug}-${kitTab}.pdf`}
-              className="shrink-0 inline-flex items-center gap-2 rounded-full border border-[#907521] bg-[#0d1424] px-4 py-2 text-xs font-semibold text-[#d9b356] hover:bg-[#907521]/15 transition-colors"
-            >
-              <Download className="h-3.5 w-3.5" aria-hidden />
-              Télécharger le PDF
-            </a>
+            {STATIC ? (
+              <button
+                type="button"
+                onClick={downloadZip}
+                className="shrink-0 inline-flex items-center gap-2 rounded-full border border-[#907521] bg-[#0d1424] px-4 py-2 text-xs font-semibold text-[#d9b356] hover:bg-[#907521]/15 transition-colors"
+              >
+                <Download className="h-3.5 w-3.5" aria-hidden />
+                Télécharger le kit (.zip)
+              </button>
+            ) : (
+              <a
+                href={`/api/masterclasses/${data.slug}/pdf?doc=${kitTab}`}
+                download={`${data.slug}-${kitTab}.pdf`}
+                className="shrink-0 inline-flex items-center gap-2 rounded-full border border-[#907521] bg-[#0d1424] px-4 py-2 text-xs font-semibold text-[#d9b356] hover:bg-[#907521]/15 transition-colors"
+              >
+                <Download className="h-3.5 w-3.5" aria-hidden />
+                Télécharger le PDF
+              </a>
+            )}
           </div>
           <div className="max-h-[520px] overflow-y-auto px-5 sm:px-7 py-5 kit-scroll">
             {kitTab === "guide" && <MdView md={guideAnimateur(mcDeck)} />}

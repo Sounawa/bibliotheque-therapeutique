@@ -65,3 +65,4 @@ server.log
 .env
 .env.local
 .zcode-site/
+public/data/

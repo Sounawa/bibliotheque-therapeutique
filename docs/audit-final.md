@@ -176,3 +176,12 @@ musulmans et les non-musulmans, avec des formats différenciés (ancrage coraniq
 - Stage ZCode Sites assemblé et vérifié : Next.js 16 standalone + db/custom.db (19 Mo) + engine Prisma debian-openssl-3.0.x ; check local {"status":"live","httpStatus":200}, GET / = 200 en 25 ms.
 - Corrections de runtime dans start.sh : PORT hérité (non figé), HOSTNAME forcé à 0.0.0.0 (bash exporte sinon l'hostname du conteneur, Next lie dessus et devient injoignable).
 - Blocage actuel : credentials ZCode Sites rejetés (UNAUTHENTICATED, même sur list) — retry unique effectué sans succès. Déploiement en une commande dès ré-authentification : bash scripts/deploy/build-stage.sh puis zcode-site deploy.
+
+## Déploiement GitHub Pages (décembre 2026)
+
+- Site publié : https://sounawa.github.io/bibliotheque-therapeutique/ (branche gh-pages, export statique).
+- Principe : SPA une page + miroir statique de l'API — scripts/deploy/gen_static_data.py génère public/data/** (115 fichiers JSON, 15,6 Mo, formes identiques aux 23 routes) ; src/lib/api.ts lit ces fichiers quand NEXT_PUBLIC_STATIC=1 (recherche 100 % client sur search-index.json).
+- Écoute locale remplacée en statique : SpeechSynthesis navigateur (player.tsx) ; réservation masterclass : message clair + kit animateur .zip (le PDF serveur reste actif sur la version serveur).
+- Build : scripts/deploy/build-gh-pages.sh (export + basePath /bibliotheque-therapeutique + images non optimisées + .nojekyll).
+- Fix au passage : erreur de syntaxe src/app/api/bootstrap/route.ts (Promise.all non refermé) bloquait tout build.
+- Non disponible en statique : /api/tts (remplacé), capture de réservations (désactivée, expliqué dans l'UI), PDF du kit (remplacé par le zip).
