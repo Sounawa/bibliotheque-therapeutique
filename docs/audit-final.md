@@ -169,3 +169,10 @@ musulmans et les non-musulmans, avec des formats différenciés (ancrage coraniq
 - 6 articles courts relevés (aiguillage 26→187 mots ; route/journal/cap-long ~320-350 ; éthiques ~400) ; article Cap Long mis à jour avec l'arc E1-E8.
 - Sources des ajouts : scripts/chantiers/*.py (référentiel ré-éxécutable), DB mise à jour + search reconstruits.
 - Zéro phrase interdite du validateur v2 dans tout le contenu ajouté.
+
+## Déploiement (décembre 2026)
+
+- Build production réparé : erreur de syntaxe dans src/app/api/bootstrap/route.ts (Promise.all externe jamais refermé) — corrigé.
+- Stage ZCode Sites assemblé et vérifié : Next.js 16 standalone + db/custom.db (19 Mo) + engine Prisma debian-openssl-3.0.x ; check local {"status":"live","httpStatus":200}, GET / = 200 en 25 ms.
+- Corrections de runtime dans start.sh : PORT hérité (non figé), HOSTNAME forcé à 0.0.0.0 (bash exporte sinon l'hostname du conteneur, Next lie dessus et devient injoignable).
+- Blocage actuel : credentials ZCode Sites rejetés (UNAUTHENTICATED, même sur list) — retry unique effectué sans succès. Déploiement en une commande dès ré-authentification : bash scripts/deploy/build-stage.sh puis zcode-site deploy.
