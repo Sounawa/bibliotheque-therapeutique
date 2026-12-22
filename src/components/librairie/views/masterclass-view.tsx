@@ -273,7 +273,10 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
               Mode projection
             </button>
           </div>
-          <p className="text-[11px] text-muted-foreground mt-3 leading-relaxed">
+          <p className="text-[11px] text-[#66bb6a] mt-2.5 leading-relaxed">
+            <b>Séance de découverte de 20 minutes offerte</b> avant toute réservation : vous décidez après avoir vécu le contenu, sans engagement — et aucun paiement à cette étape.
+          </p>
+          <p className="text-[11px] text-muted-foreground mt-2.5 leading-relaxed">
             Deux manières de vivre cette masterclass : <b className="text-[#cbb98a]">la réserver en direct</b> — session privée ou groupe, animée par Sounawa — ou <b className="text-[#cbb98a]">l&apos;animer vous-même</b> grâce au kit animateur complet inclus ci-dessous : deck de projection, script d&apos;animation, livret, logistique.
           </p>
         </div>
@@ -343,6 +346,52 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
           </p>
         </div>
       )}
+
+      {/* ─── FAQ — les vraies questions ───────────────────── */}
+      <section className="mt-10" aria-label="Questions fréquentes">
+        <h2 className="font-titre text-xl sm:text-2xl font-semibold text-[#d9b356]">Questions fréquentes</h2>
+        <p className="text-sm text-muted-foreground mt-1.5">
+          Les réponses courtes, avant même de poser la question — et si celle-ci manque, la fiche de vente du kit détaille le reste.
+        </p>
+        <div className="mt-5 space-y-2.5">
+          {[
+            {
+              q: "Combien de temps dure réellement la séance ?",
+              a: "Deux heures de travail réel : comprendre la mécanique (40 minutes), pratiquer le protocole ensemble (40 minutes), construire son plan de 21 jours (40 minutes). Le déroulé détaillé est dans la timeline ci-dessous.",
+            },
+            {
+              q: "Faut-il des prérequis ou un bagage ?",
+              a: data.voie === "musulman"
+                ? "Aucun : tous les versets sont traduits et chaque pratique est guidée pas à pas. Vous n'avez besoin de rien savoir à l'avance."
+                : "Aucun : aucune croyance n'est demandée, les exercices sont expliqués en mots du quotidien.",
+            },
+            {
+              q: "En ligne ou sur place ? Combien de participants ?",
+              a: "Les deux. Session privée en visio ou sur place ; session groupe jusqu'à dix participants, dans vos locaux ou en visio. Au-delà de dix, on scinde en deux séances — à discuter dans le devis.",
+            },
+            {
+              q: "Le kit animateur est-il vraiment inclus ?",
+              a: "Oui, dans les deux formats : deck de projection, script d'animation minute par minute, livret participant, fiche logistique. Vous pouvez animer vous-même après une seule séance.",
+            },
+            {
+              q: "Et si la séance ne me convient pas ?",
+              a: "La séance de découverte de 20 minutes est offerte avant toute réservation : vous décidez après avoir vécu le contenu, sans engagement ni paiement à cette étape.",
+            },
+            {
+              q: "Est-ce un soin psychologique ?",
+              a: "Non : c'est de la psychoéducation. Cela n'a jamais vocation à remplacer un avis médical ou une psychothérapie — en cas de détresse importante, le médecin d'abord.",
+            },
+          ].map((item) => (
+            <details key={item.q} className="group rounded-xl border border-border bg-card/50 p-4">
+              <summary className="cursor-pointer list-none text-sm font-semibold text-[#d9b356] flex items-center justify-between gap-3">
+                {item.q}
+                <span className="text-muted-foreground group-open:rotate-45 transition-transform" aria-hidden>+</span>
+              </summary>
+              <p className="text-xs text-muted-foreground leading-relaxed mt-2.5">{item.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
 
       {/* ─── Tarifs : comment vous vendez cette session ───── */}
       <section className="mt-10" aria-label="Tarifs de la session">

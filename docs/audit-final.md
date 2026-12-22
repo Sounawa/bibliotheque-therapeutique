@@ -136,3 +136,11 @@ musulmans et les non-musulmans, avec des formats différenciés (ancrage coraniq
 - API /api/therapies + [slug] : True. Vues listes+détail : True.
 - Schéma Prisma (model Therapie) : True. Navigation « Thérapies » : True. Seed JSON : True.
 - Note déploiement : `prisma generate` au prochain build (le client Prisma doit connaître le modèle Therapie).
+
+## Masterclasses v5 — audit qualité + kit commercial (décembre 2026)
+
+**Audit des 54 masterclasses** : contenu pédagogique 2 216-3 256 mots par masterclass (8-10 segments, déroulé horodaté), fiches de vente complètes (promise, 5 outcomes, forWho, 4 bonus, upsell formation), 54 couvertures présentes. Parité jumelles musulman/universel vérifiée (27×27, pairSlug croisés). 4 champs courts corrigés (promises Ramadan/Énergie pro/Leadership conscient, tagline Assertivité).
+
+**Standards de vente appliqués** (28 critères convergents des guides de page de vente) : réassurance sous les 2 CTA (« découverte 20 min offerte, décidez après avoir vécu »), section FAQ 6 questions sur chaque page masterclass (accordéons, adaptés par voie), compteurs honnêtes disponibles, déroulé de séance. Reste au propriétaire : collecte de témoignages réels (message type fourni — ne jamais inventer d'avis), choix de la politique de garantie (3 options documentées), saisonnalité Ramadan/40 jours.
+
+**Kit commercial livré** (download/) : playbook docx 11 pages (pitch 30 s, 6 arguments, 5 cibles avec démarches, 4 scripts dont appel découverte 20 min et relance J+7, 12 objections traitées, FAQ 12 questions, plan 30 jours avec KPI du tunnel McLead, grilles de prix ancrées au marché EHPAD 60-100 €/h) + 3 flyers A4 print-ready (public universel, EHPAD B2B, associations musulmanes — vectoriels, meta complets, zones contact 【à compléter】 marquées).
