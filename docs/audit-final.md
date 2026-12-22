@@ -152,3 +152,10 @@ musulmans et les non-musulmans, avec des formats différenciés (ancrage coraniq
 **YouTube** : docx 12 pages — avis honnête (notoriété + capture de demande existante, pas de vente directe audio ; tunnel → découverte offerte), formats et durées sourcés (Shorts 30-60 s, psychoéducation 8-12 min, pratiques guidées 15-22 min, long 25-40 min = 57 % du watch time 2025), 6 scripts complets mot à mot avec timecodes, miniatures, descriptions SEO prêtes à coller, calendrier 8 semaines, règles titres/miniatures/playlists.
 
 **Parité v5** : 8 shows complets en interne ; paires jumelles — Route/Qalb 109 %, Journal/Compta 93 %, Madārij/Port 86 %, Alchimie/Cap Long 86 % (Cap Long : arc E manquant, 39 vs 47 épisodes ≈ 8 épisodes ~9-10 k mots). Parité masterclass 27/27 parfaite. Verdict : non bloquant pour la vente ; 2 chantiers planifiés post-lancement.
+
+## Chantier parité v6 (décembre 2026) — TERMINÉ
+
+- **Cap Long** : arc E1-E8 écrit (8 épisodes adultes, 8 873 mots, arc « dettes et réparations » miroir de l'arc D d'Alchimie, protocoles AR à AY, séances 25-27). Source : prisma/audit-fix/universel-3/cap-ep-E*.json + import-universel-3.ts. DB : 47/47 épisodes, parité mots avec Alchimie = 100 % (60 784 vs 60 682).
+- **Port Intérieur** : 22 scripts enrichis (+5 782 mots, « nuance fine » + « limite honnête »). Source : prisma/audit-fix/universel-3/port-ep-*.json. Parité avec Madārij = 100 % (40 935 vs 40 876).
+- Contrôles : zéro doublon, ordres 40-47, scan phrases interdites v2 = vide. Show Cap Long (format, sections, introHtml) mis à jour.
+- **Kit prospects réécrit en style humain** (dossier 5 pages + 5 flyers) : zéro tiret cadratin, symétries et triades supprimées, voix directe à la première personne.
