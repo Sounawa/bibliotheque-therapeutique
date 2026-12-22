@@ -159,3 +159,13 @@ musulmans et les non-musulmans, avec des formats différenciés (ancrage coraniq
 - **Port Intérieur** : 22 scripts enrichis (+5 782 mots, « nuance fine » + « limite honnête »). Source : prisma/audit-fix/universel-3/port-ep-*.json. Parité avec Madārij = 100 % (40 935 vs 40 876).
 - Contrôles : zéro doublon, ordres 40-47, scan phrases interdites v2 = vide. Show Cap Long (format, sections, introHtml) mis à jour.
 - **Kit prospects réécrit en style humain** (dossier 5 pages + 5 flyers) : zéro tiret cadratin, symétries et triades supprimées, voix directe à la première personne.
+
+## Chantier parité v7 (décembre 2026) — AUDIT EXHAUSTIF + CORRECTIFS
+
+- Audit complet des 15 tables : placeholders signalés = faux positifs (« obligation à remplir », « livre XXXVII »...), base propre.
+- Qalb Salim : +30 enrichissements (nuance fine + limite honnête) → 99 % avec La Route des Étapes (39 061 vs 39 492).
+- Journal de Bord : +30 nuances → 97/103 % avec La Comptabilité du Cœur (42 508 vs 43 663).
+- 27 remèdes universels enrichis (mesure d'effet + limite honnête + habitude d'arrêt) → 166 mots moyenne vs 167 côté musulman.
+- 6 articles courts relevés (aiguillage 26→187 mots ; route/journal/cap-long ~320-350 ; éthiques ~400) ; article Cap Long mis à jour avec l'arc E1-E8.
+- Sources des ajouts : scripts/chantiers/*.py (référentiel ré-éxécutable), DB mise à jour + search reconstruits.
+- Zéro phrase interdite du validateur v2 dans tout le contenu ajouté.
