@@ -3,7 +3,9 @@
 import { useQuery } from "@tanstack/react-query";
 import { useState } from "react";
 import { CheckCircle2, ChevronLeft, PlayCircle } from "lucide-react";
-import { fetchJson } from "@/lib/api";
+import Image from "next/image";
+import { fetchJson, IMG } from "@/lib/api";
+import { formationCover } from "@/lib/album-images";
 import { useNav, useProgress } from "@/lib/store";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -57,7 +59,13 @@ export function FormationView({ code }: { code: string }) {
         <ChevronLeft className="h-4 w-4" aria-hidden /> Toutes les formations
       </Button>
 
-      <header className="rounded-2xl border border-[#907521]/40 bg-card/60 p-6">
+      <header className="rounded-2xl border border-[#907521]/40 bg-card/60 p-6 flex gap-5 items-start">
+        {formationCover(data.code) && (
+          <div className="relative w-24 sm:w-36 aspect-square shrink-0 overflow-hidden rounded-xl border border-[#c9a227]/40 shadow-[0_8px_24px_rgba(0,0,0,0.35)]">
+            <Image src={IMG(formationCover(data.code))} alt={`Pochette — ${data.name}`} fill sizes="144px" className="object-cover" />
+          </div>
+        )}
+        <div className="min-w-0 flex-1">
         <Badge variant="outline" className="border-[#c9a227]/50 text-[#d9b356]">{data.audience || "Formation"}</Badge>
         <h1 className="font-titre text-2xl sm:text-3xl font-semibold mt-2.5">{data.name}</h1>
         <p className="text-sm text-muted-foreground mt-2.5 leading-relaxed">{data.promise}</p>
@@ -68,6 +76,7 @@ export function FormationView({ code }: { code: string }) {
           <span className="text-xs text-muted-foreground tabular-nums shrink-0">
             {doneCount}/{data.episodes.length} · {pct}%
           </span>
+        </div>
         </div>
       </header>
 

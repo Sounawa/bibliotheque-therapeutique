@@ -22,7 +22,8 @@ export type View =
   | { name: "protocoles"; openId?: string }
   | { name: "bibliotheque"; tab?: string; openId?: string }
   | { name: "article"; slug: string }
-  | { name: "search"; q: string };
+  | { name: "search"; q: string }
+  | { name: "galerie" };
 
 interface NavState {
   view: View;
@@ -54,6 +55,7 @@ export function viewToHash(v: View): string {
     case "bibliotheque": return v.tab ? `bibliotheque/${v.tab}` : "bibliotheque";
     case "article": return `article/${v.slug}`;
     case "search": return `search/${encodeURIComponent(v.q)}`;
+    case "galerie": return "galerie";
   }
 }
 
@@ -78,6 +80,7 @@ export function hashToView(h: string): View | null {
     case "bibliotheque": return a ? { name: "bibliotheque", tab: a as "maladies" | "seances" | "livres" } : { name: "bibliotheque" };
     case "article": return a ? { name: "article", slug: a } : null;
     case "search": return { name: "search", q: a };
+    case "galerie": return { name: "galerie" };
     default: return null;
   }
 }

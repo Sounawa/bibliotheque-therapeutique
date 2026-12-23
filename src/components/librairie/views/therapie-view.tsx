@@ -3,7 +3,9 @@
 import { useMemo, useState, useSyncExternalStore } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { ArrowRight, ChevronLeft, Clock, Repeat, Route, ShieldAlert } from "lucide-react";
-import { fetchJson, type TherapieDetail, type TherapieSeanceT } from "@/lib/api";
+import Image from "next/image";
+import { fetchJson, IMG, type TherapieDetail, type TherapieSeanceT } from "@/lib/api";
+import { therapieCover } from "@/lib/album-images";
 import { QueryError } from "@/components/librairie/query-retry";
 import { useNav } from "@/lib/store";
 import { Badge } from "@/components/ui/badge";
@@ -56,7 +58,13 @@ export function TherapieView({ slug }: { slug: string }) {
 
       {/* bandeau du parcours */}
       <article className="mt-4 rounded-2xl border border-[#907521]/40 bg-card/60 overflow-hidden">
-        <div className="p-6 sm:p-8 border-b border-border/60">
+        <div className="p-6 sm:p-8 border-b border-border/60 flex gap-5 items-start">
+          {therapieCover(slug) && (
+            <div className="relative w-24 sm:w-36 aspect-square shrink-0 overflow-hidden rounded-xl border border-[#c9a227]/40 shadow-[0_8px_24px_rgba(0,0,0,0.35)]">
+              <Image src={IMG(therapieCover(slug))} alt={`Pochette — ${t.titre}`} fill sizes="144px" className="object-cover" />
+            </div>
+          )}
+          <div className="min-w-0 flex-1">
           <div className="flex items-center gap-2.5 flex-wrap">
             <Badge variant="outline" className={meta.cls}>{meta.label}</Badge>
             <span className="inline-flex items-center gap-1 text-[11px] text-[#cbb98a] tabular-nums">
@@ -73,6 +81,7 @@ export function TherapieView({ slug }: { slug: string }) {
               <strong className="text-[#d9b356]">Pour qui :</strong> {t.forWho}
             </p>
           )}
+          </div>
           {t.pair && (
             <button
               onClick={() => navigate({ name: "therapie", slug: t.pair!.slug })}
