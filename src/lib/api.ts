@@ -338,7 +338,7 @@ export const STATIC = process.env.NEXT_PUBLIC_STATIC === "1";
 
 /** Préfixe basePath GitHub Pages pour les chemins d'images (DB ou codés en dur).
  * next/image unoptimized ne préfixe pas les src non-importés → 404 sur Pages sinon. */
-export const IMG = (p: string) => (STATIC ? `/bibliotheque-therapeutique${p}` : p);
+export const IMG = (p: string) => (STATIC && !p.startsWith("/bibliotheque-therapeutique") ? `/bibliotheque-therapeutique${p}` : p);
 
 const dpath = (p: string) => (STATIC ? `data/${p}` : p);
 
