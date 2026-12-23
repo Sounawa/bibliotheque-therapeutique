@@ -10,7 +10,7 @@ fs.mkdirSync(OUT, { recursive: true });
 const log = (m) => { const line = `[${new Date().toISOString().slice(11, 19)}] ${m}`; console.log(line); fs.appendFileSync(LOG, line + '\n'); };
 
 // Le style de la série + garde-fous anti-personnage et anti-texte
-const BASE = 'Modern orientalist poster illustration, boutique album cover artwork, screen-print style with subtle paper grain, bold symbolic composition, strict limited palette: deep midnight navy (#0a0f1c), warm antique gold (#c9a227), soft cream (#f2e8cf), elegant flat shapes with delicate fine linework, ornamental arabesque details woven subtly, hand-crafted artisan design feel, luminous night atmosphere, ONE glowing focal point placed in the upper half, calm open space in the lower third, wide landscape composition, absolutely no people, no human figures, no silhouettes, no faces, no hands, no body parts, only objects architecture and nature, no text, no letters, no words, no watermark, no border';
+const BASE = 'Modern orientalist poster illustration, boutique album cover artwork, screen-print style with subtle paper grain, bold symbolic composition, strict limited palette: deep midnight navy (#0a0f1c), warm antique gold (#c9a227), soft cream (#f2e8cf), elegant flat shapes with delicate fine linework, ornamental arabesque details woven subtly, hand-crafted artisan design feel, luminous night atmosphere, ONE glowing focal point placed in the upper half, calm open space in the lower third, wide landscape composition, absolutely no people, no human figures, no silhouettes, no faces, no hands, no body parts, only objects architecture and nature, no anthropomorphic objects, plain featureless sun and moon without any face, no text, no letters, no words, no calligraphy, no writing of any kind, no glyphs or characters of any script, plain pages plain banners plain surfaces, no watermark, no border';
 
 const JOBS = {
   // ─── Héros (2) ───
@@ -39,15 +39,15 @@ const JOBS = {
   'mc-leadership-du-coeur': { size: '1152x864', s: 'a serene fountain at the center of an elegant courtyard flowing in perfect order into four narrow water channels, soft gold reflections on stone' },
   'mc-rizq-provision-et-confiance': { size: '1152x864', s: 'an abundant date palm heavy with glowing golden dates against a starry sky, a woven basket of fruit resting beneath it, warm generous light' },
   'mc-decisions-et-silence': { size: '1152x864', s: 'a quiet stone corridor where two arches open onto two different night skies, one single lit lantern hanging at the crossroads, deep stillness before choosing' },
-  'mc-elever-un-enfant-serein': { size: '1152x864', s: 'a warm home interior at golden hour: small wooden toys arranged neatly on a soft rug, potted plants, gentle window light, peaceful order' },
+  'mc-elever-un-enfant-serein': { size: '1152x864', s: 'a warm elegant home interior at golden hour: a soft rug with neatly arranged wooden toys and a small rocking horse, a tall arched window with warm light, potted plants, peaceful harmony, muted palette of navy gold and cream' },
   'mc-couple-et-baraka': { size: '1152x864', s: 'two steaming cups of tea side by side on a wooden table beside a window with crescent moonlight, shared quiet intimacy, thin golden steam curling' },
   'mc-khushu-priere-vivante': { size: '1152x864', s: 'a serene mosque interior with neat rows of prayer rugs, soft beams of light falling through lattice windows, fine dust motes glowing in the light' },
   'mc-pardon-liberation-du-coeur': { size: '1152x864', s: 'an ornate golden key turning in an ancient door that opens onto a radiant dawn garden, a small broken chain falling to the ground, light flooding out' },
   'mc-ecrans-presence-numerique': { size: '1152x864', s: 'a quiet wooden desk at night with a single glowing candle and an open book with plain blank pages, an arched window showing a slim crescent moon, mindful presence away from every screen' },
-  'mc-dormir-en-paix-nuit-apaisee': { size: '1152x864', s: 'a serene bedroom at night, soft moonlight entering through an arched window over a neatly made bed, a small lantern dimming gently on the nightstand' },
+  'mc-dormir-en-paix-nuit-apaisee': { size: '1152x864', s: 'a serene night bedroom with a neatly made bed, soft moonlight falling through a lattice window directly onto the sheets, a small brass oil lamp dimming on the nightstand, deep quiet calm, no view of any skyline' },
   'mc-parler-en-public-baraka': { size: '1152x864', s: 'an elegant wooden lectern with one glowing open book on it, warm hall with geometric hanging lamps, dignified calm, no audience visible' },
   'mc-jeunes-focus-et-baraka': { size: '1152x864', s: 'a focused study desk at night with a warm brass lamp, neat stacked books and tidy notes, one small glowing star pinned on the wall above them' },
-  'mc-stress-travail-tawakkul': { size: '1152x864', s: 'a two-tier wooden shelf at night: on the upper shelf a glowing lantern radiating calm, on the lower shelf tools and papers arranged in perfect order, day and night balanced' },
+  'mc-stress-travail-tawakkul': { size: '1152x864', s: 'a two-tier wooden study shelf at night: on the upper tier a glowing brass oil lamp radiating calm golden light, on the lower tier neatly arranged closed books and folded plain papers, orderly serenity, warm gold on navy' },
 
   // ─── Universel (27) ───
   'mc-silence-et-presence-initiation': { size: '1152x864', s: 'a zen raked-sand garden in morning mist with three smooth stones and one thin crescent-shaped leaf, immense quiet' },
@@ -61,7 +61,7 @@ const JOBS = {
   'mc-estime-de-soi-solide': { size: '1152x864', s: 'a steady mountain peak at first light, solid rock face glowing warmly, a small stone cairn standing firm on the summit' },
   'mc-burnout-recuperer-l-energie': { size: '1152x864', s: 'a dark night garden where a single flower slowly opens and glows from within, tiny fireflies drifting around it, energy returning' },
   'mc-meditation-construire-sa-pratique': { size: '1152x864', s: 'a stack of smooth balancing stones on a wooden platform in morning mist, subtle concentric ripples of light spreading around them' },
-  'mc-rituel-matin-soir-ancrage': { size: '1152x864', s: 'a radiant sun on one side and a crescent moon on the other flanking a small altar bowl with one lit candle, a sky split between dawn and dusk, symmetric balance' },
+  'mc-rituel-matin-soir-ancrage': { size: '1152x864', s: 'a plain featureless golden sun disc on the left and a slim plain crescent moon on the right, both without any face, flanking a small altar bowl with one lit candle, the sky split between dawn and dusk, symmetric balance, geometric rays' },
   'mc-lacher-prise-art-d-accepter': { size: '1152x864', s: 'autumn leaves drifting slowly down a calm golden stream, one leaf resting at peace on still water, soft acceptance' },
   'mc-habitudes-40-jours': { size: '1152x864', s: 'a spiral stairway of light ascending around a small hill at dawn, forty tiny golden marks engraved along the rail, a radiant gate at the top' },
   'mc-parler-en-public-presence': { size: '1152x864', s: 'a warm auditorium stage with one microphone in a single spotlight, elegant empty seats fading into soft darkness, quiet anticipation' },
