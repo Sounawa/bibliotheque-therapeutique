@@ -37,6 +37,17 @@ async function getMetaCounts(): Promise<{ episodes: number; versets: number; anc
   }
 }
 
+/** Export statique GitHub Pages : URLs absolues pour les métadonnées sociales.
+ * NB : les hrefs de metadata (icons/manifest) ne sont PAS préfixés par basePath
+ * par Next — absolus obligatoires sinon 404 sur le favicon. */
+const isStatic = process.env.STATIC === "1";
+const OG_IMAGE = isStatic
+  ? "/bibliotheque-therapeutique/images/cover-qalb.png"
+  : "/images/cover-qalb.png";
+const SITE_URL = "https://sounawa.github.io/bibliotheque-therapeutique";
+const ICON_URL = isStatic ? `${SITE_URL}/logo.svg` : "/logo.svg";
+const MANIFEST_URL = isStatic ? `${SITE_URL}/manifest.webmanifest` : "/manifest.webmanifest";
+
 export async function generateMetadata(): Promise<Metadata> {
   const formationCount = await getFormationCount();
   const { episodes, versets, ancrages, maladies } = await getMetaCounts();
@@ -53,12 +64,23 @@ export async function generateMetadata(): Promise<Metadata> {
       "cartographie du cœur",
       "méditation spirituelle",
     ],
+    metadataBase: isStatic ? new URL("https://sounawa.github.io") : undefined,
+    icons: { icon: [{ url: ICON_URL, type: "image/svg+xml" }] },
+    manifest: MANIFEST_URL,
     openGraph: {
       title: "La Bibliothèque Thérapeutique — Sounawa",
       description:
         "Orienter, entrer, assainir, maintenir, approfondir : le parcours thérapeutique complet en cinq portes.",
       type: "website",
       locale: "fr_FR",
+      images: [{ url: OG_IMAGE, width: 1152, height: 648, alt: "La Bibliothèque Thérapeutique — couverture" }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "La Bibliothèque Thérapeutique — Sounawa",
+      description:
+        "Orienter, entrer, assainir, maintenir, approfondir : le parcours thérapeutique complet en cinq portes.",
+      images: [OG_IMAGE],
     },
   };
 }

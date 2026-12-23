@@ -8,7 +8,7 @@ import {
   Gift, Headphones, ImageIcon, ListChecks, MapPin, MonitorPlay, Package,
   Repeat, ShieldAlert, Ticket, Users,
 } from "lucide-react";
-import { fetchJson, post, STATIC } from "@/lib/api";
+import { fetchJson, post, STATIC , IMG } from "@/lib/api";
 import type { MasterclassDetail as MCDetail } from "@/lib/api";
 import { useNav, usePlayer } from "@/lib/store";
 import { Badge } from "@/components/ui/badge";
@@ -227,7 +227,7 @@ function MasterclassProduct({ data }: { data: MCDetail }) {
       {/* ─── Hero ─────────────────────────────────────────── */}
       <header className="rounded-2xl border border-[#907521]/40 bg-card/60 overflow-hidden">
         <Image
-          src={`/images/mc/${data.slug}.png`}
+          src={IMG(`/images/mc/${data.slug}.png`)}
           alt=""
           width={1152}
           height={864}

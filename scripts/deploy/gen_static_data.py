@@ -6,6 +6,10 @@ import sqlite3, json, os, re, shutil
 
 ROOT = '/home/z/my-project/repos/bibliotheque-therapeutique'
 OUT = os.path.join(ROOT, 'public', 'data')
+# Mode Pages : préfixe le basePath sur les chemins d'images venant de la DB
+IMG_BASE = '/bibliotheque-therapeutique' if os.environ.get('STATIC') == '1' else ''
+def cv(p):
+    return IMG_BASE + p if p and p.startswith('/') and not p.startswith(IMG_BASE) else p
 con = sqlite3.connect(os.path.join(ROOT, 'db', 'custom.db'))
 con.row_factory = sqlite3.Row
 cur = con.cursor()
@@ -44,7 +48,7 @@ sizes = {}
 # ── 1. bootstrap.json ──
 shows = rows("SELECT slug, product, title, arabic, tagline, motto, format, cover, \"order\" FROM PodcastShow ORDER BY \"order\" ASC")
 for s in shows:
-    s['episodeCount'] = one("SELECT COUNT(*) c FROM PodcastEpisode WHERE showId=(SELECT id FROM PodcastShow WHERE slug=?)", s['slug'])['c']
+    s['cover'] = cv(s['cover']); s['episodeCount'] = one("SELECT COUNT(*) c FROM PodcastEpisode WHERE showId=(SELECT id FROM PodcastShow WHERE slug=?)", s['slug'])['c']
 forms = rows("SELECT code, name, audience, status, promise, levels, \"order\" FROM Formation ORDER BY \"order\" ASC")
 for f in forms:
     f['levels'] = safe_json(f['levels'], [])
@@ -69,6 +73,7 @@ sizes['bootstrap.json'] = write_and_count('bootstrap.json', {"shows": shows, "fo
 n = 0
 for s in rows("SELECT * FROM PodcastShow"):
     d = drop(s, 'sections', 'search')
+    d['cover'] = cv(d['cover'])
     d['sections'] = safe_json(s['sections'], [])
     eps = rows("SELECT id, code, num, title, audience, meta, \"order\" FROM PodcastEpisode WHERE showId=? ORDER BY \"order\" ASC", s['id'])
     sizes[f"podcasts/{s['slug']}.json"] = write_and_count(f"podcasts/{s['slug']}.json", {**d, 'episodes': eps})
@@ -81,6 +86,7 @@ for e in all_eps:
     ep = one("SELECT * FROM PodcastEpisode WHERE id=?", e['id'])
     ep = drop(ep, 'search')
     ep['show'] = one("SELECT slug, title, product, motto, cover FROM PodcastShow WHERE id=?", e['showId'])
+    ep['show']['cover'] = cv(ep['show']['cover'])
     prev = cur.execute("SELECT id, title FROM PodcastEpisode WHERE showId=? AND \"order\" < ? ORDER BY \"order\" DESC LIMIT 1", (e['showId'], e['order'])).fetchone()
     nxt = cur.execute("SELECT id, title FROM PodcastEpisode WHERE showId=? AND \"order\" > ? ORDER BY \"order\" ASC LIMIT 1", (e['showId'], e['order'])).fetchone()
     ep['prev'] = dict(prev) if prev else None

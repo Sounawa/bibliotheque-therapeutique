@@ -5,7 +5,7 @@ set -e -o pipefail
 cd "$(dirname "$0")/../.."
 
 echo "1/4 — données statiques (miroir de l'API)"
-python3 scripts/deploy/gen_static_data.py | tail -2
+ STATIC=1 python3 scripts/deploy/gen_static_data.py | tail -2
 
 echo "2/4 — désactivation temporaire des routes API (incompatibles avec output:export)"
 mv src/app/api src/app/_api_server_only

@@ -1,10 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { BookMarked, FileText, GraduationCap, HeartPulse, Home, Map, Menu, Mic2, ScrollText, Search, Sparkles } from "lucide-react";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
-import { useNav, usePlayer, type View } from "@/lib/store";
+import { useNav, usePlayer, initHashSync, type View } from "@/lib/store";
 import { Player } from "@/components/librairie/player";
 import { HomeView } from "@/components/librairie/views/home-view";
 import { PodcastsView } from "@/components/librairie/views/podcasts-view";
@@ -87,6 +87,9 @@ export function AppShell() {
   const navigate = useNav((s) => s.navigate);
   const playerOpen = usePlayer((s) => s.episodeId !== null);
   const [menuOpen, setMenuOpen] = useState(false);
+
+  // liens partageables : parse le hash initial et suit précédent/suivant du navigateur
+  useEffect(() => initHashSync(), []);
 
   return (
     <div

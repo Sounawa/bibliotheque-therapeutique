@@ -31,20 +31,110 @@ interface NavState {
   back: () => void;
 }
 
+/* ─── Liens partageables : View ↔ hash URL ─────────────────────
+ * Chaque navigation écrit le hash (entrée d'historique navigateur → le bouton
+ * « précédent » du navigateur marche), et le hash initial est parsé au chargement
+ * : les vues deviennent partageables (GitHub Pages, messageries). */
+export function viewToHash(v: View): string {
+  switch (v.name) {
+    case "home": return "";
+    case "podcasts": return "podcasts";
+    case "podcast-show": return `podcast-show/${v.slug}`;
+    case "episode": return `episode/${v.id}`;
+    case "formations": return "formations";
+    case "formation": return `formation/${v.code}`;
+    case "formation-episode": return `formation-episode/${v.id}`;
+    case "masterclasses": return "masterclasses";
+    case "masterclass": return `masterclass/${v.slug}`;
+    case "therapies": return "therapies";
+    case "therapie": return `therapie/${v.slug}`;
+    case "cartographie": return "cartographie";
+    case "versets": return "versets";
+    case "protocoles": return "protocoles";
+    case "bibliotheque": return v.tab ? `bibliotheque/${v.tab}` : "bibliotheque";
+    case "article": return `article/${v.slug}`;
+    case "search": return `search/${encodeURIComponent(v.q)}`;
+  }
+}
+
+export function hashToView(h: string): View | null {
+  const [head, arg] = h.replace(/^#\/?/, "").split("/");
+  const a = arg ? decodeURIComponent(arg) : "";
+  switch (head) {
+    case "": return { name: "home" };
+    case "podcasts": return { name: "podcasts" };
+    case "podcast-show": return a ? { name: "podcast-show", slug: a } : null;
+    case "episode": return a ? { name: "episode", id: a } : null;
+    case "formations": return { name: "formations" };
+    case "formation": return a ? { name: "formation", code: a } : null;
+    case "formation-episode": return a ? { name: "formation-episode", id: a } : null;
+    case "masterclasses": return { name: "masterclasses" };
+    case "masterclass": return a ? { name: "masterclass", slug: a } : null;
+    case "therapies": return { name: "therapies" };
+    case "therapie": return a ? { name: "therapie", slug: a } : null;
+    case "cartographie": return { name: "cartographie" };
+    case "versets": return { name: "versets" };
+    case "protocoles": return { name: "protocoles" };
+    case "bibliotheque": return a ? { name: "bibliotheque", tab: a as "maladies" | "seances" | "livres" } : { name: "bibliotheque" };
+    case "article": return a ? { name: "article", slug: a } : null;
+    case "search": return { name: "search", q: a };
+    default: return null;
+  }
+}
+
+let suppressHash = false;
+
 export const useNav = create<NavState>((set, get) => ({
   view: { name: "home" },
   history: [],
   navigate: (v) => {
     const cur = get().view;
     set({ view: v, history: [...get().history.slice(-24), cur] });
-    if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
+    if (typeof window !== "undefined") {
+      suppressHash = true;
+      const h = viewToHash(v);
+      if (h) {
+        if (location.hash.slice(1) !== h) location.hash = h; // entrée d'historique navigateur
+      } else {
+        history.pushState(null, "", location.pathname + location.search); // accueil sans #
+      }
+      suppressHash = false;
+      window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
+    }
   },
   back: () => {
     const h = [...get().history];
     const prev = h.pop();
-    if (prev) set({ view: prev, history: h });
+    if (prev) {
+      set({ view: prev, history: h });
+      if (typeof window !== "undefined") {
+        suppressHash = true;
+        const ph = viewToHash(prev);
+        history.replaceState(null, "", ph ? `#${ph}` : location.pathname + location.search);
+        suppressHash = false;
+        window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
+      }
+    }
   },
 }));
+
+/** À appeler une fois au montage : parse le hash initial (lien partagé) et
+ * suit « précédent / suivant » du navigateur via hashchange. */
+export function initHashSync() {
+  if (typeof window === "undefined") return;
+  const get0 = useNav.getState.bind(useNav);
+  const set0 = useNav.setState.bind(useNav);
+  const apply = (h: string) => {
+    const v = hashToView(h);
+    if (!v) return;
+    const cur = get0();
+    if (JSON.stringify(cur.view) === JSON.stringify(v)) return;
+    set0({ view: v, history: [...cur.history.slice(-24), cur.view] });
+    window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
+  };
+  if (location.hash.slice(1)) apply(location.hash.slice(1));
+  window.addEventListener("hashchange", () => apply(location.hash.slice(1)));
+}
 
 /* ─── Progression & favoris (persistés) ──────────────────────── */
 
