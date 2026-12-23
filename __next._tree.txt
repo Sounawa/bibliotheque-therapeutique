@@ -1,3 +1,3 @@
 :HL["/bibliotheque-therapeutique/_next/static/chunks/0bafbcb0d7e2a9f7.css","style"]
 :HC["/",""]
-0:{"buildId":"y616oBTuFgrS7vRIN5pSV","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"VWjM-b71CFV9EYi84eZlp","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
