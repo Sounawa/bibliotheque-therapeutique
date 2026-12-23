@@ -19,3 +19,4 @@ mv src/app/_api_server_only src/app/api
 
 echo "OK — out/ prêt :"
 du -sh out
+touch out/.nojekyll
