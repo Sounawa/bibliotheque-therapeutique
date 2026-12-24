@@ -1,0 +1,22 @@
+{
+  "covers": {
+    "alchimie-podcast": "1",
+    "cap-long-podcast": "1",
+    "comptabilite-podcast": "1",
+    "le-port-interieur-podcast": "1",
+    "madarij-podcast": "1",
+    "journal-de-bord-podcast": "REROLL",
+    "qalb-salim-podcast": "REROLL"
+  },
+  "album": {
+    "f1": "b",
+    "f2": "a",
+    "f3": "a",
+    "f4": "a",
+    "f6": "a",
+    "f7": "a",
+    "f8": "b",
+    "f9": "a",
+    "hero-accueil": "a"
+  }
+}
