@@ -1,0 +1,14 @@
+{
+  "name": "La Bibliothèque Thérapeutique — Sounawa",
+  "short_name": "Bibliothèque",
+  "description": "Podcasts, formations, thérapies guidées, protocoles et cartographie du cœur : l'écosystème thérapeutique Sounawa, voie musulmane et voie universelle.",
+  "lang": "fr",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#0a0f1c",
+  "theme_color": "#0a0f1c",
+  "icons": [
+    { "src": "logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

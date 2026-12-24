@@ -1,10 +1,10 @@
 "use client";
 
-import { useState } from "react";
-import { BookMarked, FileText, GraduationCap, HeartPulse, Home, Map, Menu, Mic2, ScrollText, Search, Sparkles } from "lucide-react";
+import { useEffect, useState } from "react";
+import { BookMarked, FileText, GraduationCap, HeartPulse, Home, Map, Menu, Mic2, ScrollText, Search, Sparkles, Images } from "lucide-react";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
-import { useNav, usePlayer, type View } from "@/lib/store";
+import { useNav, usePlayer, initHashSync, type View } from "@/lib/store";
 import { Player } from "@/components/librairie/player";
 import { HomeView } from "@/components/librairie/views/home-view";
 import { PodcastsView } from "@/components/librairie/views/podcasts-view";
@@ -23,6 +23,7 @@ import { ProtocolesView } from "@/components/librairie/views/protocoles-view";
 import { BibliothequeView } from "@/components/librairie/views/bibliotheque-view";
 import { ArticleView } from "@/components/librairie/views/article-view";
 import { SearchView } from "@/components/librairie/views/search-view";
+import { GalerieView } from "@/components/librairie/views/galerie-view";
 import { cn } from "@/lib/utils";
 
 const NAV: { label: string; icon: typeof Home; view: View; match: (v: View) => boolean }[] = [
@@ -35,6 +36,7 @@ const NAV: { label: string; icon: typeof Home; view: View; match: (v: View) => b
   { label: "Versets", icon: ScrollText, view: { name: "versets" }, match: (v) => v.name === "versets" },
   { label: "Protocoles", icon: FileText, view: { name: "protocoles" }, match: (v) => v.name === "protocoles" },
   { label: "Bibliothèque", icon: BookMarked, view: { name: "bibliotheque" }, match: (v) => v.name === "bibliotheque" },
+  { label: "Albums", icon: Images, view: { name: "galerie" }, match: (v) => v.name === "galerie" },
 ];
 
 function Logo({ onClick }: { onClick: () => void }) {
@@ -78,6 +80,7 @@ function ViewRouter({ view }: { view: View }) {
     case "bibliotheque": return <BibliothequeView initialTab={view.tab} />;
     case "article": return <ArticleView slug={view.slug} />;
     case "search": return <SearchView initialQuery={view.q} />;
+    case "galerie": return <GalerieView />;
     default: return <HomeView />;
   }
 }
@@ -87,6 +90,9 @@ export function AppShell() {
   const navigate = useNav((s) => s.navigate);
   const playerOpen = usePlayer((s) => s.episodeId !== null);
   const [menuOpen, setMenuOpen] = useState(false);
+
+  // liens partageables : parse le hash initial et suit précédent/suivant du navigateur
+  useEffect(() => initHashSync(), []);
 
   return (
     <div

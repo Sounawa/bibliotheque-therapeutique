@@ -329,26 +329,98 @@ export async function post<T>(path: string, body: unknown): Promise<T> {
   return res.json();
 }
 
+/* ─── Mode statique (GitHub Pages) ──────────────────────────────
+ * NEXT_PUBLIC_STATIC=1 à la build : les GET lisent public/data/** (miroir exact
+ * des routes API, généré par scripts/deploy/gen_static_data.py), la recherche
+ * tourne côté client sur search-index.json. Chemins relatifs : la SPA vit à la
+ * racine du site, le basePath GitHub Pages s'applique aux seuls assets Next. */
+export const STATIC = process.env.NEXT_PUBLIC_STATIC === "1";
+
+/** Préfixe basePath GitHub Pages pour les chemins d'images (DB ou codés en dur).
+ * next/image unoptimized ne préfixe pas les src non-importés → 404 sur Pages sinon. */
+export const IMG = (p: string) => (STATIC && !p.startsWith("/bibliotheque-therapeutique") ? `/bibliotheque-therapeutique${p}` : p);
+
+const dpath = (p: string) => (STATIC ? `data/${p}` : p);
+
+interface SearchIndexItem { t: string; id: string; ti: string; su: string; ro: string; tx: string; }
+
+let searchIndexPromise: Promise<SearchIndexItem[]> | null = null;
+function loadSearchIndex(): Promise<SearchIndexItem[]> {
+  if (!searchIndexPromise) searchIndexPromise = api<SearchIndexItem[]>(dpath("search-index.json"));
+  return searchIndexPromise;
+}
+
+/** Extrait un extrait autour de la correspondance — même logique que /api/search. */
+function snippet(text: string, q: string, len = 180): string {
+  const clean = text
+    .replace(/&#x27;|&#39;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&amp;/g, "&")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  const idx = clean.toLowerCase().indexOf(q.toLowerCase());
+  if (idx < 0) return clean.slice(0, len) + (clean.length > len ? "…" : "");
+  const start = Math.max(0, idx - len / 3);
+  return (start > 0 ? "…" : "") + clean.slice(start, start + len) + "…";
+}
+
+/** Réplique client de GET /api/search — mêmes limites par type, même ordre de fusion. */
+async function searchStatic(qRaw: string): Promise<{ hits: SearchHit[]; total: number }> {
+  const q = qRaw.trim();
+  if (q.length < 2) return { hits: [], total: 0 };
+  const index = await loadSearchIndex();
+  const ql = q.toLowerCase();
+  const LIMITS: Record<string, number> = {
+    masterclass: 8, "podcast-show": 4, formation: 4, podcast: 12, "formation-episode": 12,
+    verset: 8, ancrage: 8, protocole: 8, carte: 10, maladie: 8, seance: 6, article: 6, livre: 6,
+  };
+  const SNIP: Record<string, number> = {
+    masterclass: 140, "podcast-show": 140, formation: 140, verset: 140, ancrage: 140,
+    protocole: 140, carte: 140, maladie: 140, seance: 140, livre: 140,
+  };
+  const ORDER = [
+    "masterclass", "podcast-show", "formation", "podcast", "formation-episode",
+    "verset", "ancrage", "protocole", "carte", "maladie", "seance", "article", "livre",
+  ];
+  const byType = new Map<string, SearchIndexItem[]>();
+  for (const it of index) {
+    if (!it.tx.toLowerCase().includes(ql)) continue;
+    const arr = byType.get(it.t) ?? [];
+    if (arr.length < (LIMITS[it.t] ?? 8)) arr.push(it);
+    byType.set(it.t, arr);
+  }
+  const hits: SearchHit[] = [];
+  for (const t of ORDER) {
+    for (const it of byType.get(t) ?? []) {
+      hits.push({ type: t, id: it.id, title: it.ti, subtitle: it.su, snippet: snippet(it.tx, q, SNIP[t] ?? 180), route: it.ro });
+    }
+  }
+  return { hits, total: hits.length };
+}
+
 export const fetchJson = {
-  bootstrap: () => api<Bootstrap>("/api/bootstrap"),
-  show: (slug: string) => api<ShowDetail>(`/api/podcasts/${slug}`),
-  episode: (id: string) => api<EpisodeDetail>(`/api/episodes/${id}`),
-  formation: (code: string) => api<FormationDetail>(`/api/formations/${code}`),
-  formationEpisode: (id: string) => api<FormationEpisodeDetail>(`/api/formation-episodes/${id}`),
-  masterclasses: () => api<MasterclassMeta[]>("/api/masterclasses"),
-  masterclass: (slug: string) => api<MasterclassDetail>(`/api/masterclasses/${slug}`),
-  therapies: () => api<TherapieMeta[]>("/api/therapies"),
-  therapie: (slug: string) => api<TherapieDetail>(`/api/therapies/${slug}`),
-  versets: () => api<{ versets: Verset[]; themes: string[] }>("/api/versets"),
-  ancrages: () => api<{ ancrages: Ancrage[]; themes: string[] }>("/api/ancrages"),
-  protocoles: () => api<Protocole[]>("/api/protocoles"),
-  cartes: () => api<Carte[]>("/api/cartes"),
-  maladies: () => api<Maladie[]>("/api/maladies"),
-  seances: () => api<Seance[]>("/api/seances"),
-  livres: () => api<Livre[]>("/api/livres"),
-  article: (slug: string) => api<Article>(`/api/articles/${slug}`),
-  search: (q: string) => api<{ hits: SearchHit[]; total: number }>(`/api/search?q=${encodeURIComponent(q)}`),
+  bootstrap: () => api<Bootstrap>(STATIC ? "data/bootstrap.json" : "/api/bootstrap"),
+  show: (slug: string) => api<ShowDetail>(STATIC ? `data/podcasts/${slug}.json` : `/api/podcasts/${slug}`),
+  episode: (id: string) => api<EpisodeDetail>(STATIC ? `data/episodes/${id}.json` : `/api/episodes/${id}`),
+  formation: (code: string) => api<FormationDetail>(STATIC ? `data/formations/${code}.json` : `/api/formations/${code}`),
+  formationEpisode: (id: string) => api<FormationEpisodeDetail>(STATIC ? `data/formation-episodes/${id}.json` : `/api/formation-episodes/${id}`),
+  masterclasses: () => api<MasterclassMeta[]>(STATIC ? "data/masterclasses.json" : "/api/masterclasses"),
+  masterclass: (slug: string) => api<MasterclassDetail>(STATIC ? `data/masterclasses/${slug}.json` : `/api/masterclasses/${slug}`),
+  therapies: () => api<TherapieMeta[]>(STATIC ? "data/therapies.json" : "/api/therapies"),
+  therapie: (slug: string) => api<TherapieDetail>(STATIC ? `data/therapies/${slug}.json` : `/api/therapies/${slug}`),
+  versets: () => api<{ versets: Verset[]; themes: string[] }>(STATIC ? "data/versets.json" : "/api/versets"),
+  ancrages: () => api<{ ancrages: Ancrage[]; themes: string[] }>(STATIC ? "data/ancrages.json" : "/api/ancrages"),
+  protocoles: () => api<Protocole[]>(STATIC ? "data/protocoles.json" : "/api/protocoles"),
+  cartes: () => api<Carte[]>(STATIC ? "data/cartes.json" : "/api/cartes"),
+  maladies: () => api<Maladie[]>(STATIC ? "data/maladies.json" : "/api/maladies"),
+  seances: () => api<Seance[]>(STATIC ? "data/seances.json" : "/api/seances"),
+  livres: () => api<Livre[]>(STATIC ? "data/livres.json" : "/api/livres"),
+  article: (slug: string) => api<Article>(STATIC ? `data/articles/${slug}.json` : `/api/articles/${slug}`),
+  search: (q: string) => (STATIC ? searchStatic(q) : api<{ hits: SearchHit[]; total: number }>(`/api/search?q=${encodeURIComponent(q)}`)),
 };
 
 export const fetchFormEpisode = (code: string, level: string, num: number) =>
-  api<FormationEpisodeDetail>(`/api/formations/${code}/${level}/${num}`);
+  api<FormationEpisodeDetail>(STATIC ? `data/formations/${code}/${level}/${num}.json` : `/api/formations/${code}/${level}/${num}`);

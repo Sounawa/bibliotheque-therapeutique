@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useQuery } from "@tanstack/react-query";
 import { motion } from "framer-motion";
 import { ArrowRight, BookOpen, Calculator, HeartPulse, Layers, Map, ScrollText, ShieldAlert, Sparkles } from "lucide-react";
-import { fetchJson } from "@/lib/api";
+import { fetchJson , IMG } from "@/lib/api";
 import { useNav } from "@/lib/store";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
@@ -69,7 +69,7 @@ export function HomeView() {
       <section className="relative overflow-hidden border-b border-border">
         <div className="absolute inset-0">
           <Image
-            src="/images/hero.png"
+            src={IMG("/images/hero.png")}
             alt="Bibliothèque nocturne baignée de lumière dorée — le cœur de la Bibliothèque Thérapeutique"
             fill
             priority

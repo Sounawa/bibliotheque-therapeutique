@@ -35,7 +35,8 @@ export async function GET(_req: NextRequest) {
         db.article.count(),
         db.masterclass.count(),
         db.therapie.count(),
-      ]);
+      ]),
+    ]);
 
     const [podcastEpisodes, formationEpisodes, versets, ancrages, protocoles, cartes, maladies, seances, livres, articles, masterclasses, therapies] = counts;
 

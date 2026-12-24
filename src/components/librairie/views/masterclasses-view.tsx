@@ -5,7 +5,7 @@ import Image from "next/image";
 import { useQuery } from "@tanstack/react-query";
 import { motion } from "framer-motion";
 import { ArrowRight, Clock, Repeat, Sparkles, Ticket } from "lucide-react";
-import { fetchJson } from "@/lib/api";
+import { fetchJson , IMG } from "@/lib/api";
 import { QueryError } from "@/components/librairie/query-retry";
 import { useNav, useVoie } from "@/lib/store";
 import { Badge } from "@/components/ui/badge";
@@ -32,14 +32,14 @@ export const VOIE_META: Record<
     label: "Voie musulmane",
     desc: "Chaque méthode s'ancre dans le Coran et les protocoles de la bibliothèque : dhikr, tawakkul, munajat… La foi n'est pas un supplément, c'est le véhicule de l'apaisement.",
     cls: "border-[#c9a227]/60 text-[#d9b356] bg-[#c9a227]/10",
-    hero: "/images/mc/hero-musulman.png",
+    hero: IMG("/images/mc/hero-musulman.png"),
     grad: "from-[#0a0f1c]/85 via-[#0a0f1c]/55 to-transparent",
   },
   universel: {
     label: "Voie universelle",
     desc: "Pensée sans prérequis religieux — ouverte à tous, musulmans comme non-musulmans. La même rigueur thérapeutique, portée par la science : régulation émotionnelle, attention, habitudes.",
     cls: "border-[#d97e5e]/60 text-[#e8a184] bg-[#d97e5e]/10",
-    hero: "/images/mc/hero-universel.png",
+    hero: IMG("/images/mc/hero-universel.png"),
     grad: "from-[#1c0f0a]/85 via-[#1c0f0a]/55 to-transparent",
   },
 };
@@ -57,7 +57,7 @@ function McCover({ slug, className }: { slug: string; className?: string }) {
   }
   return (
     <Image
-      src={`/images/mc/${slug}.png`}
+      src={IMG(`/images/mc/${slug}.png`)}
       alt=""
       width={1152}
       height={864}

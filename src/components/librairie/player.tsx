@@ -5,10 +5,13 @@ import { Gauge, Loader2, Pause, Play, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Slider } from "@/components/ui/slider";
 import { usePlayer } from "@/lib/store";
+import { STATIC } from "@/lib/api";
 
 /**
  * Global bottom player — synthesizes the episode script chunk-by-chunk
- * (POST /api/tts, ≤1000 chars per request) and plays the queue seamlessly.
+ * and plays the queue seamlessly.
+ * Serveur : POST /api/tts (≤1000 chars par requête, cache disque).
+ * Statique (GitHub Pages) : SpeechSynthesis du navigateur — aucun serveur.
  */
 export function Player() {
   const p = usePlayer();
@@ -25,6 +28,46 @@ export function Player() {
       URL.revokeObjectURL(objectUrlRef.current);
       objectUrlRef.current = null;
     }
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+    }
+  }, []);
+
+  /** Mode statique : lit un chunk via SpeechSynthesis, enchaîne au onend. */
+  const speakChunk = useCallback((idx: number, speed: number) => {
+    const { chunks } = usePlayer.getState();
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) {
+      usePlayer.setState({ loading: false, error: "Synthèse vocale non supportée par ce navigateur." });
+      usePlayer.getState().pause();
+      return;
+    }
+    if (idx >= chunks.length) {
+      usePlayer.getState().pause();
+      usePlayer.setState({ current: 0 });
+      setChunkIndex(0);
+      return;
+    }
+    setChunkIndex(idx);
+    usePlayer.setState({ current: idx, loading: false });
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(chunks[idx]);
+    u.lang = "fr-FR";
+    u.rate = Math.max(0.5, Math.min(2, speed / 0.9));
+    u.onend = () => {
+      const st = usePlayer.getState();
+      if (!st.playing) return; // pause ou stop pendant la lecture
+      if (idx + 1 < st.chunks.length) st.next();
+      else {
+        st.pause();
+        usePlayer.setState({ current: 0 });
+        setChunkIndex(0);
+      }
+    };
+    u.onerror = () => {
+      usePlayer.setState({ loading: false, error: "Synthèse vocale interrompue — réessayez." });
+      usePlayer.getState().pause();
+    };
+    window.speechSynthesis.speak(u);
   }, []);
 
   const loadAndPlay = useCallback(
@@ -34,6 +77,10 @@ export function Player() {
         usePlayer.getState().pause();
         setChunkIndex(0);
         usePlayer.setState({ current: 0 });
+        return;
+      }
+      if (STATIC) {
+        speakChunk(idx, speed);
         return;
       }
       setChunkIndex(idx);
@@ -76,12 +123,19 @@ export function Player() {
   // speed change → reload current chunk
   useEffect(() => {
     const audio = audioRef.current;
+    if (STATIC) {
+      // SpeechSynthesis : on relit le chunk courant à la nouvelle vitesse
+      if (p.playing && usePlayer.getState().chunks.length > 0) {
+        speakChunk(usePlayer.getState().current, p.speed);
+      }
+      return;
+    }
     if (!audio || !p.playing || audio.paused === false) {
       if (audio && !audio.paused) {
         audio.playbackRate = Math.max(0.5, Math.min(2, p.speed / 0.9));
       }
     }
-  }, [p.speed]);
+  }, [p.speed, speakChunk]);
 
   if (!p.episodeId) return null;
 

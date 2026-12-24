@@ -64,3 +64,5 @@ server.log
 # secrets locaux
 .env
 .env.local
+.zcode-site/
+public/data/

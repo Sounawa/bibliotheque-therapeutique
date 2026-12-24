@@ -136,3 +136,52 @@ musulmans et les non-musulmans, avec des formats différenciés (ancrage coraniq
 - API /api/therapies + [slug] : True. Vues listes+détail : True.
 - Schéma Prisma (model Therapie) : True. Navigation « Thérapies » : True. Seed JSON : True.
 - Note déploiement : `prisma generate` au prochain build (le client Prisma doit connaître le modèle Therapie).
+
+## Masterclasses v5 — audit qualité + kit commercial (décembre 2026)
+
+**Audit des 54 masterclasses** : contenu pédagogique 2 216-3 256 mots par masterclass (8-10 segments, déroulé horodaté), fiches de vente complètes (promise, 5 outcomes, forWho, 4 bonus, upsell formation), 54 couvertures présentes. Parité jumelles musulman/universel vérifiée (27×27, pairSlug croisés). 4 champs courts corrigés (promises Ramadan/Énergie pro/Leadership conscient, tagline Assertivité).
+
+**Standards de vente appliqués** (28 critères convergents des guides de page de vente) : réassurance sous les 2 CTA (« découverte 20 min offerte, décidez après avoir vécu »), section FAQ 6 questions sur chaque page masterclass (accordéons, adaptés par voie), compteurs honnêtes disponibles, déroulé de séance. Reste au propriétaire : collecte de témoignages réels (message type fourni — ne jamais inventer d'avis), choix de la politique de garantie (3 options documentées), saisonnalité Ramadan/40 jours.
+
+**Kit commercial livré** (download/) : playbook docx 11 pages (pitch 30 s, 6 arguments, 5 cibles avec démarches, 4 scripts dont appel découverte 20 min et relance J+7, 12 objections traitées, FAQ 12 questions, plan 30 jours avec KPI du tunnel McLead, grilles de prix ancrées au marché EHPAD 60-100 €/h) + 3 flyers A4 print-ready (public universel, EHPAD B2B, associations musulmanes — vectoriels, meta complets, zones contact 【à compléter】 marquées).
+
+## Kit prospects + YouTube (décembre 2026)
+
+**Kit de prospection (face-prospect, download/)** : dossier de présentation 5 pages A4 (méthode, formats et tarifs affichés, 4 contextes avec démarches, FAQ 7 questions, prochaine étape) + 2 nouveaux flyers (entreprises QVCT, parents) rejoignant les 3 existants (public, EHPAD, associations). Zones contact 【à compléter】 conservées tant que l'utilisateur n'a pas fourni site/email.
+
+**YouTube** : docx 12 pages — avis honnête (notoriété + capture de demande existante, pas de vente directe audio ; tunnel → découverte offerte), formats et durées sourcés (Shorts 30-60 s, psychoéducation 8-12 min, pratiques guidées 15-22 min, long 25-40 min = 57 % du watch time 2025), 6 scripts complets mot à mot avec timecodes, miniatures, descriptions SEO prêtes à coller, calendrier 8 semaines, règles titres/miniatures/playlists.
+
+**Parité v5** : 8 shows complets en interne ; paires jumelles — Route/Qalb 109 %, Journal/Compta 93 %, Madārij/Port 86 %, Alchimie/Cap Long 86 % (Cap Long : arc E manquant, 39 vs 47 épisodes ≈ 8 épisodes ~9-10 k mots). Parité masterclass 27/27 parfaite. Verdict : non bloquant pour la vente ; 2 chantiers planifiés post-lancement.
+
+## Chantier parité v6 (décembre 2026) — TERMINÉ
+
+- **Cap Long** : arc E1-E8 écrit (8 épisodes adultes, 8 873 mots, arc « dettes et réparations » miroir de l'arc D d'Alchimie, protocoles AR à AY, séances 25-27). Source : prisma/audit-fix/universel-3/cap-ep-E*.json + import-universel-3.ts. DB : 47/47 épisodes, parité mots avec Alchimie = 100 % (60 784 vs 60 682).
+- **Port Intérieur** : 22 scripts enrichis (+5 782 mots, « nuance fine » + « limite honnête »). Source : prisma/audit-fix/universel-3/port-ep-*.json. Parité avec Madārij = 100 % (40 935 vs 40 876).
+- Contrôles : zéro doublon, ordres 40-47, scan phrases interdites v2 = vide. Show Cap Long (format, sections, introHtml) mis à jour.
+- **Kit prospects réécrit en style humain** (dossier 5 pages + 5 flyers) : zéro tiret cadratin, symétries et triades supprimées, voix directe à la première personne.
+
+## Chantier parité v7 (décembre 2026) — AUDIT EXHAUSTIF + CORRECTIFS
+
+- Audit complet des 15 tables : placeholders signalés = faux positifs (« obligation à remplir », « livre XXXVII »...), base propre.
+- Qalb Salim : +30 enrichissements (nuance fine + limite honnête) → 99 % avec La Route des Étapes (39 061 vs 39 492).
+- Journal de Bord : +30 nuances → 97/103 % avec La Comptabilité du Cœur (42 508 vs 43 663).
+- 27 remèdes universels enrichis (mesure d'effet + limite honnête + habitude d'arrêt) → 166 mots moyenne vs 167 côté musulman.
+- 6 articles courts relevés (aiguillage 26→187 mots ; route/journal/cap-long ~320-350 ; éthiques ~400) ; article Cap Long mis à jour avec l'arc E1-E8.
+- Sources des ajouts : scripts/chantiers/*.py (référentiel ré-éxécutable), DB mise à jour + search reconstruits.
+- Zéro phrase interdite du validateur v2 dans tout le contenu ajouté.
+
+## Déploiement (décembre 2026)
+
+- Build production réparé : erreur de syntaxe dans src/app/api/bootstrap/route.ts (Promise.all externe jamais refermé) — corrigé.
+- Stage ZCode Sites assemblé et vérifié : Next.js 16 standalone + db/custom.db (19 Mo) + engine Prisma debian-openssl-3.0.x ; check local {"status":"live","httpStatus":200}, GET / = 200 en 25 ms.
+- Corrections de runtime dans start.sh : PORT hérité (non figé), HOSTNAME forcé à 0.0.0.0 (bash exporte sinon l'hostname du conteneur, Next lie dessus et devient injoignable).
+- Blocage actuel : credentials ZCode Sites rejetés (UNAUTHENTICATED, même sur list) — retry unique effectué sans succès. Déploiement en une commande dès ré-authentification : bash scripts/deploy/build-stage.sh puis zcode-site deploy.
+
+## Déploiement GitHub Pages (décembre 2026)
+
+- Site publié : https://sounawa.github.io/bibliotheque-therapeutique/ (branche gh-pages, export statique).
+- Principe : SPA une page + miroir statique de l'API — scripts/deploy/gen_static_data.py génère public/data/** (115 fichiers JSON, 15,6 Mo, formes identiques aux 23 routes) ; src/lib/api.ts lit ces fichiers quand NEXT_PUBLIC_STATIC=1 (recherche 100 % client sur search-index.json).
+- Écoute locale remplacée en statique : SpeechSynthesis navigateur (player.tsx) ; réservation masterclass : message clair + kit animateur .zip (le PDF serveur reste actif sur la version serveur).
+- Build : scripts/deploy/build-gh-pages.sh (export + basePath /bibliotheque-therapeutique + images non optimisées + .nojekyll).
+- Fix au passage : erreur de syntaxe src/app/api/bootstrap/route.ts (Promise.all non refermé) bloquait tout build.
+- Non disponible en statique : /api/tts (remplacé), capture de réservations (désactivée, expliqué dans l'UI), PDF du kit (remplacé par le zip).
