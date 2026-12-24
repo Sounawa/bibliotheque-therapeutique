@@ -21,7 +21,8 @@ def dst(fam, key):
         return f'{R}/public/images/hero.png' if key == 'hero-accueil' else f'{R}/public/images/album/{key}.png'
     if fam == 'mc':
         return f'{R}/public/images/mc/{key}.png'
-    return f'{R}/public/images/cover-{key.replace("-podcast", "")}.png'
+    name = {'le-port-interieur-podcast': 'port-interieur'}.get(key, key.replace('-podcast', ''))
+    return f'{R}/public/images/cover-{name}.png'
 
 n = 0
 for fam in fams:
