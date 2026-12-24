@@ -1,0 +1,17 @@
+{
+  "f1": "a", "f1-n1": "b", "f1-n2": "a", "f1-n3": "b",
+  "f10": "b", "f10-n1": "a",
+  "f2": "a", "f2-n1": "a", "f2-n2": "a", "f2-n3": "a",
+  "f3": "a", "f3-n1": "b", "f3-n2": "a", "f3-n3": "a",
+  "f4": "a", "f4-n1": "a", "f4-n2": "a", "f4-n3": "a",
+  "f5": "b", "f5-n1": "a", "f5-n2": "a", "f5-n3": "a",
+  "f6": "a", "f6-n1": "a", "f6-n2": "b", "f6-n3": "a",
+  "f7": "a", "f7-n1": "a",
+  "f8": "b", "f8-n1": "a",
+  "f9": "a", "f9-n1": "b",
+  "hero-accueil": "b",
+  "t-anxiete-musulman": "a", "t-anxiete-universel": "b",
+  "t-colere-musulman": "b", "t-colere-universel": "b",
+  "t-culpabilite-musulman": "a", "t-culpabilite-universel": "a",
+  "t-tristesse-musulman": "a", "t-tristesse-universel": "a"
+}
