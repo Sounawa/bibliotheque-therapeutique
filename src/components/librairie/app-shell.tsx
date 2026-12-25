@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { BookMarked, FileText, GraduationCap, HeartPulse, Home, Map, Menu, Mic2, ScrollText, Search, Sparkles, Images } from "lucide-react";
+import { BookMarked, FileText, GraduationCap, Hammer, HeartPulse, Home, Map, Menu, Mic2, ScrollText, Search, Sparkles, Images } from "lucide-react";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
 import { useNav, usePlayer, initHashSync, type View } from "@/lib/store";
@@ -15,6 +15,8 @@ import { FormationView } from "@/components/librairie/views/formation-view";
 import { FormationEpisodeView } from "@/components/librairie/views/formation-episode-view";
 import { MasterclassesView } from "@/components/librairie/views/masterclasses-view";
 import { MasterclassView } from "@/components/librairie/views/masterclass-view";
+import { MythesView } from "@/components/librairie/views/mythes-view";
+import { MytheView } from "@/components/librairie/views/mythe-view";
 import { TherapiesView } from "@/components/librairie/views/therapies-view";
 import { TherapieView } from "@/components/librairie/views/therapie-view";
 import { CartographieView } from "@/components/librairie/views/cartographie-view";
@@ -31,6 +33,7 @@ const NAV: { label: string; icon: typeof Home; view: View; match: (v: View) => b
   { label: "Podcasts", icon: Mic2, view: { name: "podcasts" }, match: (v) => ["podcasts", "podcast-show", "episode"].includes(v.name) },
   { label: "Formations", icon: GraduationCap, view: { name: "formations" }, match: (v) => ["formations", "formation", "formation-episode"].includes(v.name) },
   { label: "Masterclass", icon: Sparkles, view: { name: "masterclasses" }, match: (v) => v.name === "masterclasses" || v.name === "masterclass" },
+  { label: "Mythes", icon: Hammer, view: { name: "mythes" }, match: (v) => v.name === "mythes" || v.name === "mythe" },
   { label: "Thérapies", icon: HeartPulse, view: { name: "therapies" }, match: (v) => v.name === "therapies" || v.name === "therapie" },
   { label: "Cartographie", icon: Map, view: { name: "cartographie" }, match: (v) => v.name === "cartographie" },
   { label: "Versets", icon: ScrollText, view: { name: "versets" }, match: (v) => v.name === "versets" },
@@ -72,6 +75,8 @@ function ViewRouter({ view }: { view: View }) {
       return <FormationEpisodeView id={view.id} code={view.code} level={view.level} num={view.num} />;
     case "masterclasses": return <MasterclassesView />;
     case "masterclass": return <MasterclassView slug={view.slug} />;
+    case "mythes": return <MythesView />;
+    case "mythe": return <MytheView slug={view.slug} />;
     case "therapies": return <TherapiesView />;
     case "therapie": return <TherapieView slug={view.slug} />;
     case "cartographie": return <CartographieView />;

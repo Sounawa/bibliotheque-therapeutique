@@ -15,6 +15,8 @@ export type View =
   | { name: "formation-episode"; id: string; code?: string; level?: string; num?: number }
   | { name: "masterclasses" }
   | { name: "masterclass"; slug: string }
+  | { name: "mythes" }
+  | { name: "mythe"; slug: string }
   | { name: "therapies" }
   | { name: "therapie"; slug: string; num?: number }
   | { name: "cartographie" }
@@ -47,6 +49,8 @@ export function viewToHash(v: View): string {
     case "formation-episode": return `formation-episode/${v.id}`;
     case "masterclasses": return "masterclasses";
     case "masterclass": return `masterclass/${v.slug}`;
+    case "mythes": return "mythes";
+    case "mythe": return `mythe/${v.slug}`;
     case "therapies": return "therapies";
     case "therapie": return `therapie/${v.slug}`;
     case "cartographie": return "cartographie";
@@ -72,6 +76,8 @@ export function hashToView(h: string): View | null {
     case "formation-episode": return a ? { name: "formation-episode", id: a } : null;
     case "masterclasses": return { name: "masterclasses" };
     case "masterclass": return a ? { name: "masterclass", slug: a } : null;
+    case "mythes": return { name: "mythes" };
+    case "mythe": return a ? { name: "mythe", slug: a } : null;
     case "therapies": return { name: "therapies" };
     case "therapie": return a ? { name: "therapie", slug: a } : null;
     case "cartographie": return { name: "cartographie" };

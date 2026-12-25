@@ -375,15 +375,15 @@ async function searchStatic(qRaw: string): Promise<{ hits: SearchHit[]; total: n
   const ql = q.toLowerCase();
   const LIMITS: Record<string, number> = {
     masterclass: 8, "podcast-show": 4, formation: 4, podcast: 12, "formation-episode": 12,
-    verset: 8, ancrage: 8, protocole: 8, carte: 10, maladie: 8, seance: 6, article: 6, livre: 6,
+    verset: 8, ancrage: 8, protocole: 8, carte: 10, maladie: 8, seance: 6, article: 6, livre: 6, mythe: 8,
   };
   const SNIP: Record<string, number> = {
     masterclass: 140, "podcast-show": 140, formation: 140, verset: 140, ancrage: 140,
-    protocole: 140, carte: 140, maladie: 140, seance: 140, livre: 140,
+    protocole: 140, carte: 140, maladie: 140, seance: 140, livre: 140, mythe: 140,
   };
   const ORDER = [
     "masterclass", "podcast-show", "formation", "podcast", "formation-episode",
-    "verset", "ancrage", "protocole", "carte", "maladie", "seance", "article", "livre",
+    "verset", "ancrage", "protocole", "carte", "maladie", "seance", "article", "livre", "mythe",
   ];
   const byType = new Map<string, SearchIndexItem[]>();
   for (const it of index) {
@@ -401,7 +401,33 @@ async function searchStatic(qRaw: string): Promise<{ hits: SearchHit[]; total: n
   return { hits, total: hits.length };
 }
 
+export interface MytheItem {
+  num: number;
+  slug: string;
+  voie: "musulman" | "universel";
+  pairSlug: string;
+  mythe: string;
+  titre: string;
+  tagline: string;
+  ceQuilPromet: string;
+  pourquoiIlAttire: string;
+  tendance: string;
+  fiche: string;
+  script: string;
+  pratique: string;
+  source: string;
+  mcSlug: string | null;
+  mcTitre: string | null;
+  order: number;
+}
+
+export interface MythesPayload {
+  section: { titre: string; kicker: string; intro: string; charte: string };
+  items: MytheItem[];
+}
+
 export const fetchJson = {
+  mythes: () => api<MythesPayload>(STATIC ? "data/casser-mythes.json" : "/api/mythes"),
   bootstrap: () => api<Bootstrap>(STATIC ? "data/bootstrap.json" : "/api/bootstrap"),
   show: (slug: string) => api<ShowDetail>(STATIC ? `data/podcasts/${slug}.json` : `/api/podcasts/${slug}`),
   episode: (id: string) => api<EpisodeDetail>(STATIC ? `data/episodes/${id}.json` : `/api/episodes/${id}`),

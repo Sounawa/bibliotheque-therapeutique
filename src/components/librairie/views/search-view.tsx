@@ -32,6 +32,7 @@ function routeToView(hit: SearchHit): View {
   const [head, arg] = hit.route.split("/");
   switch (head) {
     case "masterclass": return { name: "masterclass", slug: arg };
+    case "mythe": return { name: "mythe", slug: arg };
     case "podcast-show": return { name: "podcast-show", slug: arg };
     case "podcast": return { name: "episode", id: arg };
     case "formation-episode": return { name: "formation-episode", id: arg };

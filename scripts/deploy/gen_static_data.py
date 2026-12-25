@@ -220,6 +220,20 @@ for a in rows("SELECT slug, title, search FROM Article"):
     index.append({"t": "article", "id": a['slug'], "ti": a['title'], "su": "Lecture", "ro": f"article/{a['slug']}", "tx": (a['search'] or '')})
 for l in rows("SELECT id, titre, cat, search FROM Livre"):
     index.append({"t": "livre", "id": str(l['id']), "ti": l['titre'], "su": f"Bibliothèque · {l['cat']}", "ro": "bibliotheque", "tx": (l['search'] or '')})
+
+# ─── Section « Casser les mythes » (source : data-source/casser-mythes, hors DB) ───
+SRC_MY = os.path.join(ROOT, 'data-source', 'casser-mythes', 'casser-mythes.json')
+if os.path.exists(SRC_MY):
+    data_my = json.load(open(SRC_MY, encoding='utf-8'))
+    sizes['casser-mythes.json'] = write_and_count('casser-mythes.json', data_my)
+    strip = re.compile(r'<[^>]+>')
+    for it in data_my.get('items', []):
+        index.append({"t": "mythe", "id": it['slug'], "ti": it['titre'],
+                      "su": f"Casser les mythes · voie {it['voie']}",
+                      "ro": f"mythe/{it['slug']}",
+                      "tx": strip.sub(' ', it['script'] + ' ' + it['mythe']).lower()})
+    print(f"  casser-mythes : {len(data_my.get('items', []))} entrées + index de recherche")
+
 sizes['search-index.json'] = write_and_count('search-index.json', index)
 
 total = 0
