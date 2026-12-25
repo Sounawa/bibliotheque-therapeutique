@@ -3,6 +3,7 @@
 import { useQuery } from "@tanstack/react-query";
 import { CheckCircle2, ChevronLeft, ChevronRight } from "lucide-react";
 import { useNav, useProgress } from "@/lib/store";
+import { STATIC } from "@/lib/api";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -24,12 +25,15 @@ export function FormationEpisodeView({
   const { done, markDone, unmarkDone } = useProgress();
 
   const queryFn = async () => {
+    // GitHub Pages : miroir statique data/**.json (même convention que src/lib/api.ts) ;
+    // /api/** n'existe pas sur l'hébergement statique et rendait ces pages vides.
+    const apiPath = (p: string) => (STATIC ? `data/${p}.json` : `/api/${p}`);
     if (code && level && num) {
-      const res = await fetch(`/api/formations/${code}/${level}/${num}`, { cache: "no-store" });
+      const res = await fetch(apiPath(`formations/${code}/${level}/${num}`), { cache: "no-store" });
       if (!res.ok) throw new Error("not found");
       return res.json();
     }
-    const res = await fetch(`/api/formation-episodes/${id}`, { cache: "no-store" });
+    const res = await fetch(apiPath(`formation-episodes/${id}`), { cache: "no-store" });
     if (!res.ok) throw new Error("not found");
     return res.json();
   };
