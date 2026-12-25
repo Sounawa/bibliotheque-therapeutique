@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Covers du micro-podcast social Sounawa — 1080x1080, identité nuit/or.
-3 visuels : profil (logo), cover voie musulmane, cover voie universelle."""
+"""Pochettes du micro-podcast social Sounawa — 1080x1080, identité nuit/or.
+3 visuels : profil (logo), pochette voie musulmane, pochette voie universelle."""
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import math, os
 
@@ -115,8 +115,8 @@ def episode(lane, title, moon):
     comp = Image.alpha_composite(*layers)
     img.paste(comp, (0, 0), comp)
     img = text_block(img, [('show', "L'INSTANT", None), ('title', title, None), ('lane', lane, None), ('kicker', 'SOUNAWA · ÉPISODE 01', None)])
-    img.save(f'{OUT}/cover-{"musulman" if moon is glow_crescent else "universel"}.png')
-    print('cover', lane, '✓')
+    img.save(f'{OUT}/pochette-voie-{"musulmane" if moon is glow_crescent else "universelle"}.png')
+    print('pochette', lane, '✓')
 
 profile()
 episode('Voie musulmane', 'Lire sans être touché', glow_crescent)

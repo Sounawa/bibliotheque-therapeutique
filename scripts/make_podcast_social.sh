@@ -8,7 +8,7 @@ mkdir -p "$OUT"
 
 assemble() { # $1 = clé, $2 = titre mp3
   local key="$1"
-  # silence signature 4 s à 24 kHz mono (la marque du show : le silence avant la parole)
+  # silence signature 4 s à 24 kHz mono (la marque sonore : le silence avant la parole)
   ffmpeg -y -v quiet -f lavfi -i anullsrc=r=24000:cl=mono -t 4 "$SEG/${key}-silence.wav"
   # liste de concat (silence + parts, sans le silence final de fin)
   local list="$SEG/${key}-list.txt"
@@ -19,5 +19,5 @@ assemble() { # $1 = clé, $2 = titre mp3
   ffprobe -v quiet -show_entries format=duration -of csv=p=0 "$OUT/$2" | xargs -I{} echo "$2 : {} s ($(stat -c%s "$OUT/$2") o)"
 }
 
-assemble s1e01-musulman  "S1E01-musulman-Lire-sans-etre-touche.mp3"
-assemble s1e01-universel "S1E01-universel-La-routine-qui-a-mange-ton-rituel.mp3"
+assemble e01-voie-musulmane  "DEMO-E01-voie-musulmane-Lire-sans-etre-touche.mp3"
+assemble e01-voie-universelle "DEMO-E01-voie-universelle-La-routine-qui-a-mange-ton-rituel.mp3"

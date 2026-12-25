@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Kit de lancement « L'Instant » — corps du PDF (ReportLab, palette Template 07 Crystal Blue).
-Le cover (HTML/Playwright) est fusionné ensuite en page 1 via pypdf."""
+La pochette (HTML/Playwright) est fusionnée ensuite en page 1 via pypdf."""
 import os, sys
 sys.path.insert(0, '/home/z/my-project/skills/pdf/scripts')
 from pdf import install_font_fallback
@@ -154,7 +154,7 @@ story.append(Paragraph("La collection se décline en <b>deux voies jumelles</b>,
               "(54 masterclasses jumelées), ce qui garantit une cohérence totale entre le podcast et la bibliothèque.", body))
 story.append(Spacer(1, 4))
 story.append(callout("<b>La signature sonore — le silence avant la parole.</b> Chaque épisode s'ouvre sur quatre secondes de "
-              "silence, la marque du show reprise des podcasts de la bibliothèque. Dans un feed qui crie, commencer par "
+              "silence, la marque sonore reprise des podcasts de la bibliothèque. Dans un feed qui crie, commencer par "
               "le silence est le meilleur filtre d'audience : ceux qui restent sont ceux pour qui le contenu existe."))
 story.append(Spacer(1, 6))
 story.append(Paragraph("Le rythme proposé est <b>hebdomadaire, le vendredi matin</b> — le moment de plus d'écoute spirituelle de "
@@ -163,15 +163,18 @@ story.append(Paragraph("Le rythme proposé est <b>hebdomadaire, le vendredi mati
               "de l'écoute audio dans les publics visés.", body))
 
 # ═══ 2. Les épisodes pilotes ═══
-story += h1_block('2', "Les épisodes pilotes — prêts à publier",
-    Paragraph("Deux fichiers audio sont déjà générés et validés : le même épisode 01, décliné pour chaque voie. "
-              "Les scripts sont directement inspirés d'une scène vraie du podcast « La Route des Étapes » de la bibliothèque "
-              "(épisode E0, « Bienvenue ») : un homme de la quarantaine qui, après quatre ans de lecture quotidienne, "
-              "ne se souvient d'aucun verset qui l'ait arrêté.", lead))
+story += h1_block('2', "Les épisodes pilotes — scripts prêts, sons de démonstration",
+    Paragraph("Deux fichiers audio de <b>démonstration technique</b> sont déjà générés : le même épisode 01, décliné pour "
+              "chaque voie. La chaîne de production est opérationnelle de bout en bout (texte, voix, assemblage, fichiers). "
+              "Point d'attention assumé : la voix de synthèse testée prononce mal le français (mesure en section 7) — "
+              "la publication demandera un enregistrement humain, directement sur les scripts verbatim ci-dessous, "
+              "issus d'une scène vraie du podcast « La Route des Étapes » de la bibliothèque (épisode E0, « Bienvenue ») : "
+              "un homme de la quarantaine qui, après quatre ans de lecture quotidienne, ne se souvient d'aucun verset "
+              "qui l'ait arrêté.", lead))
 
 cov_w = (AVAIL - 20) / 2
-img1 = fit_image(f'{BASE}/cover-musulman.png', cov_w, 250)
-img2 = fit_image(f'{BASE}/cover-universel.png', cov_w, 250)
+img1 = fit_image(f'{BASE}/pochette-voie-musulmane.png', cov_w, 250)
+img2 = fit_image(f'{BASE}/pochette-voie-universelle.png', cov_w, 250)
 t_img = Table([[img1, img2]], colWidths=[cov_w + 10, cov_w + 10], hAlign='CENTER')
 t_img.setStyle(TableStyle([('ALIGN', (0, 0), (-1, -1), 'CENTER'), ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'),
                            ('TOPPADDING', (0, 0), (-1, -1), 4), ('BOTTOMPADDING', (0, 0), (-1, -1), 4)]))
@@ -180,8 +183,8 @@ story += safe_keep([t_img, Paragraph("Visuels d'épisode 1080 × 1080 — voie m
 story.append(Paragraph('<b>2.1 Les fichiers</b>', h2))
 story.append(styled_table(
     ['Fichier', 'Voie', 'Durée', 'Thème'],
-    [['S1E01-musulman-Lire-sans-etre-touche.mp3', 'Musulmane', '1 min 45', 'Lire sans être touché'],
-     ['S1E01-universel-La-routine-qui-a-mange-ton-rituel.mp3', 'Universelle', '1 min 57', 'La routine qui a mangé ton rituel']],
+    [['DEMO-E01-voie-musulmane-Lire-sans-etre-touche.mp3', 'Musulmane', '1 min 45', 'Lire sans être touché'],
+     ['DEMO-E01-voie-universelle-La-routine-qui-a-mange-ton-rituel.mp3', 'Universelle', '1 min 57', 'La routine qui a mangé ton rituel']],
     [0.42, 0.14, 0.12, 0.32], aligns=['l', 'c', 'c', 'l']))
 story.append(Spacer(1, 10))
 
@@ -213,14 +216,14 @@ story.append(Paragraph("« Ce n'est pas de la discipline. C'est de l'absence dé
 story += h1_block('3', "Guide de publication par plateforme",
     Paragraph("Le même MP3 se publie partout, mais l'emballage change. Le tableau ci-dessous donne le réglage optimal "
               "par plateforme ; les légendes complètes prêtes à copier sont en section 4. Règle d'or : publier d'abord "
-              "en story WhatsApp et en Reel Instagram le vendredi entre 7 h et 9 h, heure de plus forte écoute "
+              "en statut WhatsApp et en vidéo Reel Instagram le vendredi entre 7 h et 9 h, heure de plus forte écoute "
               "des publics visés, puis relayer TikTok et YouTube dans la journée.", lead))
 story.append(styled_table(
     ['Plateforme', 'Format conseillé', 'Réglages', 'Visuel'],
-    [['Instagram', 'Reel + post carrousel (audio + visuel)', 'Légende 1re ligne accroche, lien en bio', 'cover épisode 1080 × 1080'],
-     ['TikTok', 'Vidéo audio + fond statique', 'Sous-titres incrustés, son original nommé', 'cover épisode + profil'],
-     ['YouTube Shorts', 'Vidéo statique ou vague animée', 'Titre = question de l\'épisode, balise #Shorts', 'cover épisode'],
-     ['WhatsApp', 'Note vocale / statut + diffusion', 'Message court + fichier audio joint', 'cover épisode (1080)'],
+    [['Instagram', 'Reel + carrousel (audio + visuel)', 'Légende 1re ligne accroche, lien en bio', 'pochette épisode 1080 × 1080'],
+     ['TikTok', 'Vidéo audio + fond statique', 'Sous-titres incrustés, son original nommé', 'pochette épisode + profil'],
+     ['YouTube Shorts', 'Vidéo statique ou vague animée', 'Titre = question de l\'épisode, balise #Shorts', 'pochette épisode'],
+     ['WhatsApp', 'Note vocale / statut + diffusion', 'Message court + fichier audio joint', 'pochette épisode (1080)'],
      ['Spotify / Podcasts', 'Flux RSS hebdomadaire (2e temps)', 'Après 10 épisodes publiés, ouvrir le flux', 'profil L\'Instant']],
     [0.16, 0.28, 0.34, 0.22]))
 story.append(Spacer(1, 6))
@@ -228,17 +231,17 @@ story.append(Paragraph("Le sous-titrage est non négociable : la majorité des v
               "Transcrire le script (section 2) dans l'outil de sous-titres de la plateforme suffit — les textes sont courts "
               "et déjà découpés en phrases courtes.", body))
 
-# ═══ 4. Légendes et hashtags ═══
-story += h1_block('4', "Légendes et hashtags — à copier tel quel",
+# ═══ 4. Légendes et mots-dièse ═══
+story += h1_block('4', "Légendes et mots-dièse — à copier tel quel",
     Paragraph("Deux légendes complètes, alignées sur la voix de la bibliothèque : phrases courtes, aucune promesse "
-              "exagérée, une question en ouverture et le lien en clôture. Le premier hashtag est toujours la marque, "
+              "exagérée, une question en ouverture et le lien en clôture. Le premier mot-dièse est toujours la marque, "
               "les suivants mêlent thème et public.", lead))
-story.append(Paragraph('<b>Post voie musulmane</b>', h2))
+story.append(Paragraph('<b>Publication voie musulmane</b>', h2))
 story.append(Paragraph("Quatre ans à lire chaque jour. Pas un seul verset qui l'ait arrêté.<br/>"
               "Ce n'est pas un problème de temps. C'est un problème d'adresse.<br/>"
               "90 secondes pour remettre le cœur dans la lecture — et un pas concret pour demain matin.<br/><br/>"
-              "#Sounawa #LInstant #Coran #DeveloppementPersonnel #Khushu #MuslimMindset #Spiritualite #Reflechis", body))
-story.append(Paragraph('<b>Post voie universelle</b>', h2))
+              "#Sounawa #LInstant #Coran #DeveloppementPersonnel #Khushu #FoiEnAction #Spiritualite #Reflechis", body))
+story.append(Paragraph('<b>Publication voie universelle</b>', h2))
 story.append(Paragraph("Il répétait le même rituel depuis quatre ans. Et rien ne restait.<br/>"
               "Ce n'est pas de la discipline. C'est de l'absence déguisée en discipline.<br/>"
               "90 secondes pour redevenir présent — et couper de moitié ta pratique de la semaine.<br/><br/>"
@@ -248,18 +251,18 @@ story.append(Paragraph("Il répétait le même rituel depuis quatre ans. Et rien
 story += h1_block('5', "Plan de lancement — quatre semaines",
     Paragraph("Le lancement suit la règle des séries : publier régulièrement avant d'élargir. Les sujets des semaines 2 à 4 "
               "sont déjà présents dans la bibliothèque (podcasts « Journal de Bord » et « Le Cap Long », masterclass "
-              "« Lâcher-prise »), ce qui permet de produire chaque épisode en moins d'une heure avec le pipeline décrit "
+              "« Lâcher-prise »), ce qui permet de produire chaque épisode en moins d'une heure avec la chaîne de production décrite "
               "en section 7.", lead))
 story.append(styled_table(
     ['Semaine', 'Publication', 'Objectif'],
-    [['S1', 'Épisode 01, les deux voies + story de teasing « 4 secondes de silence »', 'Poser la marque, mesurer l\'écoute'],
+    [['S1', 'Épisode 01, les deux voies + statut d\'annonce « 4 secondes de silence »', 'Poser la marque, mesurer l\'écoute'],
      ['S2', 'Épisode 02 — « L\'agenda qui vous ment » (d\'après l\'Assise de l\'agenda, F4)', 'Régularité vendredi matin'],
      ['S3', 'Épisode 03 — « Remplir sa tasse d\'abord » (d\'après Se remplir d\'abord, F6)', 'Premier relais par partage privé'],
      ['S4', 'Épisode 04 — « Le feu qui devient lumière » (colère, d\'après la masterclass du même nom)', 'Bilan : doubler ou ajuster la cadence']],
     [0.12, 0.56, 0.32]))
 story.append(Spacer(1, 6))
 story.append(Paragraph("Indicateur de réussite du pilote : sur quatre épisodes, au moins un dépasse 500 écoutes cumulées ou "
-              "génère 20 partages privés déclarés (simple question en story : « tu l'as partagé à quelqu'un ? »). "
+              "génère 20 partages privés déclarés (simple question en statut : « tu l'as partagé à quelqu'un ? »). "
               "Si oui, on ouvre le flux podcast classique et on passe à deux épisodes par semaine.", body))
 
 # ═══ 6. La suite : réservoir de sujets ═══
@@ -286,12 +289,12 @@ story += h1_block('7', "Spécifications techniques et production",
               "(scripts/make_podcast_social.mjs et .sh), les visuels dans scripts/make_podcast_covers.py.", lead))
 story.append(styled_table(
     ['Élément', 'Réglage utilisé'],
-    [['Voix de synthèse', 'xiaochen, vitesse 0.95 — registre calme et posé, validée en français'],
+    [['Voix de démonstration', 'xiaochen, vitesse 0,95 — prononciation française insuffisante : cinq voix testées par transcription automatique, de 19 à 33 % de mots reconnus en français contre 100 % en chinois avec le même outil. Aucune n\'atteint le seuil de publication'],
      ['Audio', 'MP3 mono 96 kbit/s, 24 kHz, silence signature de 4 s en ouverture'],
      ['Visuels', 'PNG 1080 × 1080 : fond nuit dégradé, étoiles, croissant (voie musulmane) ou pleine lune (voie universelle)'],
-     ['Pipeline audio', 'scripts/make_podcast_social.mjs (génération) + make_podcast_social.sh (assemblage ffmpeg)'],
-     ['Pipeline visuel', 'scripts/make_podcast_covers.py (PIL, identité nuit/or)'],
-     ['Prochaine étape', 'Sous-titres incrustés + musique de fond libre de droits très basse ( -20 dB sous la voix)']],
+     ['Chaîne audio', 'scripts/make_podcast_social.mjs (génération) + make_podcast_social.sh (assemblage ffmpeg)'],
+     ['Chaîne visuelle', 'scripts/make_podcast_covers.py (PIL, identité nuit/or)'],
+     ['Prochaine étape', 'Enregistrement humain des scripts verbatim (section 2), ou moteur de synthèse spécialisé en français ; puis sous-titres incrustés + musique de fond libre de droits à −20 dB sous la voix']],
     [0.24, 0.76]))
 story.append(Spacer(1, 8))
 story.append(Paragraph("Un mot d'éthique, parce que la marque le doit à son public : la voix est de synthèse et cette "
@@ -320,7 +323,7 @@ def normalize(page):
     return page
 
 writer = PdfWriter()
-writer.add_page(normalize(PdfReader('/tmp/cover-linstant.pdf').pages[0]))
+writer.add_page(normalize(PdfReader('/tmp/pochette-linstant.pdf').pages[0]))
 for p in PdfReader(OUT_BODY).pages:
     writer.add_page(normalize(p))
 writer.add_metadata({'/Title': "Kit de lancement — L'Instant, micro-podcast Sounawa",
