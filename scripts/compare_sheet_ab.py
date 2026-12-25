@@ -6,7 +6,7 @@ Sortie: /tmp/cmp_ab_XX.png"""
 import sys, os, glob
 from PIL import Image, ImageDraw, ImageFont
 
-SRC = '/home/z/my-project/repos/bibliotheque-therapeutique/.ai-alb-v4'
+SRC = '/home/z/my-project/repos/bibliotheque-therapeutique/.ai-v5-alb'
 TILE_W, TILE_H, LABEL_H, PAD = 300, 300, 22, 6
 COLS = 4          # 2 clés par ligne (a|b chaque clé)
 ROWS_PER_SHEET = 8  # → 8 clés/planche, ~6 planches pour 41

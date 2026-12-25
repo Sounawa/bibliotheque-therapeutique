@@ -21,14 +21,18 @@ def dst(fam, key):
         return f'{R}/public/images/hero.png' if key == 'hero-accueil' else f'{R}/public/images/album/{key}.png'
     if fam == 'mc':
         return f'{R}/public/images/mc/{key}.png'
-    name = {'le-port-interieur-podcast': 'port-interieur'}.get(key, key.replace('-podcast', ''))
+    name = {'le-port-interieur-podcast': 'port-interieur', 'qalb-salim-podcast': 'qalb'}.get(key, key.replace('-podcast', ''))
     return f'{R}/public/images/cover-{name}.png'
 
 n = 0
 for fam in fams:
     for key, cand in picks[fam].items():
         s, d = src(fam, key, cand), dst(fam, key)
-        assert os.path.exists(s), f'manquant: {s}'
+        if not os.path.exists(s):
+            if os.path.exists(d):
+                print(f'[{fam}] {key} ← {cand}  candidat absent (recycle), cible déjà compositée → skip')
+                continue
+            raise SystemExit(f'manquant: {s}')
         shutil.copyfile(s, d)
         im = Image.open(d)
         print(f'[{fam}] {key} ← {cand}  {im.size}  {os.path.getsize(d) // 1024} Ko')
