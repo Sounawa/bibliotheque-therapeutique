@@ -1,4 +1,0 @@
-1:"$Sreact.fragment"
-2:I[39756,["/bibliotheque-therapeutique/_next/static/chunks/20d91ea1dcc6a418.js","/bibliotheque-therapeutique/_next/static/chunks/3f1c41dbd085c7a8.js","/bibliotheque-therapeutique/_next/static/chunks/d2be314c3ece3fbe.js"],"default"]
-3:I[37457,["/bibliotheque-therapeutique/_next/static/chunks/20d91ea1dcc6a418.js","/bibliotheque-therapeutique/_next/static/chunks/3f1c41dbd085c7a8.js","/bibliotheque-therapeutique/_next/static/chunks/d2be314c3ece3fbe.js"],"default"]
-0:{"buildId":"GtrwxYOMvsaEsBkAehTdC","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}

@@ -1,3 +1,4 @@
-:HL["/bibliotheque-therapeutique/_next/static/chunks/0bafbcb0d7e2a9f7.css","style"]
+:HL["/bibliotheque-therapeutique/_next/static/chunks/2d6tg0l6vs7uf.css","style"]
 :HC["/",""]
-0:{"buildId":"GtrwxYOMvsaEsBkAehTdC","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"QINcfWpduMwcFsFKWxOgR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
