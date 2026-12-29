@@ -4,7 +4,7 @@ Pour GitHub Pages : le client (src/lib/api.ts, mode NEXT_PUBLIC_STATIC) lit ces 
 Les formes répliquées viennent des route handlers (mêmes champs, mêmes parses, même ordre)."""
 import sqlite3, json, os, re, shutil
 
-ROOT = '/home/z/my-project/repos/bibliotheque-therapeutique'
+ROOT = '/home/z/my-project/repo'
 OUT = os.path.join(ROOT, 'public', 'data')
 # Mode Pages : préfixe le basePath sur les chemins d'images venant de la DB
 IMG_BASE = '/bibliotheque-therapeutique' if os.environ.get('STATIC') == '1' else ''
