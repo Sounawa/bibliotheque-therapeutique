@@ -167,7 +167,7 @@
       "num": "A-Q",
       "title": "La Veille Calme à Trois Segments",
       "audience": "adultes",
-      "meta": "protocole AQ · la veille calme · cette semaine : trois segments — corps, jour, question en incubation",
+      "meta": "protocole AQ · la veille calme · cette semaine : trois segments, corps, jour, question en incubation",
       "order": 17
     },
     {
@@ -176,7 +176,7 @@
       "num": "A-R",
       "title": "Le Pardon de Soi : les Trois Actes",
       "audience": "adultes",
-      "meta": "protocole AL · les trois actes · cette semaine : nommer, réparer, reprendre — les trois actes écrits",
+      "meta": "protocole AL · les trois actes · cette semaine : nommer, réparer, reprendre, les trois actes écrits",
       "order": 18
     },
     {
@@ -257,7 +257,7 @@
       "num": "C6",
       "title": "L'envie : la cartographe des manques",
       "audience": "ados",
-      "meta": "ados · l'envie · cette semaine : trois colonnes le soir — ce que j'ai, ce qu'il a, ce que je construis",
+      "meta": "ados · l'envie · cette semaine : trois colonnes le soir, ce que j'ai, ce qu'il a, ce que je construis",
       "order": 27
     },
     {
@@ -367,6 +367,78 @@
       "audience": "enfants",
       "meta": "enfants · la lampe · cette semaine : trois noms d'adultes de confiance, appris par cœur",
       "order": 39
+    },
+    {
+      "id": "cm1a29e7b4de95fq7bow91vs8m",
+      "code": "E1",
+      "num": "E1",
+      "title": "L'inventaire des dettes invisibles",
+      "audience": "adultes",
+      "meta": "l'arc des dettes · l'inventaire daté · cette semaine : trente minutes, un cahier, jusqu'à douze noms et quatre marques, on ne règle rien cette semaine, on écrit",
+      "order": 40
+    },
+    {
+      "id": "cm1a29e7b4de9u7c71vfuu1qor",
+      "code": "E2",
+      "num": "E2",
+      "title": "La demande propre : trois phrases",
+      "audience": "adultes",
+      "meta": "l'arc des dettes · la demande propre · cette semaine : une seule demande formulée en trois phrases, le fait, l'effet vu de sa place, la demande datée",
+      "order": 41
+    },
+    {
+      "id": "cm1a29e7b4de9twjqdzzd3ub88",
+      "code": "E3",
+      "num": "E3",
+      "title": "La réparation déplacée",
+      "audience": "adultes",
+      "meta": "l'arc des dettes · la réparation déplacée · cette semaine : un acte de réparation rendu au nom de, daté, proportionné, sans faire l'annonce",
+      "order": 42
+    },
+    {
+      "id": "cm1a29e7b4deaj7ulf0ns5ndw5",
+      "code": "E4",
+      "num": "E4",
+      "title": "Les paroles jamais dites",
+      "audience": "adultes",
+      "meta": "l'arc des dettes · la lettre de ce soir · cette semaine : vingt minutes, une lettre complète et non envoyée, le merci jamais dit ou la vérité jamais assumée",
+      "order": 43
+    },
+    {
+      "id": "cm1a29e7b4deajx4n05kze17ha",
+      "code": "E5",
+      "num": "E5",
+      "title": "Ce qu'on nous doit",
+      "audience": "adultes",
+      "meta": "l'arc des dettes · le registre du droit · cette semaine : une page du registre, la demande écrite à l'adresse vivante, ou la radiation datée des dettes qui ne se recouvreront pas",
+      "order": 44
+    },
+    {
+      "id": "cm1a29e7b4dea43erwy02h0qv8",
+      "code": "E6",
+      "num": "E6",
+      "title": "Pardonner sans excuse ni réconciliation",
+      "audience": "adultes",
+      "meta": "l'arc des dettes · le pardon en quatre lignes · cette semaine : quatre lignes écrites, le pardon décidé, sans attendre l'excuse, sans rouvrir la porte",
+      "order": 45
+    },
+    {
+      "id": "cm1a29e7b4deamcxc30fklyols",
+      "code": "E7",
+      "num": "E7",
+      "title": "La dette envers soi",
+      "audience": "adultes",
+      "meta": "l'arc des dettes · la colonne du milieu · cette semaine : trois promesses à soi listées, une rendue, un acte daté envers soi, à la taille d'une dette, pas d'une ambition",
+      "order": 46
+    },
+    {
+      "id": "cm1a29e7b4dea0wwajju1hwftq",
+      "code": "E8",
+      "num": "E8",
+      "title": "La clôture : poser le livre",
+      "audience": "adultes",
+      "meta": "l'arc des dettes · le rituel de la clôture · cette semaine : quarante minutes, relire l'inventaire, marquer chaque nom, écrire la page de clôture, poser le livre",
+      "order": 47
     }
   ]
 }

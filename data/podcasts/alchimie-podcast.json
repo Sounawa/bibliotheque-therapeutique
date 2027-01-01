@@ -32,7 +32,7 @@
       "num": "A-B",
       "title": "ANXIÉTÉ : LA PRÉSENCE APAISANTE",
       "audience": "adultes",
-      "meta": "anxiété · la présence apaisante · 65:2-3, 13:28 · un protocole à la main dès la prochaine montée — métro, appel, réveil",
+      "meta": "anxiété · la présence apaisante · 65:2-3, 13:28 · un protocole à la main dès la prochaine montée, métro, appel, réveil",
       "order": 1
     },
     {
@@ -59,7 +59,7 @@
       "num": "A-E",
       "title": "ESTIME DE SOI : LE MIROIR INTÉRIEUR",
       "audience": "adultes",
-      "meta": "estime de soi · le miroir intérieur · 16:97, 2:286 · te voir juste, fait par fait — un procès-verbal, jamais un verdict",
+      "meta": "estime de soi · le miroir intérieur · 16:97, 2:286 · te voir juste, fait par fait, un procès-verbal, jamais un verdict",
       "order": 4
     },
     {
@@ -104,7 +104,7 @@
       "num": "A-J",
       "title": "BURNOUT : RALLUMER LA FLAMME",
       "audience": "adultes",
-      "meta": "burnout · le réallumage · 2:286, 16:97 · trois gestes par jour pendant une semaine — l'ordre des opérations compte",
+      "meta": "burnout · le réallumage · 2:286, 16:97 · trois gestes par jour pendant une semaine, l'ordre des opérations compte",
       "order": 9
     },
     {
@@ -113,7 +113,7 @@
       "num": "A-K",
       "title": "CULPABILITÉ : LE POIDS DU PASSÉ",
       "audience": "adultes",
-      "meta": "culpabilité · la dette et le don · 39:53, 66:8 · trier la culpabilité utile (réparable) de la boucle — date et geste",
+      "meta": "culpabilité · la dette et le don · 39:53, 66:8 · trier la culpabilité utile (réparable) de la boucle, date et geste",
       "order": 10
     },
     {
@@ -140,7 +140,7 @@
       "num": "A-N",
       "title": "MUNAJAT DU SOIR : 5 LIGNES",
       "audience": "adultes",
-      "meta": "munājāt · cinq lignes du soir · 40:60 · l'intimité mise par écrit — une ligne incomplète vaut une ligne complète",
+      "meta": "munājāt · cinq lignes du soir · 40:60 · l'intimité mise par écrit, une ligne incomplète vaut une ligne complète",
       "order": 13
     },
     {
@@ -176,7 +176,7 @@
       "num": "A-R",
       "title": "TAWBA EN TROIS ACTES",
       "audience": "adultes",
-      "meta": "tawba · trois actes · 66:8, 39:53 · arrêt, réparation, reprise — la colonne « retours » du carnet",
+      "meta": "tawba · trois actes · 66:8, 39:53 · arrêt, réparation, reprise, la colonne « retours » du carnet",
       "order": 17
     },
     {
@@ -185,7 +185,7 @@
       "num": "A-S",
       "title": "ISTIGHFĀR MATIN/SOIR",
       "audience": "adultes",
-      "meta": "istighfār · le double lavage · 71:10-11 · deux minutes matin et soir — le rinçage de la journée",
+      "meta": "istighfār · le double lavage · 71:10-11 · deux minutes matin et soir, le rinçage de la journée",
       "order": 18
     },
     {
@@ -203,7 +203,7 @@
       "num": "A-U",
       "title": "TAWAKKUL : LA RECENTRALISATION",
       "audience": "adultes",
-      "meta": "tawakkul · la recentralisation · 9:129, 3:173 · lâcher après avoir tout fait — le courrier confié quitte la chambre",
+      "meta": "tawakkul · la recentralisation · 9:129, 3:173 · lâcher après avoir tout fait, le courrier confié quitte la chambre",
       "order": 20
     },
     {
@@ -221,7 +221,7 @@
       "num": "C2",
       "title": "LA TRISTESSE DÉGUISE EN FATIGUE",
       "audience": "ados",
-      "meta": "ados · la tristesse déguisée en fatigue · 12:86 · quinze minutes le soir, une page — nommer le chagrin",
+      "meta": "ados · la tristesse déguisée en fatigue · 12:86 · quinze minutes le soir, une page, nommer le chagrin",
       "order": 22
     },
     {
@@ -239,7 +239,7 @@
       "num": "C4",
       "title": "LA PEUR DU DIMANCHE SOIR",
       "audience": "ados",
-      "meta": "ados · la peur du dimanche soir · 26:62 · le rituel de dix minutes, dimanche 21h — rendre à lundi sa taille réelle",
+      "meta": "ados · la peur du dimanche soir · 26:62 · le rituel de dix minutes, dimanche 21h, rendre à lundi sa taille réelle",
       "order": 24
     },
     {
@@ -275,7 +275,7 @@
       "num": "C8",
       "title": "LA BRUME : QUAND RIEN NE SE SENT",
       "audience": "ados",
-      "meta": "ados · la brume · 93:3 · cinq sens, une ligne chacun, sept matins — le seul détail qui sonne, encerclé",
+      "meta": "ados · la brume · 93:3 · cinq sens, une ligne chacun, sept matins, le seul détail qui sonne, encerclé",
       "order": 28
     },
     {
@@ -293,7 +293,7 @@
       "num": "C10",
       "title": "LA CRUE : QUAND TOUT ARRIVE EN MÊME TEMPS",
       "audience": "ados",
-      "meta": "ados · la crue · 2:286 · le tri de douze minutes — trois émotions nommées pèsent moins qu'une pelote nouée",
+      "meta": "ados · la crue · 2:286 · le tri de douze minutes, trois émotions nommées pèsent moins qu'une pelote nouée",
       "order": 30
     },
     {
@@ -320,7 +320,7 @@
       "num": "D3",
       "title": "LA RÉPARATION DÉPLACÉE",
       "audience": "adultes",
-      "meta": "la réparation déplacée · 39:53 · rendre au nom de — un acte daté dans les sept jours",
+      "meta": "la réparation déplacée · 39:53 · rendre au nom de, un acte daté dans les sept jours",
       "order": 33
     },
     {
@@ -329,7 +329,7 @@
       "num": "D4",
       "title": "LES PAROLES JAMAIS DITES",
       "audience": "adultes",
-      "meta": "les paroles jamais dites · 17:24 · la lettre de ce soir, vingt minutes — puis une phrase dite en face si c'est possible",
+      "meta": "les paroles jamais dites · 17:24 · la lettre de ce soir, vingt minutes, puis une phrase dite en face si c'est possible",
       "order": 34
     },
     {
@@ -338,7 +338,7 @@
       "num": "D5",
       "title": "CE QU'ON NOUS DOIT",
       "audience": "adultes",
-      "meta": "ce qu'on nous doit · 42:40 · le registre du droit : une demande écrite, sept jours — récupérer ou classer, jamais ruminer",
+      "meta": "ce qu'on nous doit · 42:40 · le registre du droit : une demande écrite, sept jours, récupérer ou classer, jamais ruminer",
       "order": 35
     },
     {
@@ -356,7 +356,7 @@
       "num": "D7",
       "title": "LA DETTE ENVERS SOI",
       "audience": "adultes",
-      "meta": "la dette envers soi · 91:9-10 · trois promesses listées, une rendue en sept jours — « on est quittes pour celle-là »",
+      "meta": "la dette envers soi · 91:9-10 · trois promesses listées, une rendue en sept jours, « on est quittes pour celle-là »",
       "order": 37
     },
     {

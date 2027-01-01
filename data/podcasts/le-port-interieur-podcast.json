@@ -22,7 +22,7 @@
       "id": "cmxa5qdq50002oyegnsbxa6pd",
       "code": "E0",
       "num": "0",
-      "title": "Bienvenue — pourquoi un port avant la tempête",
+      "title": "Bienvenue : pourquoi un port avant la tempête",
       "audience": "Niveau 1 — Comprendre",
       "meta": "Niveau 1 · bienvenue dans le parcours · cette semaine : choisir et écrire son moment fixe de relevé",
       "order": 0
@@ -31,7 +31,7 @@
       "id": "cmxa7f9qp0004oy03p5siz0i3",
       "code": "E1.1",
       "num": "1.1",
-      "title": "La vague qui monte — le mécanisme réel",
+      "title": "La vague qui monte : le mécanisme réel",
       "audience": "Niveau 1 — Comprendre",
       "meta": "Niveau 1 · la physiologie de la vague · cette semaine : repérer une montée par jour et noter les quatre sensations",
       "order": 21
@@ -42,7 +42,7 @@
       "num": "1.2",
       "title": "Le filtre du jugement",
       "audience": "Niveau 1 — Comprendre",
-      "meta": "Niveau 1 · le filtre du jugement · cette semaine : une phrase piquée par jour, deux colonnes — le fait brut et l'histoire racontée",
+      "meta": "Niveau 1 · le filtre du jugement · cette semaine : une phrase piquée par jour, deux colonnes, le fait brut et l'histoire racontée",
       "order": 22
     },
     {
@@ -141,7 +141,7 @@
       "num": "13",
       "title": "La chaîne fait pause",
       "audience": "Le Long Cours",
-      "meta": "Long cours · la rechute · cette semaine : le protocole des trois jours — reprendre par le plus petit geste",
+      "meta": "Long cours · la rechute · cette semaine : le protocole des trois jours, reprendre par le plus petit geste",
       "order": 61
     },
     {
@@ -150,7 +150,7 @@
       "num": "14",
       "title": "Le sommeil, première vague",
       "audience": "Le Long Cours",
-      "meta": "Long cours · le sommeil · cette semaine : les trois segments de fin de journée — corps, jour, question en incubation, sept nuits",
+      "meta": "Long cours · le sommeil · cette semaine : les trois segments de fin de journée, corps, jour, question en incubation, sept nuits",
       "order": 62
     },
     {
@@ -168,7 +168,7 @@
       "num": "16",
       "title": "Les écrans qui nourrissent la vague",
       "audience": "Le Long Cours",
-      "meta": "Long cours · les écrans · cette semaine : la fenêtre officielle — trois plages de consultation, le reste en silence",
+      "meta": "Long cours · les écrans · cette semaine : la fenêtre officielle, trois plages de consultation, le reste en silence",
       "order": 64
     },
     {
@@ -195,7 +195,7 @@
       "num": "19",
       "title": "L'inventaire des quatre-vingt-dix jours",
       "audience": "Le Long Cours",
-      "meta": "Long cours · l'inventaire · cette semaine : une page — plus simple qu'avant, pas encore, ce que je garde",
+      "meta": "Long cours · l'inventaire · cette semaine : une page, plus simple qu'avant, pas encore, ce que je garde",
       "order": 67
     },
     {
@@ -211,9 +211,9 @@
       "id": "cmxd9eos40062q904vs6mikyq",
       "code": "L9",
       "num": "21",
-      "title": "Transmettre — être le port de quelqu'un",
+      "title": "Transmettre : être le port de quelqu'un",
       "audience": "Le Long Cours",
-      "meta": "Long cours · la transmission · cette semaine : offrir la méthode à qui la demande — et écouter sans réparer",
+      "meta": "Long cours · la transmission · cette semaine : offrir la méthode à qui la demande, et écouter sans réparer",
       "order": 69
     }
   ]
